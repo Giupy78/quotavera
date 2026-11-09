@@ -95,6 +95,21 @@ def test_un_sito_che_non_si_legge_e_solo_un_avviso():
     assert t.sonni == 2                       # tre tentativi, non dieci minuti
 
 
+def test_un_404_e_un_sito_vecchio_e_si_aspetta():
+    """Il primo collaudo dal vivo: a build in corso la pagina non c'era ancora."""
+    sito = in_sequenza(("", "risposta 404"), ("", "risposta 404"), ("", "risposta 404"),
+                       ("", "risposta 404"), (NOSTRO, ""))
+    guai, avvisi, t = prova(sito, lambda: NOSTRO)
+    assert (guai, avvisi) == ([], [])
+    assert t.sonni == 4                       # non ha rinunciato al terzo tentativo
+
+
+def test_un_404_che_non_passa_mai_e_un_guaio():
+    guai, avvisi, _ = prova(lambda: ("", "risposta 404"), lambda: NOSTRO)
+    assert avvisi == []
+    assert len(guai) == 1 and "senza /versione.txt" in guai[0] and "fb22260" in guai[0]
+
+
 def test_una_lettura_fallita_ogni_tanto_non_basta_a_rinunciare():
     sito = in_sequenza((None, "timeout"), (VECCHIO, ""), (NOSTRO, ""))
     guai, avvisi, _ = prova(sito, lambda: NOSTRO)

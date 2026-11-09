@@ -347,6 +347,12 @@ def controlla() -> tuple[list[str], list[str]]:
 def _leggi_versione() -> tuple[str | None, str]:
     """Il commit dichiarato dal sito pubblicato, oppure (None, il perché).
 
+    Un 404 non è un sito illeggibile: è un sito compilato prima che esistesse
+    `/versione.txt`, quindi di sicuro non l'ultimo commit. Torna come stringa
+    vuota, e la sentinella lo aspetta come un commit vecchio. Il primo collaudo
+    dal vivo, il 9 novembre, l'ha trattato da sito illeggibile e ha rinunciato
+    dopo tre tentativi, mentre la build era a metà.
+
     Con curl e non con urllib: Cloudflare risponde 403 al client di Python,
     mentre lascia passare curl. Il parametro in coda serve solo a non ricevere
     una copia tenuta in cache da prima della pubblicazione.
@@ -362,6 +368,8 @@ def _leggi_versione() -> tuple[str | None, str]:
     if r.returncode != 0:
         return None, f"curl esce con {r.returncode}: {r.stderr.strip()[:120]}"
     corpo, _, codice = r.stdout.rpartition("\n")
+    if codice == "404":
+        return "", "risposta 404"
     if codice != "200":
         return None, f"risposta {codice}"
     sha = corpo.strip()
@@ -429,8 +437,10 @@ def controlla_pubblicazione(leggi=_leggi_versione, ultimo=_ultimo_commit,
         return [], [f"non riesco a leggere {VERSIONE_PUBBLICATA} ({perche}): "
                     f"non so se online c'è l'ultimo commit"]
     minuti = round(attesa / 60)
+    fermo = (f"al commit {pubblicato[:7]}" if pubblicato else
+             "a una versione senza /versione.txt, precedente al 9 novembre 2026")
     return [
-        f"il sito pubblicato è fermo al commit {pubblicato[:7]}, l'ultimo su main è "
+        f"il sito pubblicato è fermo {fermo}, l'ultimo su main è "
         f"{atteso[:7]}: dopo {minuti} minuti Cloudflare non l'ha ancora messo "
         f"online, e quello che c'è dentro (dati, rinvii, correzioni) i lettori "
         f"non lo vedono"

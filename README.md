@@ -211,7 +211,7 @@ sì, e si misura).
 | Registro degli indirizzi pubblicati | fatto (9 novembre) — `dati/indirizzi.json` |
 | Sentinella sul sito pubblicato (`/versione.txt`) | fatta (9 novembre) |
 | **Articoli con i dati, 6** | **fatti (12 novembre)** — vedi sotto |
-| In totale | 219 test |
+| In totale | 226 test |
 
 ### Gli articoli con i dati
 
