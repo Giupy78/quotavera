@@ -1,4 +1,558 @@
 {
+ "401882790": {
+  "cartellini": [
+   {
+    "giocatore": "Iñigo Ruiz de Galarreta",
+    "minuto": "24'",
+    "rosso": false,
+    "squadra": "Athletic Club"
+   },
+   {
+    "giocatore": "Robert Navarro",
+    "minuto": "78'",
+    "rosso": false,
+    "squadra": "Athletic Club"
+   },
+   {
+    "giocatore": "Nico Williams",
+    "minuto": "90'+2'",
+    "rosso": false,
+    "squadra": "Athletic Club"
+   },
+   {
+    "giocatore": "Diego Murillo",
+    "minuto": "90'+2'",
+    "rosso": false,
+    "squadra": "Málaga"
+   }
+  ],
+  "casa": "Málaga",
+  "data": "2026-11-28",
+  "formazioni": {
+   "away": {
+    "giocatori": [
+     {
+      "entrato": false,
+      "maglia": "1",
+      "nome": "Unai Simón",
+      "ruolo": "G",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "14",
+      "nome": "Aymeric Laporte",
+      "ruolo": "CD-L",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "4",
+      "nome": "Aitor Paredes",
+      "ruolo": "CD-R",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "17",
+      "nome": "Yuri Berchiche",
+      "ruolo": "LB",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "15",
+      "nome": "Hugo Rincón",
+      "ruolo": "RB",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "8",
+      "nome": "Oihan Sancet",
+      "ruolo": "AM",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "24",
+      "nome": "Beñat Gerenabarrena",
+      "ruolo": "LM",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "16",
+      "nome": "Iñigo Ruiz de Galarreta",
+      "ruolo": "RM",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "9",
+      "nome": "Iñaki Williams",
+      "ruolo": "F",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "10",
+      "nome": "Nico Williams",
+      "ruolo": "AM-L",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "7",
+      "nome": "Álex Berenguer",
+      "ruolo": "AM-R",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": true,
+      "maglia": "20",
+      "nome": "Alejandro Rego",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "5",
+      "nome": "Yeray",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "6",
+      "nome": "Beñat Prados",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "22",
+      "nome": "Nico Serrano",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "34",
+      "nome": "Jesús Vizcay Hurtado",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "28",
+      "nome": "Peio Canales",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "31",
+      "nome": "Johaneko Louis Jean",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "18",
+      "nome": "Mikel Jauregizar",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "12",
+      "nome": "Jesús Areso",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "13",
+      "nome": "Álex Padilla",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "25",
+      "nome": "Álvaro Djaló",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "23",
+      "nome": "Robert Navarro",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     }
+    ],
+    "modulo": "4-2-3-1",
+    "squadra": "Athletic Club"
+   },
+   "home": {
+    "giocatori": [
+     {
+      "entrato": false,
+      "maglia": "1",
+      "nome": "Alfonso Herrero",
+      "ruolo": "G",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "15",
+      "nome": "Ángel Recio",
+      "ruolo": "CD-L",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "16",
+      "nome": "Diego Murillo",
+      "ruolo": "CD-R",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "12",
+      "nome": "José Salinas",
+      "ruolo": "LB",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "3",
+      "nome": "Carlos Puga",
+      "ruolo": "RB",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "2",
+      "nome": "Jens Cajuste",
+      "ruolo": "AM",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "22",
+      "nome": "Daniel Lorenzo",
+      "ruolo": "LM",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "23",
+      "nome": "Izan Merino",
+      "ruolo": "RM",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "21",
+      "nome": "Adrián Niño",
+      "ruolo": "F",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "11",
+      "nome": "Joaquín Muñoz",
+      "ruolo": "AM-L",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "10",
+      "nome": "David Larrubia",
+      "ruolo": "AM-R",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "20",
+      "nome": "Fernando Calero",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "14",
+      "nome": "Rafa Rodríguez",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "8",
+      "nome": "Carlos Dotor",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "17",
+      "nome": "Eneko Jauregui",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "13",
+      "nome": "Carlos López",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "6",
+      "nome": "Ramón Enríquez",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "18",
+      "nome": "Pablo Martínez",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "9",
+      "nome": "Chupete",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "4",
+      "nome": "Einar Galilea",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "39",
+      "nome": "Adam Aznou",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "19",
+      "nome": "Juan Cruz",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "25",
+      "nome": "Juan Berrocal",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     }
+    ],
+    "modulo": "4-2-3-1",
+    "squadra": "Málaga"
+   }
+  },
+  "gol": [
+   {
+    "assist": "Nico Williams",
+    "marcatore": "Oihan Sancet",
+    "minuto": "27'",
+    "squadra": "Athletic Club",
+    "tipo": "Goal"
+   },
+   {
+    "assist": null,
+    "marcatore": "Álex Berenguer",
+    "minuto": "34'",
+    "squadra": "Athletic Club",
+    "tipo": "Goal"
+   },
+   {
+    "assist": "David Larrubia",
+    "marcatore": "Jens Cajuste",
+    "minuto": "36'",
+    "squadra": "Málaga",
+    "tipo": "Goal"
+   },
+   {
+    "assist": "Iñaki Williams",
+    "marcatore": "Nico Williams",
+    "minuto": "38'",
+    "squadra": "Athletic Club",
+    "tipo": "Goal"
+   },
+   {
+    "assist": null,
+    "marcatore": "Hugo Rincón",
+    "minuto": "44'",
+    "squadra": "Athletic Club",
+    "tipo": "Goal"
+   },
+   {
+    "assist": null,
+    "marcatore": "Adrián Niño",
+    "minuto": "49'",
+    "squadra": "Málaga",
+    "tipo": "Goal"
+   },
+   {
+    "assist": null,
+    "marcatore": "Adrián Niño",
+    "minuto": "82'",
+    "squadra": "Málaga",
+    "tipo": "Goal"
+   }
+  ],
+  "gol_casa": 3,
+  "gol_ospite": 4,
+  "id": "401882790",
+  "ospite": "Athletic Club",
+  "stadio": {
+   "citta": "Malaga",
+   "nome": "La Rosaleda",
+   "paese": "Spain"
+  },
+  "stat": {
+   "contrasti": [
+    24.0,
+    25.0
+   ],
+   "contrasti_riusciti": [
+    16.0,
+    15.0
+   ],
+   "corner": [
+    9.0,
+    5.0
+   ],
+   "cross": [
+    28.0,
+    13.0
+   ],
+   "cross_riusciti": [
+    4.0,
+    2.0
+   ],
+   "falli": [
+    13.0,
+    6.0
+   ],
+   "fuorigioco": [
+    7.0,
+    3.0
+   ],
+   "gialli": [
+    1.0,
+    3.0
+   ],
+   "in_porta": [
+    5.0,
+    8.0
+   ],
+   "intercetti": [
+    7.0,
+    9.0
+   ],
+   "lanci": [
+    53.0,
+    59.0
+   ],
+   "lanci_riusciti": [
+    32.0,
+    32.0
+   ],
+   "parate": [
+    4.0,
+    2.0
+   ],
+   "passaggi": [
+    453.0,
+    454.0
+   ],
+   "passaggi_riusciti": [
+    376.0,
+    376.0
+   ],
+   "possesso": [
+    50.6,
+    49.4
+   ],
+   "respinte": [
+    19.0,
+    34.0
+   ],
+   "rossi": [
+    0.0,
+    0.0
+   ],
+   "tiri": [
+    18.0,
+    15.0
+   ],
+   "tiri_respinti": [
+    4.0,
+    1.0
+   ]
+  }
+ },
  "401882791": {
   "cartellini": [
    {
@@ -529,6 +1083,1074 @@
    "tiri_respinti": [
     7.0,
     2.0
+   ]
+  }
+ },
+ "401882793": {
+  "cartellini": [
+   {
+    "giocatore": "Marc Pubill",
+    "minuto": "43'",
+    "rosso": false,
+    "squadra": "Atlético Madrid"
+   },
+   {
+    "giocatore": "Buba Sangaré",
+    "minuto": "54'",
+    "rosso": false,
+    "squadra": "Elche"
+   },
+   {
+    "giocatore": "Roy Revivo",
+    "minuto": "67'",
+    "rosso": false,
+    "squadra": "Elche"
+   },
+   {
+    "giocatore": "Alejandro Grimaldo",
+    "minuto": "85'",
+    "rosso": false,
+    "squadra": "Atlético Madrid"
+   },
+   {
+    "giocatore": "Marcos Llorente",
+    "minuto": "90'",
+    "rosso": false,
+    "squadra": "Atlético Madrid"
+   },
+   {
+    "giocatore": "Ezequiel Ponce",
+    "minuto": "90'+3'",
+    "rosso": false,
+    "squadra": "Elche"
+   }
+  ],
+  "casa": "Elche",
+  "data": "2026-11-28",
+  "formazioni": {
+   "away": {
+    "giocatori": [
+     {
+      "entrato": false,
+      "maglia": "13",
+      "nome": "Jan Oblak",
+      "ruolo": "G",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "17",
+      "nome": "Dávid Hancko",
+      "ruolo": "CD-L",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "18",
+      "nome": "Marc Pubill",
+      "ruolo": "CD-R",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "22",
+      "nome": "Alejandro Grimaldo",
+      "ruolo": "LB",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "14",
+      "nome": "Marcos Llorente",
+      "ruolo": "RB",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "23",
+      "nome": "Morten Hjulmand",
+      "ruolo": "CM-L",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "8",
+      "nome": "Pablo Barrios",
+      "ruolo": "CM-R",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "10",
+      "nome": "Álex Baena",
+      "ruolo": "LM",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "20",
+      "nome": "Giuliano Simeone",
+      "ruolo": "RM",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "7",
+      "nome": "Lee Kang-In",
+      "ruolo": "CF-L",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "19",
+      "nome": "Julián Álvarez",
+      "ruolo": "CF-R",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "5",
+      "nome": "Johnny Cardoso",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "24",
+      "nome": "Robin Le Normand",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "6",
+      "nome": "Koke",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "30",
+      "nome": "Daniel Martinez",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "16",
+      "nome": "Arnau Ortiz",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "15",
+      "nome": "Jonathan David",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "1",
+      "nome": "Juan Musso",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "26",
+      "nome": "Romeo Hueso Moya",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "25",
+      "nome": "Salvi Esquivel",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "4",
+      "nome": "Rodrigo Mendoza",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "3",
+      "nome": "Obed Vargas",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     }
+    ],
+    "modulo": "4-4-2",
+    "squadra": "Atlético Madrid"
+   },
+   "home": {
+    "giocatori": [
+     {
+      "entrato": false,
+      "maglia": "1",
+      "nome": "Matías Dituro",
+      "ruolo": "G",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "23",
+      "nome": "Víctor Chust",
+      "ruolo": "CD-L",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "5",
+      "nome": "Federico Redondo",
+      "ruolo": "CD-R",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "3",
+      "nome": "Roy Revivo",
+      "ruolo": "LB",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "2",
+      "nome": "Buba Sangaré",
+      "ruolo": "RB",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "47",
+      "nome": "Javier Morcillo",
+      "ruolo": "CM",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "16",
+      "nome": "Martim Neto",
+      "ruolo": "LM",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "12",
+      "nome": "Gonzalo Villar",
+      "ruolo": "RM",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "14",
+      "nome": "Fer Niño",
+      "ruolo": "F",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "11",
+      "nome": "Germán Valera",
+      "ruolo": "LF",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "21",
+      "nome": "Lucas Cepeda",
+      "ruolo": "RF",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "20",
+      "nome": "José Antonio Morente",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "19",
+      "nome": "Grady Diangana",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "24",
+      "nome": "Abiel Osorio",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "13",
+      "nome": "Alejandro Iturbe",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "15",
+      "nome": "Kevin Lomónaco",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "6",
+      "nome": "Pedro Bigas",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "29",
+      "nome": "Ali Houary",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "8",
+      "nome": "Marc Aguado",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "9",
+      "nome": "Ezequiel Ponce",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "10",
+      "nome": "Facundo Buonanotte",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "17",
+      "nome": "Josan",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "26",
+      "nome": "Matia Barzic",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     }
+    ],
+    "modulo": "4-3-3",
+    "squadra": "Elche"
+   }
+  },
+  "gol": [
+   {
+    "assist": null,
+    "marcatore": "Alejandro Grimaldo",
+    "minuto": "5'",
+    "squadra": "Atlético Madrid",
+    "tipo": "Penalty - Scored"
+   },
+   {
+    "assist": null,
+    "marcatore": "Lee Kang-In",
+    "minuto": "7'",
+    "squadra": "Atlético Madrid",
+    "tipo": "Goal"
+   },
+   {
+    "assist": null,
+    "marcatore": "Martim Neto",
+    "minuto": "26'",
+    "squadra": "Elche",
+    "tipo": "Goal"
+   },
+   {
+    "assist": "Álex Baena",
+    "marcatore": "Julián Álvarez",
+    "minuto": "41'",
+    "squadra": "Atlético Madrid",
+    "tipo": "Goal"
+   },
+   {
+    "assist": null,
+    "marcatore": "Buba Sangaré",
+    "minuto": "48'",
+    "squadra": "Elche",
+    "tipo": "Goal"
+   }
+  ],
+  "gol_casa": 2,
+  "gol_ospite": 3,
+  "id": "401882793",
+  "ospite": "Atlético Madrid",
+  "stadio": {
+   "citta": "Elche",
+   "nome": "Estadio Martínez Valero",
+   "paese": "Spain"
+  },
+  "stat": {
+   "contrasti": [
+    18.0,
+    16.0
+   ],
+   "contrasti_riusciti": [
+    11.0,
+    8.0
+   ],
+   "corner": [
+    5.0,
+    1.0
+   ],
+   "cross": [
+    13.0,
+    6.0
+   ],
+   "cross_riusciti": [
+    2.0,
+    2.0
+   ],
+   "falli": [
+    16.0,
+    13.0
+   ],
+   "fuorigioco": [
+    0.0,
+    3.0
+   ],
+   "gialli": [
+    3.0,
+    3.0
+   ],
+   "in_porta": [
+    5.0,
+    4.0
+   ],
+   "intercetti": [
+    4.0,
+    11.0
+   ],
+   "lanci": [
+    38.0,
+    41.0
+   ],
+   "lanci_riusciti": [
+    19.0,
+    23.0
+   ],
+   "parate": [
+    1.0,
+    2.0
+   ],
+   "passaggi": [
+    613.0,
+    564.0
+   ],
+   "passaggi_riusciti": [
+    547.0,
+    505.0
+   ],
+   "possesso": [
+    52.3,
+    47.7
+   ],
+   "respinte": [
+    10.0,
+    15.0
+   ],
+   "rossi": [
+    0.0,
+    0.0
+   ],
+   "tiri": [
+    10.0,
+    14.0
+   ],
+   "tiri_respinti": [
+    1.0,
+    5.0
+   ]
+  }
+ },
+ "401882796": {
+  "cartellini": [
+   {
+    "giocatore": "Sergio Camello",
+    "minuto": "19'",
+    "rosso": false,
+    "squadra": "Rayo Vallecano"
+   },
+   {
+    "giocatore": "Junior Firpo",
+    "minuto": "45'",
+    "rosso": false,
+    "squadra": "Real Betis"
+   },
+   {
+    "giocatore": "Isco",
+    "minuto": "66'",
+    "rosso": false,
+    "squadra": "Real Betis"
+   },
+   {
+    "giocatore": "Unai López",
+    "minuto": "75'",
+    "rosso": false,
+    "squadra": "Rayo Vallecano"
+   },
+   {
+    "giocatore": "Abde Ezzalzouli",
+    "minuto": "78'",
+    "rosso": false,
+    "squadra": "Real Betis"
+   },
+   {
+    "giocatore": "Nelson Deossa",
+    "minuto": "86'",
+    "rosso": false,
+    "squadra": "Real Betis"
+   }
+  ],
+  "casa": "Real Betis",
+  "data": "2026-11-28",
+  "formazioni": {
+   "away": {
+    "giocatori": [
+     {
+      "entrato": false,
+      "maglia": "25",
+      "nome": "Emil Audero",
+      "ruolo": "G",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "6",
+      "nome": "Pathé Ciss",
+      "ruolo": "CD-L",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "24",
+      "nome": "Florian Lejeune",
+      "ruolo": "CD-R",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "17",
+      "nome": "Adrià Pedrosa",
+      "ruolo": "LB",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "2",
+      "nome": "Andrei Ratiu",
+      "ruolo": "RB",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "7",
+      "nome": "Isi Palazón",
+      "ruolo": "AM",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "8",
+      "nome": "Unai López",
+      "ruolo": "LM",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "36",
+      "nome": "Gnangoro Bouare Samake",
+      "ruolo": "RM",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "10",
+      "nome": "Sergio Camello",
+      "ruolo": "F",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "18",
+      "nome": "Álvaro García",
+      "ruolo": "AM-L",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "19",
+      "nome": "Jorge de Frutos",
+      "ruolo": "AM-R",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "15",
+      "nome": "Mujaid Sadick",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "37",
+      "nome": "Rayane Belaid",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "3",
+      "nome": "Marash Kumbulla",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "20",
+      "nome": "Iván Balliu",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "23",
+      "nome": "Óscar Valentín",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "33",
+      "nome": "Jozhua Vertrouwd",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "11",
+      "nome": "Randy Nteka",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "4",
+      "nome": "Pedro Díaz",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "9",
+      "nome": "Alexandre Alemão",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "14",
+      "nome": "Giorgi Tsitaishvili",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "1",
+      "nome": "Daniel Cárdenas",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "21",
+      "nome": "Fran Pérez",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     }
+    ],
+    "modulo": "4-2-3-1",
+    "squadra": "Rayo Vallecano"
+   },
+   "home": {
+    "giocatori": [
+     {
+      "entrato": false,
+      "maglia": "1",
+      "nome": "Álvaro Valles",
+      "ruolo": "G",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "4",
+      "nome": "Natan",
+      "ruolo": "CD-L",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "5",
+      "nome": "Marc Bartra",
+      "ruolo": "CD-R",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "23",
+      "nome": "Junior Firpo",
+      "ruolo": "LB",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "2",
+      "nome": "Héctor Bellerín",
+      "ruolo": "RB",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "22",
+      "nome": "Isco",
+      "ruolo": "AM",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "21",
+      "nome": "Marc Roca",
+      "ruolo": "LM",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "8",
+      "nome": "Pablo Fornals",
+      "ruolo": "RM",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "9",
+      "nome": "Cucho Hernández",
+      "ruolo": "F",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "10",
+      "nome": "Abde Ezzalzouli",
+      "ruolo": "AM-L",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "7",
+      "nome": "Antony",
+      "ruolo": "AM-R",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "6",
+      "nome": "Facundo Bernal",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "18",
+      "nome": "Nelson Deossa",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "13",
+      "nome": "Diego Conde",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "3",
+      "nome": "Diego Llorente",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "12",
+      "nome": "Ángel Ortiz",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "15",
+      "nome": "Álvaro Fidalgo",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "27",
+      "nome": "José Morante",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "11",
+      "nome": "Fran García",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "24",
+      "nome": "Aitor Ruibal",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "16",
+      "nome": "Valentín Gómez",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "17",
+      "nome": "Rodrigo Riquelme",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "19",
+      "nome": "Troy Parrott",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     }
+    ],
+    "modulo": "4-2-3-1",
+    "squadra": "Real Betis"
+   }
+  },
+  "gol": [
+   {
+    "assist": "Isi Palazón",
+    "marcatore": "Jorge de Frutos",
+    "minuto": "72'",
+    "squadra": "Rayo Vallecano",
+    "tipo": "Goal"
+   }
+  ],
+  "gol_casa": 0,
+  "gol_ospite": 1,
+  "id": "401882796",
+  "ospite": "Rayo Vallecano",
+  "stadio": {
+   "citta": "Sevilla",
+   "nome": "Estadio La Cartuja",
+   "paese": "Spain"
+  },
+  "stat": {
+   "contrasti": [
+    25.0,
+    19.0
+   ],
+   "contrasti_riusciti": [
+    14.0,
+    15.0
+   ],
+   "corner": [
+    9.0,
+    2.0
+   ],
+   "cross": [
+    26.0,
+    16.0
+   ],
+   "cross_riusciti": [
+    6.0,
+    5.0
+   ],
+   "falli": [
+    10.0,
+    14.0
+   ],
+   "fuorigioco": [
+    2.0,
+    2.0
+   ],
+   "gialli": [
+    4.0,
+    2.0
+   ],
+   "in_porta": [
+    5.0,
+    4.0
+   ],
+   "intercetti": [
+    10.0,
+    13.0
+   ],
+   "lanci": [
+    41.0,
+    53.0
+   ],
+   "lanci_riusciti": [
+    19.0,
+    20.0
+   ],
+   "parate": [
+    3.0,
+    5.0
+   ],
+   "passaggi": [
+    507.0,
+    425.0
+   ],
+   "passaggi_riusciti": [
+    425.0,
+    343.0
+   ],
+   "possesso": [
+    54.7,
+    45.3
+   ],
+   "respinte": [
+    14.0,
+    27.0
+   ],
+   "rossi": [
+    0.0,
+    0.0
+   ],
+   "tiri": [
+    14.0,
+    13.0
+   ],
+   "tiri_respinti": [
+    6.0,
+    1.0
    ]
   }
  },
