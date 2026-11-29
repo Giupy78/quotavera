@@ -12,7 +12,7 @@
     {
      "titolo": "La 13ª giornata",
      "righe": [
-      "Nella 13ª giornata sono stati segnati 10 gol in 4 partite, 2.5 a incontro.",
+      "Nella 13ª giornata sono stati segnati 15 gol in 7 partite, 2.1 a incontro.",
       "Il risultato più netto è stato Inter 4-0 Genoa: Inter ha vinto con 4 gol di scarto."
      ]
     },
@@ -21,37 +21,51 @@
      "righe": [
       "In testa c'è Lazio con 35 punti in 13 partite.",
       "Lazio ha 35 punti ma i tiri in porta ne direbbero 19.1: è la squadra che sta raccogliendo di più rispetto a quanto crea.",
-      "All'opposto Udinese, ferma a 6 punti contro i 13.7 attesi dal gioco."
+      "All'opposto Fiorentina, ferma a 9 punti contro i 17.5 attesi dal gioco."
      ]
     }
    ],
    "chicche": [
     {
      "tipo": "imbattuta",
-     "titolo": "Lazio non perde da 13 partite",
+     "titolo": "Roma non perde da 13 partite",
      "testo": "Una serie aperta: dice cosa è successo, non cosa succederà.",
      "numero": "13",
      "campionato": "Serie A",
      "bandiera": "🇮🇹",
      "slug": "serie-a",
      "squadre": [
-      "Lazio"
+      "Roma"
      ],
      "campione": 13,
      "collegamento": ""
     },
     {
      "tipo": "digiuno",
-     "titolo": "Udinese non vince da 10 partite",
+     "titolo": "Sassuolo non vince da 9 partite",
      "testo": "Il digiuno aperto più lungo del campionato.",
-     "numero": "10",
+     "numero": "9",
      "campionato": "Serie A",
      "bandiera": "🇮🇹",
      "slug": "serie-a",
      "squadre": [
-      "Udinese"
+      "Sassuolo"
      ],
-     "campione": 10,
+     "campione": 9,
+     "collegamento": ""
+    },
+    {
+     "tipo": "a_secco",
+     "titolo": "Sassuolo non segna da 3 partite",
+     "testo": "Tre partite senza gol di fila sono già un problema, non un caso.",
+     "numero": "3",
+     "campionato": "Serie A",
+     "bandiera": "🇮🇹",
+     "slug": "serie-a",
+     "squadre": [
+      "Sassuolo"
+     ],
+     "campione": 3,
      "collegamento": ""
     },
     {
@@ -168,20 +182,20 @@
    "bandiera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
    "paese": "Inghilterra",
    "titolo": "Premier League: cosa dicono i numeri",
-   "sommario": "Arsenal in testa con 28 punti, 12ª giornata archiviata.",
+   "sommario": "Arsenal in testa con 29 punti, 12ª giornata archiviata.",
    "sezioni": [
     {
      "titolo": "La 12ª giornata",
      "righe": [
-      "Nella 12ª giornata sono stati segnati 16 gol in 4 partite, 4.0 a incontro.",
+      "Nella 12ª giornata sono stati segnati 33 gol in 10 partite, 3.3 a incontro.",
       "Il risultato più netto è stato Man United 0-4 Brentford: Brentford ha vinto con 4 gol di scarto."
      ]
     },
     {
      "titolo": "La classifica, e quella del gioco",
      "righe": [
-      "In testa c'è Arsenal con 28 punti in 11 partite.",
-      "Arsenal ha 28 punti ma i tiri in porta ne direbbero 19.6: è la squadra che sta raccogliendo di più rispetto a quanto crea.",
+      "In testa c'è Arsenal con 29 punti in 12 partite.",
+      "Arsenal ha 29 punti ma i tiri in porta ne direbbero 21.0: è la squadra che sta raccogliendo di più rispetto a quanto crea.",
       "All'opposto Man United, ferma a 8 punti contro i 16.8 attesi dal gioco."
      ]
     }
@@ -279,6 +293,21 @@
      "campionato": "Premier League",
      "bandiera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
      "slug": "premier-league",
+     "data": "2026-11-29",
+     "casa": "Brighton",
+     "ospite": "Newcastle",
+     "gol_casa": 0,
+     "gol_ospite": 1,
+     "in_porta_casa": 8,
+     "in_porta_ospite": 2,
+     "vincitore": "Newcastle",
+     "perdente": "Brighton",
+     "scarto_tiri": 6
+    },
+    {
+     "campionato": "Premier League",
+     "bandiera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+     "slug": "premier-league",
      "data": "2026-11-28",
      "casa": "Man United",
      "ospite": "Brentford",
@@ -304,21 +333,6 @@
      "vincitore": "Hull",
      "perdente": "Brighton",
      "scarto_tiri": 3
-    },
-    {
-     "campionato": "Premier League",
-     "bandiera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-     "slug": "premier-league",
-     "data": "2026-10-31",
-     "casa": "Man City",
-     "ospite": "Brighton",
-     "gol_casa": 0,
-     "gol_ospite": 1,
-     "in_porta_casa": 6,
-     "in_porta_ospite": 3,
-     "vincitore": "Brighton",
-     "perdente": "Man City",
-     "scarto_tiri": 3
     }
    ],
    "giornate_giocate": 12
@@ -329,20 +343,21 @@
    "bandiera": "🇪🇸",
    "paese": "Spagna",
    "titolo": "LaLiga: cosa dicono i numeri",
-   "sommario": "Barcelona in testa con 36 punti, 14ª giornata archiviata.",
+   "sommario": "Barcelona in testa con 39 punti, 14ª giornata archiviata.",
    "sezioni": [
     {
      "titolo": "La 14ª giornata",
      "righe": [
-      "Nella 14ª giornata sono stati segnati 20 gol in 5 partite, 4.0 a incontro."
+      "Nella 14ª giornata sono stati segnati 31 gol in 8 partite, 3.9 a incontro.",
+      "Il risultato più netto è stato La Coruna 1-5 Barcelona: Barcelona ha vinto con 4 gol di scarto."
      ]
     },
     {
      "titolo": "La classifica, e quella del gioco",
      "righe": [
-      "In testa c'è Barcelona con 36 punti in 13 partite.",
-      "Ath Madrid ha 34 punti ma i tiri in porta ne direbbero 26.0: è la squadra che sta raccogliendo di più rispetto a quanto crea.",
-      "All'opposto Villarreal, ferma a 15 punti contro i 23.4 attesi dal gioco."
+      "In testa c'è Barcelona con 39 punti in 14 partite.",
+      "Barcelona ha 39 punti ma i tiri in porta ne direbbero 30.8: è la squadra che sta raccogliendo di più rispetto a quanto crea.",
+      "All'opposto Malaga, ferma a 5 punti contro i 12.8 attesi dal gioco."
      ]
     }
    ],
@@ -480,7 +495,7 @@
     {
      "titolo": "La 11ª giornata",
      "righe": [
-      "Nella 11ª giornata sono stati segnati 27 gol in 6 partite, 4.5 a incontro.",
+      "Nella 11ª giornata sono stati segnati 35 gol in 8 partite, 4.4 a incontro.",
       "Il risultato più netto è stato Paderborn 8-1 Schalke 04: Paderborn ha vinto con 7 gol di scarto."
      ]
     },
@@ -611,15 +626,15 @@
     {
      "titolo": "La 12ª giornata",
      "righe": [
-      "Nella 12ª giornata sono stati segnati 22 gol in 6 partite, 3.7 a incontro.",
-      "Il risultato più netto è stato Angers 2-5 Lens: Lens ha vinto con 3 gol di scarto."
+      "Nella 12ª giornata sono stati segnati 29 gol in 8 partite, 3.6 a incontro.",
+      "Il risultato più netto è stato Nice 4-1 Troyes: Nice ha vinto con 3 gol di scarto."
      ]
     },
     {
      "titolo": "La classifica, e quella del gioco",
      "righe": [
       "In testa c'è Paris SG con 29 punti in 12 partite.",
-      "Marseille ha 18 punti ma i tiri in porta ne direbbero 12.7: è la squadra che sta raccogliendo di più rispetto a quanto crea.",
+      "Marseille ha 21 punti ma i tiri in porta ne direbbero 14.3: è la squadra che sta raccogliendo di più rispetto a quanto crea.",
       "All'opposto Le Havre, ferma a 2 punti contro i 14.6 attesi dal gioco."
      ]
     }
@@ -761,15 +776,15 @@
      "campionato": "Ligue 1",
      "bandiera": "🇫🇷",
      "slug": "ligue-1",
-     "data": "2026-11-21",
-     "casa": "Strasbourg",
-     "ospite": "Brest",
-     "gol_casa": 0,
-     "gol_ospite": 1,
-     "in_porta_casa": 5,
-     "in_porta_ospite": 2,
-     "vincitore": "Brest",
-     "perdente": "Strasbourg",
+     "data": "2026-11-29",
+     "casa": "Toulouse",
+     "ospite": "Rennes",
+     "gol_casa": 3,
+     "gol_ospite": 2,
+     "in_porta_casa": 4,
+     "in_porta_ospite": 7,
+     "vincitore": "Toulouse",
+     "perdente": "Rennes",
      "scarto_tiri": 3
     }
    ],
@@ -786,7 +801,7 @@
     {
      "titolo": "La 14ª giornata",
      "righe": [
-      "Nella 14ª giornata sono stati segnati 11 gol in 4 partite, 2.8 a incontro.",
+      "Nella 14ª giornata sono stati segnati 25 gol in 8 partite, 3.1 a incontro.",
       "Il risultato più netto è stato PSV Eindhoven 4-0 Go Ahead Eagles: PSV Eindhoven ha vinto con 4 gol di scarto."
      ]
     },
@@ -802,16 +817,16 @@
    "chicche": [
     {
      "tipo": "imbattuta",
-     "titolo": "Ajax non perde da 9 partite",
+     "titolo": "Ajax non perde da 10 partite",
      "testo": "Una serie aperta: dice cosa è successo, non cosa succederà.",
-     "numero": "9",
+     "numero": "10",
      "campionato": "Eredivisie",
      "bandiera": "🇳🇱",
      "slug": "eredivisie",
      "squadre": [
       "Ajax"
      ],
-     "campione": 9,
+     "campione": 10,
      "collegamento": ""
     },
     {
@@ -922,16 +937,16 @@
      "campionato": "Eredivisie",
      "bandiera": "🇳🇱",
      "slug": "eredivisie",
-     "data": "2026-11-21",
-     "casa": "Nijmegen",
-     "ospite": "PSV Eindhoven",
-     "gol_casa": 1,
+     "data": "2026-11-29",
+     "casa": "Den Haag",
+     "ospite": "Utrecht",
+     "gol_casa": 3,
      "gol_ospite": 4,
-     "in_porta_casa": 8,
-     "in_porta_ospite": 4,
-     "vincitore": "PSV Eindhoven",
-     "perdente": "Nijmegen",
-     "scarto_tiri": 4
+     "in_porta_casa": 10,
+     "in_porta_ospite": 5,
+     "vincitore": "Utrecht",
+     "perdente": "Den Haag",
+     "scarto_tiri": 5
     }
    ],
    "giornate_giocate": 14
@@ -947,7 +962,8 @@
     {
      "titolo": "La 12ª giornata",
      "righe": [
-      "Nella 12ª giornata sono stati segnati 10 gol in 5 partite, 2.0 a incontro."
+      "Nella 12ª giornata sono stati segnati 15 gol in 6 partite, 2.5 a incontro.",
+      "Il risultato più netto è stato Gil Vicente 4-1 Estoril: Gil Vicente ha vinto con 3 gol di scarto."
      ]
     },
     {
@@ -955,7 +971,7 @@
      "righe": [
       "In testa c'è Porto con 33 punti in 11 partite.",
       "Porto ha 33 punti ma i tiri in porta ne direbbero 22.6: è la squadra che sta raccogliendo di più rispetto a quanto crea.",
-      "All'opposto Estoril, ferma a 2 punti contro i 14.2 attesi dal gioco."
+      "All'opposto Estoril, ferma a 2 punti contro i 15.1 attesi dal gioco."
      ]
     }
    ],
@@ -976,16 +992,16 @@
     },
     {
      "tipo": "digiuno",
-     "titolo": "Estoril non vince da 10 partite",
+     "titolo": "Estoril non vince da 11 partite",
      "testo": "Il digiuno aperto più lungo del campionato.",
-     "numero": "10",
+     "numero": "11",
      "campionato": "Primeira Liga",
      "bandiera": "🇵🇹",
      "slug": "primeira-liga",
      "squadre": [
       "Estoril"
      ],
-     "campione": 10,
+     "campione": 11,
      "collegamento": ""
     },
     {
@@ -1107,7 +1123,8 @@
     {
      "titolo": "La 13ª giornata",
      "righe": [
-      "Nella 13ª giornata sono stati segnati 15 gol in 4 partite, 3.8 a incontro."
+      "Nella 13ª giornata sono stati segnati 25 gol in 7 partite, 3.6 a incontro.",
+      "Il risultato più netto è stato Eyupspor 1-5 Buyuksehyr: Buyuksehyr ha vinto con 4 gol di scarto."
      ]
     },
     {
@@ -1136,16 +1153,16 @@
     },
     {
      "tipo": "digiuno",
-     "titolo": "Gaziantep non vince da 9 partite",
+     "titolo": "Eyupspor non vince da 10 partite",
      "testo": "Il digiuno aperto più lungo del campionato.",
-     "numero": "9",
+     "numero": "10",
      "campionato": "Süper Lig",
      "bandiera": "🇹🇷",
      "slug": "superlig",
      "squadre": [
-      "Gaziantep"
+      "Eyupspor"
      ],
-     "campione": 9,
+     "campione": 10,
      "collegamento": ""
     },
     {
@@ -1221,23 +1238,7 @@
      "collegamento": ""
     }
    ],
-   "sorprese": [
-    {
-     "campionato": "Süper Lig",
-     "bandiera": "🇹🇷",
-     "slug": "superlig",
-     "data": "2026-10-24",
-     "casa": "Gaziantep",
-     "ospite": "Erzurumspor",
-     "gol_casa": 1,
-     "gol_ospite": 3,
-     "in_porta_casa": 7,
-     "in_porta_ospite": 3,
-     "vincitore": "Erzurumspor",
-     "perdente": "Gaziantep",
-     "scarto_tiri": 4
-    }
-   ],
+   "sorprese": [],
    "giornate_giocate": 13
   },
   {
@@ -1251,7 +1252,7 @@
     {
      "titolo": "La 13ª giornata",
      "righe": [
-      "Nella 13ª giornata sono stati segnati 11 gol in 5 partite, 2.2 a incontro."
+      "Nella 13ª giornata sono stati segnati 22 gol in 8 partite, 2.8 a incontro."
      ]
     },
     {
@@ -1259,7 +1260,7 @@
      "righe": [
       "In testa c'è St. Gilloise con 32 punti in 12 partite.",
       "Gent ha 28 punti ma i tiri in porta ne direbbero 18.6: è la squadra che sta raccogliendo di più rispetto a quanto crea.",
-      "All'opposto Kortrijk, ferma a 5 punti contro i 11.8 attesi dal gioco."
+      "All'opposto St Truiden, ferma a 13 punti contro i 20.3 attesi dal gioco."
      ]
     }
    ],
@@ -1391,20 +1392,20 @@
    "bandiera": "🇬🇷",
    "paese": "Grecia",
    "titolo": "Super League: cosa dicono i numeri",
-   "sommario": "Panathinaikos in testa con 30 punti, 12ª giornata archiviata.",
+   "sommario": "Panathinaikos in testa con 33 punti, 12ª giornata archiviata.",
    "sezioni": [
     {
      "titolo": "La 12ª giornata",
      "righe": [
-      "Nella 12ª giornata sono stati segnati 7 gol in 3 partite, 2.3 a incontro.",
-      "Il risultato più netto è stato Iraklis 3-0 Panetolikos: Iraklis ha vinto con 3 gol di scarto."
+      "Nella 12ª giornata sono stati segnati 14 gol in 6 partite, 2.3 a incontro.",
+      "Il risultato più netto è stato Atromitos 0-4 Panathinaikos: Panathinaikos ha vinto con 4 gol di scarto."
      ]
     },
     {
      "titolo": "La classifica, e quella del gioco",
      "righe": [
-      "In testa c'è Panathinaikos con 30 punti in 11 partite.",
-      "Panathinaikos ha 30 punti ma i tiri in porta ne direbbero 23.4: è la squadra che sta raccogliendo di più rispetto a quanto crea.",
+      "In testa c'è Panathinaikos con 33 punti in 12 partite.",
+      "Panathinaikos ha 33 punti ma i tiri in porta ne direbbero 26.0: è la squadra che sta raccogliendo di più rispetto a quanto crea.",
       "All'opposto Volos NFC, ferma a 4 punti contro i 12.6 attesi dal gioco."
      ]
     }
@@ -1412,16 +1413,16 @@
    "chicche": [
     {
      "tipo": "imbattuta",
-     "titolo": "Olympiakos non perde da 7 partite",
+     "titolo": "Olympiakos non perde da 8 partite",
      "testo": "Una serie aperta: dice cosa è successo, non cosa succederà.",
-     "numero": "7",
+     "numero": "8",
      "campionato": "Super League",
      "bandiera": "🇬🇷",
      "slug": "super-league-grecia",
      "squadre": [
       "Olympiakos"
      ],
-     "campione": 7,
+     "campione": 8,
      "collegamento": ""
     },
     {
@@ -1527,7 +1528,7 @@
     {
      "titolo": "La 15ª giornata",
      "righe": [
-      "Nella 15ª giornata sono stati segnati 22 gol in 5 partite, 4.4 a incontro.",
+      "Nella 15ª giornata sono stati segnati 26 gol in 6 partite, 4.3 a incontro.",
       "Il risultato più netto è stato Dundee United 2-7 St Johnstone: St Johnstone ha vinto con 5 gol di scarto."
      ]
     },
@@ -1644,7 +1645,7 @@
     {
      "titolo": "La 14ª giornata",
      "righe": [
-      "Nella 14ª giornata sono stati segnati 15 gol in 5 partite, 3.0 a incontro.",
+      "Nella 14ª giornata sono stati segnati 23 gol in 8 partite, 2.9 a incontro.",
       "Il risultato più netto è stato Palermo 3-0 Benevento: Palermo ha vinto con 3 gol di scarto."
      ]
     },
@@ -1660,16 +1661,16 @@
    "chicche": [
     {
      "tipo": "imbattuta",
-     "titolo": "Modena non perde da 6 partite",
+     "titolo": "Modena non perde da 7 partite",
      "testo": "Una serie aperta: dice cosa è successo, non cosa succederà.",
-     "numero": "6",
+     "numero": "7",
      "campionato": "Serie B",
      "bandiera": "🇮🇹",
      "slug": "serie-b",
      "squadre": [
       "Modena"
      ],
-     "campione": 6,
+     "campione": 7,
      "collegamento": ""
     },
     {
@@ -1736,6 +1737,21 @@
      "campionato": "Serie B",
      "bandiera": "🇮🇹",
      "slug": "serie-b",
+     "data": "2026-11-29",
+     "casa": "Sampdoria",
+     "ospite": "Cremonese",
+     "gol_casa": 1,
+     "gol_ospite": 2,
+     "in_porta_casa": 7,
+     "in_porta_ospite": 3,
+     "vincitore": "Cremonese",
+     "perdente": "Sampdoria",
+     "scarto_tiri": 4
+    },
+    {
+     "campionato": "Serie B",
+     "bandiera": "🇮🇹",
+     "slug": "serie-b",
      "data": "2026-11-24",
      "casa": "Palermo",
      "ospite": "Sudtirol",
@@ -1776,7 +1792,8 @@
     {
      "titolo": "La 18ª giornata",
      "righe": [
-      "Nella 18ª giornata sono stati segnati 17 gol in 11 partite, 1.5 a incontro."
+      "Nella 18ª giornata sono stati segnati 20 gol in 12 partite, 1.7 a incontro.",
+      "Il risultato più netto è stato Swansea 3-0 Cardiff: Swansea ha vinto con 3 gol di scarto."
      ]
     },
     {
@@ -1939,16 +1956,16 @@
      "campionato": "Championship",
      "bandiera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
      "slug": "championship",
-     "data": "2026-11-07",
-     "casa": "Charlton",
-     "ospite": "Sheffield United",
-     "gol_casa": 2,
-     "gol_ospite": 1,
-     "in_porta_casa": 2,
-     "in_porta_ospite": 7,
-     "vincitore": "Charlton",
-     "perdente": "Sheffield United",
-     "scarto_tiri": 5
+     "data": "2026-11-28",
+     "casa": "Wrexham",
+     "ospite": "Portsmouth",
+     "gol_casa": 1,
+     "gol_ospite": 0,
+     "in_porta_casa": 1,
+     "in_porta_ospite": 4,
+     "vincitore": "Wrexham",
+     "perdente": "Portsmouth",
+     "scarto_tiri": 3
     }
    ],
    "giornate_giocate": 18
@@ -2459,7 +2476,7 @@
     {
      "titolo": "La 16ª giornata",
      "righe": [
-      "Nella 16ª giornata sono stati segnati 21 gol in 6 partite, 3.5 a incontro.",
+      "Nella 16ª giornata sono stati segnati 29 gol in 8 partite, 3.6 a incontro.",
       "Il risultato più netto è stato Albacete 4-0 Tenerife: Albacete ha vinto con 4 gol di scarto."
      ]
     },
@@ -2468,7 +2485,7 @@
      "righe": [
       "In testa c'è Almeria con 35 punti in 15 partite.",
       "Almeria ha 35 punti ma i tiri in porta ne direbbero 21.2: è la squadra che sta raccogliendo di più rispetto a quanto crea.",
-      "All'opposto Ceuta, ferma a 5 punti contro i 18.5 attesi dal gioco."
+      "All'opposto Ceuta, ferma a 5 punti contro i 19.2 attesi dal gioco."
      ]
     }
    ],
@@ -2489,16 +2506,16 @@
     },
     {
      "tipo": "digiuno",
-     "titolo": "Ceuta non vince da 8 partite",
+     "titolo": "Ceuta non vince da 9 partite",
      "testo": "Il digiuno aperto più lungo del campionato.",
-     "numero": "8",
+     "numero": "9",
      "campionato": "LaLiga 2",
      "bandiera": "🇪🇸",
      "slug": "laliga-2",
      "squadre": [
       "Ceuta"
      ],
-     "campione": 8,
+     "campione": 9,
      "collegamento": ""
     },
     {
@@ -2527,20 +2544,6 @@
       "Eldense"
      ],
      "campione": 22,
-     "collegamento": ""
-    },
-    {
-     "tipo": "primo_tempo",
-     "titolo": "Ceuta decide presto",
-     "testo": "35 dei suoi 63 gol delle ultime stagioni arrivano prima dell'intervallo: è la squadra più sbilanciata sul primo tempo del campionato.",
-     "numero": "56%",
-     "campionato": "LaLiga 2",
-     "bandiera": "🇪🇸",
-     "slug": "laliga-2",
-     "squadre": [
-      "Ceuta"
-     ],
-     "campione": 63,
      "collegamento": ""
     },
     {
@@ -2619,7 +2622,7 @@
     {
      "titolo": "La 13ª giornata",
      "righe": [
-      "Nella 13ª giornata sono stati segnati 17 gol in 6 partite, 2.8 a incontro.",
+      "Nella 13ª giornata sono stati segnati 22 gol in 9 partite, 2.4 a incontro.",
       "Il risultato più netto è stato Hertha 4-0 Karlsruhe: Hertha ha vinto con 4 gol di scarto."
      ]
     },
@@ -2649,16 +2652,16 @@
     },
     {
      "tipo": "digiuno",
-     "titolo": "Cottbus non vince da 7 partite",
+     "titolo": "Cottbus non vince da 8 partite",
      "testo": "Il digiuno aperto più lungo del campionato.",
-     "numero": "7",
+     "numero": "8",
      "campionato": "2. Bundesliga",
      "bandiera": "🇩🇪",
      "slug": "bundesliga-2",
      "squadre": [
       "Cottbus"
      ],
-     "campione": 7,
+     "campione": 8,
      "collegamento": ""
     },
     {
