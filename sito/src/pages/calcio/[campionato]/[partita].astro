@@ -10,13 +10,52 @@ import { indirizzo } from "../../../lib/paesi";
 
 export function getStaticPaths() {
   const leghe = Object.fromEntries(campionati.campionati.map((c) => [c.slug, c]));
-  return schede.partite.map((p: any) => ({
+  const tutte = schede.partite as any[];
+
+  /* I collegamenti fra pagine partita. Prima ogni scheda portava solo al suo
+     campionato e alle due squadre: per Google duemila pagine isolate, da
+     trovare una alla volta nella sitemap, e a fine novembre 2026 ne aveva
+     1.231 "rilevate ma non indicizzate". Due indici, calcolati qui una volta
+     sola e non in ogni pagina: le partite di ogni campionato, e ogni partita
+     per squadre e data, per collegare i precedenti che hanno una pagina. */
+  const perLega = new Map<string, any[]>();
+  const perIncontro = new Map<string, any>();
+  for (const x of tutte) {
+    if (!perLega.has(x.campionato)) perLega.set(x.campionato, []);
+    perLega.get(x.campionato)!.push(x);
+    perIncontro.set(`${x.casa}|${x.ospite}|${x.data}`, x);
+  }
+  const GIORNO = 86400000;
+  /* "La giornata" e' fatta di date, non di numeri di turno, che non abbiamo:
+     le partite dello stesso campionato fino a tre giorni prima o dopo. */
+  const vicine = (p: any) => {
+    const t = Date.parse(p.data);
+    return (perLega.get(p.campionato) ?? [])
+      .filter((x) => x.id !== p.id && Math.abs(Date.parse(x.data) - t) <= 3 * GIORNO)
+      .sort((a, b) => `${a.data} ${a.ora ?? ""}`.localeCompare(`${b.data} ${b.ora ?? ""}`))
+      .slice(0, 12)
+      .map((x) => ({
+        id: x.id, casa: x.casa, ospite: x.ospite, data: x.data,
+        giocata: x.giocata, gol_casa: x.gol_casa, gol_ospite: x.gol_ospite,
+      }));
+  };
+  const paginePrecedenti = (p: any) =>
+    Object.fromEntries(
+      (p.precedenti ?? [])
+        .map((x: any) => {
+          const q = perIncontro.get(`${x.casa}|${x.ospite}|${x.data}`);
+          return q ? [`${x.casa}|${x.ospite}|${x.data}`, `/calcio/${q.campionato}/${q.id}/`] : null;
+        })
+        .filter(Boolean),
+    );
+
+  return tutte.map((p: any) => ({
     params: { campionato: p.campionato, partita: p.id },
-    props: { p, lega: leghe[p.campionato] },
+    props: { p, lega: leghe[p.campionato], vicine: vicine(p), precedentiPagine: paginePrecedenti(p) },
   }));
 }
 
-const { p, lega } = Astro.props;
+const { p, lega, vicine, precedentiPagine } = Astro.props;
 
 const num = (v: number, d = 2) =>
   v.toLocaleString("it-IT", { minimumFractionDigits: d, maximumFractionDigits: d });
@@ -33,14 +72,22 @@ const giorno = new Date(p.data + "T00:00:00");
    Il titolo deve contenere le parole con cui la gente cerca, altrimenti
    Google ci accosta alla ricerca ma con poca convinzione — ed e' il motivo
    per cui la posizione media e' 41. */
+/* Dal 30 novembre 2026 il titolo scrive "Lecce-Atalanta" e non "Lecce —
+   Atalanta": e' la forma con cui si cerca e si scrive in italiano. Il
+   campionato fra parentesi distingue le partite con nomi uguali in paesi
+   diversi e dice a chi legge i risultati di ricerca di che partita si parla;
+   "tabellino" e' la parola con cui si cerca una partita gia' giocata. */
+const incontro = `${p.casa}-${p.ospite}`;
+const nomeLega = lega?.nome ?? "";
+const quando = giorno.toLocaleDateString("it-IT", { weekday: "long", day: "numeric", month: "long" });
 const titolo = p.giocata
-  ? `${p.casa} ${p.gol_casa}-${p.gol_ospite} ${p.ospite}: statistiche`
-  : `${p.casa} — ${p.ospite}: statistiche, probabilità e quote`;
+  ? `${incontro} ${p.gol_casa}-${p.gol_ospite}: statistiche e tabellino (${nomeLega})`
+  : `${incontro}: statistiche, probabilità e quote (${nomeLega})`;
 const descrizione = p.giocata
-  ? `${p.casa} ${p.gol_casa}-${p.gol_ospite} ${p.ospite}: risultato, statistiche `
-    + `della partita e cosa diceva il nostro modello prima che si giocasse.`
-  : `${p.casa} — ${p.ospite}: statistiche delle due squadre, probabilità del `
-    + `modello e quote del mercato a confronto.`;
+  ? `${incontro} ${p.gol_casa}-${p.gol_ospite}, ${nomeLega}, ${quando}: risultato, statistiche `
+    + `della partita e cosa diceva il nostro modello prima del fischio d'inizio.`
+  : `${incontro}, ${nomeLega}, ${quando}${p.ora ? ` alle ${p.ora}` : ""}: statistiche delle due `
+    + `squadre in casa e in trasferta, probabilità del modello e quote del mercato a confronto.`;
 
 /* Una partita dura un'ora e tre quarti scarsa più l'intervallo: due ore è una
    stima onesta, e `endDate` Google la vuole. Non fingiamo di conoscere il
@@ -67,9 +114,15 @@ const viaSquadra = (nome: string) =>
 const datiStrutturati = {
   "@context": "https://schema.org",
   "@type": "SportsEvent",
-  name: p.giocata
-    ? `${p.casa} ${p.gol_casa}-${p.gol_ospite} ${p.ospite}`
-    : `${p.casa} — ${p.ospite}`,
+  name: p.giocata ? `${incontro} ${p.gol_casa}-${p.gol_ospite}` : incontro,
+  ...(Astro.site ? { url: new URL(Astro.url.pathname, Astro.site).href } : {}),
+  /* `image` e `description` erano i due avvisi ancora aperti nel rapporto
+     Eventi di Search Console (novembre 2026): non bloccano niente, ma un
+     evento completo ha piu' possibilita' di essere mostrato con i suoi dati. */
+  ...(Astro.site ? { image: new URL("/sociale.png", Astro.site).href } : {}),
+  description: p.giocata
+    ? `${incontro} ${p.gol_casa}-${p.gol_ospite}, ${nomeLega}: risultato e statistiche della partita.`
+    : `${incontro}, ${nomeLega}: statistiche delle due squadre e probabilità del modello.`,
   startDate: inizio,
   endDate: fine,
   /* `EventStatusType` non ha un valore "conclusa": i soli ammessi sono
@@ -131,14 +184,27 @@ const datiStrutturati = {
       ...viaSquadra(p.ospite),
     },
   ],
+  /* Casa e trasferta dette esplicitamente: `competitor` non dice chi gioca
+     in casa, e in una partita di calcio e' la prima cosa che conta. */
+  homeTeam: { "@type": "SportsTeam", name: p.casa, ...viaSquadra(p.casa) },
+  awayTeam: { "@type": "SportsTeam", name: p.ospite, ...viaSquadra(p.ospite) },
   superEvent: { "@type": "SportsOrganization", name: lega?.nome },
-  ...(p.giocata
-    ? {
-        description: `${p.casa} ${p.gol_casa}-${p.gol_ospite} ${p.ospite}, `
-          + `${lega?.nome}: risultato e statistiche della partita.`,
-      }
-    : {}),
 };
+
+/* Il percorso della pagina, come nelle pagine squadra: Calcio, il campionato,
+   la partita. Fa vedere a Google (e a volte nei risultati) dove sta la
+   pagina, invece dell'indirizzo nudo. */
+const briciole = Astro.site
+  ? {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Calcio", item: new URL("/campionati/", Astro.site).href },
+        { "@type": "ListItem", position: 2, name: nomeLega, item: new URL(`/calcio/${lega?.slug}/`, Astro.site).href },
+        { "@type": "ListItem", position: 3, name: incontro },
+      ],
+    }
+  : null;
 
 const c = p.stat_casa, o = p.stat_ospite;
 const fc = p.forma_casa, fo = p.forma_ospite;
@@ -192,6 +258,7 @@ if (p.dettaglio) {
       Sta nel corpo e non nella testa perche' il layout e' condiviso: a Google
       va bene lo stesso, JSON-LD si legge ovunque nel documento. */}
   <script type="application/ld+json" set:html={JSON.stringify(datiStrutturati)} />
+  {briciole && <script type="application/ld+json" set:html={JSON.stringify(briciole)} />}
 
   {/* Due pagine allo stesso indirizzo: prima del fischio l'anteprima,
       dopo il risultato con quello che dicevamo prima. Lo stesso indirizzo
@@ -494,7 +561,13 @@ if (p.dettaglio) {
                   </td>
                   <td style="text-align:right"><b>{x.casa}</b></td>
                   <td class="mono" style="text-align:center;width:70px">
-                    {x.gol_casa}–{x.gol_ospite}
+                    {precedentiPagine[`${x.casa}|${x.ospite}|${x.data}`] ? (
+                      <a href={precedentiPagine[`${x.casa}|${x.ospite}|${x.data}`]}>
+                        {x.gol_casa}–{x.gol_ospite}
+                      </a>
+                    ) : (
+                      <>{x.gol_casa}–{x.gol_ospite}</>
+                    )}
                   </td>
                   <td><b>{x.ospite}</b></td>
                 </tr>
@@ -566,9 +639,53 @@ if (p.dettaglio) {
     <a href={`/calcio/${lega.slug}/squadra/${lumacaSquadra(p.casa)}/`}>{p.casa}</a>
     <a href={`/calcio/${lega.slug}/squadra/${lumacaSquadra(p.ospite)}/`}>{p.ospite}</a>
   </p>
+
+  {/* Le altre partite della stessa giornata: chi ha cercato una partita
+      spesso vuole anche le altre, e per Google e' la strada da una scheda
+      all'altra senza passare dalla sitemap. */}
+  {
+    vicine.length > 0 && (
+      <section class="altre">
+        <div class="hd"><h2>Le altre partite di {nomeLega}</h2></div>
+        <ul>
+          {vicine.map((x: any) => (
+            <li>
+              <a href={`/calcio/${lega.slug}/${x.id}/`}>
+                {x.casa}-{x.ospite}
+                {x.giocata && <span class="mono"> {x.gol_casa}-{x.gol_ospite}</span>}
+              </a>
+              <small>
+                {new Date(x.data + "T00:00:00").toLocaleDateString("it-IT", { weekday: "short", day: "numeric", month: "short" })}
+              </small>
+            </li>
+          ))}
+        </ul>
+      </section>
+    )
+  }
 </Base>
 
 <style>
+  .altre ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+    gap: 6px 18px;
+    font-size: 13.5px;
+  }
+  .altre li {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    border-bottom: 1px solid var(--rule);
+    padding: 6px 0;
+  }
+  .altre small {
+    color: var(--ink-3);
+    white-space: nowrap;
+  }
   .le-squadre {
     display: flex;
     align-items: center;

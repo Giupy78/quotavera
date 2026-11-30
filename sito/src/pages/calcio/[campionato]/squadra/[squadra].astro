@@ -185,8 +185,11 @@ const RIGHE_AVANZATE = [
 ];
 
 const titolo = `Statistiche ${nome}`;
+/* Senza articolo davanti al nome: "del Roma" e "della Juventus" non si
+   decidono con una regola, e la descrizione e' quella che Google mostra sotto
+   il titolo. */
 const descrizione =
-  `Tutti i numeri del ${nome} in ${lega.nome}: gol, tiri, tiri in porta, calci ` +
+  `${nome} in ${lega.nome}, tutti i numeri: gol, tiri, tiri in porta, calci ` +
   `d'angolo, falli, cartellini e possesso, in casa e in trasferta, a confronto ` +
   `con la media del campionato. Puoi scegliere quante partite guardare indietro.`;
 

@@ -538,7 +538,16 @@ il criterio giusto, quindi l'impostazione è rimasta com'è. Vedi `robots.txt.ts
    il resto è assestato, sapendo che su questo terreno Diretta e Flashscore
    sono irraggiungibili: ha senso solo come complemento alla scheda, non come
    prodotto.
-5. **Niente fonti a pagamento finché non c'è un incasso.** Vincolo esplicito,
+5. **Portare visitatori da fuori Google** (piano del 30 novembre 2026). Le AI web
+   (Gemini, Kimi, DeepSeek, claude.ai) preparano i testi per X e Telegram il
+   giorno della partita e per i forum di statistica, con i prompt pronti in
+   `promozione/prompt-ai.md`: solo statistica, mai inviti a scommettere né
+   bookmaker. Claude Code si occupa del sito: il 30 novembre titoli e
+   descrizioni delle pagine partita ("Lecce-Atalanta: … (Serie A)"),
+   SportsEvent completo (immagine, descrizione, casa e trasferta), percorso
+   (BreadcrumbList) su partite e campionati, "Le altre partite" della giornata
+   e i precedenti collegati alle loro pagine.
+6. **Niente fonti a pagamento finché non c'è un incasso.** Vincolo esplicito,
    non una preferenza tecnica: le quote in tempo reale restano fuori. Prima di dire
    che un dato richiede una fonte a pagamento, provare l'endpoint gratuito: per le
    coppe abbiamo sbagliato per mesi.
