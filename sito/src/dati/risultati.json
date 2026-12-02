@@ -1461,6 +1461,21 @@
   ],
   "laliga": [
    {
+    "giornata": 15,
+    "stagione_scorsa": false,
+    "partite": [
+     {
+      "data": "2026-12-02",
+      "casa": "Sociedad",
+      "ospite": "Real Madrid",
+      "gol_casa": 0,
+      "gol_ospite": 4,
+      "in_porta_casa": 3,
+      "in_porta_ospite": 9
+     }
+    ]
+   },
+   {
     "giornata": 14,
     "stagione_scorsa": false,
     "partite": [
@@ -2129,102 +2144,6 @@
       "gol_ospite": 3,
       "in_porta_casa": 8,
       "in_porta_ospite": 5
-     }
-    ]
-   },
-   {
-    "giornata": 7,
-    "stagione_scorsa": false,
-    "partite": [
-     {
-      "data": "2026-09-18",
-      "casa": "Espanol",
-      "ospite": "Elche",
-      "gol_casa": 1,
-      "gol_ospite": 3,
-      "in_porta_casa": 4,
-      "in_porta_ospite": 6
-     },
-     {
-      "data": "2026-09-19",
-      "casa": "Osasuna",
-      "ospite": "Vallecano",
-      "gol_casa": 1,
-      "gol_ospite": 1,
-      "in_porta_casa": 3,
-      "in_porta_ospite": 2
-     },
-     {
-      "data": "2026-09-19",
-      "casa": "Ath Bilbao",
-      "ospite": "Alaves",
-      "gol_casa": 0,
-      "gol_ospite": 0,
-      "in_porta_casa": 6,
-      "in_porta_ospite": 0
-     },
-     {
-      "data": "2026-09-19",
-      "casa": "Celta",
-      "ospite": "Santander",
-      "gol_casa": 5,
-      "gol_ospite": 0,
-      "in_porta_casa": 9,
-      "in_porta_ospite": 5
-     },
-     {
-      "data": "2026-09-19",
-      "casa": "Sevilla",
-      "ospite": "Barcelona",
-      "gol_casa": 1,
-      "gol_ospite": 3,
-      "in_porta_casa": 3,
-      "in_porta_ospite": 7
-     },
-     {
-      "data": "2026-09-20",
-      "casa": "Getafe",
-      "ospite": "Malaga",
-      "gol_casa": 1,
-      "gol_ospite": 0,
-      "in_porta_casa": 7,
-      "in_porta_ospite": 4
-     },
-     {
-      "data": "2026-09-20",
-      "casa": "Ath Madrid",
-      "ospite": "Real Madrid",
-      "gol_casa": 2,
-      "gol_ospite": 1,
-      "in_porta_casa": 9,
-      "in_porta_ospite": 3
-     },
-     {
-      "data": "2026-09-20",
-      "casa": "La Coruna",
-      "ospite": "Betis",
-      "gol_casa": 1,
-      "gol_ospite": 1,
-      "in_porta_casa": 7,
-      "in_porta_ospite": 4
-     },
-     {
-      "data": "2026-09-20",
-      "casa": "Villarreal",
-      "ospite": "Levante",
-      "gol_casa": 3,
-      "gol_ospite": 1,
-      "in_porta_casa": 7,
-      "in_porta_ospite": 1
-     },
-     {
-      "data": "2026-09-20",
-      "casa": "Valencia",
-      "ospite": "Sociedad",
-      "gol_casa": 2,
-      "gol_ospite": 3,
-      "in_porta_casa": 5,
-      "in_porta_ospite": 6
      }
     ]
    }
@@ -9153,30 +9072,12 @@
     "partite": [
      {
       "data": "2026-12-01",
-      "casa": "Burton",
-      "ospite": "Wigan",
+      "casa": "Reading",
+      "ospite": "Doncaster",
       "gol_casa": 1,
-      "gol_ospite": 1,
-      "in_porta_casa": 4,
-      "in_porta_ospite": 2
-     },
-     {
-      "data": "2026-12-01",
-      "casa": "Mansfield",
-      "ospite": "Stockport",
-      "gol_casa": 0,
       "gol_ospite": 2,
-      "in_porta_casa": 3,
-      "in_porta_ospite": 3
-     },
-     {
-      "data": "2026-12-01",
-      "casa": "Oxford",
-      "ospite": "Sheffield Weds",
-      "gol_casa": 2,
-      "gol_ospite": 1,
-      "in_porta_casa": 3,
-      "in_porta_ospite": 3
+      "in_porta_casa": 4,
+      "in_porta_ospite": 4
      },
      {
       "data": "2026-12-01",
@@ -9189,12 +9090,30 @@
      },
      {
       "data": "2026-12-01",
-      "casa": "Reading",
-      "ospite": "Doncaster",
-      "gol_casa": 1,
+      "casa": "Oxford",
+      "ospite": "Sheffield Weds",
+      "gol_casa": 2,
+      "gol_ospite": 1,
+      "in_porta_casa": 3,
+      "in_porta_ospite": 3
+     },
+     {
+      "data": "2026-12-01",
+      "casa": "Mansfield",
+      "ospite": "Stockport",
+      "gol_casa": 0,
       "gol_ospite": 2,
+      "in_porta_casa": 3,
+      "in_porta_ospite": 3
+     },
+     {
+      "data": "2026-12-01",
+      "casa": "Burton",
+      "ospite": "Wigan",
+      "gol_casa": 1,
+      "gol_ospite": 1,
       "in_porta_casa": 4,
-      "in_porta_ospite": 4
+      "in_porta_ospite": 2
      }
     ]
    },
@@ -9240,11 +9159,38 @@
      },
      {
       "data": "2026-12-01",
-      "casa": "Barnsley",
-      "ospite": "Wycombe",
-      "gol_casa": 2,
-      "gol_ospite": 2,
+      "casa": "Notts County",
+      "ospite": "AFC Wimbledon",
+      "gol_casa": 1,
+      "gol_ospite": 1,
+      "in_porta_casa": 4,
+      "in_porta_ospite": 2
+     },
+     {
+      "data": "2026-12-01",
+      "casa": "Huddersfield",
+      "ospite": "Stevenage",
+      "gol_casa": 1,
+      "gol_ospite": 0,
+      "in_porta_casa": 7,
+      "in_porta_ospite": 1
+     },
+     {
+      "data": "2026-12-01",
+      "casa": "Cambridge",
+      "ospite": "Leicester",
+      "gol_casa": 3,
+      "gol_ospite": 0,
       "in_porta_casa": 5,
+      "in_porta_ospite": 3
+     },
+     {
+      "data": "2026-12-01",
+      "casa": "Bradford",
+      "ospite": "Milton Keynes Dons",
+      "gol_casa": 1,
+      "gol_ospite": 1,
+      "in_porta_casa": 3,
       "in_porta_ospite": 4
      },
      {
@@ -9258,39 +9204,12 @@
      },
      {
       "data": "2026-12-01",
-      "casa": "Bradford",
-      "ospite": "Milton Keynes Dons",
-      "gol_casa": 1,
-      "gol_ospite": 1,
-      "in_porta_casa": 3,
-      "in_porta_ospite": 4
-     },
-     {
-      "data": "2026-12-01",
-      "casa": "Cambridge",
-      "ospite": "Leicester",
-      "gol_casa": 3,
-      "gol_ospite": 0,
+      "casa": "Barnsley",
+      "ospite": "Wycombe",
+      "gol_casa": 2,
+      "gol_ospite": 2,
       "in_porta_casa": 5,
-      "in_porta_ospite": 3
-     },
-     {
-      "data": "2026-12-01",
-      "casa": "Huddersfield",
-      "ospite": "Stevenage",
-      "gol_casa": 1,
-      "gol_ospite": 0,
-      "in_porta_casa": 7,
-      "in_porta_ospite": 1
-     },
-     {
-      "data": "2026-12-01",
-      "casa": "Notts County",
-      "ospite": "AFC Wimbledon",
-      "gol_casa": 1,
-      "gol_ospite": 1,
-      "in_porta_casa": 4,
-      "in_porta_ospite": 2
+      "in_porta_ospite": 4
      }
     ]
    },
@@ -9977,19 +9896,55 @@
     "partite": [
      {
       "data": "2026-12-01",
-      "casa": "Accrington",
-      "ospite": "Crewe",
+      "casa": "York",
+      "ospite": "Shrewsbury",
+      "gol_casa": 4,
+      "gol_ospite": 1,
+      "in_porta_casa": 4,
+      "in_porta_ospite": 4
+     },
+     {
+      "data": "2026-12-01",
+      "casa": "Oldham",
+      "ospite": "Bristol Rvs",
       "gol_casa": 0,
+      "gol_ospite": 0,
+      "in_porta_casa": 0,
+      "in_porta_ospite": 1
+     },
+     {
+      "data": "2026-12-01",
+      "casa": "Northampton",
+      "ospite": "Fleetwood Town",
+      "gol_casa": 0,
+      "gol_ospite": 1,
+      "in_porta_casa": 1,
+      "in_porta_ospite": 2
+     },
+     {
+      "data": "2026-12-01",
+      "casa": "Newport County",
+      "ospite": "Walsall",
+      "gol_casa": 2,
       "gol_ospite": 2,
       "in_porta_casa": 3,
       "in_porta_ospite": 4
      },
      {
       "data": "2026-12-01",
-      "casa": "Cheltenham",
-      "ospite": "Rochdale",
+      "casa": "Grimsby",
+      "ospite": "Colchester",
+      "gol_casa": 2,
+      "gol_ospite": 1,
+      "in_porta_casa": 4,
+      "in_porta_ospite": 3
+     },
+     {
+      "data": "2026-12-01",
+      "casa": "Gillingham",
+      "ospite": "Swindon",
       "gol_casa": 1,
-      "gol_ospite": 2,
+      "gol_ospite": 0,
       "in_porta_casa": 5,
       "in_porta_ospite": 2
      },
@@ -10004,56 +9959,20 @@
      },
      {
       "data": "2026-12-01",
-      "casa": "Gillingham",
-      "ospite": "Swindon",
+      "casa": "Cheltenham",
+      "ospite": "Rochdale",
       "gol_casa": 1,
-      "gol_ospite": 0,
+      "gol_ospite": 2,
       "in_porta_casa": 5,
       "in_porta_ospite": 2
      },
      {
       "data": "2026-12-01",
-      "casa": "Grimsby",
-      "ospite": "Colchester",
-      "gol_casa": 2,
-      "gol_ospite": 1,
-      "in_porta_casa": 4,
-      "in_porta_ospite": 3
-     },
-     {
-      "data": "2026-12-01",
-      "casa": "Newport County",
-      "ospite": "Walsall",
-      "gol_casa": 2,
+      "casa": "Accrington",
+      "ospite": "Crewe",
+      "gol_casa": 0,
       "gol_ospite": 2,
       "in_porta_casa": 3,
-      "in_porta_ospite": 4
-     },
-     {
-      "data": "2026-12-01",
-      "casa": "Northampton",
-      "ospite": "Fleetwood Town",
-      "gol_casa": 0,
-      "gol_ospite": 1,
-      "in_porta_casa": 1,
-      "in_porta_ospite": 2
-     },
-     {
-      "data": "2026-12-01",
-      "casa": "Oldham",
-      "ospite": "Bristol Rvs",
-      "gol_casa": 0,
-      "gol_ospite": 0,
-      "in_porta_casa": 0,
-      "in_porta_ospite": 1
-     },
-     {
-      "data": "2026-12-01",
-      "casa": "York",
-      "ospite": "Shrewsbury",
-      "gol_casa": 4,
-      "gol_ospite": 1,
-      "in_porta_casa": 4,
       "in_porta_ospite": 4
      }
     ]
@@ -10172,21 +10091,21 @@
      },
      {
       "data": "2026-12-01",
-      "casa": "Barnet",
-      "ospite": "Rotherham",
-      "gol_casa": 3,
-      "gol_ospite": 0,
-      "in_porta_casa": 6,
-      "in_porta_ospite": 6
-     },
-     {
-      "data": "2026-12-01",
       "casa": "Crawley Town",
       "ospite": "Port Vale",
       "gol_casa": 0,
       "gol_ospite": 3,
       "in_porta_casa": 0,
       "in_porta_ospite": 7
+     },
+     {
+      "data": "2026-12-01",
+      "casa": "Barnet",
+      "ospite": "Rotherham",
+      "gol_casa": 3,
+      "gol_ospite": 0,
+      "in_porta_casa": 6,
+      "in_porta_ospite": 6
      }
     ]
    },
