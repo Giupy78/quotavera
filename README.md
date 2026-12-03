@@ -524,6 +524,42 @@ il criterio giusto, quindi l'impostazione è rimasta com'è. Vedi `robots.txt.ts
 
 ---
 
+## 5b. L'aggiornamento di Google di novembre 2026
+
+**Dal 24 novembre le impressioni sono crollate**: da 22-97 al giorno a 1-9, zero
+clic, anche l'articolo sui gol sparito dalla prima pagina. Il 24 novembre è il
+giorno in cui Google ha chiuso l'aggiornamento principale di novembre (dal 10
+al 24, status.search.google.com); un altro è annunciato per dicembre.
+Verificato il 3 dicembre che non è un guasto nostro: pagine indicizzate
+invariate (2.640), nessuna azione manuale, robots.txt e server regolari,
+nessuna modifica al sito fra il 20 e il 25 novembre.
+
+Lettura: Google ha rivalutato il sito nel suo insieme, e il sito è fatto per
+lo più di pagine generate in serie. Non c'è una riparazione rapida: di solito
+si recupera all'aggiornamento successivo, se nel frattempo il sito è migliore.
+Deciso il 3 dicembre, e fatto:
+
+- **fuori dall'indice e dalla sitemap** (restano sul sito, `noindex, follow`)
+  i 22 pezzi del giorno riscritti ogni notte (2 impressioni in due mesi), il
+  pezzo della giornata e le partite con la data passata e senza risultato.
+  Interruttore: `indicizza={false}` in `layouts/Base.astro`; elenco per la
+  sitemap: `fuoriDallIndice()` in `lib/lastmod.ts`;
+- **chi c'è dietro**: "Cos'è" racconta come nascono i numeri, cosa si può
+  verificare, l'indipendenza e come segnalare un errore; la home dichiara
+  l'organizzazione (Organization e WebSite). Il nome del titolare non c'è:
+  si aggiunge solo se lo decide lui;
+- **articoli con la data vera** ("aggiornato il 2 dicembre 2026",
+  `components/Aggiornato.astro`) al posto di "aggiornato ogni notte";
+- **niente nuove pagine fatte in serie** finché non si vede l'effetto: l'attività
+  pianificata di Claude "Quota Vera – pagine statistiche di notte" è sospesa, e
+  le sue 6 pagine (pareggi, Over 2,5, clean sheet, difese più battute) restano
+  sul branch locale `notte/statistiche`, non pubblicate. Due si sovrappongono
+  ad articoli esistenti. Se riparte, lavora nella copia separata
+  `QuotaVera-notte` e non cambia più il branch della cartella principale.
+
+Da guardare all'aggiornamento di dicembre: se le impressioni tornano, quali
+pagine tornano per prime.
+
 ## 6. Prossimi passi, in ordine
 
 1. **Aspettare e misurare.** Le pagine squadra sono nuove: tre settimane prima

@@ -3,6 +3,7 @@ import Base from "../../layouts/Base.astro";
 import Bandiera from "../../components/Bandiera.astro";
 import ClassificaBarre from "../../components/ClassificaBarre.astro";
 import AltriArticoli from "../../components/AltriArticoli.astro";
+import Aggiornato from "../../components/Aggiornato.astro";
 import classifiche from "../../dati/classifiche.json";
 import campionati from "../../dati/campionati.json";
 import { num, chiaro } from "../../lib/testo";
@@ -112,7 +113,7 @@ const briciole = {
 
   <article>
     <p class="occhiello">
-      <a href="/statistiche/" style="color:inherit">Statistiche fra campionati</a> · aggiornato ogni notte
+      <a href="/statistiche/" style="color:inherit">Statistiche fra campionati</a> · <Aggiornato />
     </p>
     <div class="hd">
       <h1>I migliori attacchi e le migliori difese d'Europa</h1>

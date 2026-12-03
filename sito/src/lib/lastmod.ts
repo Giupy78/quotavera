@@ -44,6 +44,24 @@ const SLUG_BLOG = ((articoli as { pezzi?: Array<{ slug?: string }> }).pezzi ?? [
   .filter((slug): slug is string => Boolean(slug));
 
 /**
+ * Le pagine che restano sul sito ma con "noindex" (vedi `indicizza` in
+ * layouts/Base.astro): fuori anche dalla sitemap, che altrimenti chiederebbe a
+ * Google di indicizzare una pagina che gli dice di non farlo. Deciso il 3
+ * dicembre 2026, dopo l'aggiornamento di Google di novembre: i 22 pezzi del
+ * giorno, riscritti ogni notte allo stesso indirizzo (2 impressioni in due
+ * mesi), il pezzo della giornata e le partite con la data passata e senza
+ * risultato.
+ */
+export function fuoriDallIndice(): Set<string> {
+  const vie = new Set<string>(['/blog/giornata/']);
+  for (const slug of SLUG_BLOG) vie.add(`/blog/${slug}/`);
+  for (const p of (schede as { partite: any[] }).partite) {
+    if (p.senza_risultato) vie.add(`/calcio/${p.campionato}/${p.id}/`);
+  }
+  return vie;
+}
+
+/**
  * Gli articoli evergreen sono pagine markdown in src/pages/blog: non passano
  * dai dati del cron, hanno una data di scrittura nel frontmatter e quella
  * resta valida finché non li riscriviamo. Sono esattamente il caso in cui una

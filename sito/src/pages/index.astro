@@ -85,12 +85,44 @@ const dataLunga = (iso: string) =>
     day: "numeric",
     month: "long",
   });
+
+/* Chi pubblica il sito: vedi il commento accanto allo script nella pagina. */
+const chiPubblica = {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": new URL("/#organizzazione", Astro.site).href,
+          name: "Quota Vera",
+          url: new URL("/", Astro.site).href,
+          logo: new URL("/sociale.png", Astro.site).href,
+          email: "info@quotavera.it",
+          description:
+            "Statistiche e modello pubblico su 22 campionati europei di calcio. Nessun consiglio di gioco e nessun collegamento a operatori.",
+          foundingDate: "2026-08",
+          knowsLanguage: "it",
+        },
+        {
+          "@type": "WebSite",
+          "@id": new URL("/#sito", Astro.site).href,
+          name: "Quota Vera",
+          url: new URL("/", Astro.site).href,
+          inLanguage: "it-IT",
+          publisher: { "@id": new URL("/#organizzazione", Astro.site).href },
+        },
+      ],
+    };
 ---
 
 <Base
   titolo="Le partite di oggi"
   descrizione="Statistiche, probabilità e quote di 22 campionati europei, aggiornate ogni notte."
 >
+  {/* Chi pubblica il sito, detto a Google nella pagina principale: nome,
+      indirizzo, contatto e la pagina che lo racconta. Aggiunto il 3 dicembre
+      2026, dopo l'aggiornamento di Google di novembre, che pesa anche quanto
+      e' chiaro chi sta dietro un sito. */}
+  <script type="application/ld+json" set:html={JSON.stringify(chiPubblica)} />
   <section>
     <p class="occhiello">
       {articolo.partite_in_programma} partite · {articolo.campionati} campionati

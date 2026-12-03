@@ -3,6 +3,7 @@ import Base from "../../layouts/Base.astro";
 import ClassificaBarre from "../../components/ClassificaBarre.astro";
 import Bandiera from "../../components/Bandiera.astro";
 import AltriArticoli from "../../components/AltriArticoli.astro";
+import Aggiornato from "../../components/Aggiornato.astro";
 import fra from "../../dati/fra_campionati.json";
 import { num, pct, art, nella, ilp } from "../../lib/testo";
 
@@ -100,7 +101,7 @@ const briciole = {
 
   <article>
     <p class="occhiello">
-      <a href="/statistiche/" style="color:inherit">Statistiche fra campionati</a> · aggiornato ogni notte
+      <a href="/statistiche/" style="color:inherit">Statistiche fra campionati</a> · <Aggiornato />
     </p>
     <div class="hd">
       <h1>Il fattore campo nei campionati europei</h1>

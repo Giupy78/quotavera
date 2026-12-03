@@ -8,12 +8,16 @@ import PromoYotp from "../components/PromoYotp.astro";
 interface Props {
   titolo: string;
   descrizione?: string;
+  /* false per le pagine che restano sul sito ma non devono stare nell'indice
+     di Google: vedi la sezione sull'aggiornamento di novembre 2026 nel README.
+     "noindex, follow": la pagina non compare, i suoi collegamenti contano. */
+  indicizza?: boolean;
 }
 
 const PREDEFINITA =
   "Statistiche, probabilità e quote di 22 campionati europei, aggiornate ogni notte. Nessun consiglio di gioco: i numeri, e l'idea la fai tu.";
 
-const { titolo, descrizione = PREDEFINITA } = Astro.props;
+const { titolo, descrizione = PREDEFINITA, indicizza = true } = Astro.props;
 const qui = Astro.url.pathname;
 const canonico = Astro.site ? new URL(Astro.url.pathname, Astro.site).href : Astro.url.href;
 const titoloCompleto = `${titolo} — Quota Vera`;
@@ -104,8 +108,10 @@ const giorno = (d: Date) => d.toLocaleDateString("it-IT", { day: "numeric", mont
         vere, e un motore di ricerca il banner non lo legge. Da quando i dati
         sono reali quella ragione non c'e' piu'.
         Per richiuderlo: PUBLIC_NOINDEX=1 fra le variabili d'ambiente. */}
-    {import.meta.env.PUBLIC_NOINDEX === "1" && (
+    {import.meta.env.PUBLIC_NOINDEX === "1" ? (
       <meta name="robots" content="noindex, nofollow" />
+    ) : (
+      !indicizza && <meta name="robots" content="noindex, follow" />
     )}
   </head>
   <body>

@@ -248,7 +248,9 @@ if (p.dettaglio) {
 }
 ---
 
-<Base titolo={titolo} descrizione={descrizione}>
+{/* Una partita con la data passata e nessun risultato e' una pagina senza
+    contenuto: resta per chi ha il collegamento, ma fuori dall'indice. */}
+<Base titolo={titolo} descrizione={descrizione} indicizza={!p.senza_risultato}>
   {/* Dati strutturati: dicono a Google *cosa* e' questa pagina, non solo cosa
       c'e' scritto sopra. Una partita fra due squadre, in una data, in un
       campionato — e, quando e' finita, com'e' andata. Senza, una scheda

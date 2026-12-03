@@ -1,0 +1,12 @@
+---
+/* La data dell'ultimo aggiornamento degli articoli con i dati, scritta per
+   intero. Prima c'era "aggiornato ogni notte", che e' una promessa; una data
+   e' un fatto che il lettore (e Google) puo' controllare. Aggiunto il 3
+   dicembre 2026 con le altre modifiche dopo l'aggiornamento di Google. */
+import campionati from "../dati/campionati.json";
+
+const quando = new Date(campionati.generato_il);
+const scritto = quando.toLocaleDateString("it-IT", { day: "numeric", month: "long", year: "numeric" });
+---
+
+<time datetime={campionati.generato_il}>aggiornato il {scritto}</time>
