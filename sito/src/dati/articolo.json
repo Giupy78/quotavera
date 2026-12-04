@@ -1,6 +1,6 @@
 {
  "data": "2026-12-04",
- "partite_in_programma": 366,
+ "partite_in_programma": 373,
  "campionati": 22,
  "sorprese": [
   {
@@ -722,8 +722,8 @@
    "gol_subiti": 0.9,
    "gol_totali": 19,
    "in_porta_totali": 94,
-   "attesi_dai_tiri": 29.9,
-   "scarto_conversione": -10.9,
+   "attesi_dai_tiri": 29.8,
+   "scarto_conversione": -10.8,
    "vantaggio_casa": 0.9,
    "casa": {
     "partite": 9,
@@ -870,6 +870,17 @@
  ],
  "partite_piu_care": [
   {
+   "campionato": "Serie A",
+   "bandiera": "🇮🇹",
+   "slug": "serie-a",
+   "id": "inter-torino",
+   "casa": "Inter",
+   "ospite": "Torino",
+   "data": "2026-12-13",
+   "ora": "15:00",
+   "margine": 0.1111
+  },
+  {
    "campionato": "Bundesliga",
    "bandiera": "🇩🇪",
    "slug": "bundesliga",
@@ -881,105 +892,94 @@
    "margine": 0.1096
   },
   {
-   "campionato": "Bundesliga",
-   "bandiera": "🇩🇪",
-   "slug": "bundesliga",
-   "id": "stuttgart-union-berlin",
-   "casa": "Stuttgart",
-   "ospite": "Union Berlin",
-   "data": "2026-12-12",
-   "ora": "15:30",
-   "margine": 0.1085
+   "campionato": "League Two scozzese",
+   "bandiera": "🏴󠁧󠁢󠁳󠁣󠁴󠁿",
+   "slug": "league-two-scozia",
+   "id": "forfar-clyde",
+   "casa": "Forfar",
+   "ospite": "Clyde",
+   "data": "2026-12-05",
+   "ora": "16:00",
+   "margine": 0.1084
   },
   {
    "campionato": "Serie A",
    "bandiera": "🇮🇹",
    "slug": "serie-a",
-   "id": "cagliari-venezia",
-   "casa": "Cagliari",
-   "ospite": "Venezia",
-   "data": "2026-12-12",
-   "ora": "15:00",
-   "margine": 0.1081
-  },
-  {
-   "campionato": "Serie A",
-   "bandiera": "🇮🇹",
-   "slug": "serie-a",
-   "id": "lecce-sassuolo",
-   "casa": "Lecce",
-   "ospite": "Sassuolo",
-   "data": "2026-12-12",
+   "id": "parma-fiorentina",
+   "casa": "Parma",
+   "ospite": "Fiorentina",
+   "data": "2026-12-13",
    "ora": "18:00",
-   "margine": 0.1073
+   "margine": 0.1051
   },
   {
    "campionato": "Serie A",
    "bandiera": "🇮🇹",
    "slug": "serie-a",
-   "id": "como-bologna",
-   "casa": "Como",
-   "ospite": "Bologna",
-   "data": "2026-12-12",
+   "id": "juventus-monza",
+   "casa": "Juventus",
+   "ospite": "Monza",
+   "data": "2026-12-14",
    "ora": "20:45",
-   "margine": 0.1071
+   "margine": 0.1049
   }
  ],
  "partite_meno_care": [
   {
-   "campionato": "Championship",
-   "bandiera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-   "slug": "championship",
-   "id": "bristol-city-swansea",
-   "casa": "Bristol City",
-   "ospite": "Swansea",
-   "data": "2026-12-05",
-   "ora": "13:30",
-   "margine": 0.0407
-  },
-  {
-   "campionato": "Championship",
-   "bandiera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-   "slug": "championship",
-   "id": "bolton-blackburn",
-   "casa": "Bolton",
-   "ospite": "Blackburn",
-   "data": "2026-12-05",
-   "ora": "13:30",
-   "margine": 0.0423
+   "campionato": "LaLiga",
+   "bandiera": "🇪🇸",
+   "slug": "laliga",
+   "id": "sevilla-malaga",
+   "casa": "Sevilla",
+   "ospite": "Malaga",
+   "data": "2026-12-07",
+   "ora": "21:00",
+   "margine": 0.0017
   },
   {
    "campionato": "Premier League",
    "bandiera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
    "slug": "premier-league",
-   "id": "aston-villa-crystal-palace",
-   "casa": "Aston Villa",
-   "ospite": "Crystal Palace",
+   "id": "brentford-man-city",
+   "casa": "Brentford",
+   "ospite": "Man City",
    "data": "2026-12-05",
-   "ora": "16:00",
-   "margine": 0.0426
+   "ora": "21:00",
+   "margine": 0.0018
+  },
+  {
+   "campionato": "Serie A",
+   "bandiera": "🇮🇹",
+   "slug": "serie-a",
+   "id": "genoa-torino",
+   "casa": "Genoa",
+   "ospite": "Torino",
+   "data": "2026-12-06",
+   "ora": "12:30",
+   "margine": 0.0029
+  },
+  {
+   "campionato": "Bundesliga",
+   "bandiera": "🇩🇪",
+   "slug": "bundesliga",
+   "id": "bayern-munich-paderborn",
+   "casa": "Bayern Munich",
+   "ospite": "Paderborn",
+   "data": "2026-12-04",
+   "ora": "20:30",
+   "margine": 0.003
   },
   {
    "campionato": "LaLiga",
    "bandiera": "🇪🇸",
    "slug": "laliga",
-   "id": "ath-madrid-betis",
-   "casa": "Ath Madrid",
-   "ospite": "Betis",
-   "data": "2026-12-06",
-   "ora": "21:00",
-   "margine": 0.0435
-  },
-  {
-   "campionato": "Championship",
-   "bandiera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-   "slug": "championship",
-   "id": "cardiff-lincoln",
-   "casa": "Cardiff",
-   "ospite": "Lincoln",
+   "id": "santander-la-coruna",
+   "casa": "Santander",
+   "ospite": "La Coruna",
    "data": "2026-12-05",
-   "ora": "16:00",
-   "margine": 0.0437
+   "ora": "14:00",
+   "margine": 0.0031
   }
  ]
 }
