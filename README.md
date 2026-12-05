@@ -211,7 +211,7 @@ sì, e si misura).
 | Registro degli indirizzi pubblicati | fatto (9 novembre) — `dati/indirizzi.json` |
 | Sentinella sul sito pubblicato (`/versione.txt`) | fatta (9 novembre) |
 | **Articoli con i dati, 6** | **fatti (12 novembre)** — vedi sotto |
-| In totale | 226 test |
+| In totale | 230 test |
 
 ### Gli articoli con i dati
 
@@ -559,6 +559,13 @@ Deciso il 3 dicembre, e fatto:
 
 Da guardare all'aggiornamento di dicembre: se le impressioni tornano, quali
 pagine tornano per prime.
+
+**L'avviso arriva da solo.** Dal 6 dicembre `.github/workflows/google.yml` legge
+ogni giorno l'elenco ufficiale (status.search.google.com/incidents.json) con
+`scripts/aggiornamenti_google.py`: quando un aggiornamento di Google parte, e
+quando finisce, apre una segnalazione (issue) sul repository, e GitHub la manda
+per mail al proprietario. Nessun commit, nessuna build, nessun consumo di Claude.
+Alla segnalazione "è finito", si guarda Search Console.
 
 ## 6. Prossimi passi, in ordine
 

@@ -1,0 +1,29 @@
+name: Aggiornamenti di Google
+
+# Ogni giorno legge la pagina ufficiale degli aggiornamenti di Google e, quando
+# uno parte o finisce, apre una segnalazione (issue) su GitHub: GitHub la manda
+# per mail al proprietario. Nessun commit, quindi nessuna build su Cloudflare, e
+# nessun consumo di Claude. Il perché sta nel README, sezione 5b, e in
+# scripts/aggiornamenti_google.py.
+
+on:
+  schedule:
+    - cron: "23 7 * * *"    # una volta al giorno; minuto non tondo, GitHub ritarda meno
+  workflow_dispatch:        # per lanciarlo a mano dalla scheda Actions
+
+permissions:
+  contents: read
+  issues: write             # serve solo ad aprire la segnalazione
+
+jobs:
+  controlla:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Novità sulla pagina di Google
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/aggiornamenti_google.py --apri
