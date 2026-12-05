@@ -12,7 +12,7 @@
     {
      "titolo": "La 14ª giornata",
      "righe": [
-      "Nella 14ª giornata sono stati segnati 1 gol in 1 partite, 1.0 a incontro."
+      "Nella 14ª giornata sono stati segnati 11 gol in 3 partite, 3.7 a incontro."
      ]
     },
     {
@@ -181,12 +181,13 @@
    "bandiera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
    "paese": "Inghilterra",
    "titolo": "Premier League: cosa dicono i numeri",
-   "sommario": "Arsenal in testa con 30 punti, 13ª giornata archiviata.",
+   "sommario": "Arsenal in testa con 30 punti, 14ª giornata archiviata.",
    "sezioni": [
     {
-     "titolo": "La 13ª giornata",
+     "titolo": "La 14ª giornata",
      "righe": [
-      "Nella 13ª giornata sono stati segnati 22 gol in 10 partite, 2.2 a incontro."
+      "Nella 14ª giornata sono stati segnati 18 gol in 6 partite, 3.0 a incontro.",
+      "Il risultato più netto è stato Chelsea 3-0 Liverpool: Chelsea ha vinto con 3 gol di scarto."
      ]
     },
     {
@@ -194,51 +195,51 @@
      "righe": [
       "In testa c'è Arsenal con 30 punti in 13 partite.",
       "Arsenal ha 30 punti ma i tiri in porta ne direbbero 22.8: è la squadra che sta raccogliendo di più rispetto a quanto crea.",
-      "All'opposto Man United, ferma a 8 punti contro i 17.7 attesi dal gioco."
+      "All'opposto Man United, ferma a 11 punti contro i 19.8 attesi dal gioco."
      ]
     }
    ],
    "chicche": [
     {
      "tipo": "imbattuta",
-     "titolo": "Aston Villa non perde da 9 partite",
+     "titolo": "Aston Villa non perde da 10 partite",
      "testo": "Una serie aperta: dice cosa è successo, non cosa succederà.",
-     "numero": "9",
+     "numero": "10",
      "campionato": "Premier League",
      "bandiera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
      "slug": "premier-league",
      "squadre": [
       "Aston Villa"
      ],
-     "campione": 9,
+     "campione": 10,
      "collegamento": ""
     },
     {
      "tipo": "digiuno",
-     "titolo": "Man United non vince da 11 partite",
+     "titolo": "Ipswich non vince da 8 partite",
      "testo": "Il digiuno aperto più lungo del campionato.",
-     "numero": "11",
+     "numero": "8",
      "campionato": "Premier League",
      "bandiera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
      "slug": "premier-league",
      "squadre": [
-      "Man United"
+      "Ipswich"
      ],
-     "campione": 11,
+     "campione": 8,
      "collegamento": ""
     },
     {
      "tipo": "a_secco",
-     "titolo": "Brighton non segna da 3 partite",
+     "titolo": "Brighton non segna da 4 partite",
      "testo": "Tre partite senza gol di fila sono già un problema, non un caso.",
-     "numero": "3",
+     "numero": "4",
      "campionato": "Premier League",
      "bandiera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
      "slug": "premier-league",
      "squadre": [
       "Brighton"
      ],
-     "campione": 3,
+     "campione": 4,
      "collegamento": ""
     },
     {
@@ -272,15 +273,15 @@
     {
      "tipo": "primo_tempo",
      "titolo": "Ipswich decide presto",
-     "testo": "30 dei suoi 53 gol delle ultime stagioni arrivano prima dell'intervallo: è la squadra più sbilanciata sul primo tempo del campionato.",
-     "numero": "57%",
+     "testo": "30 dei suoi 54 gol delle ultime stagioni arrivano prima dell'intervallo: è la squadra più sbilanciata sul primo tempo del campionato.",
+     "numero": "56%",
      "campionato": "Premier League",
      "bandiera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
      "slug": "premier-league",
      "squadre": [
       "Ipswich"
      ],
-     "campione": 53,
+     "campione": 54,
      "collegamento": ""
     },
     {
@@ -334,6 +335,21 @@
      "campionato": "Premier League",
      "bandiera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
      "slug": "premier-league",
+     "data": "2026-12-05",
+     "casa": "Bournemouth",
+     "ospite": "Hull",
+     "gol_casa": 0,
+     "gol_ospite": 2,
+     "in_porta_casa": 8,
+     "in_porta_ospite": 4,
+     "vincitore": "Hull",
+     "perdente": "Bournemouth",
+     "scarto_tiri": 4
+    },
+    {
+     "campionato": "Premier League",
+     "bandiera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+     "slug": "premier-league",
      "data": "2026-11-28",
      "casa": "Man United",
      "ospite": "Brentford",
@@ -344,24 +360,9 @@
      "vincitore": "Brentford",
      "perdente": "Man United",
      "scarto_tiri": 4
-    },
-    {
-     "campionato": "Premier League",
-     "bandiera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-     "slug": "premier-league",
-     "data": "2026-11-22",
-     "casa": "Hull",
-     "ospite": "Brighton",
-     "gol_casa": 2,
-     "gol_ospite": 0,
-     "in_porta_casa": 5,
-     "in_porta_ospite": 8,
-     "vincitore": "Hull",
-     "perdente": "Brighton",
-     "scarto_tiri": 3
     }
    ],
-   "giornate_giocate": 13
+   "giornate_giocate": 14
   },
   {
    "slug": "laliga",
@@ -369,13 +370,12 @@
    "bandiera": "🇪🇸",
    "paese": "Spagna",
    "titolo": "LaLiga: cosa dicono i numeri",
-   "sommario": "Barcelona in testa con 42 punti, 15ª giornata archiviata.",
+   "sommario": "Barcelona in testa con 42 punti, 16ª giornata archiviata.",
    "sezioni": [
     {
-     "titolo": "La 15ª giornata",
+     "titolo": "La 16ª giornata",
      "righe": [
-      "Nella 15ª giornata sono stati segnati 11 gol in 3 partite, 3.7 a incontro.",
-      "Il risultato più netto è stato Sociedad 0-4 Real Madrid: Real Madrid ha vinto con 4 gol di scarto."
+      "Nella 16ª giornata sono stati segnati 4 gol in 1 partite, 4.0 a incontro."
      ]
     },
     {
@@ -522,7 +522,7 @@
      "scarto_tiri": 3
     }
    ],
-   "giornate_giocate": 15
+   "giornate_giocate": 16
   },
   {
    "slug": "bundesliga",
@@ -535,7 +535,7 @@
     {
      "titolo": "La 12ª giornata",
      "righe": [
-      "Nella 12ª giornata sono stati segnati 1 gol in 1 partite, 1.0 a incontro."
+      "Nella 12ª giornata sono stati segnati 19 gol in 7 partite, 2.7 a incontro."
      ]
     },
     {
@@ -543,7 +543,7 @@
      "righe": [
       "In testa c'è Bayern Munich con 26 punti in 12 partite.",
       "Dortmund ha 24 punti ma i tiri in porta ne direbbero 18.3: è la squadra che sta raccogliendo di più rispetto a quanto crea.",
-      "All'opposto M'gladbach, ferma a 5 punti contro i 10.0 attesi dal gioco."
+      "All'opposto M'gladbach, ferma a 5 punti contro i 10.6 attesi dal gioco."
      ]
     }
    ],
@@ -635,23 +635,7 @@
      "collegamento": ""
     }
    ],
-   "sorprese": [
-    {
-     "campionato": "Bundesliga",
-     "bandiera": "🇩🇪",
-     "slug": "bundesliga",
-     "data": "2026-10-31",
-     "casa": "Augsburg",
-     "ospite": "Freiburg",
-     "gol_casa": 1,
-     "gol_ospite": 2,
-     "in_porta_casa": 5,
-     "in_porta_ospite": 2,
-     "vincitore": "Freiburg",
-     "perdente": "Augsburg",
-     "scarto_tiri": 3
-    }
-   ],
+   "sorprese": [],
    "giornate_giocate": 12
   },
   {
@@ -665,7 +649,7 @@
     {
      "titolo": "La 13ª giornata",
      "righe": [
-      "Nella 13ª giornata sono stati segnati 2 gol in 1 partite, 2.0 a incontro."
+      "Nella 13ª giornata sono stati segnati 4 gol in 2 partite, 2.0 a incontro."
      ]
     },
     {
@@ -839,7 +823,8 @@
     {
      "titolo": "La 15ª giornata",
      "righe": [
-      "Nella 15ª giornata sono stati segnati 2 gol in 1 partite, 2.0 a incontro."
+      "Nella 15ª giornata sono stati segnati 6 gol in 3 partite, 2.0 a incontro.",
+      "Il risultato più netto è stato Sparta Rotterdam 0-3 Nijmegen: Nijmegen ha vinto con 3 gol di scarto."
      ]
     },
     {
@@ -847,7 +832,7 @@
      "righe": [
       "In testa c'è PSV Eindhoven con 32 punti in 14 partite.",
       "PSV Eindhoven ha 32 punti ma i tiri in porta ne direbbero 23.2: è la squadra che sta raccogliendo di più rispetto a quanto crea.",
-      "All'opposto Nijmegen, ferma a 14 punti contro i 20.8 attesi dal gioco."
+      "All'opposto Nijmegen, ferma a 17 punti contro i 23.0 attesi dal gioco."
      ]
     }
    ],
@@ -868,16 +853,16 @@
     },
     {
      "tipo": "digiuno",
-     "titolo": "Willem II non vince da 14 partite",
+     "titolo": "Groningen non vince da 7 partite",
      "testo": "Il digiuno aperto più lungo del campionato.",
-     "numero": "14",
+     "numero": "7",
      "campionato": "Eredivisie",
      "bandiera": "🇳🇱",
      "slug": "eredivisie",
      "squadre": [
-      "Willem II"
+      "Groningen"
      ],
-     "campione": 14,
+     "campione": 7,
      "collegamento": ""
     },
     {
@@ -999,7 +984,8 @@
     {
      "titolo": "La 13ª giornata",
      "righe": [
-      "Nella 13ª giornata sono stati segnati 5 gol in 1 partite, 5.0 a incontro."
+      "Nella 13ª giornata sono stati segnati 9 gol in 2 partite, 4.5 a incontro.",
+      "Il risultato più netto è stato Nacional 0-4 Benfica: Benfica ha vinto con 4 gol di scarto."
      ]
     },
     {
@@ -1144,7 +1130,7 @@
     {
      "titolo": "La 14ª giornata",
      "righe": [
-      "Nella 14ª giornata sono stati segnati 5 gol in 1 partite, 5.0 a incontro."
+      "Nella 14ª giornata sono stati segnati 13 gol in 4 partite, 3.2 a incontro."
      ]
     },
     {
@@ -1152,7 +1138,7 @@
      "righe": [
       "In testa c'è Galatasaray con 35 punti in 14 partite.",
       "Galatasaray ha 35 punti ma i tiri in porta ne direbbero 25.6: è la squadra che sta raccogliendo di più rispetto a quanto crea.",
-      "All'opposto Gaziantep, ferma a 8 punti contro i 16.7 attesi dal gioco."
+      "All'opposto Gaziantep, ferma a 8 punti contro i 17.8 attesi dal gioco."
      ]
     }
    ],
@@ -1173,14 +1159,14 @@
     },
     {
      "tipo": "digiuno",
-     "titolo": "Eyupspor non vince da 10 partite",
+     "titolo": "Gaziantep non vince da 10 partite",
      "testo": "Il digiuno aperto più lungo del campionato.",
      "numero": "10",
      "campionato": "Süper Lig",
      "bandiera": "🇹🇷",
      "slug": "superlig",
      "squadre": [
-      "Eyupspor"
+      "Gaziantep"
      ],
      "campione": 10,
      "collegamento": ""
@@ -1230,15 +1216,15 @@
     {
      "tipo": "ripresa",
      "titolo": "Amedspor vive di secondi tempi",
-     "testo": "Solo 8 dei suoi 30 gol arrivano nel primo tempo: il resto dopo l'intervallo.",
-     "numero": "73%",
+     "testo": "Solo 8 dei suoi 31 gol arrivano nel primo tempo: il resto dopo l'intervallo.",
+     "numero": "74%",
      "campionato": "Süper Lig",
      "bandiera": "🇹🇷",
      "slug": "superlig",
      "squadre": [
       "Amedspor"
      ],
-     "campione": 30,
+     "campione": 31,
      "collegamento": ""
     },
     {
@@ -1557,21 +1543,21 @@
    "bandiera": "🏴󠁧󠁢󠁳󠁣󠁴󠁿",
    "paese": "Scozia",
    "titolo": "Premiership: cosa dicono i numeri",
-   "sommario": "Rangers in testa con 39 punti, 16ª giornata archiviata.",
+   "sommario": "Celtic in testa con 40 punti, 17ª giornata archiviata.",
    "sezioni": [
     {
-     "titolo": "La 16ª giornata",
+     "titolo": "La 17ª giornata",
      "righe": [
-      "Nella 16ª giornata sono stati segnati 22 gol in 6 partite, 3.7 a incontro.",
-      "Il risultato più netto è stato Hearts 4-1 Aberdeen: Hearts ha vinto con 3 gol di scarto."
+      "Nella 17ª giornata sono stati segnati 16 gol in 5 partite, 3.2 a incontro.",
+      "Il risultato più netto è stato St Mirren 0-5 Hearts: Hearts ha vinto con 5 gol di scarto."
      ]
     },
     {
      "titolo": "La classifica, e quella del gioco",
      "righe": [
-      "In testa c'è Rangers con 39 punti in 16 partite.",
-      "Falkirk ha 25 punti ma i tiri in porta ne direbbero 17.0: è la squadra che sta raccogliendo di più rispetto a quanto crea.",
-      "All'opposto Kilmarnock, ferma a 12 punti contro i 20.0 attesi dal gioco."
+      "In testa c'è Celtic con 40 punti in 17 partite.",
+      "Falkirk ha 25 punti ma i tiri in porta ne direbbero 18.6: è la squadra che sta raccogliendo di più rispetto a quanto crea.",
+      "All'opposto Kilmarnock, ferma a 15 punti contro i 21.6 attesi dal gioco."
      ]
     }
    ],
@@ -1666,7 +1652,7 @@
      "scarto_tiri": 7
     }
    ],
-   "giornate_giocate": 16
+   "giornate_giocate": 17
   },
   {
    "slug": "serie-b",
@@ -1674,18 +1660,19 @@
    "bandiera": "🇮🇹",
    "paese": "Italia",
    "titolo": "Serie B: cosa dicono i numeri",
-   "sommario": "Palermo in testa con 33 punti, 15ª giornata archiviata.",
+   "sommario": "Modena in testa con 33 punti, 15ª giornata archiviata.",
    "sezioni": [
     {
      "titolo": "La 15ª giornata",
      "righe": [
-      "Nella 15ª giornata sono stati segnati 2 gol in 1 partite, 2.0 a incontro."
+      "Nella 15ª giornata sono stati segnati 13 gol in 5 partite, 2.6 a incontro.",
+      "Il risultato più netto è stato Modena 3-0 Arezzo: Modena ha vinto con 3 gol di scarto."
      ]
     },
     {
      "titolo": "La classifica, e quella del gioco",
      "righe": [
-      "In testa c'è Palermo con 33 punti in 14 partite.",
+      "In testa c'è Modena con 33 punti in 15 partite.",
       "Palermo ha 33 punti ma i tiri in porta ne direbbero 23.2: è la squadra che sta raccogliendo di più rispetto a quanto crea.",
       "All'opposto Verona, ferma a 17 punti contro i 23.9 attesi dal gioco."
      ]
@@ -1694,16 +1681,16 @@
    "chicche": [
     {
      "tipo": "imbattuta",
-     "titolo": "Modena non perde da 7 partite",
+     "titolo": "Modena non perde da 8 partite",
      "testo": "Una serie aperta: dice cosa è successo, non cosa succederà.",
-     "numero": "7",
+     "numero": "8",
      "campionato": "Serie B",
      "bandiera": "🇮🇹",
      "slug": "serie-b",
      "squadre": [
       "Modena"
      ],
-     "campione": 7,
+     "campione": 8,
      "collegamento": ""
     },
     {
@@ -1820,64 +1807,51 @@
    "bandiera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
    "paese": "Inghilterra",
    "titolo": "Championship: cosa dicono i numeri",
-   "sommario": "Southampton in testa con 35 punti, 19ª giornata archiviata.",
+   "sommario": "Wolves in testa con 38 punti, 19ª giornata archiviata.",
    "sezioni": [
     {
      "titolo": "La 19ª giornata",
      "righe": [
-      "Nella 19ª giornata sono stati segnati 2 gol in 1 partite, 2.0 a incontro."
+      "Nella 19ª giornata sono stati segnati 35 gol in 11 partite, 3.2 a incontro.",
+      "Il risultato più netto è stato Wolves 4-1 Southampton: Wolves ha vinto con 3 gol di scarto."
      ]
     },
     {
      "titolo": "La classifica, e quella del gioco",
      "righe": [
-      "In testa c'è Southampton con 35 punti in 18 partite.",
-      "Stoke ha 35 punti ma i tiri in porta ne direbbero 24.2: è la squadra che sta raccogliendo di più rispetto a quanto crea.",
-      "All'opposto West Ham, ferma a 28 punti contro i 36.1 attesi dal gioco."
+      "In testa c'è Wolves con 38 punti in 19 partite.",
+      "Stoke ha 38 punti ma i tiri in porta ne direbbero 25.8: è la squadra che sta raccogliendo di più rispetto a quanto crea.",
+      "All'opposto Bristol City, ferma a 19 punti contro i 27.2 attesi dal gioco."
      ]
     }
    ],
    "chicche": [
     {
      "tipo": "imbattuta",
-     "titolo": "Wolves non perde da 9 partite",
+     "titolo": "Wolves non perde da 10 partite",
      "testo": "Una serie aperta: dice cosa è successo, non cosa succederà.",
-     "numero": "9",
+     "numero": "10",
      "campionato": "Championship",
      "bandiera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
      "slug": "championship",
      "squadre": [
       "Wolves"
      ],
-     "campione": 9,
+     "campione": 10,
      "collegamento": ""
     },
     {
      "tipo": "digiuno",
-     "titolo": "Lincoln non vince da 6 partite",
+     "titolo": "Lincoln non vince da 7 partite",
      "testo": "Il digiuno aperto più lungo del campionato.",
-     "numero": "6",
+     "numero": "7",
      "campionato": "Championship",
      "bandiera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
      "slug": "championship",
      "squadre": [
       "Lincoln"
      ],
-     "campione": 6,
-     "collegamento": ""
-    },
-    {
-     "tipo": "a_secco",
-     "titolo": "Watford non segna da 4 partite",
-     "testo": "Tre partite senza gol di fila sono già un problema, non un caso.",
-     "numero": "4",
-     "campionato": "Championship",
-     "bandiera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-     "slug": "championship",
-     "squadre": [
-      "Watford"
-     ],
-     "campione": 4,
+     "campione": 7,
      "collegamento": ""
     },
     {
@@ -2019,7 +1993,7 @@
      "titolo": "La classifica, e quella del gioco",
      "righe": [
       "In testa c'è Stockport con 35 punti in 18 partite.",
-      "Oxford ha 33 punti ma i tiri in porta ne direbbero 26.3: è la squadra che sta raccogliendo di più rispetto a quanto crea.",
+      "Oxford ha 34 punti ma i tiri in porta ne direbbero 28.1: è la squadra che sta raccogliendo di più rispetto a quanto crea.",
       "All'opposto Barnsley, ferma a 10 punti contro i 23.6 attesi dal gioco."
      ]
     }
@@ -2027,16 +2001,16 @@
    "chicche": [
     {
      "tipo": "imbattuta",
-     "titolo": "Oxford non perde da 13 partite",
+     "titolo": "Oxford non perde da 14 partite",
      "testo": "Una serie aperta: dice cosa è successo, non cosa succederà.",
-     "numero": "13",
+     "numero": "14",
      "campionato": "League One",
      "bandiera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
      "slug": "league-one",
      "squadre": [
       "Oxford"
      ],
-     "campione": 13,
+     "campione": 14,
      "collegamento": ""
     },
     {
@@ -2170,21 +2144,6 @@
      "vincitore": "Leyton Orient",
      "perdente": "Stockport",
      "scarto_tiri": 4
-    },
-    {
-     "campionato": "League One",
-     "bandiera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-     "slug": "league-one",
-     "data": "2026-11-20",
-     "casa": "Barnsley",
-     "ospite": "Sheffield Weds",
-     "gol_casa": 1,
-     "gol_ospite": 2,
-     "in_porta_casa": 6,
-     "in_porta_ospite": 2,
-     "vincitore": "Sheffield Weds",
-     "perdente": "Barnsley",
-     "scarto_tiri": 4
     }
    ],
    "giornate_giocate": 18
@@ -2200,7 +2159,7 @@
     {
      "titolo": "La 18ª giornata",
      "righe": [
-      "Nella 18ª giornata sono stati segnati 20 gol in 9 partite, 2.2 a incontro.",
+      "Nella 18ª giornata sono stati segnati 23 gol in 10 partite, 2.3 a incontro.",
       "Il risultato più netto è stato York 4-1 Shrewsbury: York ha vinto con 3 gol di scarto."
      ]
     },
@@ -2208,7 +2167,7 @@
      "titolo": "La classifica, e quella del gioco",
      "righe": [
       "In testa c'è Barnet con 33 punti in 17 partite.",
-      "Salford ha 33 punti ma i tiri in porta ne direbbero 24.9: è la squadra che sta raccogliendo di più rispetto a quanto crea.",
+      "Salford ha 33 punti ma i tiri in porta ne direbbero 25.7: è la squadra che sta raccogliendo di più rispetto a quanto crea.",
       "All'opposto Northampton, ferma a 19 punti contro i 27.2 attesi dal gioco."
      ]
     }
@@ -2306,6 +2265,21 @@
      "campionato": "League Two",
      "bandiera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
      "slug": "league-two",
+     "data": "2026-12-05",
+     "casa": "Walsall",
+     "ospite": "Crawley Town",
+     "gol_casa": 0,
+     "gol_ospite": 2,
+     "in_porta_casa": 7,
+     "in_porta_ospite": 3,
+     "vincitore": "Crawley Town",
+     "perdente": "Walsall",
+     "scarto_tiri": 4
+    },
+    {
+     "campionato": "League Two",
+     "bandiera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+     "slug": "league-two",
      "data": "2026-11-28",
      "casa": "Colchester",
      "ospite": "York",
@@ -2346,14 +2320,15 @@
     {
      "titolo": "La 21ª giornata",
      "righe": [
-      "Nella 21ª giornata sono stati segnati 3 gol in 1 partite, 3.0 a incontro."
+      "Nella 21ª giornata sono stati segnati 27 gol in 8 partite, 3.4 a incontro.",
+      "Il risultato più netto è stato Aldershot 2-5 Forest Green: Forest Green ha vinto con 3 gol di scarto."
      ]
     },
     {
      "titolo": "La classifica, e quella del gioco",
      "righe": [
       "In testa c'è Boreham Wood con 54 punti in 20 partite.",
-      "Boreham Wood ha 54 punti ma i tiri in porta ne direbbero 40.0: è la squadra che sta raccogliendo di più rispetto a quanto crea.",
+      "Boreham Wood ha 54 punti ma i tiri in porta ne direbbero 40.2: è la squadra che sta raccogliendo di più rispetto a quanto crea.",
       "All'opposto Scunthorpe, ferma a 14 punti contro i 24.3 attesi dal gioco."
      ]
     }
@@ -2375,16 +2350,16 @@
     },
     {
      "tipo": "a_secco",
-     "titolo": "Boston Utd non segna da 4 partite",
+     "titolo": "Boston Utd non segna da 5 partite",
      "testo": "Tre partite senza gol di fila sono già un problema, non un caso.",
-     "numero": "4",
+     "numero": "5",
      "campionato": "National League",
      "bandiera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
      "slug": "national-league",
      "squadre": [
       "Boston Utd"
      ],
-     "campione": 4,
+     "campione": 5,
      "collegamento": ""
     },
     {
@@ -2515,13 +2490,12 @@
    "bandiera": "🇪🇸",
    "paese": "Spagna",
    "titolo": "LaLiga 2: cosa dicono i numeri",
-   "sommario": "Almeria in testa con 38 punti, 16ª giornata archiviata.",
+   "sommario": "Almeria in testa con 38 punti, 17ª giornata archiviata.",
    "sezioni": [
     {
-     "titolo": "La 16ª giornata",
+     "titolo": "La 17ª giornata",
      "righe": [
-      "Nella 16ª giornata sono stati segnati 34 gol in 10 partite, 3.4 a incontro.",
-      "Il risultato più netto è stato Albacete 4-0 Tenerife: Albacete ha vinto con 4 gol di scarto."
+      "Nella 17ª giornata sono stati segnati 3 gol in 3 partite, 1.0 a incontro."
      ]
     },
     {
@@ -2650,24 +2624,9 @@
      "vincitore": "Granada",
      "perdente": "Las Palmas",
      "scarto_tiri": 3
-    },
-    {
-     "campionato": "LaLiga 2",
-     "bandiera": "🇪🇸",
-     "slug": "laliga-2",
-     "data": "2026-11-07",
-     "casa": "Leganes",
-     "ospite": "Albacete",
-     "gol_casa": 1,
-     "gol_ospite": 3,
-     "in_porta_casa": 7,
-     "in_porta_ospite": 4,
-     "vincitore": "Albacete",
-     "perdente": "Leganes",
-     "scarto_tiri": 3
     }
    ],
-   "giornate_giocate": 16
+   "giornate_giocate": 17
   },
   {
    "slug": "bundesliga-2",
@@ -2680,7 +2639,7 @@
     {
      "titolo": "La 14ª giornata",
      "righe": [
-      "Nella 14ª giornata sono stati segnati 3 gol in 2 partite, 1.5 a incontro."
+      "Nella 14ª giornata sono stati segnati 13 gol in 5 partite, 2.6 a incontro."
      ]
     },
     {
@@ -2688,7 +2647,7 @@
      "righe": [
       "In testa c'è Hertha con 37 punti in 13 partite.",
       "Hertha ha 37 punti ma i tiri in porta ne direbbero 25.3: è la squadra che sta raccogliendo di più rispetto a quanto crea.",
-      "All'opposto Osnabruck, ferma a 12 punti contro i 17.5 attesi dal gioco."
+      "All'opposto Karlsruhe, ferma a 12 punti contro i 18.1 attesi dal gioco."
      ]
     }
    ],
@@ -2705,6 +2664,20 @@
       "Hertha"
      ],
      "campione": 13,
+     "collegamento": ""
+    },
+    {
+     "tipo": "a_secco",
+     "titolo": "Karlsruhe non segna da 3 partite",
+     "testo": "Tre partite senza gol di fila sono già un problema, non un caso.",
+     "numero": "3",
+     "campionato": "2. Bundesliga",
+     "bandiera": "🇩🇪",
+     "slug": "bundesliga-2",
+     "squadre": [
+      "Karlsruhe"
+     ],
+     "campione": 3,
      "collegamento": ""
     },
     {
@@ -2794,7 +2767,7 @@
     {
      "titolo": "La 14ª giornata",
      "righe": [
-      "Nella 14ª giornata sono stati segnati 21 gol in 6 partite, 3.5 a incontro.",
+      "Nella 14ª giornata sono stati segnati 26 gol in 7 partite, 3.7 a incontro.",
       "Il risultato più netto è stato Clermont 0-3 Metz: Metz ha vinto con 3 gol di scarto."
      ]
     },
@@ -2964,50 +2937,50 @@
    "bandiera": "🏴󠁧󠁢󠁳󠁣󠁴󠁿",
    "paese": "Scozia",
    "titolo": "Championship scozzese: cosa dicono i numeri",
-   "sommario": "Partick in testa con 34 punti, 17ª giornata archiviata.",
+   "sommario": "Partick in testa con 35 punti, 17ª giornata archiviata.",
    "sezioni": [
     {
      "titolo": "La 17ª giornata",
      "righe": [
-      "Nella 17ª giornata sono stati segnati 4 gol in 1 partite, 4.0 a incontro."
+      "Nella 17ª giornata sono stati segnati 14 gol in 5 partite, 2.8 a incontro."
      ]
     },
     {
      "titolo": "La classifica, e quella del gioco",
      "righe": [
-      "In testa c'è Partick con 34 punti in 16 partite.",
+      "In testa c'è Partick con 35 punti in 17 partite.",
       "Livingston ha 30 punti ma i tiri in porta ne direbbero 23.2: è la squadra che sta raccogliendo di più rispetto a quanto crea.",
-      "All'opposto Inverness C, ferma a 21 punti contro i 27.7 attesi dal gioco."
+      "All'opposto Queens Park, ferma a 7 punti contro i 14.7 attesi dal gioco."
      ]
     }
    ],
    "chicche": [
     {
      "tipo": "imbattuta",
-     "titolo": "Dunfermline non perde da 12 partite",
+     "titolo": "Dunfermline non perde da 13 partite",
      "testo": "Una serie aperta: dice cosa è successo, non cosa succederà.",
-     "numero": "12",
+     "numero": "13",
      "campionato": "Championship scozzese",
      "bandiera": "🏴󠁧󠁢󠁳󠁣󠁴󠁿",
      "slug": "championship-scozia",
      "squadre": [
       "Dunfermline"
      ],
-     "campione": 12,
+     "campione": 13,
      "collegamento": ""
     },
     {
      "tipo": "digiuno",
-     "titolo": "Queens Park non vince da 6 partite",
+     "titolo": "Queens Park non vince da 7 partite",
      "testo": "Il digiuno aperto più lungo del campionato.",
-     "numero": "6",
+     "numero": "7",
      "campionato": "Championship scozzese",
      "bandiera": "🏴󠁧󠁢󠁳󠁣󠁴󠁿",
      "slug": "championship-scozia",
      "squadre": [
       "Queens Park"
      ],
-     "campione": 6,
+     "campione": 7,
      "collegamento": ""
     },
     {
@@ -3039,17 +3012,17 @@
      "collegamento": ""
     },
     {
-     "tipo": "primo_tempo",
-     "titolo": "Inverness C decide presto",
-     "testo": "34 dei suoi 61 gol delle ultime stagioni arrivano prima dell'intervallo: è la squadra più sbilanciata sul primo tempo del campionato.",
-     "numero": "56%",
+     "tipo": "ripresa",
+     "titolo": "Arbroath vive di secondi tempi",
+     "testo": "Solo 31 dei suoi 94 gol arrivano nel primo tempo: il resto dopo l'intervallo.",
+     "numero": "67%",
      "campionato": "Championship scozzese",
      "bandiera": "🏴󠁧󠁢󠁳󠁣󠁴󠁿",
      "slug": "championship-scozia",
      "squadre": [
-      "Inverness C"
+      "Arbroath"
      ],
-     "campione": 61,
+     "campione": 94,
      "collegamento": ""
     },
     {
