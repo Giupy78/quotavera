@@ -1,4 +1,980 @@
 {
+ "401884710": {
+  "cartellini": [
+   {
+    "giocatore": "Lukasz Poreba",
+    "minuto": "66'",
+    "rosso": false,
+    "squadra": "SV Elversberg"
+   },
+   {
+    "giocatore": "Ramon Hendriks",
+    "minuto": "70'",
+    "rosso": false,
+    "squadra": "VfB Stuttgart"
+   },
+   {
+    "giocatore": "Francis-Ikechukwu Onyeka",
+    "minuto": "75'",
+    "rosso": false,
+    "squadra": "SV Elversberg"
+   },
+   {
+    "giocatore": "Lasse Günther",
+    "minuto": "80'",
+    "rosso": false,
+    "squadra": "SV Elversberg"
+   },
+   {
+    "giocatore": "Nikolas Nartey",
+    "minuto": "82'",
+    "rosso": false,
+    "squadra": "VfB Stuttgart"
+   }
+  ],
+  "casa": "SV Elversberg",
+  "data": "2026-12-06",
+  "formazioni": {
+   "away": {
+    "giocatori": [
+     {
+      "entrato": false,
+      "maglia": "41",
+      "nome": "Dennis Seimen",
+      "ruolo": "G",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "2",
+      "nome": "Ameen Al Dakhil",
+      "ruolo": "CD",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "3",
+      "nome": "Ramon Hendriks",
+      "ruolo": "CD-L",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "14",
+      "nome": "Luca Jaquez",
+      "ruolo": "CD-R",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "6",
+      "nome": "Angelo Stiller",
+      "ruolo": "CM-L",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "21",
+      "nome": "Grischa Prömel",
+      "ruolo": "CM-R",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "16",
+      "nome": "Atakan Karazor",
+      "ruolo": "AM",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "10",
+      "nome": "Chris Führich",
+      "ruolo": "LM",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "18",
+      "nome": "Jamie Leweling",
+      "ruolo": "RM",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "11",
+      "nome": "Bilal El Khannouss",
+      "ruolo": "CF-L",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "9",
+      "nome": "Ermedin Demirovic",
+      "ruolo": "CF-R",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": true,
+      "maglia": "8",
+      "nome": "Tiago Tomás",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "4",
+      "nome": "Josha Vagnoman",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "44",
+      "nome": "Leo Sauer",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "28",
+      "nome": "Nikolas Nartey",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "23",
+      "nome": "Dan-Axel Zagadou",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "17",
+      "nome": "Dzenan Pejcinovic",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "22",
+      "nome": "Lorenz Assignon",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "1",
+      "nome": "Fabian Bredlow",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "26",
+      "nome": "Deniz Undav",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     }
+    ],
+    "modulo": "3-5-2",
+    "squadra": "VfB Stuttgart"
+   },
+   "home": {
+    "giocatori": [
+     {
+      "entrato": false,
+      "maglia": "20",
+      "nome": "Nicolas Kristof",
+      "ruolo": "G",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "31",
+      "nome": "Maximilian Rohr",
+      "ruolo": "CD-L",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "19",
+      "nome": "Lukas Finn Pinckert",
+      "ruolo": "CD-R",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "21",
+      "nome": "Lasse Günther",
+      "ruolo": "LB",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "26",
+      "nome": "Luca Sirch",
+      "ruolo": "RB",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "40",
+      "nome": "Francis-Ikechukwu Onyeka",
+      "ruolo": "AM",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "8",
+      "nome": "Lukasz Poreba",
+      "ruolo": "LM",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "43",
+      "nome": "Felix Keidel",
+      "ruolo": "RM",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "9",
+      "nome": "Noel Futkeu",
+      "ruolo": "F",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "29",
+      "nome": "Tom Zimmerschied",
+      "ruolo": "AM-L",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "25",
+      "nome": "Lukas Petkov",
+      "ruolo": "AM-R",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": true,
+      "maglia": "42",
+      "nome": "David Mokwa",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "15",
+      "nome": "Raif Adam",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "2",
+      "nome": "Nicholas Mickelson",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "3",
+      "nome": "Florian Le Joncour",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "7",
+      "nome": "Maurice Krattenmacher",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "6",
+      "nome": "Amara Conde",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "28",
+      "nome": "Tim Boss",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "24",
+      "nome": "Luca Schnellbacher",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "10",
+      "nome": "Noah Darvich",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     }
+    ],
+    "modulo": "4-2-3-1",
+    "squadra": "SV Elversberg"
+   }
+  },
+  "gol": [
+   {
+    "assist": null,
+    "marcatore": "Francis-Ikechukwu Onyeka",
+    "minuto": "13'",
+    "squadra": "SV Elversberg",
+    "tipo": "Goal"
+   },
+   {
+    "assist": "Lukas Petkov",
+    "marcatore": "Noel Futkeu",
+    "minuto": "19'",
+    "squadra": "SV Elversberg",
+    "tipo": "Goal"
+   },
+   {
+    "assist": null,
+    "marcatore": "Noel Futkeu",
+    "minuto": "41'",
+    "squadra": "SV Elversberg",
+    "tipo": "Goal"
+   },
+   {
+    "assist": null,
+    "marcatore": "Maurice Krattenmacher",
+    "minuto": "72'",
+    "squadra": "SV Elversberg",
+    "tipo": "Goal"
+   },
+   {
+    "assist": "Dzenan Pejcinovic",
+    "marcatore": "Deniz Undav",
+    "minuto": "74'",
+    "squadra": "VfB Stuttgart",
+    "tipo": "Goal"
+   },
+   {
+    "assist": "Bilal El Khannouss",
+    "marcatore": "Dzenan Pejcinovic",
+    "minuto": "76'",
+    "squadra": "VfB Stuttgart",
+    "tipo": "Goal - Header"
+   },
+   {
+    "assist": "Maurice Krattenmacher",
+    "marcatore": "Lasse Günther",
+    "minuto": "79'",
+    "squadra": "SV Elversberg",
+    "tipo": "Goal"
+   }
+  ],
+  "gol_casa": 5,
+  "gol_ospite": 2,
+  "id": "401884710",
+  "ospite": "VfB Stuttgart",
+  "stadio": {
+   "citta": "Spiesen-Elversberg",
+   "nome": "URSAPHARM-Arena an der Kaiserlinde",
+   "paese": "Germany"
+  },
+  "stat": {
+   "contrasti": [
+    24.0,
+    17.0
+   ],
+   "contrasti_riusciti": [
+    9.0,
+    13.0
+   ],
+   "corner": [
+    6.0,
+    7.0
+   ],
+   "cross": [
+    17.0,
+    28.0
+   ],
+   "cross_riusciti": [
+    6.0,
+    7.0
+   ],
+   "falli": [
+    12.0,
+    10.0
+   ],
+   "fuorigioco": [
+    2.0,
+    2.0
+   ],
+   "gialli": [
+    3.0,
+    2.0
+   ],
+   "in_porta": [
+    10.0,
+    4.0
+   ],
+   "intercetti": [
+    16.0,
+    11.0
+   ],
+   "lanci": [
+    72.0,
+    31.0
+   ],
+   "lanci_riusciti": [
+    33.0,
+    12.0
+   ],
+   "parate": [
+    2.0,
+    4.0
+   ],
+   "passaggi": [
+    309.0,
+    572.0
+   ],
+   "passaggi_riusciti": [
+    226.0,
+    485.0
+   ],
+   "possesso": [
+    35.0,
+    65.0
+   ],
+   "respinte": [
+    26.0,
+    15.0
+   ],
+   "rossi": [
+    0.0,
+    0.0
+   ],
+   "tiri": [
+    24.0,
+    21.0
+   ],
+   "tiri_respinti": [
+    8.0,
+    10.0
+   ]
+  }
+ },
+ "401884711": {
+  "cartellini": [
+   {
+    "giocatore": "Mert Can Ayhan",
+    "minuto": "15'",
+    "rosso": false,
+    "squadra": "Schalke 04"
+   },
+   {
+    "giocatore": "Vitalie Becker",
+    "minuto": "86'",
+    "rosso": false,
+    "squadra": "Schalke 04"
+   },
+   {
+    "giocatore": "Felix Nmecha",
+    "minuto": "90'+3'",
+    "rosso": false,
+    "squadra": "Borussia Dortmund"
+   },
+   {
+    "giocatore": "Hasan Kurucay",
+    "minuto": "90'+3'",
+    "rosso": false,
+    "squadra": "Schalke 04"
+   }
+  ],
+  "casa": "Schalke 04",
+  "data": "2026-12-06",
+  "formazioni": {
+   "away": {
+    "giocatori": [
+     {
+      "entrato": false,
+      "maglia": "1",
+      "nome": "Gregor Kobel",
+      "ruolo": "G",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "39",
+      "nome": "Filippo Mané",
+      "ruolo": "CD",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "4",
+      "nome": "Nico Schlotterbeck",
+      "ruolo": "CD-L",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "22",
+      "nome": "Kouakou Gadou",
+      "ruolo": "CD-R",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "8",
+      "nome": "Felix Nmecha",
+      "ruolo": "CM-L",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "7",
+      "nome": "Jobe Bellingham",
+      "ruolo": "CM-R",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "25",
+      "nome": "Joey Veerman",
+      "ruolo": "AM",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "5",
+      "nome": "Ramy Bensebaini",
+      "ruolo": "LM",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "14",
+      "nome": "Maximilian Beier",
+      "ruolo": "RM",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "9",
+      "nome": "Serhou Guirassy",
+      "ruolo": "CF-L",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "21",
+      "nome": "Fábio Silva",
+      "ruolo": "CF-R",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "41",
+      "nome": "Mathis Albert",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "18",
+      "nome": "Ethan Nwaneri",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "33",
+      "nome": "Alexander Meyer",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "20",
+      "nome": "Marcel Sabitzer",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "42",
+      "nome": "Jan-Luca Riedl",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "44",
+      "nome": "Enzo De Pina Duarte Dos Santos",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "17",
+      "nome": "Carney Chukwuemeka",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "36",
+      "nome": "Kauã Prates",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "43",
+      "nome": "Takato Yamamoto",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     }
+    ],
+    "modulo": "3-5-2",
+    "squadra": "Borussia Dortmund"
+   },
+   "home": {
+    "giocatori": [
+     {
+      "entrato": false,
+      "maglia": "1",
+      "nome": "Loris Karius",
+      "ruolo": "G",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "25",
+      "nome": "Nikola Katic",
+      "ruolo": "CD",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "4",
+      "nome": "Hasan Kurucay",
+      "ruolo": "CD-L",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "43",
+      "nome": "Mert Can Ayhan",
+      "ruolo": "CD-R",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "21",
+      "nome": "Dejan Ljubicic",
+      "ruolo": "CM-L",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "23",
+      "nome": "Soufian El-Faouzi",
+      "ruolo": "CM-R",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "8",
+      "nome": "Robin Gosens",
+      "ruolo": "LM",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "33",
+      "nome": "Vitalie Becker",
+      "ruolo": "RM",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "9",
+      "nome": "Moussa Sylla",
+      "ruolo": "F",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "24",
+      "nome": "Adil Aouchiche",
+      "ruolo": "CF-L",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "19",
+      "nome": "Kenan Karaman",
+      "ruolo": "CF-R",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "5",
+      "nome": "Timo Becker",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "22",
+      "nome": "Kevin Müller",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "27",
+      "nome": "Finn Porath",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "45",
+      "nome": "Mika Khadr",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "14",
+      "nome": "Janik Bachmann",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "17",
+      "nome": "Adrian Gantenbein",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "20",
+      "nome": "Junior Adamu",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "7",
+      "nome": "Hwang Hee-Chan",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "10",
+      "nome": "Edin Dzeko",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     }
+    ],
+    "modulo": "3-4-2-1",
+    "squadra": "Schalke 04"
+   }
+  },
+  "gol": [
+   {
+    "assist": "Maximilian Beier",
+    "marcatore": "Serhou Guirassy",
+    "minuto": "19'",
+    "squadra": "Borussia Dortmund",
+    "tipo": "Goal"
+   }
+  ],
+  "gol_casa": 0,
+  "gol_ospite": 1,
+  "id": "401884711",
+  "ospite": "Borussia Dortmund",
+  "stadio": {
+   "citta": "Gelsenkirchen",
+   "nome": "Veltins Arena",
+   "paese": "Germany"
+  },
+  "stat": {
+   "contrasti": [
+    25.0,
+    11.0
+   ],
+   "contrasti_riusciti": [
+    18.0,
+    9.0
+   ],
+   "corner": [
+    2.0,
+    4.0
+   ],
+   "cross": [
+    14.0,
+    13.0
+   ],
+   "cross_riusciti": [
+    7.0,
+    2.0
+   ],
+   "falli": [
+    7.0,
+    10.0
+   ],
+   "fuorigioco": [
+    2.0,
+    5.0
+   ],
+   "gialli": [
+    3.0,
+    1.0
+   ],
+   "in_porta": [
+    3.0,
+    2.0
+   ],
+   "intercetti": [
+    12.0,
+    7.0
+   ],
+   "lanci": [
+    61.0,
+    56.0
+   ],
+   "lanci_riusciti": [
+    24.0,
+    24.0
+   ],
+   "parate": [
+    1.0,
+    3.0
+   ],
+   "passaggi": [
+    406.0,
+    683.0
+   ],
+   "passaggi_riusciti": [
+    305.0,
+    584.0
+   ],
+   "possesso": [
+    37.6,
+    62.4
+   ],
+   "respinte": [
+    33.0,
+    37.0
+   ],
+   "rossi": [
+    0.0,
+    0.0
+   ],
+   "tiri": [
+    15.0,
+    15.0
+   ],
+   "tiri_respinti": [
+    3.0,
+    6.0
+   ]
+  }
+ },
  "401884712": {
   "cartellini": [
    {
