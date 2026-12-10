@@ -316,7 +316,7 @@ if (p.dettaglio) {
               <div class="et">{etichette[i]} — {nomiEsito[i]}</div>
               <div class="valore mono">{pct(x)}</div>
               <div class="sotto">
-                quota equa <b class="mono">{num(1 / x)}</b>
+                quota equa <b class="mono">{x > 0 ? num(1 / x) : "—"}</b>
                 {p.p_mercato && (
                   <span> · mercato <b class="mono">{pct(p.p_mercato[i])}</b></span>
                 )}
@@ -538,7 +538,7 @@ if (p.dettaglio) {
                   <div>
                     <span class="mono">{r.risultato}</span>
                     <b class="mono">{pct(r.p, 1)}</b>
-                    <span class="q mono">{num(1 / r.p)}</span>
+                    <span class="q mono">{r.p > 0 ? num(1 / r.p) : "—"}</span>
                   </div>
                 ))}
               </div>

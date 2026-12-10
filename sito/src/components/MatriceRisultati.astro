@@ -56,7 +56,7 @@ for (let i = 0; i < n; i++) {
           stroke-width="2"
         >
           <title>
-            {c.i}-{c.j}: {(c.p * 100).toFixed(1)}% — quota equa {(1 / c.p).toFixed(2)} — {c.chi}
+            {c.i}-{c.j}: {(c.p * 100).toFixed(1)}% — quota equa {c.p > 0 ? (1 / c.p).toFixed(2) : "—"} — {c.chi}
           </title>
         </rect>
         <text
