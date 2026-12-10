@@ -1,34 +1,49 @@
 {
- "generato_il": "2026-12-09T10:46:43+00:00",
+ "generato_il": "2026-12-10T02:24:42+00:00",
  "coppe": [
   {
    "slug": "champions-league",
    "nome": "Champions League",
    "stagione": "2026/27",
-   "partite_giocate": 99,
+   "partite_giocate": 108,
    "partite_totali": 144,
-   "gol_a_partita": 3.768,
+   "gol_a_partita": 3.694,
    "media": {
-    "gol_fatti": 1.884,
-    "gol_subiti": 1.884,
-    "tiri": 14.707,
-    "tiri_subiti": 14.707,
-    "in_porta": 5.348,
-    "in_porta_subiti": 5.348,
-    "corner": 4.747,
-    "corner_subiti": 4.747,
-    "falli": 11.172,
-    "gialli": 1.712,
-    "rossi": 0.086,
+    "gol_fatti": 1.847,
+    "gol_subiti": 1.847,
+    "tiri": 14.634,
+    "tiri_subiti": 14.634,
+    "in_porta": 5.231,
+    "in_porta_subiti": 5.231,
+    "corner": 4.759,
+    "corner_subiti": 4.759,
+    "falli": 11.245,
+    "gialli": 1.755,
+    "rossi": 0.079,
     "possesso": 50.0,
-    "passaggi": 486.389,
-    "parate": 3.394
+    "passaggi": 485.37,
+    "parate": 3.31
    },
    "classifica": [
     {
+     "squadra_id": "86",
+     "squadra_espn": "Real Madrid",
+     "posizione": 1,
+     "giocate": 6,
+     "vinte": 6,
+     "pareggiate": 0,
+     "perse": 0,
+     "fatti": 22,
+     "subiti": 10,
+     "differenza": 12,
+     "punti": 18,
+     "squadra": "Real Madrid",
+     "id": "real-madrid"
+    },
+    {
      "squadra_id": "83",
      "squadra_espn": "Barcelona",
-     "posizione": 1,
+     "posizione": 2,
      "giocate": 6,
      "vinte": 5,
      "pareggiate": 0,
@@ -39,21 +54,6 @@
      "punti": 15,
      "squadra": "Barcelona",
      "id": "barcelona"
-    },
-    {
-     "squadra_id": "86",
-     "squadra_espn": "Real Madrid",
-     "posizione": 2,
-     "giocate": 5,
-     "vinte": 5,
-     "pareggiate": 0,
-     "perse": 0,
-     "fatti": 18,
-     "subiti": 8,
-     "differenza": 10,
-     "punti": 15,
-     "squadra": "Real Madrid",
-     "id": "real-madrid"
     },
     {
      "squadra_id": "160",
@@ -74,61 +74,61 @@
      "squadra_id": "2572",
      "squadra_espn": "Como",
      "posizione": 4,
-     "giocate": 5,
+     "giocate": 6,
      "vinte": 4,
-     "pareggiate": 0,
+     "pareggiate": 1,
      "perse": 1,
      "fatti": 20,
      "subiti": 6,
      "differenza": 14,
-     "punti": 12,
+     "punti": 13,
      "squadra": "Como",
      "id": "como"
     },
     {
-     "squadra_id": "364",
-     "squadra_espn": "Liverpool",
-     "posizione": 5,
-     "giocate": 5,
-     "vinte": 4,
-     "pareggiate": 0,
-     "perse": 1,
-     "fatti": 17,
-     "subiti": 10,
-     "differenza": 7,
-     "punti": 12,
-     "squadra": "Liverpool",
-     "id": "liverpool"
-    },
-    {
      "squadra_id": "244",
      "squadra_espn": "Real Betis",
-     "posizione": 6,
-     "giocate": 5,
+     "posizione": 5,
+     "giocate": 6,
      "vinte": 4,
-     "pareggiate": 0,
+     "pareggiate": 1,
      "perse": 1,
      "fatti": 10,
      "subiti": 6,
      "differenza": 4,
-     "punti": 12,
+     "punti": 13,
      "squadra": "Betis",
      "id": "betis"
     },
     {
-     "squadra_id": "359",
-     "squadra_espn": "Arsenal",
+     "squadra_id": "124",
+     "squadra_espn": "Borussia Dortmund",
+     "posizione": 6,
+     "giocate": 6,
+     "vinte": 4,
+     "pareggiate": 1,
+     "perse": 1,
+     "fatti": 10,
+     "subiti": 7,
+     "differenza": 3,
+     "punti": 13,
+     "squadra": "Dortmund",
+     "id": "dortmund"
+    },
+    {
+     "squadra_id": "364",
+     "squadra_espn": "Liverpool",
      "posizione": 7,
-     "giocate": 5,
-     "vinte": 3,
-     "pareggiate": 2,
-     "perse": 0,
-     "fatti": 9,
-     "subiti": 4,
-     "differenza": 5,
-     "punti": 11,
-     "squadra": "Arsenal",
-     "id": "arsenal"
+     "giocate": 6,
+     "vinte": 4,
+     "pareggiate": 0,
+     "perse": 2,
+     "fatti": 18,
+     "subiti": 12,
+     "differenza": 6,
+     "punti": 12,
+     "squadra": "Liverpool",
+     "id": "liverpool"
     },
     {
      "squadra_id": "2250",
@@ -146,9 +146,24 @@
      "id": "sp-lisbon"
     },
     {
+     "squadra_id": "359",
+     "squadra_espn": "Arsenal",
+     "posizione": 9,
+     "giocate": 6,
+     "vinte": 3,
+     "pareggiate": 2,
+     "perse": 1,
+     "fatti": 11,
+     "subiti": 8,
+     "differenza": 3,
+     "punti": 11,
+     "squadra": "Arsenal",
+     "id": "arsenal"
+    },
+    {
      "squadra_id": "362",
      "squadra_espn": "Aston Villa",
-     "posizione": 9,
+     "posizione": 10,
      "giocate": 6,
      "vinte": 3,
      "pareggiate": 1,
@@ -163,7 +178,7 @@
     {
      "squadra_id": "382",
      "squadra_espn": "Manchester City",
-     "posizione": 10,
+     "posizione": 11,
      "giocate": 6,
      "vinte": 3,
      "pareggiate": 1,
@@ -174,21 +189,6 @@
      "punti": 10,
      "squadra": "Man City",
      "id": "man-city"
-    },
-    {
-     "squadra_id": "124",
-     "squadra_espn": "Borussia Dortmund",
-     "posizione": 11,
-     "giocate": 5,
-     "vinte": 3,
-     "pareggiate": 1,
-     "perse": 1,
-     "fatti": 8,
-     "subiti": 6,
-     "differenza": 2,
-     "punti": 10,
-     "squadra": "Dortmund",
-     "id": "dortmund"
     },
     {
      "squadra_id": "432",
@@ -209,21 +209,36 @@
      "squadra_id": "110",
      "squadra_espn": "Internazionale",
      "posizione": 13,
-     "giocate": 5,
+     "giocate": 6,
      "vinte": 3,
      "pareggiate": 0,
-     "perse": 2,
-     "fatti": 10,
-     "subiti": 6,
-     "differenza": 4,
+     "perse": 3,
+     "fatti": 11,
+     "subiti": 8,
+     "differenza": 3,
      "punti": 9,
      "squadra": "Inter",
      "id": "inter"
     },
     {
+     "squadra_id": "437",
+     "squadra_espn": "FC Porto",
+     "posizione": 14,
+     "giocate": 6,
+     "vinte": 3,
+     "pareggiate": 0,
+     "perse": 3,
+     "fatti": 9,
+     "subiti": 8,
+     "differenza": 1,
+     "punti": 9,
+     "squadra": "Porto",
+     "id": "porto"
+    },
+    {
      "squadra_id": "570",
      "squadra_espn": "Club Brugge",
-     "posizione": 14,
+     "posizione": 15,
      "giocate": 6,
      "vinte": 3,
      "pareggiate": 0,
@@ -238,7 +253,7 @@
     {
      "squadra_id": "102",
      "squadra_espn": "Villarreal",
-     "posizione": 15,
+     "posizione": 16,
      "giocate": 6,
      "vinte": 3,
      "pareggiate": 0,
@@ -251,9 +266,24 @@
      "id": "villarreal"
     },
     {
+     "squadra_id": "436",
+     "squadra_espn": "Fenerbahce",
+     "posizione": 17,
+     "giocate": 6,
+     "vinte": 2,
+     "pareggiate": 3,
+     "perse": 1,
+     "fatti": 9,
+     "subiti": 13,
+     "differenza": -4,
+     "punti": 9,
+     "squadra": "Fenerbahce",
+     "id": "fenerbahce"
+    },
+    {
      "squadra_id": "132",
      "squadra_espn": "Bayern Munich",
-     "posizione": 16,
+     "posizione": 18,
      "giocate": 6,
      "vinte": 2,
      "pareggiate": 2,
@@ -266,9 +296,24 @@
      "id": "bayern-munich"
     },
     {
+     "squadra_id": "1068",
+     "squadra_espn": "Atlético Madrid",
+     "posizione": 19,
+     "giocate": 6,
+     "vinte": 2,
+     "pareggiate": 2,
+     "perse": 2,
+     "fatti": 7,
+     "subiti": 6,
+     "differenza": 1,
+     "punti": 8,
+     "squadra": "Ath Madrid",
+     "id": "ath-madrid"
+    },
+    {
      "squadra_id": "360",
      "squadra_espn": "Manchester United",
-     "posizione": 17,
+     "posizione": 20,
      "giocate": 6,
      "vinte": 2,
      "pareggiate": 2,
@@ -281,54 +326,54 @@
      "id": "man-united"
     },
     {
-     "squadra_id": "436",
-     "squadra_espn": "Fenerbahce",
-     "posizione": 18,
-     "giocate": 5,
+     "squadra_id": "493",
+     "squadra_espn": "Shakhtar Donetsk",
+     "posizione": 21,
+     "giocate": 6,
      "vinte": 2,
-     "pareggiate": 2,
-     "perse": 1,
+     "pareggiate": 1,
+     "perse": 3,
      "fatti": 7,
-     "subiti": 11,
-     "differenza": -4,
-     "punti": 8,
-     "squadra": "Fenerbahce",
-     "id": "fenerbahce"
+     "subiti": 5,
+     "differenza": 2,
+     "punti": 7,
+     "squadra": "Shakhtar Donetsk",
+     "id": "shakhtar-donetsk"
+    },
+    {
+     "squadra_id": "4411",
+     "squadra_espn": "LASK Linz",
+     "posizione": 22,
+     "giocate": 6,
+     "vinte": 2,
+     "pareggiate": 1,
+     "perse": 3,
+     "fatti": 12,
+     "subiti": 12,
+     "differenza": 0,
+     "punti": 7,
+     "squadra": "LASK Linz",
+     "id": "lask-linz"
     },
     {
      "squadra_id": "134",
      "squadra_espn": "VfB Stuttgart",
-     "posizione": 19,
-     "giocate": 5,
+     "posizione": 23,
+     "giocate": 6,
      "vinte": 2,
      "pareggiate": 1,
-     "perse": 2,
+     "perse": 3,
      "fatti": 7,
-     "subiti": 6,
-     "differenza": 1,
+     "subiti": 7,
+     "differenza": 0,
      "punti": 7,
      "squadra": "Stuttgart",
      "id": "stuttgart"
     },
     {
-     "squadra_id": "1068",
-     "squadra_espn": "Atlético Madrid",
-     "posizione": 20,
-     "giocate": 5,
-     "vinte": 2,
-     "pareggiate": 1,
-     "perse": 2,
-     "fatti": 6,
-     "subiti": 5,
-     "differenza": 1,
-     "punti": 7,
-     "squadra": "Ath Madrid",
-     "id": "ath-madrid"
-    },
-    {
      "squadra_id": "510",
      "squadra_espn": "Viking FK",
-     "posizione": 21,
+     "posizione": 24,
      "giocate": 6,
      "vinte": 2,
      "pareggiate": 1,
@@ -343,7 +388,7 @@
     {
      "squadra_id": "114",
      "squadra_espn": "Napoli",
-     "posizione": 22,
+     "posizione": 25,
      "giocate": 6,
      "vinte": 2,
      "pareggiate": 1,
@@ -358,7 +403,7 @@
     {
      "squadra_id": "11420",
      "squadra_espn": "RB Leipzig",
-     "posizione": 23,
+     "posizione": 26,
      "giocate": 6,
      "vinte": 2,
      "pareggiate": 1,
@@ -371,16 +416,31 @@
      "id": "rb-leipzig"
     },
     {
-     "squadra_id": "2980",
-     "squadra_espn": "Bodo/Glimt",
-     "posizione": 24,
-     "giocate": 5,
+     "squadra_id": "166",
+     "squadra_espn": "Lille",
+     "posizione": 27,
+     "giocate": 6,
      "vinte": 2,
      "pareggiate": 1,
-     "perse": 2,
-     "fatti": 5,
-     "subiti": 9,
+     "perse": 3,
+     "fatti": 7,
+     "subiti": 11,
      "differenza": -4,
+     "punti": 7,
+     "squadra": "Lille",
+     "id": "lille"
+    },
+    {
+     "squadra_id": "2980",
+     "squadra_espn": "Bodo/Glimt",
+     "posizione": 28,
+     "giocate": 6,
+     "vinte": 2,
+     "pareggiate": 1,
+     "perse": 3,
+     "fatti": 5,
+     "subiti": 13,
+     "differenza": -8,
      "punti": 7,
      "squadra": "Bodo/Glimt",
      "id": "bodo-glimt"
@@ -388,7 +448,7 @@
     {
      "squadra_id": "104",
      "squadra_espn": "AS Roma",
-     "posizione": 25,
+     "posizione": 29,
      "giocate": 6,
      "vinte": 1,
      "pareggiate": 3,
@@ -401,54 +461,39 @@
      "id": "roma"
     },
     {
-     "squadra_id": "4411",
-     "squadra_espn": "LASK Linz",
-     "posizione": 26,
-     "giocate": 5,
+     "squadra_id": "175",
+     "squadra_espn": "Lens",
+     "posizione": 30,
+     "giocate": 6,
      "vinte": 2,
      "pareggiate": 0,
-     "perse": 3,
-     "fatti": 10,
-     "subiti": 10,
-     "differenza": 0,
+     "perse": 4,
+     "fatti": 9,
+     "subiti": 19,
+     "differenza": -10,
      "punti": 6,
-     "squadra": "LASK Linz",
-     "id": "lask-linz"
+     "squadra": "Lens",
+     "id": "lens"
     },
     {
-     "squadra_id": "437",
-     "squadra_espn": "FC Porto",
-     "posizione": 27,
-     "giocate": 5,
-     "vinte": 2,
-     "pareggiate": 0,
-     "perse": 3,
-     "fatti": 7,
-     "subiti": 7,
-     "differenza": 0,
-     "punti": 6,
-     "squadra": "Porto",
-     "id": "porto"
-    },
-    {
-     "squadra_id": "493",
-     "squadra_espn": "Shakhtar Donetsk",
-     "posizione": 28,
-     "giocate": 5,
+     "squadra_id": "148",
+     "squadra_espn": "PSV Eindhoven",
+     "posizione": 31,
+     "giocate": 6,
      "vinte": 1,
-     "pareggiate": 1,
+     "pareggiate": 2,
      "perse": 3,
-     "fatti": 4,
-     "subiti": 5,
-     "differenza": -1,
-     "punti": 4,
-     "squadra": "Shakhtar Donetsk",
-     "id": "shakhtar-donetsk"
+     "fatti": 5,
+     "subiti": 10,
+     "differenza": -5,
+     "punti": 5,
+     "squadra": "PSV Eindhoven",
+     "id": "psv-eindhoven"
     },
     {
      "squadra_id": "494",
      "squadra_espn": "Slavia Prague",
-     "posizione": 29,
+     "posizione": 32,
      "giocate": 6,
      "vinte": 1,
      "pareggiate": 1,
@@ -461,39 +506,9 @@
      "id": "slavia-prague"
     },
     {
-     "squadra_id": "166",
-     "squadra_espn": "Lille",
-     "posizione": 30,
-     "giocate": 5,
-     "vinte": 1,
-     "pareggiate": 1,
-     "perse": 3,
-     "fatti": 6,
-     "subiti": 11,
-     "differenza": -5,
-     "punti": 4,
-     "squadra": "Lille",
-     "id": "lille"
-    },
-    {
-     "squadra_id": "148",
-     "squadra_espn": "PSV Eindhoven",
-     "posizione": 31,
-     "giocate": 5,
-     "vinte": 1,
-     "pareggiate": 1,
-     "perse": 3,
-     "fatti": 4,
-     "subiti": 9,
-     "differenza": -5,
-     "punti": 4,
-     "squadra": "PSV Eindhoven",
-     "id": "psv-eindhoven"
-    },
-    {
      "squadra_id": "887",
      "squadra_espn": "AEK Athens",
-     "posizione": 32,
+     "posizione": 33,
      "giocate": 6,
      "vinte": 1,
      "pareggiate": 1,
@@ -508,7 +523,7 @@
     {
      "squadra_id": "142",
      "squadra_espn": "Feyenoord Rotterdam",
-     "posizione": 33,
+     "posizione": 34,
      "giocate": 6,
      "vinte": 1,
      "pareggiate": 0,
@@ -523,7 +538,7 @@
     {
      "squadra_id": "21922",
      "squadra_espn": "Sabah FK",
-     "posizione": 34,
+     "posizione": 35,
      "giocate": 6,
      "vinte": 1,
      "pareggiate": 0,
@@ -536,31 +551,16 @@
      "id": "sabah-fk"
     },
     {
-     "squadra_id": "175",
-     "squadra_espn": "Lens",
-     "posizione": 35,
-     "giocate": 5,
-     "vinte": 1,
-     "pareggiate": 0,
-     "perse": 4,
-     "fatti": 5,
-     "subiti": 19,
-     "differenza": -14,
-     "punti": 3,
-     "squadra": "Lens",
-     "id": "lens"
-    },
-    {
      "squadra_id": "521",
      "squadra_espn": "Slovan Bratislava",
      "posizione": 36,
-     "giocate": 5,
+     "giocate": 6,
      "vinte": 0,
      "pareggiate": 0,
-     "perse": 5,
+     "perse": 6,
      "fatti": 1,
-     "subiti": 19,
-     "differenza": -18,
+     "subiti": 22,
+     "differenza": -21,
      "punti": 0,
      "squadra": "Slovan Bratislava",
      "id": "slovan-bratislava"
@@ -568,12 +568,44 @@
    ],
    "squadre": [
     {
+     "id": "real-madrid",
+     "espn_id": "86",
+     "nome": "Real Madrid",
+     "esteso": null,
+     "campionato": "laliga",
+     "posizione": 1,
+     "punti": 18,
+     "partite": 6,
+     "vinte": 6,
+     "pareggiate": 0,
+     "perse": 0,
+     "gol_fatti": 22,
+     "gol_subiti": 10,
+     "con_tabellino": 6,
+     "medie": {
+      "gol_fatti": 3.667,
+      "gol_subiti": 1.667,
+      "tiri": 18.167,
+      "in_porta": 8.333,
+      "corner": 5.833,
+      "falli": 9.833,
+      "gialli": 1.5,
+      "rossi": 0.0,
+      "possesso": 54.5,
+      "passaggi": 552.667,
+      "parate": 3.333,
+      "tiri_subiti": 13.667,
+      "in_porta_subiti": 4.833,
+      "corner_subiti": 4.5
+     }
+    },
+    {
      "id": "barcelona",
      "espn_id": "83",
      "nome": "Barcelona",
      "esteso": null,
      "campionato": "laliga",
-     "posizione": 1,
+     "posizione": 2,
      "punti": 15,
      "partite": 6,
      "vinte": 5,
@@ -597,38 +629,6 @@
       "tiri_subiti": 9.333,
       "in_porta_subiti": 4.833,
       "corner_subiti": 3.333
-     }
-    },
-    {
-     "id": "real-madrid",
-     "espn_id": "86",
-     "nome": "Real Madrid",
-     "esteso": null,
-     "campionato": "laliga",
-     "posizione": 2,
-     "punti": 15,
-     "partite": 5,
-     "vinte": 5,
-     "pareggiate": 0,
-     "perse": 0,
-     "gol_fatti": 18,
-     "gol_subiti": 8,
-     "con_tabellino": 5,
-     "medie": {
-      "gol_fatti": 3.6,
-      "gol_subiti": 1.6,
-      "tiri": 19.6,
-      "in_porta": 8.8,
-      "corner": 6.2,
-      "falli": 11.0,
-      "gialli": 1.4,
-      "rossi": 0.0,
-      "possesso": 55.42,
-      "passaggi": 562.8,
-      "parate": 3.8,
-      "tiri_subiti": 13.0,
-      "in_porta_subiti": 5.2,
-      "corner_subiti": 3.6
      }
     },
     {
@@ -670,61 +670,29 @@
      "esteso": null,
      "campionato": "serie-a",
      "posizione": 4,
-     "punti": 12,
-     "partite": 5,
+     "punti": 13,
+     "partite": 6,
      "vinte": 4,
-     "pareggiate": 0,
+     "pareggiate": 1,
      "perse": 1,
      "gol_fatti": 20,
      "gol_subiti": 6,
-     "con_tabellino": 5,
+     "con_tabellino": 6,
      "medie": {
-      "gol_fatti": 4.0,
-      "gol_subiti": 1.2,
-      "tiri": 14.6,
-      "in_porta": 7.0,
-      "corner": 2.0,
-      "falli": 12.6,
-      "gialli": 1.6,
+      "gol_fatti": 3.333,
+      "gol_subiti": 1.0,
+      "tiri": 14.5,
+      "in_porta": 6.333,
+      "corner": 2.5,
+      "falli": 13.667,
+      "gialli": 1.833,
       "rossi": 0.0,
-      "possesso": 55.1,
-      "passaggi": 593.0,
-      "parate": 2.8,
-      "tiri_subiti": 11.6,
-      "in_porta_subiti": 3.8,
-      "corner_subiti": 4.0
-     }
-    },
-    {
-     "id": "liverpool",
-     "espn_id": "364",
-     "nome": "Liverpool",
-     "esteso": null,
-     "campionato": "premier-league",
-     "posizione": 5,
-     "punti": 12,
-     "partite": 5,
-     "vinte": 4,
-     "pareggiate": 0,
-     "perse": 1,
-     "gol_fatti": 17,
-     "gol_subiti": 10,
-     "con_tabellino": 5,
-     "medie": {
-      "gol_fatti": 3.4,
-      "gol_subiti": 2.0,
-      "tiri": 19.4,
-      "in_porta": 6.2,
-      "corner": 8.4,
-      "falli": 10.4,
-      "gialli": 0.4,
-      "rossi": 0.0,
-      "possesso": 55.22,
-      "passaggi": 507.8,
-      "parate": 2.8,
-      "tiri_subiti": 13.8,
-      "in_porta_subiti": 4.8,
-      "corner_subiti": 4.4
+      "possesso": 55.333,
+      "passaggi": 588.333,
+      "parate": 2.5,
+      "tiri_subiti": 11.333,
+      "in_porta_subiti": 3.167,
+      "corner_subiti": 4.333
      }
     },
     {
@@ -733,62 +701,94 @@
      "nome": "Betis",
      "esteso": "Real Betis",
      "campionato": "laliga",
-     "posizione": 6,
-     "punti": 12,
-     "partite": 5,
+     "posizione": 5,
+     "punti": 13,
+     "partite": 6,
      "vinte": 4,
-     "pareggiate": 0,
+     "pareggiate": 1,
      "perse": 1,
      "gol_fatti": 10,
      "gol_subiti": 6,
-     "con_tabellino": 5,
+     "con_tabellino": 6,
      "medie": {
-      "gol_fatti": 2.0,
-      "gol_subiti": 1.2,
-      "tiri": 17.8,
-      "in_porta": 6.4,
-      "corner": 4.6,
-      "falli": 10.8,
-      "gialli": 2.6,
+      "gol_fatti": 1.667,
+      "gol_subiti": 1.0,
+      "tiri": 16.5,
+      "in_porta": 5.333,
+      "corner": 4.833,
+      "falli": 11.333,
+      "gialli": 2.833,
       "rossi": 0.0,
-      "possesso": 54.9,
-      "passaggi": 547.4,
-      "parate": 2.2,
-      "tiri_subiti": 11.2,
-      "in_porta_subiti": 3.4,
-      "corner_subiti": 2.6
+      "possesso": 53.0,
+      "passaggi": 527.0,
+      "parate": 2.167,
+      "tiri_subiti": 11.667,
+      "in_porta_subiti": 3.333,
+      "corner_subiti": 3.0
      }
     },
     {
-     "id": "arsenal",
-     "espn_id": "359",
-     "nome": "Arsenal",
+     "id": "dortmund",
+     "espn_id": "124",
+     "nome": "Dortmund",
+     "esteso": "Borussia Dortmund",
+     "campionato": "bundesliga",
+     "posizione": 6,
+     "punti": 13,
+     "partite": 6,
+     "vinte": 4,
+     "pareggiate": 1,
+     "perse": 1,
+     "gol_fatti": 10,
+     "gol_subiti": 7,
+     "con_tabellino": 6,
+     "medie": {
+      "gol_fatti": 1.667,
+      "gol_subiti": 1.167,
+      "tiri": 14.333,
+      "in_porta": 5.667,
+      "corner": 6.5,
+      "falli": 12.333,
+      "gialli": 1.333,
+      "rossi": 0.0,
+      "possesso": 51.05,
+      "passaggi": 498.833,
+      "parate": 3.0,
+      "tiri_subiti": 14.833,
+      "in_porta_subiti": 4.167,
+      "corner_subiti": 5.667
+     }
+    },
+    {
+     "id": "liverpool",
+     "espn_id": "364",
+     "nome": "Liverpool",
      "esteso": null,
      "campionato": "premier-league",
      "posizione": 7,
-     "punti": 11,
-     "partite": 5,
-     "vinte": 3,
-     "pareggiate": 2,
-     "perse": 0,
-     "gol_fatti": 9,
-     "gol_subiti": 4,
-     "con_tabellino": 5,
+     "punti": 12,
+     "partite": 6,
+     "vinte": 4,
+     "pareggiate": 0,
+     "perse": 2,
+     "gol_fatti": 18,
+     "gol_subiti": 12,
+     "con_tabellino": 6,
      "medie": {
-      "gol_fatti": 1.8,
-      "gol_subiti": 0.8,
-      "tiri": 19.6,
-      "in_porta": 6.0,
-      "corner": 5.6,
-      "falli": 9.4,
-      "gialli": 1.4,
+      "gol_fatti": 3.0,
+      "gol_subiti": 2.0,
+      "tiri": 19.667,
+      "in_porta": 6.333,
+      "corner": 8.333,
+      "falli": 11.333,
+      "gialli": 0.833,
       "rossi": 0.0,
-      "possesso": 57.82,
-      "passaggi": 542.2,
-      "parate": 2.6,
-      "tiri_subiti": 10.6,
-      "in_porta_subiti": 3.6,
-      "corner_subiti": 2.4
+      "possesso": 55.817,
+      "passaggi": 493.333,
+      "parate": 2.5,
+      "tiri_subiti": 13.833,
+      "in_porta_subiti": 4.5,
+      "corner_subiti": 4.167
      }
     },
     {
@@ -824,12 +824,44 @@
      }
     },
     {
+     "id": "arsenal",
+     "espn_id": "359",
+     "nome": "Arsenal",
+     "esteso": null,
+     "campionato": "premier-league",
+     "posizione": 9,
+     "punti": 11,
+     "partite": 6,
+     "vinte": 3,
+     "pareggiate": 2,
+     "perse": 1,
+     "gol_fatti": 11,
+     "gol_subiti": 8,
+     "con_tabellino": 6,
+     "medie": {
+      "gol_fatti": 1.833,
+      "gol_subiti": 1.333,
+      "tiri": 19.167,
+      "in_porta": 5.5,
+      "corner": 6.167,
+      "falli": 10.167,
+      "gialli": 1.667,
+      "rossi": 0.0,
+      "possesso": 56.533,
+      "passaggi": 531.667,
+      "parate": 2.333,
+      "tiri_subiti": 10.667,
+      "in_porta_subiti": 4.0,
+      "corner_subiti": 2.667
+     }
+    },
+    {
      "id": "aston-villa",
      "espn_id": "362",
      "nome": "Aston Villa",
      "esteso": null,
      "campionato": "premier-league",
-     "posizione": 9,
+     "posizione": 10,
      "punti": 10,
      "partite": 6,
      "vinte": 3,
@@ -861,7 +893,7 @@
      "nome": "Man City",
      "esteso": "Manchester City",
      "campionato": "premier-league",
-     "posizione": 10,
+     "posizione": 11,
      "punti": 10,
      "partite": 6,
      "vinte": 3,
@@ -885,38 +917,6 @@
       "tiri_subiti": 11.667,
       "in_porta_subiti": 4.667,
       "corner_subiti": 3.333
-     }
-    },
-    {
-     "id": "dortmund",
-     "espn_id": "124",
-     "nome": "Dortmund",
-     "esteso": "Borussia Dortmund",
-     "campionato": "bundesliga",
-     "posizione": 11,
-     "punti": 10,
-     "partite": 5,
-     "vinte": 3,
-     "pareggiate": 1,
-     "perse": 1,
-     "gol_fatti": 8,
-     "gol_subiti": 6,
-     "con_tabellino": 5,
-     "medie": {
-      "gol_fatti": 1.6,
-      "gol_subiti": 1.2,
-      "tiri": 15.4,
-      "in_porta": 5.8,
-      "corner": 7.0,
-      "falli": 12.6,
-      "gialli": 1.4,
-      "rossi": 0.0,
-      "possesso": 49.78,
-      "passaggi": 478.6,
-      "parate": 3.2,
-      "tiri_subiti": 15.6,
-      "in_porta_subiti": 4.2,
-      "corner_subiti": 5.6
      }
     },
     {
@@ -959,28 +959,60 @@
      "campionato": "serie-a",
      "posizione": 13,
      "punti": 9,
-     "partite": 5,
+     "partite": 6,
      "vinte": 3,
      "pareggiate": 0,
-     "perse": 2,
-     "gol_fatti": 10,
-     "gol_subiti": 6,
-     "con_tabellino": 5,
+     "perse": 3,
+     "gol_fatti": 11,
+     "gol_subiti": 8,
+     "con_tabellino": 6,
      "medie": {
-      "gol_fatti": 2.0,
-      "gol_subiti": 1.2,
-      "tiri": 19.0,
-      "in_porta": 7.0,
-      "corner": 7.0,
-      "falli": 9.4,
-      "gialli": 2.2,
-      "rossi": 0.2,
-      "possesso": 52.06,
-      "passaggi": 522.2,
-      "parate": 3.4,
-      "tiri_subiti": 14.0,
-      "in_porta_subiti": 4.8,
-      "corner_subiti": 4.6
+      "gol_fatti": 1.833,
+      "gol_subiti": 1.333,
+      "tiri": 17.667,
+      "in_porta": 6.5,
+      "corner": 6.833,
+      "falli": 9.333,
+      "gialli": 2.333,
+      "rossi": 0.167,
+      "possesso": 50.483,
+      "passaggi": 508.333,
+      "parate": 3.333,
+      "tiri_subiti": 13.167,
+      "in_porta_subiti": 4.833,
+      "corner_subiti": 4.5
+     }
+    },
+    {
+     "id": "porto",
+     "espn_id": "437",
+     "nome": "Porto",
+     "esteso": "FC Porto",
+     "campionato": "primeira-liga",
+     "posizione": 14,
+     "punti": 9,
+     "partite": 6,
+     "vinte": 3,
+     "pareggiate": 0,
+     "perse": 3,
+     "gol_fatti": 9,
+     "gol_subiti": 8,
+     "con_tabellino": 6,
+     "medie": {
+      "gol_fatti": 1.5,
+      "gol_subiti": 1.333,
+      "tiri": 12.0,
+      "in_porta": 3.833,
+      "corner": 3.0,
+      "falli": 10.333,
+      "gialli": 2.167,
+      "rossi": 0.0,
+      "possesso": 42.683,
+      "passaggi": 396.0,
+      "parate": 5.167,
+      "tiri_subiti": 18.0,
+      "in_porta_subiti": 6.667,
+      "corner_subiti": 5.667
      }
     },
     {
@@ -989,7 +1021,7 @@
      "nome": "Club Brugge",
      "esteso": null,
      "campionato": "jupiler",
-     "posizione": 14,
+     "posizione": 15,
      "punti": 9,
      "partite": 6,
      "vinte": 3,
@@ -1021,7 +1053,7 @@
      "nome": "Villarreal",
      "esteso": null,
      "campionato": "laliga",
-     "posizione": 15,
+     "posizione": 16,
      "punti": 9,
      "partite": 6,
      "vinte": 3,
@@ -1048,12 +1080,44 @@
      }
     },
     {
+     "id": "fenerbahce",
+     "espn_id": "436",
+     "nome": "Fenerbahce",
+     "esteso": null,
+     "campionato": "superlig",
+     "posizione": 17,
+     "punti": 9,
+     "partite": 6,
+     "vinte": 2,
+     "pareggiate": 3,
+     "perse": 1,
+     "gol_fatti": 9,
+     "gol_subiti": 13,
+     "con_tabellino": 6,
+     "medie": {
+      "gol_fatti": 1.5,
+      "gol_subiti": 2.167,
+      "tiri": 15.667,
+      "in_porta": 4.833,
+      "corner": 4.333,
+      "falli": 10.833,
+      "gialli": 2.167,
+      "rossi": 0.0,
+      "possesso": 46.5,
+      "passaggi": 409.5,
+      "parate": 3.167,
+      "tiri_subiti": 14.833,
+      "in_porta_subiti": 5.333,
+      "corner_subiti": 5.667
+     }
+    },
+    {
      "id": "bayern-munich",
      "espn_id": "132",
      "nome": "Bayern Munich",
      "esteso": null,
      "campionato": "bundesliga",
-     "posizione": 16,
+     "posizione": 18,
      "punti": 8,
      "partite": 6,
      "vinte": 2,
@@ -1080,12 +1144,44 @@
      }
     },
     {
+     "id": "ath-madrid",
+     "espn_id": "1068",
+     "nome": "Ath Madrid",
+     "esteso": "Atlético Madrid",
+     "campionato": "laliga",
+     "posizione": 19,
+     "punti": 8,
+     "partite": 6,
+     "vinte": 2,
+     "pareggiate": 2,
+     "perse": 2,
+     "gol_fatti": 7,
+     "gol_subiti": 6,
+     "con_tabellino": 6,
+     "medie": {
+      "gol_fatti": 1.167,
+      "gol_subiti": 1.0,
+      "tiri": 12.333,
+      "in_porta": 4.833,
+      "corner": 4.167,
+      "falli": 10.0,
+      "gialli": 0.833,
+      "rossi": 0.167,
+      "possesso": 49.183,
+      "passaggi": 514.833,
+      "parate": 2.833,
+      "tiri_subiti": 13.0,
+      "in_porta_subiti": 3.667,
+      "corner_subiti": 4.833
+     }
+    },
+    {
      "id": "man-united",
      "espn_id": "360",
      "nome": "Man United",
      "esteso": "Manchester United",
      "campionato": "premier-league",
-     "posizione": 17,
+     "posizione": 20,
      "punti": 8,
      "partite": 6,
      "vinte": 2,
@@ -1112,35 +1208,67 @@
      }
     },
     {
-     "id": "fenerbahce",
-     "espn_id": "436",
-     "nome": "Fenerbahce",
+     "id": "shakhtar-donetsk",
+     "espn_id": "493",
+     "nome": "Shakhtar Donetsk",
      "esteso": null,
-     "campionato": "superlig",
-     "posizione": 18,
-     "punti": 8,
-     "partite": 5,
+     "campionato": null,
+     "posizione": 21,
+     "punti": 7,
+     "partite": 6,
      "vinte": 2,
-     "pareggiate": 2,
-     "perse": 1,
+     "pareggiate": 1,
+     "perse": 3,
      "gol_fatti": 7,
-     "gol_subiti": 11,
-     "con_tabellino": 5,
+     "gol_subiti": 5,
+     "con_tabellino": 6,
      "medie": {
-      "gol_fatti": 1.4,
-      "gol_subiti": 2.2,
-      "tiri": 14.2,
-      "in_porta": 4.8,
-      "corner": 4.0,
-      "falli": 11.4,
-      "gialli": 2.2,
+      "gol_fatti": 1.167,
+      "gol_subiti": 0.833,
+      "tiri": 12.333,
+      "in_porta": 3.833,
+      "corner": 4.333,
+      "falli": 12.333,
+      "gialli": 2.167,
       "rossi": 0.0,
-      "possesso": 44.82,
-      "passaggi": 395.6,
-      "parate": 3.0,
-      "tiri_subiti": 14.6,
-      "in_porta_subiti": 5.2,
-      "corner_subiti": 6.4
+      "possesso": 55.667,
+      "passaggi": 500.833,
+      "parate": 2.167,
+      "tiri_subiti": 11.333,
+      "in_porta_subiti": 3.167,
+      "corner_subiti": 3.333
+     }
+    },
+    {
+     "id": "lask-linz",
+     "espn_id": "4411",
+     "nome": "LASK Linz",
+     "esteso": null,
+     "campionato": null,
+     "posizione": 22,
+     "punti": 7,
+     "partite": 6,
+     "vinte": 2,
+     "pareggiate": 1,
+     "perse": 3,
+     "gol_fatti": 12,
+     "gol_subiti": 12,
+     "con_tabellino": 6,
+     "medie": {
+      "gol_fatti": 2.0,
+      "gol_subiti": 2.0,
+      "tiri": 14.0,
+      "in_porta": 5.0,
+      "corner": 3.333,
+      "falli": 13.0,
+      "gialli": 2.0,
+      "rossi": 0.0,
+      "possesso": 43.95,
+      "passaggi": 407.5,
+      "parate": 2.5,
+      "tiri_subiti": 16.5,
+      "in_porta_subiti": 4.833,
+      "corner_subiti": 6.167
      }
     },
     {
@@ -1149,62 +1277,30 @@
      "nome": "Stuttgart",
      "esteso": "VfB Stuttgart",
      "campionato": "bundesliga",
-     "posizione": 19,
+     "posizione": 23,
      "punti": 7,
-     "partite": 5,
+     "partite": 6,
      "vinte": 2,
      "pareggiate": 1,
-     "perse": 2,
+     "perse": 3,
      "gol_fatti": 7,
-     "gol_subiti": 6,
-     "con_tabellino": 5,
+     "gol_subiti": 7,
+     "con_tabellino": 6,
      "medie": {
-      "gol_fatti": 1.4,
-      "gol_subiti": 1.2,
-      "tiri": 15.4,
-      "in_porta": 4.6,
-      "corner": 6.2,
-      "falli": 13.8,
+      "gol_fatti": 1.167,
+      "gol_subiti": 1.167,
+      "tiri": 14.833,
+      "in_porta": 3.833,
+      "corner": 6.667,
+      "falli": 14.333,
       "gialli": 2.0,
       "rossi": 0.0,
-      "possesso": 55.42,
-      "passaggi": 517.4,
-      "parate": 2.0,
-      "tiri_subiti": 13.4,
-      "in_porta_subiti": 3.2,
-      "corner_subiti": 5.4
-     }
-    },
-    {
-     "id": "ath-madrid",
-     "espn_id": "1068",
-     "nome": "Ath Madrid",
-     "esteso": "Atlético Madrid",
-     "campionato": "laliga",
-     "posizione": 20,
-     "punti": 7,
-     "partite": 5,
-     "vinte": 2,
-     "pareggiate": 1,
-     "perse": 2,
-     "gol_fatti": 6,
-     "gol_subiti": 5,
-     "con_tabellino": 5,
-     "medie": {
-      "gol_fatti": 1.2,
-      "gol_subiti": 1.0,
-      "tiri": 11.8,
-      "in_porta": 4.8,
-      "corner": 4.2,
-      "falli": 9.6,
-      "gialli": 0.6,
-      "rossi": 0.2,
-      "possesso": 49.66,
-      "passaggi": 526.0,
-      "parate": 3.0,
-      "tiri_subiti": 13.8,
-      "in_porta_subiti": 4.0,
-      "corner_subiti": 5.2
+      "possesso": 55.533,
+      "passaggi": 520.0,
+      "parate": 2.333,
+      "tiri_subiti": 13.333,
+      "in_porta_subiti": 3.5,
+      "corner_subiti": 5.0
      }
     },
     {
@@ -1213,7 +1309,7 @@
      "nome": "Viking FK",
      "esteso": null,
      "campionato": null,
-     "posizione": 21,
+     "posizione": 24,
      "punti": 7,
      "partite": 6,
      "vinte": 2,
@@ -1245,7 +1341,7 @@
      "nome": "Napoli",
      "esteso": null,
      "campionato": "serie-a",
-     "posizione": 22,
+     "posizione": 25,
      "punti": 7,
      "partite": 6,
      "vinte": 2,
@@ -1277,7 +1373,7 @@
      "nome": "RB Leipzig",
      "esteso": null,
      "campionato": "bundesliga",
-     "posizione": 23,
+     "posizione": 26,
      "punti": 7,
      "partite": 6,
      "vinte": 2,
@@ -1304,35 +1400,67 @@
      }
     },
     {
+     "id": "lille",
+     "espn_id": "166",
+     "nome": "Lille",
+     "esteso": null,
+     "campionato": "ligue-1",
+     "posizione": 27,
+     "punti": 7,
+     "partite": 6,
+     "vinte": 2,
+     "pareggiate": 1,
+     "perse": 3,
+     "gol_fatti": 7,
+     "gol_subiti": 11,
+     "con_tabellino": 6,
+     "medie": {
+      "gol_fatti": 1.167,
+      "gol_subiti": 1.833,
+      "tiri": 10.333,
+      "in_porta": 2.833,
+      "corner": 3.0,
+      "falli": 8.333,
+      "gialli": 1.5,
+      "rossi": 0.167,
+      "possesso": 45.133,
+      "passaggi": 458.0,
+      "parate": 3.167,
+      "tiri_subiti": 12.333,
+      "in_porta_subiti": 4.667,
+      "corner_subiti": 5.167
+     }
+    },
+    {
      "id": "bodo-glimt",
      "espn_id": "2980",
      "nome": "Bodo/Glimt",
      "esteso": null,
      "campionato": null,
-     "posizione": 24,
+     "posizione": 28,
      "punti": 7,
-     "partite": 5,
+     "partite": 6,
      "vinte": 2,
      "pareggiate": 1,
-     "perse": 2,
+     "perse": 3,
      "gol_fatti": 5,
-     "gol_subiti": 9,
-     "con_tabellino": 5,
+     "gol_subiti": 13,
+     "con_tabellino": 6,
      "medie": {
-      "gol_fatti": 1.0,
-      "gol_subiti": 1.8,
-      "tiri": 8.4,
-      "in_porta": 3.0,
-      "corner": 3.8,
-      "falli": 7.4,
-      "gialli": 0.4,
-      "rossi": 0.2,
-      "possesso": 51.12,
-      "passaggi": 585.0,
-      "parate": 3.4,
-      "tiri_subiti": 13.0,
-      "in_porta_subiti": 5.2,
-      "corner_subiti": 4.4
+      "gol_fatti": 0.833,
+      "gol_subiti": 2.167,
+      "tiri": 9.0,
+      "in_porta": 2.833,
+      "corner": 4.167,
+      "falli": 8.333,
+      "gialli": 0.5,
+      "rossi": 0.167,
+      "possesso": 50.933,
+      "passaggi": 566.667,
+      "parate": 3.333,
+      "tiri_subiti": 13.167,
+      "in_porta_subiti": 5.5,
+      "corner_subiti": 4.167
      }
     },
     {
@@ -1341,7 +1469,7 @@
      "nome": "Roma",
      "esteso": "AS Roma",
      "campionato": "serie-a",
-     "posizione": 25,
+     "posizione": 29,
      "punti": 6,
      "partite": 6,
      "vinte": 1,
@@ -1368,99 +1496,67 @@
      }
     },
     {
-     "id": "lask-linz",
-     "espn_id": "4411",
-     "nome": "LASK Linz",
+     "id": "lens",
+     "espn_id": "175",
+     "nome": "Lens",
      "esteso": null,
-     "campionato": null,
-     "posizione": 26,
+     "campionato": "ligue-1",
+     "posizione": 30,
      "punti": 6,
-     "partite": 5,
+     "partite": 6,
      "vinte": 2,
      "pareggiate": 0,
-     "perse": 3,
-     "gol_fatti": 10,
-     "gol_subiti": 10,
-     "con_tabellino": 5,
+     "perse": 4,
+     "gol_fatti": 9,
+     "gol_subiti": 19,
+     "con_tabellino": 6,
      "medie": {
-      "gol_fatti": 2.0,
-      "gol_subiti": 2.0,
-      "tiri": 13.6,
-      "in_porta": 4.8,
-      "corner": 3.6,
-      "falli": 12.6,
-      "gialli": 1.8,
+      "gol_fatti": 1.5,
+      "gol_subiti": 3.167,
+      "tiri": 17.0,
+      "in_porta": 5.667,
+      "corner": 5.333,
+      "falli": 10.0,
+      "gialli": 1.833,
       "rossi": 0.0,
-      "possesso": 43.72,
-      "passaggi": 408.6,
-      "parate": 2.4,
-      "tiri_subiti": 15.2,
-      "in_porta_subiti": 4.8,
-      "corner_subiti": 6.2
+      "possesso": 49.367,
+      "passaggi": 471.167,
+      "parate": 2.667,
+      "tiri_subiti": 14.333,
+      "in_porta_subiti": 6.0,
+      "corner_subiti": 5.167
      }
     },
     {
-     "id": "porto",
-     "espn_id": "437",
-     "nome": "Porto",
-     "esteso": "FC Porto",
-     "campionato": "primeira-liga",
-     "posizione": 27,
-     "punti": 6,
-     "partite": 5,
-     "vinte": 2,
-     "pareggiate": 0,
-     "perse": 3,
-     "gol_fatti": 7,
-     "gol_subiti": 7,
-     "con_tabellino": 5,
-     "medie": {
-      "gol_fatti": 1.4,
-      "gol_subiti": 1.4,
-      "tiri": 11.6,
-      "in_porta": 4.0,
-      "corner": 3.0,
-      "falli": 10.6,
-      "gialli": 1.8,
-      "rossi": 0.0,
-      "possesso": 42.98,
-      "passaggi": 415.8,
-      "parate": 5.0,
-      "tiri_subiti": 17.4,
-      "in_porta_subiti": 6.6,
-      "corner_subiti": 5.2
-     }
-    },
-    {
-     "id": "shakhtar-donetsk",
-     "espn_id": "493",
-     "nome": "Shakhtar Donetsk",
+     "id": "psv-eindhoven",
+     "espn_id": "148",
+     "nome": "PSV Eindhoven",
      "esteso": null,
-     "campionato": null,
-     "posizione": 28,
-     "punti": 4,
-     "partite": 5,
+     "campionato": "eredivisie",
+     "posizione": 31,
+     "punti": 5,
+     "partite": 6,
      "vinte": 1,
-     "pareggiate": 1,
+     "pareggiate": 2,
      "perse": 3,
-     "gol_fatti": 4,
-     "gol_subiti": 5,
-     "con_tabellino": 5,
+     "gol_fatti": 5,
+     "gol_subiti": 10,
+     "con_tabellino": 6,
      "medie": {
-      "gol_fatti": 0.8,
-      "gol_subiti": 1.0,
-      "tiri": 10.8,
-      "in_porta": 3.2,
-      "corner": 4.4,
-      "falli": 12.6,
-      "gialli": 2.4,
+      "gol_fatti": 0.833,
+      "gol_subiti": 1.667,
+      "tiri": 14.167,
+      "in_porta": 3.667,
+      "corner": 5.167,
+      "falli": 11.667,
+      "gialli": 1.833,
       "rossi": 0.0,
-      "possesso": 52.92,
-      "passaggi": 457.2,
-      "parate": 2.4,
-      "tiri_subiti": 12.0,
-      "in_porta_subiti": 3.6,
-      "corner_subiti": 3.4
+      "possesso": 54.0,
+      "passaggi": 506.5,
+      "parate": 3.0,
+      "tiri_subiti": 15.0,
+      "in_porta_subiti": 5.0,
+      "corner_subiti": 4.0
      }
     },
     {
@@ -1469,7 +1565,7 @@
      "nome": "Slavia Prague",
      "esteso": null,
      "campionato": null,
-     "posizione": 29,
+     "posizione": 32,
      "punti": 4,
      "partite": 6,
      "vinte": 1,
@@ -1496,76 +1592,12 @@
      }
     },
     {
-     "id": "lille",
-     "espn_id": "166",
-     "nome": "Lille",
-     "esteso": null,
-     "campionato": "ligue-1",
-     "posizione": 30,
-     "punti": 4,
-     "partite": 5,
-     "vinte": 1,
-     "pareggiate": 1,
-     "perse": 3,
-     "gol_fatti": 6,
-     "gol_subiti": 11,
-     "con_tabellino": 5,
-     "medie": {
-      "gol_fatti": 1.2,
-      "gol_subiti": 2.2,
-      "tiri": 9.8,
-      "in_porta": 2.4,
-      "corner": 3.0,
-      "falli": 7.8,
-      "gialli": 1.2,
-      "rossi": 0.2,
-      "possesso": 45.38,
-      "passaggi": 463.2,
-      "parate": 3.8,
-      "tiri_subiti": 12.4,
-      "in_porta_subiti": 5.6,
-      "corner_subiti": 4.4
-     }
-    },
-    {
-     "id": "psv-eindhoven",
-     "espn_id": "148",
-     "nome": "PSV Eindhoven",
-     "esteso": null,
-     "campionato": "eredivisie",
-     "posizione": 31,
-     "punti": 4,
-     "partite": 5,
-     "vinte": 1,
-     "pareggiate": 1,
-     "perse": 3,
-     "gol_fatti": 4,
-     "gol_subiti": 9,
-     "con_tabellino": 5,
-     "medie": {
-      "gol_fatti": 0.8,
-      "gol_subiti": 1.8,
-      "tiri": 15.2,
-      "in_porta": 4.0,
-      "corner": 5.6,
-      "falli": 10.8,
-      "gialli": 1.6,
-      "rossi": 0.0,
-      "possesso": 54.16,
-      "passaggi": 503.6,
-      "parate": 3.0,
-      "tiri_subiti": 15.0,
-      "in_porta_subiti": 5.0,
-      "corner_subiti": 4.0
-     }
-    },
-    {
      "id": "aek",
      "espn_id": "887",
      "nome": "AEK",
      "esteso": "AEK Athens",
      "campionato": "super-league-grecia",
-     "posizione": 32,
+     "posizione": 33,
      "punti": 4,
      "partite": 6,
      "vinte": 1,
@@ -1597,7 +1629,7 @@
      "nome": "Feyenoord",
      "esteso": "Feyenoord Rotterdam",
      "campionato": "eredivisie",
-     "posizione": 33,
+     "posizione": 34,
      "punti": 3,
      "partite": 6,
      "vinte": 1,
@@ -1629,7 +1661,7 @@
      "nome": "Sabah FK",
      "esteso": null,
      "campionato": null,
-     "posizione": 34,
+     "posizione": 35,
      "punti": 3,
      "partite": 6,
      "vinte": 1,
@@ -1656,38 +1688,6 @@
      }
     },
     {
-     "id": "lens",
-     "espn_id": "175",
-     "nome": "Lens",
-     "esteso": null,
-     "campionato": "ligue-1",
-     "posizione": 35,
-     "punti": 3,
-     "partite": 5,
-     "vinte": 1,
-     "pareggiate": 0,
-     "perse": 4,
-     "gol_fatti": 5,
-     "gol_subiti": 19,
-     "con_tabellino": 5,
-     "medie": {
-      "gol_fatti": 1.0,
-      "gol_subiti": 3.8,
-      "tiri": 17.6,
-      "in_porta": 5.4,
-      "corner": 5.8,
-      "falli": 10.2,
-      "gialli": 2.2,
-      "rossi": 0.0,
-      "possesso": 49.24,
-      "passaggi": 470.4,
-      "parate": 2.8,
-      "tiri_subiti": 14.8,
-      "in_porta_subiti": 6.8,
-      "corner_subiti": 5.0
-     }
-    },
-    {
      "id": "slovan-bratislava",
      "espn_id": "521",
      "nome": "Slovan Bratislava",
@@ -1695,28 +1695,28 @@
      "campionato": null,
      "posizione": 36,
      "punti": 0,
-     "partite": 5,
+     "partite": 6,
      "vinte": 0,
      "pareggiate": 0,
-     "perse": 5,
+     "perse": 6,
      "gol_fatti": 1,
-     "gol_subiti": 19,
-     "con_tabellino": 5,
+     "gol_subiti": 22,
+     "con_tabellino": 6,
      "medie": {
-      "gol_fatti": 0.2,
-      "gol_subiti": 3.8,
-      "tiri": 8.8,
-      "in_porta": 2.4,
-      "corner": 1.4,
-      "falli": 9.6,
-      "gialli": 1.6,
+      "gol_fatti": 0.167,
+      "gol_subiti": 3.667,
+      "tiri": 8.667,
+      "in_porta": 2.167,
+      "corner": 1.667,
+      "falli": 9.5,
+      "gialli": 1.333,
       "rossi": 0.0,
-      "possesso": 32.54,
-      "passaggi": 320.4,
-      "parate": 5.8,
-      "tiri_subiti": 24.8,
-      "in_porta_subiti": 9.6,
-      "corner_subiti": 7.0
+      "possesso": 32.217,
+      "passaggi": 319.0,
+      "parate": 5.5,
+      "tiri_subiti": 24.0,
+      "in_porta_subiti": 9.167,
+      "corner_subiti": 6.5
      }
     }
    ],
@@ -49633,26 +49633,469 @@
      "data": "2026-12-09",
      "ora": "18:45",
      "fase": "Fase a girone unico",
-     "giocata": false,
+     "giocata": true,
      "rinviata": false,
      "senza_risultato": false,
-     "gol_casa": null,
-     "gol_ospite": null,
+     "gol_casa": 0,
+     "gol_ospite": 3,
      "rigori": null,
      "stadio": {
       "nome": "Národny Futbalovy Stadión",
       "citta": "Bratislava",
       "paese": "Slovakia"
      },
-     "quote": [
-      5.0,
-      3.95,
-      1.69
+     "quote": null,
+     "statistiche": {
+      "tiri": [
+       8,
+       20
+      ],
+      "in_porta": [
+       1,
+       7
+      ],
+      "corner": [
+       3,
+       4
+      ],
+      "falli": [
+       9,
+       11
+      ],
+      "gialli": [
+       0,
+       1
+      ],
+      "rossi": [
+       0,
+       0
+      ],
+      "possesso": [
+       30.6,
+       69.4
+      ],
+      "passaggi": [
+       312,
+       719
+      ],
+      "parate": [
+       4,
+       1
+      ]
+     },
+     "gol": [
+      {
+       "minuto": "4'",
+       "squadra": "Shakhtar Donetsk",
+       "marcatore": "Alisson Santana",
+       "assist": null,
+       "tipo": "Goal"
+      },
+      {
+       "minuto": "55'",
+       "squadra": "Shakhtar Donetsk",
+       "marcatore": "Marlon Gomes",
+       "assist": "Yehor Nazaryna",
+       "tipo": "Goal - Header"
+      },
+      {
+       "minuto": "59'",
+       "squadra": "Shakhtar Donetsk",
+       "marcatore": "Luca Meirelles",
+       "assist": "Marlon Gomes",
+       "tipo": "Goal"
+      }
      ],
-     "statistiche": null,
-     "gol": [],
-     "cartellini": [],
-     "formazioni": {}
+     "cartellini": [
+      {
+       "minuto": "44'",
+       "squadra": "Shakhtar Donetsk",
+       "giocatore": "Alisson Santana",
+       "rosso": false
+      }
+     ],
+     "formazioni": {
+      "home": {
+       "squadra": "Slovan Bratislava",
+       "modulo": "4-2-3-1",
+       "giocatori": [
+        {
+         "nome": "Aleksander Popovic",
+         "maglia": "1",
+         "ruolo": "G",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Svetozar Markovic",
+         "maglia": "15",
+         "ruolo": "CD-L",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Kenan Bajric",
+         "maglia": "12",
+         "ruolo": "CD-R",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Sandro Cruz",
+         "maglia": "57",
+         "ruolo": "LB",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Daiki Matsuoka",
+         "maglia": "88",
+         "ruolo": "RB",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Rahim Ibrahim",
+         "maglia": "5",
+         "ruolo": "AM",
+         "titolare": true,
+         "entrato": false,
+         "uscito": true
+        },
+        {
+         "nome": "Artur Gajdos",
+         "maglia": "8",
+         "ruolo": "LM",
+         "titolare": true,
+         "entrato": false,
+         "uscito": true
+        },
+        {
+         "nome": "Peter Pokorny",
+         "maglia": "3",
+         "ruolo": "RM",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Adam Griger",
+         "maglia": "30",
+         "ruolo": "F",
+         "titolare": true,
+         "entrato": false,
+         "uscito": true
+        },
+        {
+         "nome": "Nino Marcelli",
+         "maglia": "10",
+         "ruolo": "AM-L",
+         "titolare": true,
+         "entrato": false,
+         "uscito": true
+        },
+        {
+         "nome": "Suleiman Camara",
+         "maglia": "21",
+         "ruolo": "AM-R",
+         "titolare": true,
+         "entrato": false,
+         "uscito": true
+        },
+        {
+         "nome": "Dominik Takac",
+         "maglia": "71",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Matus Macik",
+         "maglia": "44",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Kevin Wimmer",
+         "maglia": "6",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Róbert Tománek",
+         "maglia": "26",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Alexej Maros",
+         "maglia": "29",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": true,
+         "uscito": false
+        },
+        {
+         "nome": "Cristian Martínez",
+         "maglia": "70",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": true,
+         "uscito": false
+        },
+        {
+         "nome": "Roman Cerepkai",
+         "maglia": "13",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": true,
+         "uscito": false
+        },
+        {
+         "nome": "César Blackman",
+         "maglia": "28",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": true,
+         "uscito": false
+        },
+        {
+         "nome": "Sahmkou Camara",
+         "maglia": "49",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Leo Hofstädter",
+         "maglia": "7",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Samuel Kozlovsky",
+         "maglia": "2",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Tigran Barseghyan",
+         "maglia": "11",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": true,
+         "uscito": false
+        }
+       ]
+      },
+      "away": {
+       "squadra": "Shakhtar Donetsk",
+       "modulo": "4-1-4-1",
+       "giocatori": [
+        {
+         "nome": "Dmytro Riznyk",
+         "maglia": "31",
+         "ruolo": "G",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Mykola Matviyenko",
+         "maglia": "22",
+         "ruolo": "CD-L",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Alaa Ghram",
+         "maglia": "18",
+         "ruolo": "CD-R",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Yehor Nazaryna",
+         "maglia": "29",
+         "ruolo": "DM",
+         "titolare": true,
+         "entrato": false,
+         "uscito": true
+        },
+        {
+         "nome": "Pedrinho",
+         "maglia": "13",
+         "ruolo": "LB",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Vinícius Tobias",
+         "maglia": "17",
+         "ruolo": "RB",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Marlon Gomes",
+         "maglia": "6",
+         "ruolo": "CM-L",
+         "titolare": true,
+         "entrato": false,
+         "uscito": true
+        },
+        {
+         "nome": "Oleh Ocheretko",
+         "maglia": "27",
+         "ruolo": "CM-R",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Gleiker Mendoza",
+         "maglia": "77",
+         "ruolo": "LM",
+         "titolare": true,
+         "entrato": false,
+         "uscito": true
+        },
+        {
+         "nome": "Alisson Santana",
+         "maglia": "30",
+         "ruolo": "RM",
+         "titolare": true,
+         "entrato": false,
+         "uscito": true
+        },
+        {
+         "nome": "Luca Meirelles",
+         "maglia": "49",
+         "ruolo": "F",
+         "titolare": true,
+         "entrato": false,
+         "uscito": true
+        },
+        {
+         "nome": "Kiril Fesiun",
+         "maglia": "23",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Lucas Ferreira",
+         "maglia": "37",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Lassina Traoré",
+         "maglia": "2",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": true,
+         "uscito": false
+        },
+        {
+         "nome": "Oleksandr Karavaev",
+         "maglia": "20",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Newertton",
+         "maglia": "11",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": true,
+         "uscito": false
+        },
+        {
+         "nome": "Dmytro Kryskiv",
+         "maglia": "8",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": true,
+         "uscito": false
+        },
+        {
+         "nome": "Valeriy Bondar",
+         "maglia": "5",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Marlon",
+         "maglia": "4",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Prosper Obah",
+         "maglia": "68",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": true,
+         "uscito": false
+        },
+        {
+         "nome": "Gabriel Teixeira",
+         "maglia": "25",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Isaque",
+         "maglia": "14",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": true,
+         "uscito": false
+        },
+        {
+         "nome": "Irakli Azarovi",
+         "maglia": "16",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        }
+       ]
+      }
+     }
     },
     {
      "id": "betis-como",
@@ -49666,26 +50109,467 @@
      "data": "2026-12-09",
      "ora": "18:45",
      "fase": "Fase a girone unico",
-     "giocata": false,
+     "giocata": true,
      "rinviata": false,
      "senza_risultato": false,
-     "gol_casa": null,
-     "gol_ospite": null,
+     "gol_casa": 0,
+     "gol_ospite": 0,
      "rigori": null,
      "stadio": {
       "nome": "Estadio La Cartuja",
       "citta": "Sevilla",
       "paese": "Spain"
      },
-     "quote": [
-      2.65,
-      3.75,
-      2.5
-     ],
-     "statistiche": null,
+     "quote": null,
+     "statistiche": {
+      "tiri": [
+       10,
+       14
+      ],
+      "in_porta": [
+       0,
+       3
+      ],
+      "corner": [
+       6,
+       5
+      ],
+      "falli": [
+       14,
+       19
+      ],
+      "gialli": [
+       4,
+       3
+      ],
+      "rossi": [
+       0,
+       0
+      ],
+      "possesso": [
+       43.5,
+       56.5
+      ],
+      "passaggi": [
+       425,
+       565
+      ],
+      "parate": [
+       2,
+       1
+      ]
+     },
      "gol": [],
-     "cartellini": [],
-     "formazioni": {}
+     "cartellini": [
+      {
+       "minuto": "24'",
+       "squadra": "Real Betis",
+       "giocatore": "Aitor Ruibal",
+       "rosso": false
+      },
+      {
+       "minuto": "43'",
+       "squadra": "Como",
+       "giocatore": "Nico Paz",
+       "rosso": false
+      },
+      {
+       "minuto": "55'",
+       "squadra": "Como",
+       "giocatore": "Assane Diao",
+       "rosso": false
+      },
+      {
+       "minuto": "74'",
+       "squadra": "Como",
+       "giocatore": "Ivan Smolcic",
+       "rosso": false
+      },
+      {
+       "minuto": "79'",
+       "squadra": "Real Betis",
+       "giocatore": "Abde Ezzalzouli",
+       "rosso": false
+      },
+      {
+       "minuto": "90'+3'",
+       "squadra": "Real Betis",
+       "giocatore": "Cucho Hernández",
+       "rosso": false
+      },
+      {
+       "minuto": "90'+7'",
+       "squadra": "Real Betis",
+       "giocatore": "Facundo Bernal",
+       "rosso": false
+      }
+     ],
+     "formazioni": {
+      "home": {
+       "squadra": "Real Betis",
+       "modulo": "4-2-3-1",
+       "giocatori": [
+        {
+         "nome": "Álvaro Valles",
+         "maglia": "1",
+         "ruolo": "G",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Natan",
+         "maglia": "4",
+         "ruolo": "CD-L",
+         "titolare": true,
+         "entrato": false,
+         "uscito": true
+        },
+        {
+         "nome": "Diego Llorente",
+         "maglia": "3",
+         "ruolo": "CD-R",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Fran García",
+         "maglia": "11",
+         "ruolo": "LB",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Aitor Ruibal",
+         "maglia": "24",
+         "ruolo": "RB",
+         "titolare": true,
+         "entrato": false,
+         "uscito": true
+        },
+        {
+         "nome": "Isco",
+         "maglia": "22",
+         "ruolo": "AM",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Dani Ceballos",
+         "maglia": "25",
+         "ruolo": "LM",
+         "titolare": true,
+         "entrato": false,
+         "uscito": true
+        },
+        {
+         "nome": "Facundo Bernal",
+         "maglia": "6",
+         "ruolo": "RM",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Troy Parrott",
+         "maglia": "19",
+         "ruolo": "F",
+         "titolare": true,
+         "entrato": false,
+         "uscito": true
+        },
+        {
+         "nome": "Abde Ezzalzouli",
+         "maglia": "10",
+         "ruolo": "AM-L",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Antony",
+         "maglia": "7",
+         "ruolo": "AM-R",
+         "titolare": true,
+         "entrato": false,
+         "uscito": true
+        },
+        {
+         "nome": "Marc Roca",
+         "maglia": "21",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Ángel Ortiz",
+         "maglia": "12",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": true,
+         "uscito": false
+        },
+        {
+         "nome": "Pablo Fornals",
+         "maglia": "8",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": true,
+         "uscito": false
+        },
+        {
+         "nome": "José Morante",
+         "maglia": "27",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Nelson Deossa",
+         "maglia": "18",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Rodrigo Riquelme",
+         "maglia": "17",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": true,
+         "uscito": false
+        },
+        {
+         "nome": "Álvaro Fidalgo",
+         "maglia": "15",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Cucho Hernández",
+         "maglia": "9",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": true,
+         "uscito": false
+        },
+        {
+         "nome": "Marc Bartra",
+         "maglia": "5",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Valentín Gómez",
+         "maglia": "16",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": true,
+         "uscito": false
+        },
+        {
+         "nome": "Diego Conde",
+         "maglia": "13",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Junior Firpo",
+         "maglia": "23",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        }
+       ]
+      },
+      "away": {
+       "squadra": "Como",
+       "modulo": "4-2-3-1",
+       "giocatori": [
+        {
+         "nome": "Jean Butez",
+         "maglia": "1",
+         "ruolo": "G",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Marc-Oliver Kempf",
+         "maglia": "2",
+         "ruolo": "CD-L",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Jacobo Ramón",
+         "maglia": "4",
+         "ruolo": "CD-R",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Álex Valle",
+         "maglia": "3",
+         "ruolo": "LB",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Trevoh Chalobah",
+         "maglia": "99",
+         "ruolo": "RB",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Nico Paz",
+         "maglia": "10",
+         "ruolo": "AM",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Lucas Da Cunha",
+         "maglia": "7",
+         "ruolo": "LM",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Máximo Perrone",
+         "maglia": "5",
+         "ruolo": "RM",
+         "titolare": true,
+         "entrato": false,
+         "uscito": true
+        },
+        {
+         "nome": "Assane Diao",
+         "maglia": "11",
+         "ruolo": "F",
+         "titolare": true,
+         "entrato": false,
+         "uscito": true
+        },
+        {
+         "nome": "Maxence Caqueret",
+         "maglia": "8",
+         "ruolo": "AM-L",
+         "titolare": true,
+         "entrato": false,
+         "uscito": true
+        },
+        {
+         "nome": "Yan Couto",
+         "maglia": "27",
+         "ruolo": "AM-R",
+         "titolare": true,
+         "entrato": false,
+         "uscito": true
+        },
+        {
+         "nome": "Lorenzo Luigi Ginelli",
+         "maglia": "12",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Mattia Liberali",
+         "maglia": "30",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Ivan Smolcic",
+         "maglia": "28",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": true,
+         "uscito": false
+        },
+        {
+         "nome": "Samuele Ricci",
+         "maglia": "21",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": true,
+         "uscito": false
+        },
+        {
+         "nome": "Tasos Douvikas",
+         "maglia": "9",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": true,
+         "uscito": false
+        },
+        {
+         "nome": "Matteo Papaccioli",
+         "maglia": "54",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Kaiki",
+         "maglia": "16",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Martin Baturina",
+         "maglia": "20",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": true,
+         "uscito": false
+        },
+        {
+         "nome": "Alberto Dossena",
+         "maglia": "13",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Robert Sánchez",
+         "maglia": "97",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        }
+       ]
+      }
+     }
     },
     {
      "id": "lask-linz-fenerbahce",
@@ -49699,26 +50583,468 @@
      "data": "2026-12-09",
      "ora": "21:00",
      "fase": "Fase a girone unico",
-     "giocata": false,
+     "giocata": true,
      "rinviata": false,
      "senza_risultato": false,
-     "gol_casa": null,
-     "gol_ospite": null,
+     "gol_casa": 2,
+     "gol_ospite": 2,
      "rigori": null,
      "stadio": {
       "nome": "Raiffeisen Arena (Linz)",
       "citta": "Linz",
       "paese": "Austria"
      },
-     "quote": [
-      2.9,
-      3.8,
-      2.3
+     "quote": null,
+     "statistiche": {
+      "tiri": [
+       16,
+       23
+      ],
+      "in_porta": [
+       6,
+       5
+      ],
+      "corner": [
+       2,
+       6
+      ],
+      "falli": [
+       15,
+       8
+      ],
+      "gialli": [
+       3,
+       2
+      ],
+      "rossi": [
+       0,
+       0
+      ],
+      "possesso": [
+       45.1,
+       54.9
+      ],
+      "passaggi": [
+       402,
+       479
+      ],
+      "parate": [
+       3,
+       4
+      ]
+     },
+     "gol": [
+      {
+       "minuto": "26'",
+       "squadra": "Fenerbahce",
+       "marcatore": "Matteo Guendouzi",
+       "assist": null,
+       "tipo": "Goal"
+      },
+      {
+       "minuto": "58'",
+       "squadra": "LASK Linz",
+       "marcatore": "Samuel Adeniran",
+       "assist": "Robert Ljubicic",
+       "tipo": "Goal"
+      },
+      {
+       "minuto": "76'",
+       "squadra": "Fenerbahce",
+       "marcatore": "Mason Greenwood",
+       "assist": "Archie Brown",
+       "tipo": "Goal"
+      },
+      {
+       "minuto": "83'",
+       "squadra": "LASK Linz",
+       "marcatore": "Christoph Lang",
+       "assist": null,
+       "tipo": "Goal"
+      }
      ],
-     "statistiche": null,
-     "gol": [],
-     "cartellini": [],
-     "formazioni": {}
+     "cartellini": [
+      {
+       "minuto": "32'",
+       "squadra": "LASK Linz",
+       "giocatore": "Melayro Bogarde",
+       "rosso": false
+      },
+      {
+       "minuto": "37'",
+       "squadra": "LASK Linz",
+       "giocatore": "Alemão",
+       "rosso": false
+      },
+      {
+       "minuto": "45'",
+       "squadra": "LASK Linz",
+       "giocatore": "Yvan Dibango",
+       "rosso": false
+      },
+      {
+       "minuto": "79'",
+       "squadra": "Fenerbahce",
+       "giocatore": "Matteo Guendouzi",
+       "rosso": false
+      },
+      {
+       "minuto": "90'",
+       "squadra": "Fenerbahce",
+       "giocatore": "Archie Brown",
+       "rosso": false
+      }
+     ],
+     "formazioni": {
+      "home": {
+       "squadra": "LASK Linz",
+       "modulo": "5-3-2",
+       "giocatori": [
+        {
+         "nome": "Tobias Schützenauer",
+         "maglia": "33",
+         "ruolo": "G",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Alemão",
+         "maglia": "43",
+         "ruolo": "CD",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Miguel Freckleton",
+         "maglia": "3",
+         "ruolo": "CD-L",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Xavier Mbuyamba",
+         "maglia": "4",
+         "ruolo": "CD-R",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Yvan Dibango",
+         "maglia": "25",
+         "ruolo": "LB",
+         "titolare": true,
+         "entrato": false,
+         "uscito": true
+        },
+        {
+         "nome": "Kasper Jørgensen",
+         "maglia": "20",
+         "ruolo": "RB",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Melayro Bogarde",
+         "maglia": "6",
+         "ruolo": "CM",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Sascha Horvath",
+         "maglia": "30",
+         "ruolo": "CM-L",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Robert Ljubicic",
+         "maglia": "10",
+         "ruolo": "CM-R",
+         "titolare": true,
+         "entrato": false,
+         "uscito": true
+        },
+        {
+         "nome": "Samuel Adeniran",
+         "maglia": "7",
+         "ruolo": "CF-L",
+         "titolare": true,
+         "entrato": false,
+         "uscito": true
+        },
+        {
+         "nome": "Moses Usor",
+         "maglia": "8",
+         "ruolo": "CF-R",
+         "titolare": true,
+         "entrato": false,
+         "uscito": true
+        },
+        {
+         "nome": "Christoph Lang",
+         "maglia": "27",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": true,
+         "uscito": false
+        },
+        {
+         "nome": "Krystof Danek",
+         "maglia": "9",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": true,
+         "uscito": false
+        },
+        {
+         "nome": "Nael Kane",
+         "maglia": "45",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Fabian Schillinger",
+         "maglia": "50",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Sasa Kalajdzic",
+         "maglia": "11",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": true,
+         "uscito": false
+        },
+        {
+         "nome": "Florian Flecker",
+         "maglia": "29",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "George Bello",
+         "maglia": "2",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": true,
+         "uscito": false
+        },
+        {
+         "nome": "Christof Katzmayr",
+         "maglia": "39",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Daniel Elfadli",
+         "maglia": "23",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        }
+       ]
+      },
+      "away": {
+       "squadra": "Fenerbahce",
+       "modulo": "4-3-3",
+       "giocatori": [
+        {
+         "nome": "Ederson",
+         "maglia": "31",
+         "ruolo": "G",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Nathan Aké",
+         "maglia": "15",
+         "ruolo": "CD-L",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Milan Skriniar",
+         "maglia": "37",
+         "ruolo": "CD-R",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Archie Brown",
+         "maglia": "3",
+         "ruolo": "LB",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Mert Müldür",
+         "maglia": "18",
+         "ruolo": "RB",
+         "titolare": true,
+         "entrato": false,
+         "uscito": true
+        },
+        {
+         "nome": "Ismail Yüksek",
+         "maglia": "5",
+         "ruolo": "CM",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "N'Golo Kanté",
+         "maglia": "91",
+         "ruolo": "LM",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Matteo Guendouzi",
+         "maglia": "6",
+         "ruolo": "RM",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Vedat Muriqi",
+         "maglia": "19",
+         "ruolo": "F",
+         "titolare": true,
+         "entrato": false,
+         "uscito": true
+        },
+        {
+         "nome": "Nene Dorgeles",
+         "maglia": "45",
+         "ruolo": "LF",
+         "titolare": true,
+         "entrato": false,
+         "uscito": true
+        },
+        {
+         "nome": "Mason Greenwood",
+         "maglia": "11",
+         "ruolo": "RF",
+         "titolare": true,
+         "entrato": false,
+         "uscito": true
+        },
+        {
+         "nome": "Tarik Cetin",
+         "maglia": "13",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Mert Günok",
+         "maglia": "34",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Kojo Peprah Oppong",
+         "maglia": "21",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": true,
+         "uscito": false
+        },
+        {
+         "nome": "Nélson Semedo",
+         "maglia": "27",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Oguz Aydin",
+         "maglia": "70",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": true,
+         "uscito": false
+        },
+        {
+         "nome": "Irfan Can Kahveci",
+         "maglia": "17",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": true,
+         "uscito": false
+        },
+        {
+         "nome": "Bartug Elmaz",
+         "maglia": "28",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Yiğit Demir",
+         "maglia": "14",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Munir Mercan",
+         "maglia": "22",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Romelu Lukaku",
+         "maglia": "9",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": true,
+         "uscito": false
+        },
+        {
+         "nome": "Kerem Aktürkoglu",
+         "maglia": "7",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        }
+       ]
+      }
+     }
     },
     {
      "id": "stuttgart-lille",
@@ -49732,26 +51058,455 @@
      "data": "2026-12-09",
      "ora": "21:00",
      "fase": "Fase a girone unico",
-     "giocata": false,
+     "giocata": true,
      "rinviata": false,
      "senza_risultato": false,
-     "gol_casa": null,
-     "gol_ospite": null,
+     "gol_casa": 0,
+     "gol_ospite": 1,
      "rigori": null,
      "stadio": {
       "nome": "MHPArena",
       "citta": "Stuttgart",
       "paese": "Germany"
      },
-     "quote": [
-      2.0,
-      3.85,
-      3.45
+     "quote": null,
+     "statistiche": {
+      "tiri": [
+       12,
+       13
+      ],
+      "in_porta": [
+       0,
+       5
+      ],
+      "corner": [
+       9,
+       3
+      ],
+      "falli": [
+       17,
+       11
+      ],
+      "gialli": [
+       2,
+       3
+      ],
+      "rossi": [
+       0,
+       0
+      ],
+      "possesso": [
+       56.1,
+       43.9
+      ],
+      "passaggi": [
+       533,
+       432
+      ],
+      "parate": [
+       4,
+       0
+      ]
+     },
+     "gol": [
+      {
+       "minuto": "3'",
+       "squadra": "Lille",
+       "marcatore": "Ayase Ueda",
+       "assist": "Soriba Diaoune",
+       "tipo": "Goal"
+      }
      ],
-     "statistiche": null,
-     "gol": [],
-     "cartellini": [],
-     "formazioni": {}
+     "cartellini": [
+      {
+       "minuto": "41'",
+       "squadra": "VfB Stuttgart",
+       "giocatore": "Josha Vagnoman",
+       "rosso": false
+      },
+      {
+       "minuto": "44'",
+       "squadra": "VfB Stuttgart",
+       "giocatore": "Nikolas Nartey",
+       "rosso": false
+      },
+      {
+       "minuto": "72'",
+       "squadra": "Lille",
+       "giocatore": "Nathan Ngoy",
+       "rosso": false
+      },
+      {
+       "minuto": "73'",
+       "squadra": "Lille",
+       "giocatore": "Alexsandro",
+       "rosso": false
+      },
+      {
+       "minuto": "75'",
+       "squadra": "Lille",
+       "giocatore": "Romain Perraud",
+       "rosso": false
+      }
+     ],
+     "formazioni": {
+      "home": {
+       "squadra": "VfB Stuttgart",
+       "modulo": "4-2-3-1",
+       "giocatori": [
+        {
+         "nome": "Dennis Seimen",
+         "maglia": "41",
+         "ruolo": "G",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Luca Jaquez",
+         "maglia": "14",
+         "ruolo": "CD-L",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Ameen Al Dakhil",
+         "maglia": "2",
+         "ruolo": "CD-R",
+         "titolare": true,
+         "entrato": false,
+         "uscito": true
+        },
+        {
+         "nome": "Ramon Hendriks",
+         "maglia": "3",
+         "ruolo": "LB",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Josha Vagnoman",
+         "maglia": "4",
+         "ruolo": "RB",
+         "titolare": true,
+         "entrato": false,
+         "uscito": true
+        },
+        {
+         "nome": "Deniz Undav",
+         "maglia": "26",
+         "ruolo": "AM",
+         "titolare": true,
+         "entrato": false,
+         "uscito": true
+        },
+        {
+         "nome": "Angelo Stiller",
+         "maglia": "6",
+         "ruolo": "LM",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Nikolas Nartey",
+         "maglia": "28",
+         "ruolo": "RM",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Bilal El Khannouss",
+         "maglia": "11",
+         "ruolo": "F",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Chris Führich",
+         "maglia": "10",
+         "ruolo": "AM-L",
+         "titolare": true,
+         "entrato": false,
+         "uscito": true
+        },
+        {
+         "nome": "Ermedin Demirovic",
+         "maglia": "9",
+         "ruolo": "AM-R",
+         "titolare": true,
+         "entrato": false,
+         "uscito": true
+        },
+        {
+         "nome": "Fabian Bredlow",
+         "maglia": "1",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Grischa Prömel",
+         "maglia": "21",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Leo Sauer",
+         "maglia": "44",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": true,
+         "uscito": false
+        },
+        {
+         "nome": "Finn Jeltsch",
+         "maglia": "29",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": true,
+         "uscito": false
+        },
+        {
+         "nome": "Lorenz Assignon",
+         "maglia": "22",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Atakan Karazor",
+         "maglia": "16",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Dzenan Pejcinovic",
+         "maglia": "17",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": true,
+         "uscito": false
+        },
+        {
+         "nome": "Tiago Tomás",
+         "maglia": "8",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": true,
+         "uscito": false
+        },
+        {
+         "nome": "Marius Funk",
+         "maglia": "33",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Jamie Leweling",
+         "maglia": "18",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": true,
+         "uscito": false
+        }
+       ]
+      },
+      "away": {
+       "squadra": "Lille",
+       "modulo": "4-1-4-1",
+       "giocatori": [
+        {
+         "nome": "Berke Özer",
+         "maglia": "1",
+         "ruolo": "G",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Isaac Cossier",
+         "maglia": "26",
+         "ruolo": "CD-L",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Alexsandro",
+         "maglia": "4",
+         "ruolo": "CD-R",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Nabil Bentaleb",
+         "maglia": "6",
+         "ruolo": "DM",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Romain Perraud",
+         "maglia": "15",
+         "ruolo": "LB",
+         "titolare": true,
+         "entrato": false,
+         "uscito": true
+        },
+        {
+         "nome": "Nathan Ngoy",
+         "maglia": "3",
+         "ruolo": "RB",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Benjamin André",
+         "maglia": "21",
+         "ruolo": "CM-L",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Hákon Haraldsson",
+         "maglia": "10",
+         "ruolo": "CM-R",
+         "titolare": true,
+         "entrato": false,
+         "uscito": true
+        },
+        {
+         "nome": "Soriba Diaoune",
+         "maglia": "35",
+         "ruolo": "LM",
+         "titolare": true,
+         "entrato": false,
+         "uscito": true
+        },
+        {
+         "nome": "Ngal'ayel Mukau",
+         "maglia": "17",
+         "ruolo": "RM",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Ayase Ueda",
+         "maglia": "18",
+         "ruolo": "F",
+         "titolare": true,
+         "entrato": false,
+         "uscito": true
+        },
+        {
+         "nome": "Olivier Giroud",
+         "maglia": "9",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": true,
+         "uscito": false
+        },
+        {
+         "nome": "Thomas Sajous",
+         "maglia": "50",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Maurits Kjaergaard",
+         "maglia": "14",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": true,
+         "uscito": false
+        },
+        {
+         "nome": "Calvin Verdonk",
+         "maglia": "24",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": true,
+         "uscito": false
+        },
+        {
+         "nome": "Orlando Gill",
+         "maglia": "12",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Dilane Bakwa",
+         "maglia": "7",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Maxima Goffi",
+         "maglia": "38",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Loun Srdanovic",
+         "maglia": "2",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Osame Sahraoui",
+         "maglia": "11",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Ethan Mbappé",
+         "maglia": "8",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Gaetan Perrin",
+         "maglia": "28",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": true,
+         "uscito": false
+        }
+       ]
+      }
+     }
     },
     {
      "id": "psv-eindhoven-ath-madrid",
@@ -49765,26 +51520,462 @@
      "data": "2026-12-09",
      "ora": "21:00",
      "fase": "Fase a girone unico",
-     "giocata": false,
+     "giocata": true,
      "rinviata": false,
      "senza_risultato": false,
-     "gol_casa": null,
-     "gol_ospite": null,
+     "gol_casa": 1,
+     "gol_ospite": 1,
      "rigori": null,
      "stadio": {
       "nome": "Philips Stadion",
       "citta": "Eindhoven",
       "paese": "Netherlands"
      },
-     "quote": [
-      3.8,
-      4.1,
-      1.87
+     "quote": null,
+     "statistiche": {
+      "tiri": [
+       9,
+       15
+      ],
+      "in_porta": [
+       2,
+       5
+      ],
+      "corner": [
+       3,
+       4
+      ],
+      "falli": [
+       16,
+       12
+      ],
+      "gialli": [
+       3,
+       2
+      ],
+      "rossi": [
+       0,
+       0
+      ],
+      "possesso": [
+       53.2,
+       46.8
+      ],
+      "passaggi": [
+       521,
+       459
+      ],
+      "parate": [
+       3,
+       2
+      ]
+     },
+     "gol": [
+      {
+       "minuto": "20'",
+       "squadra": "Atlético Madrid",
+       "marcatore": "Alejandro Grimaldo",
+       "assist": null,
+       "tipo": "Penalty - Scored"
+      },
+      {
+       "minuto": "85'",
+       "squadra": "PSV Eindhoven",
+       "marcatore": "Ricardo Pepi",
+       "assist": null,
+       "tipo": "Goal"
+      }
      ],
-     "statistiche": null,
-     "gol": [],
-     "cartellini": [],
-     "formazioni": {}
+     "cartellini": [
+      {
+       "minuto": "19'",
+       "squadra": "PSV Eindhoven",
+       "giocatore": "Matej Kovár",
+       "rosso": false
+      },
+      {
+       "minuto": "38'",
+       "squadra": "PSV Eindhoven",
+       "giocatore": "Ruben Van Bommel",
+       "rosso": false
+      },
+      {
+       "minuto": "68'",
+       "squadra": "Atlético Madrid",
+       "giocatore": "Pablo Barrios",
+       "rosso": false
+      },
+      {
+       "minuto": "71'",
+       "squadra": "Atlético Madrid",
+       "giocatore": "Giuliano Simeone",
+       "rosso": false
+      },
+      {
+       "minuto": "90'+4'",
+       "squadra": "PSV Eindhoven",
+       "giocatore": "Sergiño Dest",
+       "rosso": false
+      }
+     ],
+     "formazioni": {
+      "home": {
+       "squadra": "PSV Eindhoven",
+       "modulo": "4-3-3",
+       "giocatori": [
+        {
+         "nome": "Matej Kovár",
+         "maglia": "32",
+         "ruolo": "G",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Armando Obispo",
+         "maglia": "4",
+         "ruolo": "CD-L",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Lutsharel Geertruida",
+         "maglia": "2",
+         "ruolo": "CD-R",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Yarek Gasiorowski",
+         "maglia": "3",
+         "ruolo": "LB",
+         "titolare": true,
+         "entrato": false,
+         "uscito": true
+        },
+        {
+         "nome": "Sergiño Dest",
+         "maglia": "8",
+         "ruolo": "RB",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Guus Til",
+         "maglia": "20",
+         "ruolo": "CM",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Paul Wanner",
+         "maglia": "10",
+         "ruolo": "LM",
+         "titolare": true,
+         "entrato": false,
+         "uscito": true
+        },
+        {
+         "nome": "Kodai Sano",
+         "maglia": "24",
+         "ruolo": "RM",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Ricardo Pepi",
+         "maglia": "9",
+         "ruolo": "F",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Ruben Van Bommel",
+         "maglia": "7",
+         "ruolo": "LF",
+         "titolare": true,
+         "entrato": false,
+         "uscito": true
+        },
+        {
+         "nome": "Ivan Perisic",
+         "maglia": "5",
+         "ruolo": "RF",
+         "titolare": true,
+         "entrato": false,
+         "uscito": true
+        },
+        {
+         "nome": "Esmir Bajraktarevic",
+         "maglia": "19",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": true,
+         "uscito": false
+        },
+        {
+         "nome": "Tijn Smolenaars",
+         "maglia": "51",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Ryan Flamingo",
+         "maglia": "6",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Dennis Man",
+         "maglia": "27",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Sam Lammers",
+         "maglia": "29",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": true,
+         "uscito": false
+        },
+        {
+         "nome": "Kiliann Sildillia",
+         "maglia": "25",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Nick Olij",
+         "maglia": "1",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Ayoni Santos",
+         "maglia": "35",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Filip Kostic",
+         "maglia": "18",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": true,
+         "uscito": false
+        },
+        {
+         "nome": "Noah Fernandez",
+         "maglia": "31",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": true,
+         "uscito": false
+        }
+       ]
+      },
+      "away": {
+       "squadra": "Atlético Madrid",
+       "modulo": "4-4-2",
+       "giocatori": [
+        {
+         "nome": "Jan Oblak",
+         "maglia": "13",
+         "ruolo": "G",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Robin Le Normand",
+         "maglia": "24",
+         "ruolo": "CD-L",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Marc Pubill",
+         "maglia": "18",
+         "ruolo": "CD-R",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Alejandro Grimaldo",
+         "maglia": "22",
+         "ruolo": "LB",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Marcos Llorente",
+         "maglia": "14",
+         "ruolo": "RB",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Koke",
+         "maglia": "6",
+         "ruolo": "CM-L",
+         "titolare": true,
+         "entrato": false,
+         "uscito": true
+        },
+        {
+         "nome": "Pablo Barrios",
+         "maglia": "8",
+         "ruolo": "CM-R",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Álex Baena",
+         "maglia": "10",
+         "ruolo": "LM",
+         "titolare": true,
+         "entrato": false,
+         "uscito": true
+        },
+        {
+         "nome": "Giuliano Simeone",
+         "maglia": "20",
+         "ruolo": "RM",
+         "titolare": true,
+         "entrato": false,
+         "uscito": true
+        },
+        {
+         "nome": "Johnny Cardoso",
+         "maglia": "5",
+         "ruolo": "CF-L",
+         "titolare": true,
+         "entrato": false,
+         "uscito": true
+        },
+        {
+         "nome": "Julián Álvarez",
+         "maglia": "19",
+         "ruolo": "CF-R",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Rodrigo Mendoza",
+         "maglia": "4",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Morten Hjulmand",
+         "maglia": "23",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": true,
+         "uscito": false
+        },
+        {
+         "nome": "Jonathan David",
+         "maglia": "15",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": true,
+         "uscito": false
+        },
+        {
+         "nome": "Lee Kang-In",
+         "maglia": "7",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": true,
+         "uscito": false
+        },
+        {
+         "nome": "Daniel Martinez",
+         "maglia": "30",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Romeo Hueso Moya",
+         "maglia": "26",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Dávid Hancko",
+         "maglia": "17",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Salvi Esquivel",
+         "maglia": "25",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Obed Vargas",
+         "maglia": "3",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Juan Musso",
+         "maglia": "1",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Arnau Ortiz",
+         "maglia": "16",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": true,
+         "uscito": false
+        }
+       ]
+      }
+     }
     },
     {
      "id": "arsenal-real-madrid",
@@ -49798,26 +51989,506 @@
      "data": "2026-12-09",
      "ora": "21:00",
      "fase": "Fase a girone unico",
-     "giocata": false,
+     "giocata": true,
      "rinviata": false,
      "senza_risultato": false,
-     "gol_casa": null,
-     "gol_ospite": null,
+     "gol_casa": 2,
+     "gol_ospite": 4,
      "rigori": null,
      "stadio": {
       "nome": "Emirates Stadium",
       "citta": "London",
       "paese": "England"
      },
-     "quote": [
-      2.25,
-      3.75,
-      3.0
+     "quote": null,
+     "statistiche": {
+      "tiri": [
+       17,
+       11
+      ],
+      "in_porta": [
+       3,
+       6
+      ],
+      "corner": [
+       9,
+       4
+      ],
+      "falli": [
+       14,
+       4
+      ],
+      "gialli": [
+       3,
+       2
+      ],
+      "rossi": [
+       0,
+       0
+      ],
+      "possesso": [
+       50.1,
+       49.9
+      ],
+      "passaggi": [
+       479,
+       502
+      ],
+      "parate": [
+       1,
+       1
+      ]
+     },
+     "gol": [
+      {
+       "minuto": "2'",
+       "squadra": "Real Madrid",
+       "marcatore": "Kylian Mbappé",
+       "assist": "Yan Diomande",
+       "tipo": "Goal"
+      },
+      {
+       "minuto": "4'",
+       "squadra": "Real Madrid",
+       "marcatore": "Yan Diomande",
+       "assist": "Eduardo Camavinga",
+       "tipo": "Goal"
+      },
+      {
+       "minuto": "13'",
+       "squadra": "Arsenal",
+       "marcatore": "Martin Ødegaard",
+       "assist": "Myles Lewis-Skelly",
+       "tipo": "Goal"
+      },
+      {
+       "minuto": "19'",
+       "squadra": "Real Madrid",
+       "marcatore": "Kylian Mbappé",
+       "assist": "Federico Valverde",
+       "tipo": "Goal"
+      },
+      {
+       "minuto": "38'",
+       "squadra": "Arsenal",
+       "marcatore": "Viktor Gyökeres",
+       "assist": "Declan Rice",
+       "tipo": "Goal - Header"
+      },
+      {
+       "minuto": "45'+3'",
+       "squadra": "Real Madrid",
+       "marcatore": "Jude Bellingham",
+       "assist": "Dean Huijsen",
+       "tipo": "Goal - Volley"
+      }
      ],
-     "statistiche": null,
-     "gol": [],
-     "cartellini": [],
-     "formazioni": {}
+     "cartellini": [
+      {
+       "minuto": "25'",
+       "squadra": "Arsenal",
+       "giocatore": "Myles Lewis-Skelly",
+       "rosso": false
+      },
+      {
+       "minuto": "41'",
+       "squadra": "Real Madrid",
+       "giocatore": "Aurélien Tchouaméni",
+       "rosso": false
+      },
+      {
+       "minuto": "60'",
+       "squadra": "Arsenal",
+       "giocatore": "Bruno Guimarães",
+       "rosso": false
+      },
+      {
+       "minuto": "64'",
+       "squadra": "Arsenal",
+       "giocatore": "Martin Ødegaard",
+       "rosso": false
+      },
+      {
+       "minuto": "90'+1'",
+       "squadra": "Real Madrid",
+       "giocatore": "Ibrahima Konaté",
+       "rosso": false
+      }
+     ],
+     "formazioni": {
+      "home": {
+       "squadra": "Arsenal",
+       "modulo": "4-2-3-1",
+       "giocatori": [
+        {
+         "nome": "David Raya",
+         "maglia": "1",
+         "ruolo": "G",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Gabriel Magalhães",
+         "maglia": "6",
+         "ruolo": "CD-L",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Ezri Konsa",
+         "maglia": "15",
+         "ruolo": "CD-R",
+         "titolare": true,
+         "entrato": false,
+         "uscito": true
+        },
+        {
+         "nome": "Piero Hincapié",
+         "maglia": "5",
+         "ruolo": "LB",
+         "titolare": true,
+         "entrato": false,
+         "uscito": true
+        },
+        {
+         "nome": "Jurriën Timber",
+         "maglia": "12",
+         "ruolo": "RB",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Martin Ødegaard",
+         "maglia": "8",
+         "ruolo": "AM",
+         "titolare": true,
+         "entrato": false,
+         "uscito": true
+        },
+        {
+         "nome": "Myles Lewis-Skelly",
+         "maglia": "49",
+         "ruolo": "LM",
+         "titolare": true,
+         "entrato": false,
+         "uscito": true
+        },
+        {
+         "nome": "Declan Rice",
+         "maglia": "41",
+         "ruolo": "RM",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Viktor Gyökeres",
+         "maglia": "14",
+         "ruolo": "F",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Christos Tzolis",
+         "maglia": "17",
+         "ruolo": "AM-L",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Noni Madueke",
+         "maglia": "20",
+         "ruolo": "AM-R",
+         "titolare": true,
+         "entrato": false,
+         "uscito": true
+        },
+        {
+         "nome": "Bruno Guimarães",
+         "maglia": "39",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": true,
+         "uscito": false
+        },
+        {
+         "nome": "Kai Havertz",
+         "maglia": "29",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Illan Meslier",
+         "maglia": "30",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Eberechi Eze",
+         "maglia": "10",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Ben White",
+         "maglia": "4",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Max Dowman",
+         "maglia": "56",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": true,
+         "uscito": false
+        },
+        {
+         "nome": "Mikel Merino",
+         "maglia": "23",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": true,
+         "uscito": false
+        },
+        {
+         "nome": "Riccardo Calafiori",
+         "maglia": "33",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": true,
+         "uscito": false
+        },
+        {
+         "nome": "Kepa Arrizabalaga",
+         "maglia": "13",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "William Saliba",
+         "maglia": "2",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": true,
+         "uscito": false
+        },
+        {
+         "nome": "Cristhian Mosquera",
+         "maglia": "3",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        }
+       ]
+      },
+      "away": {
+       "squadra": "Real Madrid",
+       "modulo": "4-2-3-1",
+       "giocatori": [
+        {
+         "nome": "Thibaut Courtois",
+         "maglia": "1",
+         "ruolo": "G",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Dean Huijsen",
+         "maglia": "4",
+         "ruolo": "CD-L",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Ibrahima Konaté",
+         "maglia": "16",
+         "ruolo": "CD-R",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Marc Cucurella",
+         "maglia": "17",
+         "ruolo": "LB",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Federico Valverde",
+         "maglia": "8",
+         "ruolo": "RB",
+         "titolare": true,
+         "entrato": false,
+         "uscito": true
+        },
+        {
+         "nome": "Jude Bellingham",
+         "maglia": "5",
+         "ruolo": "AM",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Eduardo Camavinga",
+         "maglia": "6",
+         "ruolo": "LM",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Aurélien Tchouaméni",
+         "maglia": "14",
+         "ruolo": "RM",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Kylian Mbappé",
+         "maglia": "10",
+         "ruolo": "F",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Yan Diomande",
+         "maglia": "25",
+         "ruolo": "AM-L",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Arda Güler",
+         "maglia": "15",
+         "ruolo": "AM-R",
+         "titolare": true,
+         "entrato": false,
+         "uscito": true
+        },
+        {
+         "nome": "Thiago Pitarch",
+         "maglia": "27",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Denzel Dumfries",
+         "maglia": "24",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": true,
+         "uscito": false
+        },
+        {
+         "nome": "Antonio Rüdiger",
+         "maglia": "22",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Endrick",
+         "maglia": "9",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Vinícius Júnior",
+         "maglia": "7",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Carlos Espí",
+         "maglia": "19",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Éder Militão",
+         "maglia": "3",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Trent Alexander-Arnold",
+         "maglia": "12",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": true,
+         "uscito": false
+        },
+        {
+         "nome": "Andriy Lunin",
+         "maglia": "13",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Bernardo Silva",
+         "maglia": "20",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Álvaro Carreras",
+         "maglia": "18",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Brahim Díaz",
+         "maglia": "21",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        }
+       ]
+      }
+     }
     },
     {
      "id": "dortmund-inter",
@@ -49831,26 +52502,471 @@
      "data": "2026-12-09",
      "ora": "21:00",
      "fase": "Fase a girone unico",
-     "giocata": false,
+     "giocata": true,
      "rinviata": false,
      "senza_risultato": false,
-     "gol_casa": null,
-     "gol_ospite": null,
+     "gol_casa": 2,
+     "gol_ospite": 1,
      "rigori": null,
      "stadio": {
       "nome": "Signal Iduna Park",
       "citta": "Aue",
       "paese": "Germany"
      },
-     "quote": [
-      2.7,
-      3.75,
-      2.4
+     "quote": null,
+     "statistiche": {
+      "tiri": [
+       9,
+       11
+      ],
+      "in_porta": [
+       5,
+       4
+      ],
+      "corner": [
+       4,
+       6
+      ],
+      "falli": [
+       11,
+       9
+      ],
+      "gialli": [
+       1,
+       3
+      ],
+      "rossi": [
+       0,
+       0
+      ],
+      "possesso": [
+       57.4,
+       42.6
+      ],
+      "passaggi": [
+       600,
+       439
+      ],
+      "parate": [
+       2,
+       3
+      ]
+     },
+     "gol": [
+      {
+       "minuto": "44'",
+       "squadra": "Internazionale",
+       "marcatore": "Federico Dimarco",
+       "assist": "Lautaro Martínez",
+       "tipo": "Goal"
+      },
+      {
+       "minuto": "63'",
+       "squadra": "Borussia Dortmund",
+       "marcatore": "Serhou Guirassy",
+       "assist": null,
+       "tipo": "Penalty - Scored"
+      },
+      {
+       "minuto": "90'+5'",
+       "squadra": "Borussia Dortmund",
+       "marcatore": "Maximilian Beier",
+       "assist": "Fábio Silva",
+       "tipo": "Goal"
+      }
      ],
-     "statistiche": null,
-     "gol": [],
-     "cartellini": [],
-     "formazioni": {}
+     "cartellini": [
+      {
+       "minuto": "42'",
+       "squadra": "Internazionale",
+       "giocatore": "Manuel Akanji",
+       "rosso": false
+      },
+      {
+       "minuto": "45'+2'",
+       "squadra": "Borussia Dortmund",
+       "giocatore": "Joey Veerman",
+       "rosso": false
+      },
+      {
+       "minuto": "60'",
+       "squadra": "Internazionale",
+       "giocatore": "Josep Martínez",
+       "rosso": false
+      },
+      {
+       "minuto": "63'",
+       "squadra": "Internazionale",
+       "giocatore": "Nicolò Barella",
+       "rosso": false
+      }
+     ],
+     "formazioni": {
+      "home": {
+       "squadra": "Borussia Dortmund",
+       "modulo": "3-5-2",
+       "giocatori": [
+        {
+         "nome": "Gregor Kobel",
+         "maglia": "1",
+         "ruolo": "G",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Filippo Mané",
+         "maglia": "39",
+         "ruolo": "CD",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Nico Schlotterbeck",
+         "maglia": "4",
+         "ruolo": "CD-L",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Kouakou Gadou",
+         "maglia": "22",
+         "ruolo": "CD-R",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Felix Nmecha",
+         "maglia": "8",
+         "ruolo": "CM-L",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Carney Chukwuemeka",
+         "maglia": "17",
+         "ruolo": "CM-R",
+         "titolare": true,
+         "entrato": false,
+         "uscito": true
+        },
+        {
+         "nome": "Joey Veerman",
+         "maglia": "25",
+         "ruolo": "AM",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Ramy Bensebaini",
+         "maglia": "5",
+         "ruolo": "LM",
+         "titolare": true,
+         "entrato": false,
+         "uscito": true
+        },
+        {
+         "nome": "Julian Ryerson",
+         "maglia": "26",
+         "ruolo": "RM",
+         "titolare": true,
+         "entrato": false,
+         "uscito": true
+        },
+        {
+         "nome": "Serhou Guirassy",
+         "maglia": "9",
+         "ruolo": "CF-L",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Ethan Nwaneri",
+         "maglia": "18",
+         "ruolo": "CF-R",
+         "titolare": true,
+         "entrato": false,
+         "uscito": true
+        },
+        {
+         "nome": "Miguel Adje",
+         "maglia": "47",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Jobe Bellingham",
+         "maglia": "7",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": true,
+         "uscito": false
+        },
+        {
+         "nome": "Patrick Drewes",
+         "maglia": "30",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Fábio Silva",
+         "maglia": "21",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": true,
+         "uscito": false
+        },
+        {
+         "nome": "Maximilian Beier",
+         "maglia": "14",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": true,
+         "uscito": false
+        },
+        {
+         "nome": "Enzo De Pina Duarte Dos Santos",
+         "maglia": "44",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Alexander Meyer",
+         "maglia": "33",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Mathis Albert",
+         "maglia": "41",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Kauã Prates",
+         "maglia": "36",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Jan-Luca Riedl",
+         "maglia": "42",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": true,
+         "uscito": false
+        }
+       ]
+      },
+      "away": {
+       "squadra": "Internazionale",
+       "modulo": "3-5-2",
+       "giocatori": [
+        {
+         "nome": "Josep Martínez",
+         "maglia": "1",
+         "ruolo": "G",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Manuel Akanji",
+         "maglia": "25",
+         "ruolo": "CD",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Yann Bisseck",
+         "maglia": "31",
+         "ruolo": "CD-L",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Benjamin Pavard",
+         "maglia": "28",
+         "ruolo": "CD-R",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Petar Sucic",
+         "maglia": "8",
+         "ruolo": "CM-L",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Nicolò Barella",
+         "maglia": "23",
+         "ruolo": "CM-R",
+         "titolare": true,
+         "entrato": false,
+         "uscito": true
+        },
+        {
+         "nome": "Piotr Zielinski",
+         "maglia": "7",
+         "ruolo": "AM",
+         "titolare": true,
+         "entrato": false,
+         "uscito": true
+        },
+        {
+         "nome": "Federico Dimarco",
+         "maglia": "32",
+         "ruolo": "LM",
+         "titolare": true,
+         "entrato": false,
+         "uscito": true
+        },
+        {
+         "nome": "Andy Diouf",
+         "maglia": "17",
+         "ruolo": "RM",
+         "titolare": true,
+         "entrato": false,
+         "uscito": true
+        },
+        {
+         "nome": "Marcus Thuram",
+         "maglia": "9",
+         "ruolo": "CF-L",
+         "titolare": true,
+         "entrato": false,
+         "uscito": true
+        },
+        {
+         "nome": "Lautaro Martínez",
+         "maglia": "10",
+         "ruolo": "CF-R",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Raffaele Di Gennaro",
+         "maglia": "12",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Curtis Jones",
+         "maglia": "21",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Aleksandar Stankovic",
+         "maglia": "5",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": true,
+         "uscito": false
+        },
+        {
+         "nome": "Francesco Stante",
+         "maglia": "45",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Ange-Yoan Bonny",
+         "maglia": "14",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Luis Henrique",
+         "maglia": "11",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": true,
+         "uscito": false
+        },
+        {
+         "nome": "Djed Spence",
+         "maglia": "99",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": true,
+         "uscito": false
+        },
+        {
+         "nome": "John Stones",
+         "maglia": "6",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Pio Esposito",
+         "maglia": "94",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": true,
+         "uscito": false
+        },
+        {
+         "nome": "Leonardo Bovio",
+         "maglia": "46",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Henrikh Mkhitaryan",
+         "maglia": "22",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": true,
+         "uscito": false
+        },
+        {
+         "nome": "Ivan Provedel",
+         "maglia": "49",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        }
+       ]
+      }
+     }
     },
     {
      "id": "liverpool-porto",
@@ -49864,26 +52980,497 @@
      "data": "2026-12-09",
      "ora": "21:00",
      "fase": "Fase a girone unico",
-     "giocata": false,
+     "giocata": true,
      "rinviata": false,
      "senza_risultato": false,
-     "gol_casa": null,
-     "gol_ospite": null,
+     "gol_casa": 1,
+     "gol_ospite": 2,
      "rigori": null,
      "stadio": {
       "nome": "Anfield",
       "citta": "Liverpool",
       "paese": "England"
      },
-     "quote": [
-      1.488,
-      4.6,
-      6.0
+     "quote": null,
+     "statistiche": {
+      "tiri": [
+       21,
+       14
+      ],
+      "in_porta": [
+       7,
+       3
+      ],
+      "corner": [
+       8,
+       3
+      ],
+      "falli": [
+       16,
+       9
+      ],
+      "gialli": [
+       3,
+       4
+      ],
+      "rossi": [
+       0,
+       0
+      ],
+      "possesso": [
+       58.8,
+       41.2
+      ],
+      "passaggi": [
+       421,
+       297
+      ],
+      "parate": [
+       1,
+       6
+      ]
+     },
+     "gol": [
+      {
+       "minuto": "60'",
+       "squadra": "Liverpool",
+       "marcatore": "Florian Wirtz",
+       "assist": "Bradley Barcola",
+       "tipo": "Goal"
+      },
+      {
+       "minuto": "80'",
+       "squadra": "FC Porto",
+       "marcatore": "Pepê",
+       "assist": null,
+       "tipo": "Goal"
+      },
+      {
+       "minuto": "89'",
+       "squadra": "FC Porto",
+       "marcatore": "Borja Sainz",
+       "assist": null,
+       "tipo": "Goal - Volley"
+      }
      ],
-     "statistiche": null,
-     "gol": [],
-     "cartellini": [],
-     "formazioni": {}
+     "cartellini": [
+      {
+       "minuto": "16'",
+       "squadra": "Liverpool",
+       "giocatore": "Jérémy Jacquet",
+       "rosso": false
+      },
+      {
+       "minuto": "39'",
+       "squadra": "FC Porto",
+       "giocatore": "Pablo Rosario",
+       "rosso": false
+      },
+      {
+       "minuto": "64'",
+       "squadra": "Liverpool",
+       "giocatore": "Rio Ngumoha",
+       "rosso": false
+      },
+      {
+       "minuto": "73'",
+       "squadra": "FC Porto",
+       "giocatore": "Jakub Kiwior",
+       "rosso": false
+      },
+      {
+       "minuto": "78'",
+       "squadra": "FC Porto",
+       "giocatore": "Alberto Costa",
+       "rosso": false
+      },
+      {
+       "minuto": "90'",
+       "squadra": "FC Porto",
+       "giocatore": "Borja Sainz",
+       "rosso": false
+      },
+      {
+       "minuto": "90'",
+       "squadra": "Liverpool",
+       "giocatore": "Alisson Becker",
+       "rosso": false
+      }
+     ],
+     "formazioni": {
+      "home": {
+       "squadra": "Liverpool",
+       "modulo": "4-2-3-1",
+       "giocatori": [
+        {
+         "nome": "Alisson Becker",
+         "maglia": "1",
+         "ruolo": "G",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Jérémy Jacquet",
+         "maglia": "5",
+         "ruolo": "CD-L",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Ronald Araujo",
+         "maglia": "33",
+         "ruolo": "CD-R",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Kostas Tsimikas",
+         "maglia": "21",
+         "ruolo": "LB",
+         "titolare": true,
+         "entrato": false,
+         "uscito": true
+        },
+        {
+         "nome": "Joe Gomez",
+         "maglia": "2",
+         "ruolo": "RB",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Florian Wirtz",
+         "maglia": "7",
+         "ruolo": "AM",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Trey Nyoni",
+         "maglia": "42",
+         "ruolo": "LM",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Alexis Mac Allister",
+         "maglia": "10",
+         "ruolo": "RM",
+         "titolare": true,
+         "entrato": false,
+         "uscito": true
+        },
+        {
+         "nome": "Lewis Koumas",
+         "maglia": "67",
+         "ruolo": "F",
+         "titolare": true,
+         "entrato": false,
+         "uscito": true
+        },
+        {
+         "nome": "Bradley Barcola",
+         "maglia": "29",
+         "ruolo": "AM-L",
+         "titolare": true,
+         "entrato": false,
+         "uscito": true
+        },
+        {
+         "nome": "Rio Ngumoha",
+         "maglia": "73",
+         "ruolo": "AM-R",
+         "titolare": true,
+         "entrato": false,
+         "uscito": true
+        },
+        {
+         "nome": "James McConnell",
+         "maglia": "53",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Jeremie Frimpong",
+         "maglia": "30",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Luke Chambers",
+         "maglia": "44",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Dominik Szoboszlai",
+         "maglia": "8",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": true,
+         "uscito": false
+        },
+        {
+         "nome": "Cody Gakpo",
+         "maglia": "18",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": true,
+         "uscito": false
+        },
+        {
+         "nome": "Alexander Isak",
+         "maglia": "9",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": true,
+         "uscito": false
+        },
+        {
+         "nome": "Jayden Danns",
+         "maglia": "76",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Giorgi Mamardashvili",
+         "maglia": "25",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Freddie Woodman",
+         "maglia": "28",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Víctor Muñoz",
+         "maglia": "23",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": true,
+         "uscito": false
+        },
+        {
+         "nome": "Milos Kerkez",
+         "maglia": "6",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": true,
+         "uscito": false
+        }
+       ]
+      },
+      "away": {
+       "squadra": "FC Porto",
+       "modulo": "4-3-3",
+       "giocatori": [
+        {
+         "nome": "Diogo Costa",
+         "maglia": "99",
+         "ruolo": "G",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Jakub Kiwior",
+         "maglia": "4",
+         "ruolo": "CD-L",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Jan Bednarek",
+         "maglia": "5",
+         "ruolo": "CD-R",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Zaidu Sanusi",
+         "maglia": "12",
+         "ruolo": "LB",
+         "titolare": true,
+         "entrato": false,
+         "uscito": true
+        },
+        {
+         "nome": "Alberto Costa",
+         "maglia": "20",
+         "ruolo": "RB",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Pablo Rosario",
+         "maglia": "13",
+         "ruolo": "CM",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Gabri Veiga",
+         "maglia": "10",
+         "ruolo": "LM",
+         "titolare": true,
+         "entrato": false,
+         "uscito": true
+        },
+        {
+         "nome": "Victor Froholdt",
+         "maglia": "8",
+         "ruolo": "RM",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Samu Aghehowa",
+         "maglia": "9",
+         "ruolo": "F",
+         "titolare": true,
+         "entrato": false,
+         "uscito": true
+        },
+        {
+         "nome": "Pepê",
+         "maglia": "11",
+         "ruolo": "LF",
+         "titolare": true,
+         "entrato": false,
+         "uscito": true
+        },
+        {
+         "nome": "William Gomes",
+         "maglia": "7",
+         "ruolo": "RF",
+         "titolare": true,
+         "entrato": false,
+         "uscito": true
+        },
+        {
+         "nome": "André Silva",
+         "maglia": "19",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": true,
+         "uscito": false
+        },
+        {
+         "nome": "Oskar Pietuszewski",
+         "maglia": "77",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": true,
+         "uscito": false
+        },
+        {
+         "nome": "Souza",
+         "maglia": "33",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Seko Fofana",
+         "maglia": "42",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": true,
+         "uscito": false
+        },
+        {
+         "nome": "Nehuén Pérez",
+         "maglia": "18",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Alan Varela",
+         "maglia": "22",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Martim Fernandes",
+         "maglia": "52",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": true,
+         "uscito": false
+        },
+        {
+         "nome": "Moura",
+         "maglia": "74",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Hwang In-Beom",
+         "maglia": "16",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Borja Sainz",
+         "maglia": "17",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": true,
+         "uscito": false
+        },
+        {
+         "nome": "Cláudio Ramos",
+         "maglia": "14",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "João Costa",
+         "maglia": "24",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        }
+       ]
+      }
+     }
     },
     {
      "id": "lens-bodo-glimt",
@@ -49897,26 +53484,460 @@
      "data": "2026-12-09",
      "ora": "21:00",
      "fase": "Fase a girone unico",
-     "giocata": false,
+     "giocata": true,
      "rinviata": false,
      "senza_risultato": false,
-     "gol_casa": null,
-     "gol_ospite": null,
+     "gol_casa": 4,
+     "gol_ospite": 0,
      "rigori": null,
      "stadio": {
       "nome": "Stade Bollaert-Delelis",
       "citta": "Lens",
       "paese": "France"
      },
-     "quote": [
-      2.5,
-      3.8,
-      2.6
+     "quote": null,
+     "statistiche": {
+      "tiri": [
+       14,
+       12
+      ],
+      "in_porta": [
+       7,
+       2
+      ],
+      "corner": [
+       3,
+       6
+      ],
+      "falli": [
+       9,
+       13
+      ],
+      "gialli": [
+       0,
+       1
+      ],
+      "rossi": [
+       0,
+       0
+      ],
+      "possesso": [
+       50,
+       50
+      ],
+      "passaggi": [
+       475,
+       475
+      ],
+      "parate": [
+       2,
+       3
+      ]
+     },
+     "gol": [
+      {
+       "minuto": "20'",
+       "squadra": "Lens",
+       "marcatore": "Florian Thauvin",
+       "assist": "Florian Sotoca",
+       "tipo": "Goal"
+      },
+      {
+       "minuto": "34'",
+       "squadra": "Lens",
+       "marcatore": "Franjo Ivanovic",
+       "assist": "Florian Thauvin",
+       "tipo": "Goal - Header"
+      },
+      {
+       "minuto": "61'",
+       "squadra": "Lens",
+       "marcatore": "Andrija Bulatovic",
+       "assist": "Florian Thauvin",
+       "tipo": "Goal"
+      },
+      {
+       "minuto": "68'",
+       "squadra": "Lens",
+       "marcatore": "Florian Thauvin",
+       "assist": "Matthieu Udol",
+       "tipo": "Goal"
+      }
      ],
-     "statistiche": null,
-     "gol": [],
-     "cartellini": [],
-     "formazioni": {}
+     "cartellini": [
+      {
+       "minuto": "39'",
+       "squadra": "Bodo/Glimt",
+       "giocatore": "Odin Bjørtuft",
+       "rosso": false
+      }
+     ],
+     "formazioni": {
+      "home": {
+       "squadra": "Lens",
+       "modulo": "3-4-3",
+       "giocatori": [
+        {
+         "nome": "Robin Risser",
+         "maglia": "40",
+         "ruolo": "G",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Samson Baidoo",
+         "maglia": "6",
+         "ruolo": "CD",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Jean-Clair Todibo",
+         "maglia": "20",
+         "ruolo": "CD-L",
+         "titolare": true,
+         "entrato": false,
+         "uscito": true
+        },
+        {
+         "nome": "Pierre Ganiou",
+         "maglia": "25",
+         "ruolo": "CD-R",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Yassine Titraoui",
+         "maglia": "8",
+         "ruolo": "CM-L",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Andrija Bulatovic",
+         "maglia": "5",
+         "ruolo": "CM-R",
+         "titolare": true,
+         "entrato": false,
+         "uscito": true
+        },
+        {
+         "nome": "Matthieu Udol",
+         "maglia": "14",
+         "ruolo": "LM",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Saud Abdulhamid",
+         "maglia": "23",
+         "ruolo": "RM",
+         "titolare": true,
+         "entrato": false,
+         "uscito": true
+        },
+        {
+         "nome": "Florian Sotoca",
+         "maglia": "7",
+         "ruolo": "F",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Franjo Ivanovic",
+         "maglia": "29",
+         "ruolo": "CF-L",
+         "titolare": true,
+         "entrato": false,
+         "uscito": true
+        },
+        {
+         "nome": "Florian Thauvin",
+         "maglia": "10",
+         "ruolo": "CF-R",
+         "titolare": true,
+         "entrato": false,
+         "uscito": true
+        },
+        {
+         "nome": "Thorgan Hazard",
+         "maglia": "9",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Ruben Aguilar",
+         "maglia": "2",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": true,
+         "uscito": false
+        },
+        {
+         "nome": "Régis Gurtner",
+         "maglia": "1",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Mezian Soares",
+         "maglia": "38",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Junior Kadile",
+         "maglia": "28",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Michal Skoras",
+         "maglia": "22",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Abdallah Sima",
+         "maglia": "19",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": true,
+         "uscito": false
+        },
+        {
+         "nome": "Michaël Cuisance",
+         "maglia": "27",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Kyllian Antonio",
+         "maglia": "32",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": true,
+         "uscito": false
+        },
+        {
+         "nome": "Amadou Haidara",
+         "maglia": "21",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": true,
+         "uscito": false
+        },
+        {
+         "nome": "Jonathan Gradit",
+         "maglia": "24",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": true,
+         "uscito": false
+        },
+        {
+         "nome": "Mathieu Gorgelin",
+         "maglia": "16",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        }
+       ]
+      },
+      "away": {
+       "squadra": "Bodo/Glimt",
+       "modulo": "4-3-3",
+       "giocatori": [
+        {
+         "nome": "Nikita Haykin",
+         "maglia": "12",
+         "ruolo": "G",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Haitam Aleesami",
+         "maglia": "5",
+         "ruolo": "CD-L",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Odin Bjørtuft",
+         "maglia": "4",
+         "ruolo": "CD-R",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Fredrik André Bjørkan",
+         "maglia": "15",
+         "ruolo": "LB",
+         "titolare": true,
+         "entrato": false,
+         "uscito": true
+        },
+        {
+         "nome": "Fredrik Sjøvold",
+         "maglia": "20",
+         "ruolo": "RB",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Patrick Berg",
+         "maglia": "7",
+         "ruolo": "CM",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Sondre Brunstad Fet",
+         "maglia": "19",
+         "ruolo": "LM",
+         "titolare": true,
+         "entrato": false,
+         "uscito": true
+        },
+        {
+         "nome": "Sondre Auklend",
+         "maglia": "8",
+         "ruolo": "RM",
+         "titolare": true,
+         "entrato": false,
+         "uscito": true
+        },
+        {
+         "nome": "Ola Brynhildsen",
+         "maglia": "17",
+         "ruolo": "F",
+         "titolare": true,
+         "entrato": false,
+         "uscito": true
+        },
+        {
+         "nome": "Jens Petter Hauge",
+         "maglia": "10",
+         "ruolo": "LF",
+         "titolare": true,
+         "entrato": false,
+         "uscito": true
+        },
+        {
+         "nome": "Ole Didrik Blomberg",
+         "maglia": "11",
+         "ruolo": "RF",
+         "titolare": true,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Jostein Gundersen",
+         "maglia": "6",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Joshua Kitolano",
+         "maglia": "16",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": true,
+         "uscito": false
+        },
+        {
+         "nome": "Magnus Riisnaes",
+         "maglia": "23",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Isak Dybvik Määttä",
+         "maglia": "25",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": true,
+         "uscito": false
+        },
+        {
+         "nome": "Martin Lund Andersen",
+         "maglia": "43",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Villads Nielsen",
+         "maglia": "2",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        },
+        {
+         "nome": "Joel Mvuka",
+         "maglia": "22",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": true,
+         "uscito": false
+        },
+        {
+         "nome": "Ulrik Saltnes",
+         "maglia": "14",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": true,
+         "uscito": false
+        },
+        {
+         "nome": "Andreas Helmersen",
+         "maglia": "9",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": true,
+         "uscito": false
+        },
+        {
+         "nome": "Isak Sjong",
+         "maglia": "45",
+         "ruolo": "SUB",
+         "titolare": false,
+         "entrato": false,
+         "uscito": false
+        }
+       ]
+      }
+     }
     },
     {
      "id": "galatasaray-feyenoord",
@@ -95970,9 +99991,9 @@
       "paese": "Netherlands"
      },
      "quote": [
-      1.4,
-      5.25,
-      7.0
+      1.435,
+      5.0,
+      6.5
      ],
      "statistiche": null,
      "gol": [],
@@ -96003,9 +100024,9 @@
       "paese": "France"
      },
      "quote": [
-      2.25,
+      2.4,
       3.6,
-      3.1
+      2.85
      ],
      "statistiche": null,
      "gol": [],
@@ -96069,9 +100090,9 @@
       "paese": "France"
      },
      "quote": [
-      1.741,
-      4.0,
-      4.4
+      1.769,
+      4.1,
+      4.3
      ],
      "statistiche": null,
      "gol": [],
@@ -96168,9 +100189,9 @@
       "paese": "Armenia"
      },
      "quote": [
-      6.5,
+      6.0,
       5.25,
-      1.417
+      1.435
      ],
      "statistiche": null,
      "gol": [],
@@ -96234,9 +100255,9 @@
       "paese": "France"
      },
      "quote": [
-      2.3,
-      3.5,
-      3.05
+      2.45,
+      3.45,
+      2.9
      ],
      "statistiche": null,
      "gol": [],
@@ -96300,9 +100321,9 @@
       "paese": "England"
      },
      "quote": [
-      1.25,
+      1.263,
       6.5,
-      10.5
+      10.0
      ],
      "statistiche": null,
      "gol": [],
@@ -96366,9 +100387,9 @@
       "paese": "Spain"
      },
      "quote": [
-      1.154,
-      8.5,
-      16.0
+      1.133,
+      9.5,
+      18.0
      ],
      "statistiche": null,
      "gol": [],
@@ -96399,9 +100420,9 @@
       "paese": "Portugal"
      },
      "quote": [
-      1.143,
-      9.5,
-      15.0
+      1.133,
+      10.0,
+      16.0
      ],
      "statistiche": null,
      "gol": [],
@@ -96432,9 +100453,9 @@
       "paese": "Germany"
      },
      "quote": [
-      1.5,
-      4.9,
-      5.75
+      1.465,
+      5.0,
+      6.0
      ],
      "statistiche": null,
      "gol": [],
@@ -96465,8 +100486,8 @@
       "paese": "Italy"
      },
      "quote": [
-      1.769,
-      3.9,
+      1.8,
+      3.75,
       4.5
      ],
      "statistiche": null,
@@ -133558,9 +137579,9 @@
       "paese": "Latvia"
      },
      "quote": [
-      5.25,
-      4.3,
-      1.606
+      6.0,
+      4.6,
+      1.513
      ],
      "statistiche": null,
      "gol": [],
@@ -133592,8 +137613,8 @@
      },
      "quote": [
       4.0,
-      3.8,
-      1.87
+      3.85,
+      1.833
      ],
      "statistiche": null,
      "gol": [],
@@ -133657,9 +137678,9 @@
       "paese": "Türkiye"
      },
      "quote": [
-      1.476,
-      5.0,
-      6.0
+      1.426,
+      5.25,
+      6.5
      ],
      "statistiche": null,
      "gol": [],
@@ -133690,9 +137711,9 @@
       "paese": "Norway"
      },
      "quote": [
-      4.0,
-      3.85,
-      1.87
+      4.1,
+      3.95,
+      1.833
      ],
      "statistiche": null,
      "gol": [],
@@ -133786,8 +137807,8 @@
      },
      "quote": [
       1.87,
-      3.85,
-      4.0
+      3.9,
+      3.95
      ],
      "statistiche": null,
      "gol": [],
@@ -133818,9 +137839,9 @@
       "paese": "Sweden"
      },
      "quote": [
-      2.55,
+      2.45,
       3.4,
-      2.8
+      2.9
      ],
      "statistiche": null,
      "gol": [],
@@ -133851,8 +137872,8 @@
       "paese": "Albania"
      },
      "quote": [
-      1.8,
-      3.8,
+      1.769,
+      3.85,
       4.5
      ],
      "statistiche": null,
@@ -133885,8 +137906,8 @@
      },
      "quote": [
       3.45,
-      3.8,
-      2.05
+      3.85,
+      2.0
      ],
      "statistiche": null,
      "gol": [],
@@ -133950,9 +137971,9 @@
       "paese": "Croatia"
      },
      "quote": [
-      2.3,
+      2.35,
       3.45,
-      3.1
+      3.05
      ],
      "statistiche": null,
      "gol": [],
@@ -134049,9 +138070,9 @@
       "paese": "Denmark"
      },
      "quote": [
-      3.5,
-      3.55,
-      2.1
+      3.3,
+      3.65,
+      2.15
      ],
      "statistiche": null,
      "gol": [],
