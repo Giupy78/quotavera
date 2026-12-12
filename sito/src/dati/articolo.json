@@ -1,23 +1,8 @@
 {
  "data": "2026-12-12",
- "partite_in_programma": 345,
+ "partite_in_programma": 340,
  "campionati": 22,
  "sorprese": [
-  {
-   "campionato": "League One",
-   "bandiera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-   "slug": "league-one",
-   "data": "2026-11-21",
-   "casa": "Reading",
-   "ospite": "Bromley",
-   "gol_casa": 0,
-   "gol_ospite": 1,
-   "in_porta_casa": 13,
-   "in_porta_ospite": 2,
-   "vincitore": "Bromley",
-   "perdente": "Reading",
-   "scarto_tiri": 11
-  },
   {
    "campionato": "National League",
    "bandiera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
@@ -92,6 +77,21 @@
    "vincitore": "Sparta Rotterdam",
    "perdente": "Groningen",
    "scarto_tiri": 6
+  },
+  {
+   "campionato": "Serie A",
+   "bandiera": "🇮🇹",
+   "slug": "serie-a",
+   "data": "2026-11-07",
+   "casa": "Cagliari",
+   "ospite": "Frosinone",
+   "gol_casa": 1,
+   "gol_ospite": 0,
+   "in_porta_casa": 4,
+   "in_porta_ospite": 9,
+   "vincitore": "Cagliari",
+   "perdente": "Frosinone",
+   "scarto_tiri": 5
   }
  ],
  "segnano_piu_di_quanto_creano": [
@@ -568,8 +568,8 @@
    "gol_subiti": 1.9,
    "gol_totali": 19,
    "in_porta_totali": 91,
-   "attesi_dai_tiri": 30.2,
-   "scarto_conversione": -11.2,
+   "attesi_dai_tiri": 30.1,
+   "scarto_conversione": -11.1,
    "vantaggio_casa": 0.29,
    "casa": {
     "partite": 9,
@@ -881,17 +881,6 @@
    "margine": 0.1112
   },
   {
-   "campionato": "Serie A",
-   "bandiera": "🇮🇹",
-   "slug": "serie-a",
-   "id": "torino-cagliari",
-   "casa": "Torino",
-   "ospite": "Cagliari",
-   "data": "2026-12-20",
-   "ora": "15:00",
-   "margine": 0.1111
-  },
-  {
    "campionato": "Bundesliga",
    "bandiera": "🇩🇪",
    "slug": "bundesliga",
@@ -914,15 +903,26 @@
    "margine": 0.1088
   },
   {
-   "campionato": "Serie A",
-   "bandiera": "🇮🇹",
-   "slug": "serie-a",
-   "id": "venezia-monza",
-   "casa": "Venezia",
-   "ospite": "Monza",
+   "campionato": "Bundesliga",
+   "bandiera": "🇩🇪",
+   "slug": "bundesliga",
+   "id": "freiburg-stuttgart",
+   "casa": "Freiburg",
+   "ospite": "Stuttgart",
    "data": "2026-12-20",
-   "ora": "15:00",
-   "margine": 0.1024
+   "ora": "15:30",
+   "margine": 0.1014
+  },
+  {
+   "campionato": "Super League",
+   "bandiera": "🇬🇷",
+   "slug": "super-league-grecia",
+   "id": "kifisia-ofi-crete",
+   "casa": "Kifisia",
+   "ospite": "OFI Crete",
+   "data": "2026-12-14",
+   "ora": "18:00",
+   "margine": 0.1014
   }
  ],
  "partite_meno_care": [
