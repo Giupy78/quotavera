@@ -1,4 +1,1491 @@
 {
+ "401875513": {
+  "cartellini": [
+   {
+    "giocatore": "Nolhan Courtens",
+    "minuto": "47'",
+    "rosso": false,
+    "squadra": "Heerenveen"
+   },
+   {
+    "giocatore": "Thibo Baeten",
+    "minuto": "80'",
+    "rosso": false,
+    "squadra": "Go Ahead Eagles"
+   },
+   {
+    "giocatore": "Dirk Proper",
+    "minuto": "81'",
+    "rosso": false,
+    "squadra": "Heerenveen"
+   },
+   {
+    "giocatore": "Tomas Galvez",
+    "minuto": "86'",
+    "rosso": false,
+    "squadra": "Go Ahead Eagles"
+   }
+  ],
+  "casa": "Heerenveen",
+  "data": "2026-12-12",
+  "formazioni": {
+   "away": {
+    "giocatori": [
+     {
+      "entrato": false,
+      "maglia": "24",
+      "nome": "Jasper Cillessen",
+      "ruolo": "G",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "4",
+      "nome": "Joris Kramer",
+      "ruolo": "CD-L",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "26",
+      "nome": "Julius Dirksen",
+      "ruolo": "CD-R",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "23",
+      "nome": "Thibo Baeten",
+      "ruolo": "LB",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "2",
+      "nome": "Alfons Sampsted",
+      "ruolo": "RB",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "16",
+      "nome": "Victor Edvardsen",
+      "ruolo": "AM",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "34",
+      "nome": "Yassir Rahmouni",
+      "ruolo": "LM",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "15",
+      "nome": "Robbin Weijenberg",
+      "ruolo": "RM",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "29",
+      "nome": "Erik Flataker",
+      "ruolo": "F",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "17",
+      "nome": "Mathis Suray",
+      "ruolo": "AM-L",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "10",
+      "nome": "Sören Tengstedt",
+      "ruolo": "AM-R",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "3",
+      "nome": "Gerrit Nauber",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "33",
+      "nome": "Nando Verdoni",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "32",
+      "nome": "Ofosu Boakye",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "20",
+      "nome": "Eus Waayers",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "27",
+      "nome": "Tomas Galvez",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "1",
+      "nome": "Kjetil Haug",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "35",
+      "nome": "Terence Lantveld",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "25",
+      "nome": "Giovanni van Zwam",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "6",
+      "nome": "Tino Jukić",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "19",
+      "nome": "Senne Stempher",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "11",
+      "nome": "Oskar Siira Sivertsen",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "8",
+      "nome": "Evert Linthorst",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     }
+    ],
+    "modulo": "4-2-3-1",
+    "squadra": "Go Ahead Eagles"
+   },
+   "home": {
+    "giocatori": [
+     {
+      "entrato": false,
+      "maglia": "1",
+      "nome": "Bernt Klaverboer",
+      "ruolo": "G",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "2",
+      "nome": "Mees Hilgers",
+      "ruolo": "CD-L",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "4",
+      "nome": "Sam Kersten",
+      "ruolo": "CD-R",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "19",
+      "nome": "Vasilios Zagaritis",
+      "ruolo": "LB",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "45",
+      "nome": "Oliver Braude",
+      "ruolo": "RB",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "14",
+      "nome": "Levi Smans",
+      "ruolo": "AM",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "8",
+      "nome": "Nolhan Courtens",
+      "ruolo": "LM",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "6",
+      "nome": "Dirk Proper",
+      "ruolo": "RM",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "9",
+      "nome": "Dylan Vente",
+      "ruolo": "F",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "10",
+      "nome": "Ringo Meerveld",
+      "ruolo": "AM-L",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "20",
+      "nome": "Jacob Trenskow",
+      "ruolo": "AM-R",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": true,
+      "maglia": "7",
+      "nome": "Maxence Rivera",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "21",
+      "nome": "Marko Farji",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "17",
+      "nome": "Roberts Uldrikis",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "44",
+      "nome": "Andries Noppert",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "16",
+      "nome": "Marcus Linday",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "23",
+      "nome": "Darling Bladi",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "15",
+      "nome": "Mats Egbring",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "30",
+      "nome": "Timo Schreuder",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "29",
+      "nome": "Lanroy Machine",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "49",
+      "nome": "Anass Bouziane",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "11",
+      "nome": "Luca Oyen",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "28",
+      "nome": "Hristiyan Petrov",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     }
+    ],
+    "modulo": "4-2-3-1",
+    "squadra": "Heerenveen"
+   }
+  },
+  "gol": [
+   {
+    "assist": "Levi Smans",
+    "marcatore": "Dylan Vente",
+    "minuto": "56'",
+    "squadra": "Heerenveen",
+    "tipo": "Goal"
+   },
+   {
+    "assist": "Luca Oyen",
+    "marcatore": "Maxence Rivera",
+    "minuto": "77'",
+    "squadra": "Heerenveen",
+    "tipo": "Goal"
+   },
+   {
+    "assist": null,
+    "marcatore": "Jacob Trenskow",
+    "minuto": "88'",
+    "squadra": "Heerenveen",
+    "tipo": "Penalty - Scored"
+   }
+  ],
+  "gol_casa": 3,
+  "gol_ospite": 0,
+  "id": "401875513",
+  "ospite": "Go Ahead Eagles",
+  "stadio": {
+   "citta": "Heerenveen",
+   "nome": "Abe Lenstra Stadion",
+   "paese": "Netherlands"
+  },
+  "stat": {
+   "contrasti": [
+    9.0,
+    8.0
+   ],
+   "contrasti_riusciti": [
+    5.0,
+    3.0
+   ],
+   "corner": [
+    4.0,
+    4.0
+   ],
+   "cross": [
+    9.0,
+    15.0
+   ],
+   "cross_riusciti": [
+    1.0,
+    2.0
+   ],
+   "falli": [
+    8.0,
+    9.0
+   ],
+   "fuorigioco": [
+    0.0,
+    0.0
+   ],
+   "gialli": [
+    2.0,
+    2.0
+   ],
+   "in_porta": [
+    6.0,
+    3.0
+   ],
+   "intercetti": [
+    6.0,
+    5.0
+   ],
+   "lanci": [
+    59.0,
+    56.0
+   ],
+   "lanci_riusciti": [
+    25.0,
+    19.0
+   ],
+   "parate": [
+    3.0,
+    3.0
+   ],
+   "passaggi": [
+    444.0,
+    479.0
+   ],
+   "passaggi_riusciti": [
+    377.0,
+    398.0
+   ],
+   "possesso": [
+    47.8,
+    52.2
+   ],
+   "respinte": [
+    13.0,
+    20.0
+   ],
+   "rossi": [
+    0.0,
+    0.0
+   ],
+   "tiri": [
+    17.0,
+    9.0
+   ],
+   "tiri_respinti": [
+    5.0,
+    2.0
+   ]
+  }
+ },
+ "401875515": {
+  "cartellini": [
+   {
+    "giocatore": "Irakli Yegoian",
+    "minuto": "28'",
+    "rosso": false,
+    "squadra": "Excelsior"
+   },
+   {
+    "giocatore": "Glenn Bijl",
+    "minuto": "66'",
+    "rosso": false,
+    "squadra": "Excelsior"
+   }
+  ],
+  "casa": "PEC Zwolle",
+  "data": "2026-12-12",
+  "formazioni": {
+   "away": {
+    "giocatori": [
+     {
+      "entrato": false,
+      "maglia": "1",
+      "nome": "Stijn van Gassel",
+      "ruolo": "G",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "14",
+      "nome": "Jan Plug",
+      "ruolo": "CD-L",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "3",
+      "nome": "Rick Meissen",
+      "ruolo": "CD-R",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "12",
+      "nome": "Kasey Bos",
+      "ruolo": "LB",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "5",
+      "nome": "Glenn Bijl",
+      "ruolo": "RB",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "20",
+      "nome": "Lennard Hartjes",
+      "ruolo": "CM",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "6",
+      "nome": "Daniel Van Vianen",
+      "ruolo": "LM",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "8",
+      "nome": "Irakli Yegoian",
+      "ruolo": "RM",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "9",
+      "nome": "Mario Dominguez",
+      "ruolo": "F",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "30",
+      "nome": "Ágúst Þorsteinsson",
+      "ruolo": "LF",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "7",
+      "nome": "Aymen Sliti",
+      "ruolo": "RF",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": true,
+      "maglia": "24",
+      "nome": "Guilliano Cairo",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "22",
+      "nome": "Osman Turay",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "28",
+      "nome": "Nesto Groen",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "16",
+      "nome": "Celton Biai",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "34",
+      "nome": "Quinten Kraaivanger",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "2",
+      "nome": "Eric Da Silva Moreira",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "18",
+      "nome": "Valentin Sulzbacher",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "15",
+      "nome": "Simon Janssen",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "11",
+      "nome": "Alireza Jahanbakhsh",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "21",
+      "nome": "Ilano Silva Timas",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     }
+    ],
+    "modulo": "4-3-3",
+    "squadra": "Excelsior"
+   },
+   "home": {
+    "giocatori": [
+     {
+      "entrato": false,
+      "maglia": "1",
+      "nome": "Jasper Schendelaar",
+      "ruolo": "G",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "24",
+      "nome": "Nick Viergever",
+      "ruolo": "CD-L",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "28",
+      "nome": "Simon Graves",
+      "ruolo": "CD-R",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "33",
+      "nome": "Damian Van Der Haar",
+      "ruolo": "LB",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "3",
+      "nome": "Olivier Aertssen",
+      "ruolo": "RB",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "7",
+      "nome": "Younes Namli",
+      "ruolo": "AM",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "8",
+      "nome": "Tobias Sommer",
+      "ruolo": "LM",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "37",
+      "nome": "Gilles Van Der Wal",
+      "ruolo": "RM",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "17",
+      "nome": "Sydney van Hooijdonk",
+      "ruolo": "F",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "9",
+      "nome": "Elias Sörensen",
+      "ruolo": "AM-L",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "11",
+      "nome": "Dylan Mbayo",
+      "ruolo": "AM-R",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "22",
+      "nome": "Ibrahim Cissoko",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "25",
+      "nome": "Thijs Oosting",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "4",
+      "nome": "Tijs Velthuis",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "26",
+      "nome": "Jadiel Pereira Da Gama",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "16",
+      "nome": "Tom De Graaff",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "10",
+      "nome": "Koen Kostons",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "6",
+      "nome": "Jan Bürger",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "41",
+      "nome": "Duke Verduin",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "2",
+      "nome": "Sherel Floranus",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     }
+    ],
+    "modulo": "4-2-3-1",
+    "squadra": "PEC Zwolle"
+   }
+  },
+  "gol": [
+   {
+    "assist": "Irakli Yegoian",
+    "marcatore": "Aymen Sliti",
+    "minuto": "2'",
+    "squadra": "Excelsior",
+    "tipo": "Goal"
+   },
+   {
+    "assist": "Irakli Yegoian",
+    "marcatore": "Mario Dominguez",
+    "minuto": "22'",
+    "squadra": "Excelsior",
+    "tipo": "Goal"
+   }
+  ],
+  "gol_casa": 0,
+  "gol_ospite": 2,
+  "id": "401875515",
+  "ospite": "Excelsior",
+  "stadio": {
+   "citta": "Zwolle",
+   "nome": "MAC³PARK Stadion",
+   "paese": "Netherlands"
+  },
+  "stat": {
+   "contrasti": [
+    12.0,
+    12.0
+   ],
+   "contrasti_riusciti": [
+    8.0,
+    9.0
+   ],
+   "corner": [
+    2.0,
+    7.0
+   ],
+   "cross": [
+    21.0,
+    15.0
+   ],
+   "cross_riusciti": [
+    3.0,
+    5.0
+   ],
+   "falli": [
+    3.0,
+    12.0
+   ],
+   "fuorigioco": [
+    0.0,
+    0.0
+   ],
+   "gialli": [
+    0.0,
+    2.0
+   ],
+   "in_porta": [
+    4.0,
+    12.0
+   ],
+   "intercetti": [
+    9.0,
+    12.0
+   ],
+   "lanci": [
+    65.0,
+    87.0
+   ],
+   "lanci_riusciti": [
+    24.0,
+    43.0
+   ],
+   "parate": [
+    8.0,
+    4.0
+   ],
+   "passaggi": [
+    528.0,
+    389.0
+   ],
+   "passaggi_riusciti": [
+    422.0,
+    293.0
+   ],
+   "possesso": [
+    57.9,
+    42.1
+   ],
+   "respinte": [
+    19.0,
+    43.0
+   ],
+   "rossi": [
+    0.0,
+    0.0
+   ],
+   "tiri": [
+    20.0,
+    19.0
+   ],
+   "tiri_respinti": [
+    7.0,
+    2.0
+   ]
+  }
+ },
+ "401875516": {
+  "cartellini": [
+   {
+    "giocatore": "Syb van Ottele",
+    "minuto": "45'+2'",
+    "rosso": false,
+    "squadra": "Fortuna Sittard"
+   },
+   {
+    "giocatore": "Shiloh ’t Zand",
+    "minuto": "59'",
+    "rosso": false,
+    "squadra": "Fortuna Sittard"
+   },
+   {
+    "giocatore": "Nick De Groot",
+    "minuto": "72'",
+    "rosso": false,
+    "squadra": "Fortuna Sittard"
+   },
+   {
+    "giocatore": "Ángel Alarcón",
+    "minuto": "87'",
+    "rosso": false,
+    "squadra": "FC Utrecht"
+   },
+   {
+    "giocatore": "Vasilios Barkas",
+    "minuto": "90'",
+    "rosso": false,
+    "squadra": "FC Utrecht"
+   }
+  ],
+  "casa": "FC Utrecht",
+  "data": "2026-12-12",
+  "formazioni": {
+   "away": {
+    "giocatori": [
+     {
+      "entrato": false,
+      "maglia": "1",
+      "nome": "Luuk Koopmans",
+      "ruolo": "G",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "4",
+      "nome": "Iván Márquez",
+      "ruolo": "CD",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "3",
+      "nome": "Rodrigo Guth",
+      "ruolo": "CD-L",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "6",
+      "nome": "Syb van Ottele",
+      "ruolo": "CD-R",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "38",
+      "nome": "Moussa Gbemou",
+      "ruolo": "CM-L",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "22",
+      "nome": "Shiloh ’t Zand",
+      "ruolo": "CM-R",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "8",
+      "nome": "Jasper Dahlhaus",
+      "ruolo": "LM",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "12",
+      "nome": "Ivo Pinto",
+      "ruolo": "RM",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "9",
+      "nome": "Anthony Descotte",
+      "ruolo": "F",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "7",
+      "nome": "Kristoffer Peterson",
+      "ruolo": "CF-L",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "52",
+      "nome": "Mohamed Ihattaren",
+      "ruolo": "CF-R",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "25",
+      "nome": "Lequincio Zeefuik",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "24",
+      "nome": "Daley Sinkgraven",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "33",
+      "nome": "Kaylen Reitmaier",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "14",
+      "nome": "Sven Simons",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "5",
+      "nome": "Yassin Oukili",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "2",
+      "nome": "Siebe Wylin",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "15",
+      "nome": "Nick De Groot",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "20",
+      "nome": "Edouard Michut",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "31",
+      "nome": "Mattijs Branderhorst",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     }
+    ],
+    "modulo": "3-4-3",
+    "squadra": "Fortuna Sittard"
+   },
+   "home": {
+    "giocatori": [
+     {
+      "entrato": false,
+      "maglia": "1",
+      "nome": "Vasilios Barkas",
+      "ruolo": "G",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "5",
+      "nome": "Nikolas Panagiotou",
+      "ruolo": "CD-L",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "18",
+      "nome": "Jakov Medic",
+      "ruolo": "CD-R",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "92",
+      "nome": "Arthur Zagre",
+      "ruolo": "LB",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "2",
+      "nome": "Siebe Horemans",
+      "ruolo": "RB",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "20",
+      "nome": "Dani de Wit",
+      "ruolo": "AM",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "34",
+      "nome": "Davy van den Berg",
+      "ruolo": "LM",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "8",
+      "nome": "Joris van Overeem",
+      "ruolo": "RM",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "17",
+      "nome": "Sem van Duijn",
+      "ruolo": "F",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "10",
+      "nome": "Yoann Cathline",
+      "ruolo": "AM-L",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "39",
+      "nome": "Nordin Amrabat",
+      "ruolo": "AM-R",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "15",
+      "nome": "Adrian Blake",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "80",
+      "nome": "Marius Broholm",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "38",
+      "nome": "Oualid Agougil",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "3",
+      "nome": "Matisse Didden",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "21",
+      "nome": "Neville Nwankwo",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "23",
+      "nome": "Niklas Vesterlund",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "6",
+      "nome": "Guus Offerhaus",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "30",
+      "nome": "Kevin Paredes",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "27",
+      "nome": "Alonzo Engwanda",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "22",
+      "nome": "Sergio Padt",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "9",
+      "nome": "Artem Stepanov",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "11",
+      "nome": "Ángel Alarcón",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     }
+    ],
+    "modulo": "4-2-3-1",
+    "squadra": "FC Utrecht"
+   }
+  },
+  "gol": [
+   {
+    "assist": "Nordin Amrabat",
+    "marcatore": "Yoann Cathline",
+    "minuto": "6'",
+    "squadra": "FC Utrecht",
+    "tipo": "Goal"
+   }
+  ],
+  "gol_casa": 1,
+  "gol_ospite": 0,
+  "id": "401875516",
+  "ospite": "Fortuna Sittard",
+  "stadio": {
+   "citta": "Utrecht",
+   "nome": "Stadion Galgenwaard",
+   "paese": "Netherlands"
+  },
+  "stat": {
+   "contrasti": [
+    18.0,
+    26.0
+   ],
+   "contrasti_riusciti": [
+    11.0,
+    19.0
+   ],
+   "corner": [
+    8.0,
+    0.0
+   ],
+   "cross": [
+    22.0,
+    6.0
+   ],
+   "cross_riusciti": [
+    8.0,
+    1.0
+   ],
+   "falli": [
+    11.0,
+    19.0
+   ],
+   "fuorigioco": [
+    7.0,
+    5.0
+   ],
+   "gialli": [
+    2.0,
+    3.0
+   ],
+   "in_porta": [
+    6.0,
+    0.0
+   ],
+   "intercetti": [
+    14.0,
+    7.0
+   ],
+   "lanci": [
+    71.0,
+    67.0
+   ],
+   "lanci_riusciti": [
+    39.0,
+    23.0
+   ],
+   "parate": [
+    0.0,
+    4.0
+   ],
+   "passaggi": [
+    497.0,
+    384.0
+   ],
+   "passaggi_riusciti": [
+    392.0,
+    277.0
+   ],
+   "possesso": [
+    57.0,
+    43.0
+   ],
+   "respinte": [
+    9.0,
+    27.0
+   ],
+   "rossi": [
+    0.0,
+    0.0
+   ],
+   "tiri": [
+    10.0,
+    2.0
+   ],
+   "tiri_respinti": [
+    2.0,
+    0.0
+   ]
+  }
+ },
  "401875521": {
   "cartellini": [
    {
