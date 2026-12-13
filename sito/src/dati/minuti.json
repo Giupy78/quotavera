@@ -1,15 +1,15 @@
 {
- "generato_il": "2026-12-13T03:57:28+00:00",
+ "generato_il": "2026-12-13T12:52:14+00:00",
  "dal": "2026-07-01",
  "tutti": {
-  "partite": 3038,
-  "gol": 8905,
+  "partite": 3039,
+  "gol": 8908,
   "gol_a_partita": 2.931,
   "fasce": [
    {
     "etichetta": "1'-15'",
-    "gol": 1157,
-    "quota": 0.1299,
+    "gol": 1158,
+    "quota": 0.13,
     "recupero": false
    },
    {
@@ -20,8 +20,8 @@
    },
    {
     "etichetta": "31'-45'",
-    "gol": 1268,
-    "quota": 0.1424,
+    "gol": 1270,
+    "quota": 0.1426,
     "recupero": false
    },
    {
@@ -33,19 +33,19 @@
    {
     "etichetta": "46'-60'",
     "gol": 1511,
-    "quota": 0.1697,
+    "quota": 0.1696,
     "recupero": false
    },
    {
     "etichetta": "61'-75'",
     "gol": 1438,
-    "quota": 0.1615,
+    "quota": 0.1614,
     "recupero": false
    },
    {
     "etichetta": "76'-90'",
     "gol": 1511,
-    "quota": 0.1697,
+    "quota": 0.1696,
     "recupero": false
    },
    {
@@ -55,15 +55,15 @@
     "recupero": true
    }
   ],
-  "primo_tempo": 0.4369,
-  "secondo_tempo": 0.5631,
+  "primo_tempo": 0.4371,
+  "secondo_tempo": 0.5629,
   "recupero": 0.0869,
-  "finale": 0.2319,
-  "rigori": 0.0694,
+  "finale": 0.2318,
+  "rigori": 0.0695,
   "autogol": 0.0326,
   "senza_gol": 0.0556,
   "primo_gol_medio": 29.9,
-  "primo_gol_entro_15": 0.3288
+  "primo_gol_entro_15": 0.3291
  },
  "campionati": [
   {
@@ -747,74 +747,6 @@
    "primo_gol_entro_15": 0.3415
   },
   {
-   "slug": "superlig",
-   "nome": "Süper Lig",
-   "paese": "Turchia",
-   "bandiera": "🇹🇷",
-   "partite": 130,
-   "gol": 395,
-   "gol_a_partita": 3.038,
-   "fasce": [
-    {
-     "etichetta": "1'-15'",
-     "gol": 52,
-     "quota": 0.1316,
-     "recupero": false
-    },
-    {
-     "etichetta": "16'-30'",
-     "gol": 62,
-     "quota": 0.157,
-     "recupero": false
-    },
-    {
-     "etichetta": "31'-45'",
-     "gol": 55,
-     "quota": 0.1392,
-     "recupero": false
-    },
-    {
-     "etichetta": "recupero 1° tempo",
-     "gol": 7,
-     "quota": 0.0177,
-     "recupero": true
-    },
-    {
-     "etichetta": "46'-60'",
-     "gol": 63,
-     "quota": 0.1595,
-     "recupero": false
-    },
-    {
-     "etichetta": "61'-75'",
-     "gol": 65,
-     "quota": 0.1646,
-     "recupero": false
-    },
-    {
-     "etichetta": "76'-90'",
-     "gol": 67,
-     "quota": 0.1696,
-     "recupero": false
-    },
-    {
-     "etichetta": "recupero 2° tempo",
-     "gol": 24,
-     "quota": 0.0608,
-     "recupero": true
-    }
-   ],
-   "primo_tempo": 0.4456,
-   "secondo_tempo": 0.5544,
-   "recupero": 0.0785,
-   "finale": 0.2304,
-   "rigori": 0.0785,
-   "autogol": 0.0304,
-   "senza_gol": 0.0462,
-   "primo_gol_medio": 26.4,
-   "primo_gol_entro_15": 0.3462
-  },
-  {
    "slug": "jupiler",
    "nome": "Pro League",
    "paese": "Belgio",
@@ -881,6 +813,74 @@
    "senza_gol": 0.0328,
    "primo_gol_medio": 31.9,
    "primo_gol_entro_15": 0.3033
+  },
+  {
+   "slug": "superlig",
+   "nome": "Süper Lig",
+   "paese": "Turchia",
+   "bandiera": "🇹🇷",
+   "partite": 131,
+   "gol": 398,
+   "gol_a_partita": 3.038,
+   "fasce": [
+    {
+     "etichetta": "1'-15'",
+     "gol": 53,
+     "quota": 0.1332,
+     "recupero": false
+    },
+    {
+     "etichetta": "16'-30'",
+     "gol": 62,
+     "quota": 0.1558,
+     "recupero": false
+    },
+    {
+     "etichetta": "31'-45'",
+     "gol": 57,
+     "quota": 0.1432,
+     "recupero": false
+    },
+    {
+     "etichetta": "recupero 1° tempo",
+     "gol": 7,
+     "quota": 0.0176,
+     "recupero": true
+    },
+    {
+     "etichetta": "46'-60'",
+     "gol": 63,
+     "quota": 0.1583,
+     "recupero": false
+    },
+    {
+     "etichetta": "61'-75'",
+     "gol": 65,
+     "quota": 0.1633,
+     "recupero": false
+    },
+    {
+     "etichetta": "76'-90'",
+     "gol": 67,
+     "quota": 0.1683,
+     "recupero": false
+    },
+    {
+     "etichetta": "recupero 2° tempo",
+     "gol": 24,
+     "quota": 0.0603,
+     "recupero": true
+    }
+   ],
+   "primo_tempo": 0.4497,
+   "secondo_tempo": 0.5503,
+   "recupero": 0.0779,
+   "finale": 0.2286,
+   "rigori": 0.0804,
+   "autogol": 0.0302,
+   "senza_gol": 0.0458,
+   "primo_gol_medio": 26.2,
+   "primo_gol_entro_15": 0.3511
   },
   {
    "slug": "premier-league",
