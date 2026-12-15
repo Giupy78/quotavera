@@ -1,68 +1,68 @@
 {
- "generato_il": "2026-12-14T13:30:27+00:00",
+ "generato_il": "2026-12-15T09:28:58+00:00",
  "dal": "2026-07-01",
  "tutti": {
-  "partite": 3092,
-  "gol": 9082,
+  "partite": 3101,
+  "gol": 9108,
   "gol_a_partita": 2.937,
   "fasce": [
    {
     "etichetta": "1'-15'",
-    "gol": 1180,
-    "quota": 0.1299,
+    "gol": 1184,
+    "quota": 0.13,
     "recupero": false
    },
    {
     "etichetta": "16'-30'",
-    "gol": 1276,
-    "quota": 0.1405,
+    "gol": 1281,
+    "quota": 0.1406,
     "recupero": false
    },
    {
     "etichetta": "31'-45'",
-    "gol": 1297,
-    "quota": 0.1428,
+    "gol": 1298,
+    "quota": 0.1425,
     "recupero": false
    },
    {
     "etichetta": "recupero 1° tempo",
     "gol": 225,
-    "quota": 0.0248,
+    "quota": 0.0247,
     "recupero": true
    },
    {
     "etichetta": "46'-60'",
-    "gol": 1540,
-    "quota": 0.1696,
+    "gol": 1544,
+    "quota": 0.1695,
     "recupero": false
    },
    {
     "etichetta": "61'-75'",
-    "gol": 1465,
+    "gol": 1469,
     "quota": 0.1613,
     "recupero": false
    },
    {
     "etichetta": "76'-90'",
-    "gol": 1542,
-    "quota": 0.1698,
+    "gol": 1547,
+    "quota": 0.1699,
     "recupero": false
    },
    {
     "etichetta": "recupero 2° tempo",
-    "gol": 557,
-    "quota": 0.0613,
+    "gol": 560,
+    "quota": 0.0615,
     "recupero": true
    }
   ],
-  "primo_tempo": 0.438,
-  "secondo_tempo": 0.562,
-  "recupero": 0.0861,
-  "finale": 0.2311,
-  "rigori": 0.0699,
-  "autogol": 0.0324,
-  "senza_gol": 0.056,
-  "primo_gol_medio": 29.8,
+  "primo_tempo": 0.4379,
+  "secondo_tempo": 0.5621,
+  "recupero": 0.0862,
+  "finale": 0.2313,
+  "rigori": 0.0698,
+  "autogol": 0.0325,
+  "senza_gol": 0.0561,
+  "primo_gol_medio": 29.7,
   "primo_gol_entro_15": 0.3289
  },
  "campionati": [
@@ -203,6 +203,74 @@
    "primo_gol_entro_15": 0.3289
   },
   {
+   "slug": "laliga",
+   "nome": "LaLiga",
+   "paese": "Spagna",
+   "bandiera": "🇪🇸",
+   "partite": 162,
+   "gol": 495,
+   "gol_a_partita": 3.056,
+   "fasce": [
+    {
+     "etichetta": "1'-15'",
+     "gol": 54,
+     "quota": 0.1091,
+     "recupero": false
+    },
+    {
+     "etichetta": "16'-30'",
+     "gol": 75,
+     "quota": 0.1515,
+     "recupero": false
+    },
+    {
+     "etichetta": "31'-45'",
+     "gol": 69,
+     "quota": 0.1394,
+     "recupero": false
+    },
+    {
+     "etichetta": "recupero 1° tempo",
+     "gol": 13,
+     "quota": 0.0263,
+     "recupero": true
+    },
+    {
+     "etichetta": "46'-60'",
+     "gol": 73,
+     "quota": 0.1475,
+     "recupero": false
+    },
+    {
+     "etichetta": "61'-75'",
+     "gol": 85,
+     "quota": 0.1717,
+     "recupero": false
+    },
+    {
+     "etichetta": "76'-90'",
+     "gol": 95,
+     "quota": 0.1919,
+     "recupero": false
+    },
+    {
+     "etichetta": "recupero 2° tempo",
+     "gol": 31,
+     "quota": 0.0626,
+     "recupero": true
+    }
+   ],
+   "primo_tempo": 0.4263,
+   "secondo_tempo": 0.5737,
+   "recupero": 0.0889,
+   "finale": 0.2545,
+   "rigori": 0.0929,
+   "autogol": 0.0303,
+   "senza_gol": 0.0864,
+   "primo_gol_medio": 31.7,
+   "primo_gol_entro_15": 0.3025
+  },
+  {
    "slug": "national-league",
    "nome": "National League",
    "paese": "Inghilterra",
@@ -271,140 +339,72 @@
    "primo_gol_entro_15": 0.298
   },
   {
-   "slug": "laliga",
-   "nome": "LaLiga",
-   "paese": "Spagna",
-   "bandiera": "🇪🇸",
-   "partite": 161,
-   "gol": 493,
-   "gol_a_partita": 3.062,
-   "fasce": [
-    {
-     "etichetta": "1'-15'",
-     "gol": 54,
-     "quota": 0.1095,
-     "recupero": false
-    },
-    {
-     "etichetta": "16'-30'",
-     "gol": 74,
-     "quota": 0.1501,
-     "recupero": false
-    },
-    {
-     "etichetta": "31'-45'",
-     "gol": 69,
-     "quota": 0.14,
-     "recupero": false
-    },
-    {
-     "etichetta": "recupero 1° tempo",
-     "gol": 13,
-     "quota": 0.0264,
-     "recupero": true
-    },
-    {
-     "etichetta": "46'-60'",
-     "gol": 73,
-     "quota": 0.1481,
-     "recupero": false
-    },
-    {
-     "etichetta": "61'-75'",
-     "gol": 85,
-     "quota": 0.1724,
-     "recupero": false
-    },
-    {
-     "etichetta": "76'-90'",
-     "gol": 94,
-     "quota": 0.1907,
-     "recupero": false
-    },
-    {
-     "etichetta": "recupero 2° tempo",
-     "gol": 31,
-     "quota": 0.0629,
-     "recupero": true
-    }
-   ],
-   "primo_tempo": 0.426,
-   "secondo_tempo": 0.574,
-   "recupero": 0.0892,
-   "finale": 0.2535,
-   "rigori": 0.0933,
-   "autogol": 0.0304,
-   "senza_gol": 0.087,
-   "primo_gol_medio": 31.8,
-   "primo_gol_entro_15": 0.3043
-  },
-  {
    "slug": "super-league-grecia",
    "nome": "Super League",
    "paese": "Grecia",
    "bandiera": "🇬🇷",
-   "partite": 95,
-   "gol": 262,
-   "gol_a_partita": 2.758,
+   "partite": 96,
+   "gol": 266,
+   "gol_a_partita": 2.771,
    "fasce": [
     {
      "etichetta": "1'-15'",
-     "gol": 30,
-     "quota": 0.1145,
+     "gol": 32,
+     "quota": 0.1203,
      "recupero": false
     },
     {
      "etichetta": "16'-30'",
      "gol": 37,
-     "quota": 0.1412,
+     "quota": 0.1391,
      "recupero": false
     },
     {
      "etichetta": "31'-45'",
      "gol": 39,
-     "quota": 0.1489,
+     "quota": 0.1466,
      "recupero": false
     },
     {
      "etichetta": "recupero 1° tempo",
      "gol": 4,
-     "quota": 0.0153,
+     "quota": 0.015,
      "recupero": true
     },
     {
      "etichetta": "46'-60'",
      "gol": 45,
-     "quota": 0.1718,
+     "quota": 0.1692,
      "recupero": false
     },
     {
      "etichetta": "61'-75'",
-     "gol": 41,
-     "quota": 0.1565,
+     "gol": 43,
+     "quota": 0.1617,
      "recupero": false
     },
     {
      "etichetta": "76'-90'",
      "gol": 44,
-     "quota": 0.1679,
+     "quota": 0.1654,
      "recupero": false
     },
     {
      "etichetta": "recupero 2° tempo",
      "gol": 22,
-     "quota": 0.084,
+     "quota": 0.0827,
      "recupero": true
     }
    ],
-   "primo_tempo": 0.4198,
-   "secondo_tempo": 0.5802,
-   "recupero": 0.0992,
-   "finale": 0.2519,
-   "rigori": 0.0916,
-   "autogol": 0.0229,
-   "senza_gol": 0.0632,
-   "primo_gol_medio": 31.2,
-   "primo_gol_entro_15": 0.2947
+   "primo_tempo": 0.4211,
+   "secondo_tempo": 0.5789,
+   "recupero": 0.0977,
+   "finale": 0.2481,
+   "rigori": 0.0902,
+   "autogol": 0.0226,
+   "senza_gol": 0.0625,
+   "primo_gol_medio": 30.9,
+   "primo_gol_entro_15": 0.3021
   },
   {
    "slug": "serie-b",
@@ -679,208 +679,140 @@
    "primo_gol_entro_15": 0.3333
   },
   {
-   "slug": "primeira-liga",
-   "nome": "Primeira Liga",
-   "paese": "Portogallo",
-   "bandiera": "🇵🇹",
-   "partite": 124,
-   "gol": 338,
-   "gol_a_partita": 2.726,
-   "fasce": [
-    {
-     "etichetta": "1'-15'",
-     "gol": 42,
-     "quota": 0.1243,
-     "recupero": false
-    },
-    {
-     "etichetta": "16'-30'",
-     "gol": 43,
-     "quota": 0.1272,
-     "recupero": false
-    },
-    {
-     "etichetta": "31'-45'",
-     "gol": 47,
-     "quota": 0.1391,
-     "recupero": false
-    },
-    {
-     "etichetta": "recupero 1° tempo",
-     "gol": 9,
-     "quota": 0.0266,
-     "recupero": true
-    },
-    {
-     "etichetta": "46'-60'",
-     "gol": 63,
-     "quota": 0.1864,
-     "recupero": false
-    },
-    {
-     "etichetta": "61'-75'",
-     "gol": 57,
-     "quota": 0.1686,
-     "recupero": false
-    },
-    {
-     "etichetta": "76'-90'",
-     "gol": 54,
-     "quota": 0.1598,
-     "recupero": false
-    },
-    {
-     "etichetta": "recupero 2° tempo",
-     "gol": 23,
-     "quota": 0.068,
-     "recupero": true
-    }
-   ],
-   "primo_tempo": 0.4172,
-   "secondo_tempo": 0.5828,
-   "recupero": 0.0947,
-   "finale": 0.2278,
-   "rigori": 0.0947,
-   "autogol": 0.0444,
-   "senza_gol": 0.0565,
-   "primo_gol_medio": 31.3,
-   "primo_gol_entro_15": 0.2984
-  },
-  {
    "slug": "superlig",
    "nome": "Süper Lig",
    "paese": "Turchia",
    "bandiera": "🇹🇷",
-   "partite": 134,
-   "gol": 408,
-   "gol_a_partita": 3.045,
+   "partite": 135,
+   "gol": 412,
+   "gol_a_partita": 3.052,
    "fasce": [
     {
      "etichetta": "1'-15'",
      "gol": 54,
-     "quota": 0.1324,
+     "quota": 0.1311,
      "recupero": false
     },
     {
      "etichetta": "16'-30'",
      "gol": 64,
-     "quota": 0.1569,
+     "quota": 0.1553,
      "recupero": false
     },
     {
      "etichetta": "31'-45'",
      "gol": 58,
-     "quota": 0.1422,
+     "quota": 0.1408,
      "recupero": false
     },
     {
      "etichetta": "recupero 1° tempo",
      "gol": 7,
-     "quota": 0.0172,
+     "quota": 0.017,
      "recupero": true
     },
     {
      "etichetta": "46'-60'",
      "gol": 67,
-     "quota": 0.1642,
+     "quota": 0.1626,
      "recupero": false
     },
     {
      "etichetta": "61'-75'",
-     "gol": 66,
-     "quota": 0.1618,
+     "gol": 67,
+     "quota": 0.1626,
      "recupero": false
     },
     {
      "etichetta": "76'-90'",
-     "gol": 68,
-     "quota": 0.1667,
+     "gol": 70,
+     "quota": 0.1699,
+     "recupero": false
+    },
+    {
+     "etichetta": "recupero 2° tempo",
+     "gol": 25,
+     "quota": 0.0607,
+     "recupero": true
+    }
+   ],
+   "primo_tempo": 0.4442,
+   "secondo_tempo": 0.5558,
+   "recupero": 0.0777,
+   "finale": 0.2306,
+   "rigori": 0.0777,
+   "autogol": 0.0291,
+   "senza_gol": 0.0444,
+   "primo_gol_medio": 26.5,
+   "primo_gol_entro_15": 0.3481
+  },
+  {
+   "slug": "primeira-liga",
+   "nome": "Primeira Liga",
+   "paese": "Portogallo",
+   "bandiera": "🇵🇹",
+   "partite": 125,
+   "gol": 343,
+   "gol_a_partita": 2.744,
+   "fasce": [
+    {
+     "etichetta": "1'-15'",
+     "gol": 42,
+     "quota": 0.1224,
+     "recupero": false
+    },
+    {
+     "etichetta": "16'-30'",
+     "gol": 44,
+     "quota": 0.1283,
+     "recupero": false
+    },
+    {
+     "etichetta": "31'-45'",
+     "gol": 47,
+     "quota": 0.137,
+     "recupero": false
+    },
+    {
+     "etichetta": "recupero 1° tempo",
+     "gol": 9,
+     "quota": 0.0262,
+     "recupero": true
+    },
+    {
+     "etichetta": "46'-60'",
+     "gol": 65,
+     "quota": 0.1895,
+     "recupero": false
+    },
+    {
+     "etichetta": "61'-75'",
+     "gol": 58,
+     "quota": 0.1691,
+     "recupero": false
+    },
+    {
+     "etichetta": "76'-90'",
+     "gol": 54,
+     "quota": 0.1574,
      "recupero": false
     },
     {
      "etichetta": "recupero 2° tempo",
      "gol": 24,
-     "quota": 0.0588,
+     "quota": 0.07,
      "recupero": true
     }
    ],
-   "primo_tempo": 0.4485,
-   "secondo_tempo": 0.5515,
-   "recupero": 0.076,
-   "finale": 0.2255,
-   "rigori": 0.0784,
-   "autogol": 0.0294,
-   "senza_gol": 0.0448,
-   "primo_gol_medio": 26.1,
-   "primo_gol_entro_15": 0.3507
-  },
-  {
-   "slug": "premier-league",
-   "nome": "Premier League",
-   "paese": "Inghilterra",
-   "bandiera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-   "partite": 149,
-   "gol": 417,
-   "gol_a_partita": 2.799,
-   "fasce": [
-    {
-     "etichetta": "1'-15'",
-     "gol": 62,
-     "quota": 0.1487,
-     "recupero": false
-    },
-    {
-     "etichetta": "16'-30'",
-     "gol": 53,
-     "quota": 0.1271,
-     "recupero": false
-    },
-    {
-     "etichetta": "31'-45'",
-     "gol": 60,
-     "quota": 0.1439,
-     "recupero": false
-    },
-    {
-     "etichetta": "recupero 1° tempo",
-     "gol": 8,
-     "quota": 0.0192,
-     "recupero": true
-    },
-    {
-     "etichetta": "46'-60'",
-     "gol": 79,
-     "quota": 0.1894,
-     "recupero": false
-    },
-    {
-     "etichetta": "61'-75'",
-     "gol": 61,
-     "quota": 0.1463,
-     "recupero": false
-    },
-    {
-     "etichetta": "76'-90'",
-     "gol": 66,
-     "quota": 0.1583,
-     "recupero": false
-    },
-    {
-     "etichetta": "recupero 2° tempo",
-     "gol": 28,
-     "quota": 0.0671,
-     "recupero": true
-    }
-   ],
-   "primo_tempo": 0.4388,
-   "secondo_tempo": 0.5612,
-   "recupero": 0.0863,
-   "finale": 0.2254,
-   "rigori": 0.0647,
-   "autogol": 0.0408,
-   "senza_gol": 0.0671,
-   "primo_gol_medio": 30.1,
-   "primo_gol_entro_15": 0.3154
+   "primo_tempo": 0.414,
+   "secondo_tempo": 0.586,
+   "recupero": 0.0962,
+   "finale": 0.2274,
+   "rigori": 0.0933,
+   "autogol": 0.0437,
+   "senza_gol": 0.056,
+   "primo_gol_medio": 31.2,
+   "primo_gol_entro_15": 0.296
   },
   {
    "slug": "eredivisie",
@@ -949,6 +881,74 @@
    "senza_gol": 0.0211,
    "primo_gol_medio": 26.6,
    "primo_gol_entro_15": 0.3944
+  },
+  {
+   "slug": "premier-league",
+   "nome": "Premier League",
+   "paese": "Inghilterra",
+   "bandiera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+   "partite": 150,
+   "gol": 419,
+   "gol_a_partita": 2.793,
+   "fasce": [
+    {
+     "etichetta": "1'-15'",
+     "gol": 63,
+     "quota": 0.1504,
+     "recupero": false
+    },
+    {
+     "etichetta": "16'-30'",
+     "gol": 54,
+     "quota": 0.1289,
+     "recupero": false
+    },
+    {
+     "etichetta": "31'-45'",
+     "gol": 60,
+     "quota": 0.1432,
+     "recupero": false
+    },
+    {
+     "etichetta": "recupero 1° tempo",
+     "gol": 8,
+     "quota": 0.0191,
+     "recupero": true
+    },
+    {
+     "etichetta": "46'-60'",
+     "gol": 79,
+     "quota": 0.1885,
+     "recupero": false
+    },
+    {
+     "etichetta": "61'-75'",
+     "gol": 61,
+     "quota": 0.1456,
+     "recupero": false
+    },
+    {
+     "etichetta": "76'-90'",
+     "gol": 66,
+     "quota": 0.1575,
+     "recupero": false
+    },
+    {
+     "etichetta": "recupero 2° tempo",
+     "gol": 28,
+     "quota": 0.0668,
+     "recupero": true
+    }
+   ],
+   "primo_tempo": 0.4415,
+   "secondo_tempo": 0.5585,
+   "recupero": 0.0859,
+   "finale": 0.2243,
+   "rigori": 0.0668,
+   "autogol": 0.043,
+   "senza_gol": 0.0667,
+   "primo_gol_medio": 29.9,
+   "primo_gol_entro_15": 0.32
   },
   {
    "slug": "jupiler",
@@ -1023,77 +1023,77 @@
    "nome": "LaLiga 2",
    "paese": "Spagna",
    "bandiera": "🇪🇸",
-   "partite": 197,
-   "gol": 528,
-   "gol_a_partita": 2.68,
+   "partite": 198,
+   "gol": 531,
+   "gol_a_partita": 2.682,
    "fasce": [
     {
      "etichetta": "1'-15'",
-     "gol": 79,
-     "quota": 0.1496,
+     "gol": 80,
+     "quota": 0.1507,
      "recupero": false
     },
     {
      "etichetta": "16'-30'",
-     "gol": 85,
-     "quota": 0.161,
+     "gol": 86,
+     "quota": 0.162,
      "recupero": false
     },
     {
      "etichetta": "31'-45'",
      "gol": 63,
-     "quota": 0.1193,
+     "quota": 0.1186,
      "recupero": false
     },
     {
      "etichetta": "recupero 1° tempo",
      "gol": 16,
-     "quota": 0.0303,
+     "quota": 0.0301,
      "recupero": true
     },
     {
      "etichetta": "46'-60'",
-     "gol": 93,
-     "quota": 0.1761,
+     "gol": 94,
+     "quota": 0.177,
      "recupero": false
     },
     {
      "etichetta": "61'-75'",
      "gol": 78,
-     "quota": 0.1477,
+     "quota": 0.1469,
      "recupero": false
     },
     {
      "etichetta": "76'-90'",
      "gol": 83,
-     "quota": 0.1572,
+     "quota": 0.1563,
      "recupero": false
     },
     {
      "etichetta": "recupero 2° tempo",
      "gol": 31,
-     "quota": 0.0587,
+     "quota": 0.0584,
      "recupero": true
     }
    ],
-   "primo_tempo": 0.4602,
-   "secondo_tempo": 0.5398,
-   "recupero": 0.089,
-   "finale": 0.2159,
-   "rigori": 0.0739,
-   "autogol": 0.0341,
-   "senza_gol": 0.0914,
-   "primo_gol_medio": 27.5,
-   "primo_gol_entro_15": 0.3655
+   "primo_tempo": 0.4614,
+   "secondo_tempo": 0.5386,
+   "recupero": 0.0885,
+   "finale": 0.2147,
+   "rigori": 0.0734,
+   "autogol": 0.0339,
+   "senza_gol": 0.0909,
+   "primo_gol_medio": 27.4,
+   "primo_gol_entro_15": 0.3687
   },
   {
    "slug": "ligue-2",
    "nome": "Ligue 2",
    "paese": "Francia",
    "bandiera": "🇫🇷",
-   "partite": 134,
+   "partite": 135,
    "gol": 369,
-   "gol_a_partita": 2.754,
+   "gol_a_partita": 2.733,
    "fasce": [
     {
      "etichetta": "1'-15'",
@@ -1150,77 +1150,77 @@
    "finale": 0.2087,
    "rigori": 0.0623,
    "autogol": 0.0244,
-   "senza_gol": 0.0746,
+   "senza_gol": 0.0815,
    "primo_gol_medio": 33.6,
-   "primo_gol_entro_15": 0.2761
+   "primo_gol_entro_15": 0.2741
   },
   {
    "slug": "serie-a",
    "nome": "Serie A",
    "paese": "Italia",
    "bandiera": "🇮🇹",
-   "partite": 148,
-   "gol": 454,
-   "gol_a_partita": 3.068,
+   "partite": 150,
+   "gol": 460,
+   "gol_a_partita": 3.067,
    "fasce": [
     {
      "etichetta": "1'-15'",
      "gol": 62,
-     "quota": 0.1366,
+     "quota": 0.1348,
      "recupero": false
     },
     {
      "etichetta": "16'-30'",
-     "gol": 71,
-     "quota": 0.1564,
+     "gol": 72,
+     "quota": 0.1565,
      "recupero": false
     },
     {
      "etichetta": "31'-45'",
-     "gol": 67,
-     "quota": 0.1476,
+     "gol": 68,
+     "quota": 0.1478,
      "recupero": false
     },
     {
      "etichetta": "recupero 1° tempo",
      "gol": 9,
-     "quota": 0.0198,
+     "quota": 0.0196,
      "recupero": true
     },
     {
      "etichetta": "46'-60'",
-     "gol": 79,
-     "quota": 0.174,
+     "gol": 80,
+     "quota": 0.1739,
      "recupero": false
     },
     {
      "etichetta": "61'-75'",
      "gol": 74,
-     "quota": 0.163,
+     "quota": 0.1609,
      "recupero": false
     },
     {
      "etichetta": "76'-90'",
-     "gol": 67,
-     "quota": 0.1476,
+     "gol": 69,
+     "quota": 0.15,
      "recupero": false
     },
     {
      "etichetta": "recupero 2° tempo",
-     "gol": 25,
-     "quota": 0.0551,
+     "gol": 26,
+     "quota": 0.0565,
      "recupero": true
     }
    ],
-   "primo_tempo": 0.4604,
-   "secondo_tempo": 0.5396,
-   "recupero": 0.0749,
-   "finale": 0.2026,
-   "rigori": 0.0507,
-   "autogol": 0.033,
-   "senza_gol": 0.0338,
+   "primo_tempo": 0.4587,
+   "secondo_tempo": 0.5413,
+   "recupero": 0.0761,
+   "finale": 0.2065,
+   "rigori": 0.05,
+   "autogol": 0.0348,
+   "senza_gol": 0.0333,
    "primo_gol_medio": 30.3,
-   "primo_gol_entro_15": 0.3176
+   "primo_gol_entro_15": 0.3133
   },
   {
    "slug": "championship",
@@ -1431,12 +1431,12 @@
   {
    "slug": "league-one-scozia",
    "nome": "League One scozzese",
-   "completezza": 0.0476
+   "completezza": 0.0562
   },
   {
    "slug": "league-two-scozia",
    "nome": "League Two scozzese",
-   "completezza": 0.038
+   "completezza": 0.0361
   }
  ]
 }
