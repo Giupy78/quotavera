@@ -24,6 +24,7 @@ import squadre from '../dati/squadre.json';
 import schede from '../dati/schede.json';
 import coppe from '../dati/coppe.json';
 import { lumacaSquadra } from './indirizzi';
+import { partitaNellIndice } from './indice';
 
 /** Quando il cron ha rigenerato i dati. È il nostro "ultimo aggiornamento". */
 const GENERATO = (campionati as { generato_il?: string }).generato_il;
@@ -50,13 +51,14 @@ const SLUG_BLOG = ((articoli as { pezzi?: Array<{ slug?: string }> }).pezzi ?? [
  * dicembre 2026, dopo l'aggiornamento di Google di novembre: i 22 pezzi del
  * giorno, riscritti ogni notte allo stesso indirizzo (2 impressioni in due
  * mesi), il pezzo della giornata e le partite con la data passata e senza
- * risultato.
+ * risultato; dal 16 dicembre anche le partite dei campionati minori. Quali
+ * partite lo decide `lib/indice.ts`, la stessa regola della pagina partita.
  */
 export function fuoriDallIndice(): Set<string> {
   const vie = new Set<string>(['/blog/giornata/']);
   for (const slug of SLUG_BLOG) vie.add(`/blog/${slug}/`);
   for (const p of (schede as { partite: any[] }).partite) {
-    if (p.senza_risultato) vie.add(`/calcio/${p.campionato}/${p.id}/`);
+    if (!partitaNellIndice(p)) vie.add(`/calcio/${p.campionato}/${p.id}/`);
   }
   return vie;
 }

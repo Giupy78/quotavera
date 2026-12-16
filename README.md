@@ -557,6 +557,19 @@ Deciso il 3 dicembre, e fatto:
   ad articoli esistenti. Se riparte, lavora nella copia separata
   `QuotaVera-notte` e non cambia più il branch della cartella principale.
 
+**Deciso il 16 dicembre, prima dell'aggiornamento di dicembre** (annunciato, non
+ancora partito): **fuori dall'indice le pagine partita di sette campionati** —
+National League, League One, League Two, LaLiga 2 e le tre divisioni scozzesi
+sotto la Premiership. Erano 1.243 pagine, il 28% della sitemap, con 31
+impressioni e nessun clic da settembre; le 160 della Serie A ne hanno avute 214.
+Intanto Google lasciava fuori per conto suo 1.692 pagine ("rilevata, ma
+attualmente non indicizzata"): 275 di coppe, quasi tutte le altre partite di
+campionato. Le pagine restano sul sito, e restano nell'indice quelle dei sette
+campionati e delle loro squadre. La sitemap scende da 4.467 a 3.224 indirizzi.
+Elenco e regola stanno solo in `sito/src/lib/indice.ts`, letto sia dalla pagina
+partita sia dalla sitemap: per tornare indietro si toglie il campionato da lì.
+Search Console manderà mail su "Esclusa in base al tag noindex": è previsto.
+
 Da guardare all'aggiornamento di dicembre: se le impressioni tornano, quali
 pagine tornano per prime.
 
