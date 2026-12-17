@@ -16,6 +16,24 @@ const righe = fra.campionati as any[];
 const primo = righe[0];
 const serieA = righe.find((r) => r.slug === "serie-a");
 const perPari = [...righe].sort((a, b) => b.totale.pareggi - a.totale.pareggi);
+/* Porte inviolate, stagione in corso: stessa regola e stesso ordine dell'articolo. */
+const conCs = Object.entries(classifiche.campionati as Record<string, any[]>)
+  .flatMap(([slug, r]) => r.map((x) => ({ ...x, slug })))
+  .filter((r) => typeof r.porta_inviolata === "number");
+const csA = conCs.filter((r) => r.slug === "serie-a")
+  .sort((a, b) => b.porta_inviolata / b.giocate - a.porta_inviolata / a.giocate || a.subiti / a.giocate - b.subiti / b.giocate);
+const testaCs = csA.filter((r) => r.porta_inviolata === csA[0]?.porta_inviolata && r.giocate === csA[0]?.giocate);
+/* Chi non prende gol, quante volte vince: tre stagioni intere, dai risultati esatti. */
+const vinceSenzaSubire = (() => {
+  let cs = 0, vinte = 0;
+  for (const [k, q] of Object.entries(fra.tutti_risultati as Record<string, number>)) {
+    const [a, b] = k.split("-").map(Number);
+    if (b === 0) { cs += q; if (a > 0) vinte += q; }
+    if (a === 0) { cs += q; if (b > 0) vinte += q; }
+  }
+  return cs ? vinte / cs : 0;
+})();
+const elencoNomi = (v: string[]) => (v.length > 1 ? `${v.slice(0, -1).join(", ")} e ${v[v.length - 1]}` : v.join(""));
 const primoCampo = [...righe].sort((a, b) => b.totale.vantaggio - a.totale.vantaggio)[0];
 
 const tutti = fra.tutti as any;
@@ -126,12 +144,21 @@ const articoli = [
         ? `; la Serie A è ${perPari.indexOf(serieA) + 1}ª su ${righe.length}.`
         : `.`),
   },
+  ...(testaCs.length
+    ? [{
+        href: "/statistiche/squadre-che-non-prendono-gol/",
+        titolo: "Le squadre che non prendono gol",
+        sintesi:
+          `In Serie A in testa ${elencoNomi(testaCs.map((r) => r.squadra))}, ${testaCs[0].porta_inviolata} ` +
+          `partite su ${testaCs[0].giocate} senza subire gol; chi non prende gol vince ${ilp(vinceSenzaSubire)} delle partite.`,
+      }]
+    : []),
 ];
 ---
 
 <Base
   titolo="Statistiche fra campionati europei"
-  descrizione="Ventidue campionati europei messi a confronto: gol, fattore campo, rimonte, risultati più frequenti, cartellini, calci d'angolo, minuti dei gol, capocannonieri, migliori attacchi e difese, pareggi. Aggiornati ogni notte."
+  descrizione="Ventidue campionati europei messi a confronto: gol, fattore campo, rimonte, risultati più frequenti, cartellini, calci d'angolo, minuti dei gol, capocannonieri, migliori attacchi e difese, pareggi, porte inviolate. Aggiornati ogni notte."
 >
   <section>
     <div class="hd">

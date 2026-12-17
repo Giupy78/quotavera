@@ -112,6 +112,7 @@ export function mappaLastmod(): Map<string, string> {
   segna('/statistiche/capocannonieri-europa/', GENERATO);
   segna('/statistiche/migliori-attacchi-e-difese/', GENERATO);
   segna('/statistiche/campionati-con-piu-pareggi/', GENERATO);
+  segna('/statistiche/squadre-che-non-prendono-gol/', GENERATO);
 
   // Il blog esce con i dati del giorno.
   segna('/blog/', ARTICOLI);

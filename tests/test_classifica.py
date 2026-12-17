@@ -42,6 +42,20 @@ def test_gol_fatti_e_subiti_da_entrambi_i_lati():
     assert c["Como"].differenza == -2
 
 
+def test_porta_inviolata_in_casa_e_fuori():
+    partite = [
+        partita("Inter", "Como", 2, 0, 1),      # Inter inviolata in casa
+        partita("Roma", "Inter", 0, 1, 2),      # Inter inviolata fuori
+        partita("Inter", "Lazio", 0, 0, 3),     # 0-0: inviolate tutte e due
+        partita("Lazio", "Como", 3, 2, 4),      # nessuna
+    ]
+    c = {r.squadra: r for r in calcola(partite)}
+    assert (c["Inter"].porta_inviolata, c["Inter"].porta_inviolata_casa, c["Inter"].giocate_casa) == (3, 2, 2)
+    assert (c["Lazio"].porta_inviolata, c["Lazio"].porta_inviolata_casa, c["Lazio"].giocate_casa) == (1, 0, 1)
+    assert (c["Como"].porta_inviolata, c["Como"].giocate_casa) == (0, 0)
+    assert c["Roma"].porta_inviolata == 0
+
+
 def test_l_ordine_e_punti_poi_differenza_poi_gol_fatti():
     partite = [
         partita("A", "B", 5, 0, 1),      # A: 3 punti, +5

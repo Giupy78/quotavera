@@ -45,6 +45,12 @@ class Riga:
     fatti: int = 0
     subiti: int = 0
     punti: int = 0
+    # Partite chiuse senza subire gol, in tutto e in casa: dagli stessi
+    # risultati della classifica, cosi' i due numeri non possono dirsi il
+    # contrario (articolo "squadre che non prendono gol", 17 dicembre 2026).
+    porta_inviolata: int = 0
+    porta_inviolata_casa: int = 0
+    giocate_casa: int = 0
     # Punti attesi dai tiri in porta: la colonna che nessun altro pubblica.
     punti_attesi: float = 0.0
     reti_attese_fatte: float = 0.0
@@ -100,6 +106,12 @@ def calcola(
 
         casa.giocate += 1
         ospite.giocate += 1
+        casa.giocate_casa += 1
+        if i.punti_ospite == 0:
+            casa.porta_inviolata += 1
+            casa.porta_inviolata_casa += 1
+        if i.punti_casa == 0:
+            ospite.porta_inviolata += 1
         casa.fatti += i.punti_casa
         casa.subiti += i.punti_ospite
         ospite.fatti += i.punti_ospite

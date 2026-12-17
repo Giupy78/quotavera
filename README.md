@@ -233,6 +233,7 @@ testa.
 | `capocannonieri-europa` (26 nov) | chi segna di più in Europa | classifica unica di 20 campionati, ogni notte |
 | `migliori-attacchi-e-difese` (26 nov) | chi segna e chi subisce di più | gol a partita, squadre con almeno 8 partite |
 | `campionati-con-piu-pareggi` (17 dic) | dove si pareggia di più | **Serie B 1ª (32,4%), Serie A 2ª** ma in calo da tre stagioni; le seconde divisioni pareggiano più delle prime; in fondo, chi pareggia di più oggi in Serie A e B |
+| `squadre-che-non-prendono-gol` (17 dic) | chi chiude senza subire gol | Serie A e Serie B squadra per squadra, prime 20 in Europa; **chi non prende gol fa 2,48 punti a partita, chi ne prende uno 0,97**; Serie A prima fra i massimi campionati |
 
 Gli ultimi tre parlano della **stagione in corso**, non di tre stagioni intere, e
 cambiano dopo ogni giornata. `minuti-dei-gol` viene da `engine/minuti.py` →
@@ -559,7 +560,12 @@ Deciso il 3 dicembre, e fatto:
   `QuotaVera-notte` e non cambia più il branch della cartella principale.
   Il 17 dicembre quella sui pareggi fra campionati è stata riscritta e pubblicata
   (la bozza diceva che pareggiare tanto non vuol dire segnare poco: i dati
-  dicono il contrario); prossima candidata, le squadre che non prendono gol.
+  dicono il contrario). Lo stesso giorno le squadre che non prendono gol, rifatte
+  sulla stagione in corso invece che sulle "ultime 20 partite": le porte inviolate
+  (`porta_inviolata`, `porta_inviolata_casa`, `giocate_casa`) le conta
+  `engine/classifica.py` dalle stesse partite della classifica. Le altre quattro
+  bozze restano fuori: due ripetono articoli esistenti, e "Over 2,5" è il nome
+  di una scommessa.
 
 **Deciso il 16 dicembre, prima dell'aggiornamento di dicembre** (annunciato, non
 ancora partito): **fuori dall'indice le pagine partita di sette campionati** —

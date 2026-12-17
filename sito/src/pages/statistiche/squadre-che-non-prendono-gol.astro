@@ -1,0 +1,383 @@
+---
+import Base from "../../layouts/Base.astro";
+import Bandiera from "../../components/Bandiera.astro";
+import ClassificaBarre from "../../components/ClassificaBarre.astro";
+import AltriArticoli from "../../components/AltriArticoli.astro";
+import Aggiornato from "../../components/Aggiornato.astro";
+import fra from "../../dati/fra_campionati.json";
+import classifiche from "../../dati/classifiche.json";
+import { lumacaSquadra } from "../../lib/indirizzi";
+import { num, pct, art, nella, ilp, Ilp, chiaro } from "../../lib/testo";
+
+/* Le squadre che non prendono gol: le partite chiuse con la porta inviolata.
+   Due parti, due fonti, tutte e due rigenerate ogni notte:
+
+   - quanto vale non prendere gol, e in quali campionati succede piu' spesso:
+     tre stagioni intere, dai risultati esatti di `fra_campionati.json`;
+   - chi lo fa in questa stagione: `classifiche.json`, dove `porta_inviolata`
+     e' contata in `engine/classifica.py` dalle stesse partite della
+     classifica, cosi' i due numeri di una squadra non possono dirsi il
+     contrario.
+
+   I nomi delle squadre non hanno mai un articolo davanti (README): le frasi
+   sono scritte per non averne bisogno. */
+
+const stagioni = fra.stagioni_comuni as string[];
+const inCorso = fra.stagione_in_corso as string;
+const leghe = fra.campionati as any[];
+const perSlug = Object.fromEntries(leghe.map((c) => [c.slug, c]));
+const italiani = new Set(["serie-a", "serie-b"]);
+const parole = ["nessuna", "una", "due", "tre", "quattro", "cinque", "sei", "sette", "otto", "nove", "dieci"];
+const inLettere = (n: number) => parole[n] ?? String(n);
+
+/* ---- Tre stagioni intere: quanto vale una porta inviolata ---------------- */
+
+/* Dai risultati esatti, dal punto di vista di ciascuna delle due squadre. */
+const conti = (R: Record<string, number>) => {
+  let cs = 0, csVinte = 0, csPari = 0, sub = 0, subVinte = 0, subPari = 0, casa = 0, fuori = 0, n = 0, vinte = 0, vinteCs = 0;
+  for (const [k, q] of Object.entries(R)) {
+    const [a, b] = k.split("-").map(Number);
+    n += q;
+    if (b === 0) casa += q;
+    if (a === 0) fuori += q;
+    for (const [fatti, subiti] of [[a, b], [b, a]]) {
+      if (fatti > subiti) {
+        vinte += q;
+        if (subiti === 0) vinteCs += q;
+      }
+      if (subiti === 0) {
+        cs += q;
+        if (fatti > 0) csVinte += q;
+        else csPari += q;
+      } else {
+        sub += q;
+        if (fatti > subiti) subVinte += q;
+        else if (fatti === subiti) subPari += q;
+      }
+    }
+  }
+  return {
+    partite: n,
+    quota: cs / (2 * n),
+    casa: casa / n,
+    fuori: fuori / n,
+    puntiCs: (3 * csVinte + csPari) / cs,
+    vinceCs: csVinte / cs,
+    puntiSub: (3 * subVinte + subPari) / sub,
+    vinceSub: subVinte / sub,
+    vittorieCs: vinteCs / vinte,
+  };
+};
+const T = conti(fra.tutti_risultati as Record<string, number>);
+const perLega = leghe
+  .map((c) => ({ c, x: conti(c.risultati) }))
+  .sort((a, b) => b.x.quota - a.x.quota);
+const N = perLega.length;
+const posLega = (slug: string) => perLega.findIndex((r) => r.c.slug === slug) + 1;
+const primaLega = perLega[0];
+const ultimaLega = perLega[N - 1];
+const primoMassimo = perLega.find((r) => r.c.livello === 1);
+const A3 = perLega.find((r) => r.c.slug === "serie-a");
+const partiteTotali = perLega.reduce((s, r) => s + r.x.partite, 0);
+
+const barre = perLega.map(({ c, x }) => ({
+  etichetta: c.nome,
+  bandiera: c.bandiera,
+  href: `/calcio/${c.slug}/`,
+  valore: x.quota,
+  testo: pct(x.quota, 1),
+  dettaglio: `${c.nome}: porta inviolata nel ${pct(x.quota, 1)} delle partite, in casa ${pct(x.casa, 1)}, fuori ${pct(x.fuori, 1)}`,
+  evidenza: italiani.has(c.slug),
+}));
+
+/* ---- Stagione in corso: le squadre --------------------------------------- */
+
+const MINIMO = 10; // partite giocate: sotto, una partita sposta troppo
+const tab = classifiche.campionati as Record<string, any[]>;
+const squadre = Object.entries(tab)
+  .filter(([slug]) => perSlug[slug])
+  .flatMap(([slug, righe]) =>
+    righe
+      .filter((r) => typeof r.porta_inviolata === "number")
+      .map((r) => ({
+        squadra: r.squadra,
+        slug,
+        lega: perSlug[slug],
+        giocate: r.giocate,
+        cs: r.porta_inviolata,
+        csCasa: r.porta_inviolata_casa,
+        casa: r.giocate_casa,
+        fuori: r.giocate - r.giocate_casa,
+        csFuori: r.porta_inviolata - r.porta_inviolata_casa,
+        subiti: r.subiti,
+        quota: r.giocate ? r.porta_inviolata / r.giocate : 0,
+        href: `/calcio/${slug}/squadra/${lumacaSquadra(r.squadra)}/`,
+      })),
+  );
+const ordina = (a: any, b: any) =>
+  b.quota - a.quota || a.subiti / a.giocate - b.subiti / b.giocate || a.squadra.localeCompare(b.squadra);
+const valide = squadre.filter((s) => s.giocate >= MINIMO).sort(ordina);
+const europa = valide.slice(0, 20);
+const mai = valide.filter((s) => s.cs === 0).sort((a, b) => b.giocate - a.giocate || a.squadra.localeCompare(b.squadra));
+const italia = ["serie-a", "serie-b"]
+  .map((slug) => ({ slug, nome: perSlug[slug]?.nome, righe: squadre.filter((s) => s.slug === slug).sort(ordina) }))
+  .filter((l) => l.righe.length);
+const SA = italia.find((l) => l.slug === "serie-a")?.righe ?? [];
+const testaA = SA.length ? SA.filter((s) => s.cs === SA[0].cs && s.giocate === SA[0].giocate) : [];
+const elenco = (v: string[]) => (v.length > 1 ? `${v.slice(0, -1).join(", ")} e ${v[v.length - 1]}` : v.join(""));
+const conLega = (s: any) => `${s.squadra} (${chiaro(s.lega.nome)})`;
+const [e1, e2, e3] = valide;
+const haDati = valide.length >= 3;
+
+const titolo = "Squadre che non prendono gol: le porte inviolate in Serie A e in Europa";
+const descrizione =
+  `Le partite chiuse senza subire gol (clean sheet) in 22 campionati, squadra per squadra` +
+  (testaA.length ? `: in Serie A in testa ${elenco(testaA.map((s) => s.squadra))} con ${testaA[0].cs}.` : ".") +
+  ` E quanto vale non prendere gol: ${num(T.puntiCs, 1)} punti a partita.`;
+
+const canonico = new URL("/statistiche/squadre-che-non-prendono-gol/", Astro.site).href;
+const datiStrutturati = {
+  "@context": "https://schema.org",
+  "@type": "Article",
+  headline: "Le squadre che non prendono gol",
+  description: descrizione,
+  datePublished: "2026-12-17",
+  dateModified: fra.generato_il,
+  inLanguage: "it-IT",
+  image: new URL("/sociale.png", Astro.site).href,
+  mainEntityOfPage: canonico,
+  author: { "@type": "Organization", name: "Quota Vera", url: new URL("/", Astro.site).href },
+  publisher: { "@type": "Organization", name: "Quota Vera", url: new URL("/", Astro.site).href },
+};
+const briciole = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    { "@type": "ListItem", position: 1, name: "Quota Vera", item: new URL("/", Astro.site).href },
+    { "@type": "ListItem", position: 2, name: "Statistiche fra campionati", item: new URL("/statistiche/", Astro.site).href },
+    { "@type": "ListItem", position: 3, name: "Squadre che non prendono gol" },
+  ],
+};
+---
+
+<Base titolo={titolo} descrizione={descrizione}>
+  <script type="application/ld+json" set:html={JSON.stringify(datiStrutturati)} />
+  <script type="application/ld+json" set:html={JSON.stringify(briciole)} />
+
+  <article>
+    <p class="occhiello">
+      <a href="/statistiche/" style="color:inherit">Statistiche fra campionati</a> · <Aggiornato />
+    </p>
+    <div class="hd">
+      <h1>Le squadre che non prendono gol</h1>
+    </div>
+
+    <div class="prosa">
+      {
+        testaA.length > 0 && (
+          <p>
+            In Serie A, in questa stagione,
+            {" "}{testaA.length > 1 ? "le squadre che hanno chiuso" : "la squadra che ha chiuso"} più
+            partite senza subire gol — la porta inviolata, il <i>clean sheet</i> degli inglesi —
+            {" "}{testaA.length > 1 ? "sono" : "è"} <strong>{elenco(testaA.map((s) => s.squadra))}</strong>:
+            {" "}{testaA[0].cs} su {testaA[0].giocate}{testaA.length > 1 ? " ciascuna" : ""}.
+            {mai.some((s) => s.slug === "serie-a") && (
+              <>
+                {" "}All'altro capo c'è chi non ci è ancora riuscito una volta:
+                {" "}{elenco(mai.filter((s) => s.slug === "serie-a").map((s) => `${s.squadra}, in ${s.giocate} partite`))}.
+              </>
+            )}
+          </p>
+        )
+      }
+      {
+        haDati && (
+          <p>
+            In tutta Europa la percentuale più alta è di <strong>{e1.squadra}</strong>,
+            {" "}{nella(e1.lega.nome)}{chiaro(e1.lega.nome)}: {e1.cs} partite su {e1.giocate} senza
+            subire gol, {ilp(e1.quota)}. Seguono {conLega(e2)} con {e2.cs} su {e2.giocate} e
+            {" "}{conLega(e3)} con {e3.cs} su {e3.giocate}.
+          </p>
+        )
+      }
+      <p>
+        Non è una statistica da portieri e basta: pesa sulla classifica più di quanto sembri. Nelle
+        ultime tre stagioni intere di {N} campionati, chi non ha preso gol ha vinto
+        {" "}{ilp(T.vinceCs)} delle partite e ha fatto in media <strong>{num(T.puntiCs)} punti</strong>.
+        Chi ne ha preso anche uno solo ha vinto {ilp(T.vinceSub)} delle volte, con
+        {" "}{num(T.puntiSub)} punti. E {T.vittorieCs > 0.5 ? "più di una vittoria su due" : `${ilp(T.vittorieCs)} delle vittorie`}
+        {" "}arriva senza subire gol: {ilp(T.vittorieCs, 1)}.
+      </p>
+    </div>
+
+    <h2 class="sotto-titolo">In quali campionati si prende meno gol</h2>
+    <p class="nota">
+      Quota di partite in cui una squadra chiude senza subire gol, ultime tre stagioni intere. In
+      blu i campionati italiani. Ogni nome porta alla pagina del campionato.
+    </p>
+    <ClassificaBarre righe={barre} />
+    <div class="prosa">
+      <p>
+        Sull'insieme dei campionati una squadra non prende gol {ilp(T.quota, 1)} delle volte,
+        circa una partita su {inLettere(Math.round(1 / T.quota))}: {ilp(T.casa, 1)} in casa,
+        {" "}{ilp(T.fuori, 1)} in trasferta. Succede più spesso {nella(primaLega.c.nome)}{chiaro(primaLega.c.nome)}
+        {" "}({pct(primaLega.x.quota, 1)}) e meno {nella(ultimaLega.c.nome)}{chiaro(ultimaLega.c.nome)}
+        {" "}({pct(ultimaLega.x.quota, 1)}).
+        {A3 && primoMassimo === A3 && primaLega !== A3 && (
+          <>
+            {" "}La <strong>Serie A</strong> è {posLega("serie-a")}ª, e prima fra i massimi campionati:
+            {" "}{A3 && pct(A3.x.quota, 1)}, mentre la Premier League è{" "}
+            {posLega("premier-league")}ª.
+          </>
+        )}
+        {A3 && primoMassimo !== A3 && (
+          <> La <strong>Serie A</strong> è {posLega("serie-a")}ª su {N}, con {ilp(A3.x.quota, 1)}.</>
+        )}
+      </p>
+    </div>
+
+    {
+      italia.map((l) => (
+        <>
+          <h2 class="sotto-titolo">{l.nome}, squadra per squadra</h2>
+          <p class="nota">
+            Partite senza subire gol nella stagione {inCorso}, in tutto, in casa e in trasferta.
+            Ogni nome porta alla pagina della squadra.
+          </p>
+          <div class="scorri">
+            <table class="dati">
+              <thead>
+                <tr>
+                  <th class="num">#</th>
+                  <th>Squadra</th>
+                  <th class="num">Senza gol subiti</th>
+                  <th class="num">%</th>
+                  <th class="num">In casa</th>
+                  <th class="num">Fuori</th>
+                  <th class="num">Gol subiti</th>
+                </tr>
+              </thead>
+              <tbody>
+                {l.righe.map((s, i) => (
+                  <tr>
+                    <td class="num mono">{i + 1}</td>
+                    <td><a href={s.href}>{s.squadra}</a></td>
+                    <td class="num mono">{s.cs} <small>su {s.giocate}</small></td>
+                    <td class="num mono">{pct(s.quota)}</td>
+                    <td class="num mono">{s.csCasa} <small>su {s.casa}</small></td>
+                    <td class="num mono">{s.csFuori} <small>su {s.fuori}</small></td>
+                    <td class="num mono">{s.subiti}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </>
+      ))
+    }
+
+    {
+      europa.length > 0 && (
+        <>
+          <h2 class="sotto-titolo">Le prime venti in Europa</h2>
+          <p class="nota">
+            Tutti i 22 campionati, stagione {inCorso}, squadre con almeno {MINIMO} partite. A pari
+            percentuale passa avanti chi ha subito meno gol a partita.
+          </p>
+          <div class="scorri">
+            <table class="dati">
+              <thead>
+                <tr>
+                  <th class="num">#</th>
+                  <th>Squadra</th>
+                  <th>Campionato</th>
+                  <th class="num">Senza gol subiti</th>
+                  <th class="num">%</th>
+                  <th class="num">Gol subiti a partita</th>
+                </tr>
+              </thead>
+              <tbody>
+                {europa.map((s, i) => (
+                  <tr class:list={{ ita: italiani.has(s.slug) }}>
+                    <td class="num mono">{i + 1}</td>
+                    <td><a href={s.href}>{s.squadra}</a></td>
+                    <td><Bandiera e={s.lega.bandiera} /> {s.lega.nome}</td>
+                    <td class="num mono">{s.cs} <small>su {s.giocate}</small></td>
+                    <td class="num mono">{pct(s.quota)}</td>
+                    <td class="num mono">{num(s.subiti / s.giocate)}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          {mai.length > 0 && (
+            <div class="prosa">
+              <p>
+                {mai.length === 1 ? "Una sola squadra" : `${inLettere(mai.length).replace(/^./, (c) => c.toUpperCase())} squadre`}
+                {" "}con almeno {MINIMO} partite non {mai.length === 1 ? "ha" : "hanno"} ancora chiuso una
+                partita senza subire gol: {elenco(mai.map((s) => `${conLega(s)}`))}.
+              </p>
+            </div>
+          )}
+        </>
+      )
+    }
+
+    <h2 class="sotto-titolo">Come sono fatti questi numeri</h2>
+    <div class="prosa piccola">
+      <p>
+        Una partita «senza gol subiti» è una partita in cui la squadra chiude con zero gol al
+        passivo, qualunque sia il risultato: anche lo 0-0 conta, per tutte e due. La parte sui
+        campionati e sui punti usa le {partiteTotali.toLocaleString("it-IT")} partite delle stagioni
+        {" "}{elenco(stagioni)}, come le pubblica football-data.co.uk; i punti sono quelli veri, tre
+        per la vittoria e uno per il pareggio.
+      </p>
+      <p>
+        Le tabelle delle squadre sono della stagione in corso e vengono dalle stesse partite della
+        classifica del sito, con i risultati che ESPN ha già e football-data non ancora: i numeri
+        di una squadra tornano con quelli della sua pagina. La classifica europea considera solo le
+        squadre con almeno {MINIMO} partite, perché con meno una partita sposta troppo.
+      </p>
+      <p>
+        Per chi subisce meno gol a partita c'è l'articolo sui
+        {" "}<a href="/statistiche/migliori-attacchi-e-difese/">migliori attacchi e le migliori
+        difese</a>; per gli 0-0 e gli altri pareggi, quello sui
+        {" "}<a href="/statistiche/campionati-con-piu-pareggi/">campionati con più pareggi</a>; per
+        la differenza fra casa e trasferta, il <a href="/statistiche/fattore-campo/">fattore
+        campo</a>. La pagina si aggiorna da sola ogni notte, insieme al resto del sito.
+      </p>
+    </div>
+
+    <AltriArticoli qui="/statistiche/squadre-che-non-prendono-gol/" />
+  </article>
+</Base>
+
+<style>
+  .sotto-titolo {
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    margin: 38px 0 4px;
+  }
+  .nota {
+    font-size: 12.5px;
+    color: var(--ink-3);
+    line-height: 1.5;
+    margin: 0 0 6px;
+    max-width: 62ch;
+  }
+  .prosa {
+    margin-top: 6px;
+  }
+  .prosa.piccola {
+    font-size: 15px;
+    color: var(--ink-2);
+  }
+  tr.ita td {
+    font-weight: 600;
+  }
+  td small {
+    color: var(--ink-3);
+    font-weight: 400;
+  }
+</style>
