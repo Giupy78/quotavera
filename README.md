@@ -232,6 +232,7 @@ testa.
 | `minuti-dei-gol` (26 nov) | in che minuto si segna? | 56% dei gol nel secondo tempo, 23% dal 76', uno su 12 nel recupero |
 | `capocannonieri-europa` (26 nov) | chi segna di più in Europa | classifica unica di 20 campionati, ogni notte |
 | `migliori-attacchi-e-difese` (26 nov) | chi segna e chi subisce di più | gol a partita, squadre con almeno 8 partite |
+| `campionati-con-piu-pareggi` (17 dic) | dove si pareggia di più | **Serie B 1ª (32,4%), Serie A 2ª** ma in calo da tre stagioni; le seconde divisioni pareggiano più delle prime; in fondo, chi pareggia di più oggi in Serie A e B |
 
 Gli ultimi tre parlano della **stagione in corso**, non di tre stagioni intere, e
 cambiano dopo ogni giornata. `minuti-dei-gol` viene da `engine/minuti.py` →
@@ -556,6 +557,9 @@ Deciso il 3 dicembre, e fatto:
   sul branch locale `notte/statistiche`, non pubblicate. Due si sovrappongono
   ad articoli esistenti. Se riparte, lavora nella copia separata
   `QuotaVera-notte` e non cambia più il branch della cartella principale.
+  Il 17 dicembre quella sui pareggi fra campionati è stata riscritta e pubblicata
+  (la bozza diceva che pareggiare tanto non vuol dire segnare poco: i dati
+  dicono il contrario); prossima candidata, le squadre che non prendono gol.
 
 **Deciso il 16 dicembre, prima dell'aggiornamento di dicembre** (annunciato, non
 ancora partito): **fuori dall'indice le pagine partita di sette campionati** —

@@ -15,6 +15,7 @@ import { num, pct, art, nella, ilRisultato, ilp, chiaro } from "../../lib/testo"
 const righe = fra.campionati as any[];
 const primo = righe[0];
 const serieA = righe.find((r) => r.slug === "serie-a");
+const perPari = [...righe].sort((a, b) => b.totale.pareggi - a.totale.pareggi);
 const primoCampo = [...righe].sort((a, b) => b.totale.vantaggio - a.totale.vantaggio)[0];
 
 const tutti = fra.tutti as any;
@@ -115,12 +116,22 @@ const articoli = [
           `subisce meno ${difesa.squadra} (${num(difesa.subiti / difesa.giocate)}).`,
       }]
     : []),
+  {
+    href: "/statistiche/campionati-con-piu-pareggi/",
+    titolo: "I campionati con più pareggi in Europa",
+    sintesi:
+      `In testa ${art(perPari[0].nome)}${chiaro(perPari[0].nome)}, dove finisce pari ${ilp(perPari[0].totale.pareggi, 1)} ` +
+      `delle partite` +
+      (serieA && perPari[0] !== serieA
+        ? `; la Serie A è ${perPari.indexOf(serieA) + 1}ª su ${righe.length}.`
+        : `.`),
+  },
 ];
 ---
 
 <Base
   titolo="Statistiche fra campionati europei"
-  descrizione="Ventidue campionati europei messi a confronto: gol, fattore campo, rimonte, risultati più frequenti, cartellini, calci d'angolo, minuti dei gol, capocannonieri, migliori attacchi e difese. Aggiornati ogni notte."
+  descrizione="Ventidue campionati europei messi a confronto: gol, fattore campo, rimonte, risultati più frequenti, cartellini, calci d'angolo, minuti dei gol, capocannonieri, migliori attacchi e difese, pareggi. Aggiornati ogni notte."
 >
   <section>
     <div class="hd">

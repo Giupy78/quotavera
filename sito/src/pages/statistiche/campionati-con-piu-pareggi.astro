@@ -1,0 +1,488 @@
+---
+import Base from "../../layouts/Base.astro";
+import Bandiera from "../../components/Bandiera.astro";
+import ClassificaBarre from "../../components/ClassificaBarre.astro";
+import AltriArticoli from "../../components/AltriArticoli.astro";
+import Aggiornato from "../../components/Aggiornato.astro";
+import fra from "../../dati/fra_campionati.json";
+import classifiche from "../../dati/classifiche.json";
+import { lumacaSquadra } from "../../lib/indirizzi";
+import { num, pct, art, nella, ilp, chiaro } from "../../lib/testo";
+
+/* I campionati con piu' pareggi. Stessa regola degli altri articoli: il testo
+   e' scritto qui, ogni numero viene da `fra_campionati.json` e da
+   `classifiche.json`, che il lavoro notturno rigenera. Le frasi che dicono
+   qualcosa di un numero ("pareggia sempre meno", "quattro su cinque sono
+   seconde divisioni") compaiono solo se il dato lo dice ancora: il giorno in
+   cui smette di essere vero, la frase sparisce invece di mentire.
+
+   Nato da una bozza del lavoro notturno (branch `notte/statistiche`), riscritto
+   il 17 dicembre 2026: la bozza sosteneva che "pareggiare tanto non vuol dire
+   segnare poco", e i dati dicono il contrario. */
+
+const righe = [...(fra.campionati as any[])].sort((a, b) => b.totale.pareggi - a.totale.pareggi);
+const N = righe.length;
+const stagioni = fra.stagioni_comuni as string[];
+const inCorso = fra.stagione_in_corso as string;
+const tutti = fra.tutti as any;
+
+const italiani = new Set(["serie-a", "serie-b"]);
+const posizione = new Map(righe.map((r, i) => [r.slug, i + 1]));
+const [primo, secondo, terzo] = righe;
+const ultimo = righe[N - 1];
+const serieA = righe.find((r) => r.slug === "serie-a");
+const serieB = righe.find((r) => r.slug === "serie-b");
+const partiteTotali = righe.reduce((s, r) => s + r.totale.partite, 0);
+
+const parole = ["", "una", "due", "tre", "quattro", "cinque", "sei", "sette", "otto", "nove", "dieci"];
+const unaSu = (p: number) => parole[Math.round(1 / p)] ?? String(Math.round(1 / p));
+const pari23 = pct(secondo.totale.pareggi, 1) === pct(terzo.totale.pareggi, 1);
+
+/* Quanti pareggi di differenza su una stagione da 380 partite: "6 punti
+   percentuali" non si immagina, "23 pareggi" si'. */
+const diStagione = (d: number) => Math.round(Math.abs(d) * 380);
+
+/* La posizione di un campionato in ogni stagione intera. */
+const posizioniPerStagione = (slug: string) =>
+  stagioni.map((s) => {
+    const ordine = righe
+      .filter((r) => r.per_stagione[s])
+      .sort((a, b) => b.per_stagione[s].pareggi - a.per_stagione[s].pareggi);
+    return ordine.findIndex((r) => r.slug === slug) + 1;
+  });
+const prime = ["", "prima", "fra le prime due", "fra le prime tre", "fra le prime quattro", "fra le prime cinque"];
+const postiB = serieB ? posizioniPerStagione("serie-b") : [];
+const peggioreB = postiB.length ? Math.max(...postiB) : 0;
+
+/* La Serie A: se il dato va in una direzione sola per tre stagioni, lo si dice. */
+const valoriA = serieA ? stagioni.map((s) => serieA.per_stagione[s]?.pareggi) : [];
+const scende = valoriA.length > 2 && valoriA.every((v, i) => i === 0 || v < valoriA[i - 1]);
+const sale = valoriA.length > 2 && valoriA.every((v, i) => i === 0 || v > valoriA[i - 1]);
+const postiA = serieA ? posizioniPerStagione("serie-a") : [];
+/* "il 29,5% nel 2023/24, il 28,4% nel 2024/25 e il 26,1% nel 2025/26" */
+const elenco = (v: string[]) => (v.length > 1 ? `${v.slice(0, -1).join(", ")} e ${v[v.length - 1]}` : v.join(""));
+const perStagioneA = elenco(stagioni.map((s, i) => `${ilp(valoriA[i] ?? 0, 1)} nel ${s}`));
+const MINIMO_IN_CORSO = 60;
+const aOggi = serieA?.in_corso && serieA.in_corso.partite >= MINIMO_IN_CORSO ? serieA.in_corso : null;
+
+/* Dopo un primo tempo pari: il campionato dove il pari resta piu' spesso. */
+const tienePari = [...righe].sort(
+  (a, b) => b.totale.intervallo.dopo_il_pari.pari - a.totale.intervallo.dopo_il_pari.pari,
+)[0];
+
+/* Seconde divisioni contro massimi campionati, pareggi su partite (non media
+   delle percentuali). */
+const quota = (lista: any[]) =>
+  lista.reduce((s, r) => s + r.totale.pareggi * r.totale.partite, 0) /
+  lista.reduce((s, r) => s + r.totale.partite, 0);
+const prime1 = righe.filter((r) => r.livello === 1);
+const seconde = righe.filter((r) => r.livello === 2);
+const pariPrime = quota(prime1);
+const pariSeconde = quota(seconde);
+const secondeInTesta = righe.slice(0, 5).filter((r) => r.livello === 2).length;
+
+/* Gol e pareggi: la meta' dei campionati che segna meno contro l'altra meta'. */
+const perGol = [...righe].sort((a, b) => a.totale.gol - b.totale.gol);
+const meta = Math.floor(N / 2);
+const media = (l: any[]) => l.reduce((s, r) => s + r.totale.pareggi, 0) / l.length;
+const pariPocoGol = media(perGol.slice(0, meta));
+const pariMoltiGol = media(perGol.slice(N - meta));
+const perZero = [...righe].sort((a, b) => b.totale.zero_a_zero - a.totale.zero_a_zero);
+
+/* Che pareggi sono: 0-0, 1-1, 2-2 e oltre, sulle partite del campionato. */
+const tipi = (r: any) => {
+  const ris = r.risultati as Record<string, number>;
+  const pari = Object.entries(ris).filter(([s]) => s.split("-")[0] === s.split("-")[1]);
+  const conta = (f: (g: number) => boolean) =>
+    pari.filter(([s]) => f(Number(s.split("-")[0]))).reduce((t, [, n]) => t + n, 0);
+  const tot = r.totale.partite;
+  const nPari = conta(() => true);
+  return {
+    zero: conta((g) => g === 0) / tot,
+    uno: conta((g) => g === 1) / tot,
+    piu: conta((g) => g >= 2) / tot,
+    quotaPiu: nPari ? conta((g) => g >= 2) / nPari : 0,
+    unoInTesta: conta((g) => g === 1) >= Math.max(conta((g) => g === 0), conta((g) => g >= 2)),
+  };
+};
+const conTipi = righe.map((r) => ({ r, t: tipi(r) }));
+const unoUnoOvunque = conTipi.filter((x) => x.t.unoInTesta).length;
+const pariConGol = [...conTipi].sort((a, b) => b.t.quotaPiu - a.t.quotaPiu)[0];
+const tipiB = conTipi.find((x) => x.r.slug === "serie-b");
+
+/* La stagione in corso, squadra per squadra: chi ha pareggiato di piu' in
+   Serie A e in Serie B. Le prime cinque, piu' chi e' a pari merito con la
+   quinta, fino a otto righe. */
+const tab = classifiche.campionati as Record<string, any[]>;
+const chiPareggia = (slug: string) => {
+  const t = [...(tab[slug] ?? [])].sort(
+    (a, b) => b.pareggiate - a.pareggiate || a.giocate - b.giocate || a.squadra.localeCompare(b.squadra),
+  );
+  if (t.length < 5) return [];
+  const soglia = t[4].pareggiate;
+  return t.filter((r, i) => i < 5 || r.pareggiate === soglia).slice(0, 8);
+};
+const oggi = [
+  { slug: "serie-a", nome: "Serie A", righe: chiPareggia("serie-a") },
+  { slug: "serie-b", nome: "Serie B", righe: chiPareggia("serie-b") },
+].filter((x) => x.righe.length);
+
+const barre = righe.map((r) => ({
+  etichetta: r.nome,
+  bandiera: r.bandiera,
+  href: `/calcio/${r.slug}/`,
+  valore: r.totale.pareggi,
+  testo: pct(r.totale.pareggi, 1),
+  dettaglio: `${r.nome}: ${pct(r.totale.pareggi, 1)} di pareggi su ${r.totale.partite.toLocaleString("it-IT")} partite`,
+  evidenza: italiani.has(r.slug),
+}));
+
+const titolo = `Campionati con più pareggi in Europa: in testa ${art(primo.nome)}${chiaro(primo.nome)}`;
+const descrizione =
+  `Quante partite finiscono pari in ${N} campionati europei: in testa ${art(primo.nome)}` +
+  `${chiaro(primo.nome)} con ${ilp(primo.totale.pareggi, 1)}` +
+  (serieA && serieA !== primo ? `, la Serie A è ${posizione.get("serie-a")}ª.` : ".") +
+  ` Stagione per stagione, e chi pareggia di più oggi.`;
+
+const canonico = new URL("/statistiche/campionati-con-piu-pareggi/", Astro.site).href;
+const datiStrutturati = {
+  "@context": "https://schema.org",
+  "@type": "Article",
+  headline: "I campionati con più pareggi in Europa",
+  description: descrizione,
+  datePublished: "2026-12-17",
+  dateModified: fra.generato_il,
+  inLanguage: "it-IT",
+  image: new URL("/sociale.png", Astro.site).href,
+  mainEntityOfPage: canonico,
+  author: { "@type": "Organization", name: "Quota Vera", url: new URL("/", Astro.site).href },
+  publisher: { "@type": "Organization", name: "Quota Vera", url: new URL("/", Astro.site).href },
+};
+const briciole = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    { "@type": "ListItem", position: 1, name: "Quota Vera", item: new URL("/", Astro.site).href },
+    { "@type": "ListItem", position: 2, name: "Statistiche fra campionati", item: new URL("/statistiche/", Astro.site).href },
+    { "@type": "ListItem", position: 3, name: "Campionati con più pareggi" },
+  ],
+};
+---
+
+<Base titolo={titolo} descrizione={descrizione}>
+  <script type="application/ld+json" set:html={JSON.stringify(datiStrutturati)} />
+  <script type="application/ld+json" set:html={JSON.stringify(briciole)} />
+
+  <article>
+    <p class="occhiello">
+      <a href="/statistiche/" style="color:inherit">Statistiche fra campionati</a> · <Aggiornato />
+    </p>
+    <div class="hd">
+      <h1>I campionati con più pareggi in Europa</h1>
+    </div>
+
+    <div class="prosa">
+      <p>
+        Nelle ultime tre stagioni intere, dal {stagioni[0]} al {stagioni[stagioni.length - 1]},
+        il campionato dove si pareggia di più è {art(primo.nome)}<strong>{chiaro(primo.nome)}</strong>:
+        finisce in parità {ilp(primo.totale.pareggi, 1)} delle partite, circa una su
+        {" "}{unaSu(primo.totale.pareggi)}.
+        {pari23 ? (
+          <>
+            {" "}Seguono, appaiate al {pct(secondo.totale.pareggi, 1)},
+            {" "}{art(secondo.nome)}{chiaro(secondo.nome)} e {art(terzo.nome)}{chiaro(terzo.nome)}.
+          </>
+        ) : (
+          <>
+            {" "}Seguono {art(secondo.nome)}{chiaro(secondo.nome)} con {ilp(secondo.totale.pareggi, 1)}
+            {" "}e {art(terzo.nome)}{chiaro(terzo.nome)} con {ilp(terzo.totale.pareggi, 1)}.
+          </>
+        )}
+        {" "}Il pareggio è più raro {nella(ultimo.nome)}{chiaro(ultimo.nome)}, con
+        {" "}{ilp(ultimo.totale.pareggi, 1)}. Sull'insieme dei {N} campionati finisce pari
+        {" "}{ilp(tutti.pareggi, 1)} delle partite.
+      </p>
+      {
+        serieB && peggioreB >= 1 && peggioreB <= 5 && (
+          <p>
+            Per la <strong>Serie B</strong> non è il caso di una stagione: è stata
+            {" "}{prime[peggioreB]} in ognuna delle ultime tre ({postiB.map((p) => `${p}ª`).join(", ")}).
+            {serieB.totale.pareggi > tutti.pareggi && diStagione(serieB.totale.pareggi - tutti.pareggi) >= 5 && (
+              <>
+                {" "}In una stagione da 380 partite sono circa
+                {" "}{diStagione(serieB.totale.pareggi - tutti.pareggi)} pareggi in più della media
+                europea.
+              </>
+            )}
+            {tienePari === serieB && (
+              <>
+                {" "}Ed è il campionato dove una partita pari all'intervallo ha più probabilità di
+                restarlo: succede {ilp(serieB.totale.intervallo.dopo_il_pari.pari)} delle volte,
+                contro {ilp(tutti.intervallo.dopo_il_pari.pari)} dell'insieme.
+              </>
+            )}
+          </p>
+        )
+      }
+      {
+        serieA && serieA !== primo && (
+          <p>
+            La <strong>Serie A</strong> è {posizione.get("serie-a")}ª su {N}, con
+            {" "}{ilp(serieA.totale.pareggi, 1)}.
+            {scende && (
+              <>
+                {" "}Ma pareggia sempre meno: {perStagioneA}, quando era {postiA[postiA.length - 1]}ª.
+              </>
+            )}
+            {sale && <>{" "}E pareggia sempre di più: {perStagioneA}.</>}
+            {aOggi && (
+              <>
+                {" "}In questa stagione, dopo {aOggi.partite} partite, è al {pct(aOggi.pareggi, 1)}
+                {(scende && aOggi.pareggi < valoriA[valoriA.length - 1]) ||
+                (sale && aOggi.pareggi > valoriA[valoriA.length - 1])
+                  ? ": la direzione è la stessa, anche se su poche giornate basta una serie di risultati per spostare il numero di parecchio."
+                  : ": un numero da prendere con le pinze, perché su poche giornate basta una serie di risultati per spostarlo di parecchio."}
+              </>
+            )}
+          </p>
+        )
+      }
+    </div>
+
+    <h2 class="sotto-titolo">Percentuale di pareggi, ultime tre stagioni intere</h2>
+    <p class="nota">
+      In blu i campionati italiani. Ogni nome porta alla pagina del campionato.
+    </p>
+    <ClassificaBarre righe={barre} />
+
+    <h2 class="sotto-titolo">Dove si pareggia di più, e perché</h2>
+    <div class="prosa">
+      {
+        pariSeconde > pariPrime && (
+          <p>
+            <strong>Le seconde divisioni pareggiano più dei massimi campionati</strong>:
+            {" "}{ilp(pariSeconde, 1)} delle partite contro {ilp(pariPrime, 1)}.
+            {secondeInTesta >= 3 && (
+              <> Fra i primi cinque campionati della classifica, {parole[secondeInTesta]} sono seconde divisioni.</>
+            )}
+            {" "}Una spiegazione plausibile è che in una seconda divisione le squadre siano più vicine
+            fra loro, e fra due squadre simili il pareggio è più probabile. È un'ipotesi: i numeri
+            dicono che succede, non perché.
+          </p>
+        )
+      }
+      {
+        pariPocoGol > pariMoltiGol && (
+          <p>
+            Conta anche quanto si segna, ma meno di quanto si pensi. La metà dei campionati con meno
+            gol pareggia in media {ilp(pariPocoGol, 1)} delle partite, l'altra metà
+            {" "}{ilp(pariMoltiGol, 1)}. La differenza vera è nello 0-0:
+            {" "}{nella(perZero[0].nome)}{chiaro(perZero[0].nome)} finisce senza gol
+            {" "}{ilp(perZero[0].totale.zero_a_zero, 1)} delle partite,
+            {" "}{nella(perZero[N - 1].nome)}{chiaro(perZero[N - 1].nome)}
+            {" "}{ilp(perZero[N - 1].totale.zero_a_zero, 1)}.
+          </p>
+        )
+      }
+      <p>
+        {unoUnoOvunque === N ? (
+          <>Ovunque il pareggio più frequente è l'1-1.</>
+        ) : (
+          <>In {unoUnoOvunque} campionati su {N} il pareggio più frequente è l'1-1.</>
+        )}
+        {" "}Ma non tutti i pareggi sono uguali: {nella(pariConGol.r.nome)}{chiaro(pariConGol.r.nome)}
+        {" "}{ilp(pariConGol.t.quotaPiu)} dei pareggi finisce 2-2 o con ancora più gol
+        {tipiB && tipiB !== pariConGol ? (
+          <>, in Serie B {ilp(tipiB.t.quotaPiu)}.</>
+        ) : (
+          <>.</>
+        )}
+      </p>
+    </div>
+
+    <h2 class="sotto-titolo">Che pareggi sono</h2>
+    <p class="nota">
+      Percentuale delle partite finite 0-0, 1-1 e 2-2 o oltre: insieme fanno i pareggi. Accanto,
+      i gol a partita del campionato.
+    </p>
+    <div class="scorri">
+      <table class="dati">
+        <thead>
+          <tr>
+            <th class="num">#</th>
+            <th>Campionato</th>
+            <th class="num">Pareggi</th>
+            <th class="num">0-0</th>
+            <th class="num">1-1</th>
+            <th class="num">2-2 e oltre</th>
+            <th class="num">Gol a partita</th>
+            <th class="num">Partite</th>
+          </tr>
+        </thead>
+        <tbody>
+          {
+            conTipi.map(({ r, t }, i) => (
+              <tr class:list={{ ita: italiani.has(r.slug) }}>
+                <td class="num mono">{i + 1}</td>
+                <td>
+                  <a href={`/calcio/${r.slug}/`}><Bandiera e={r.bandiera} /> {r.nome}</a>
+                </td>
+                <td class="num mono">{pct(r.totale.pareggi, 1)}</td>
+                <td class="num mono">{pct(t.zero, 1)}</td>
+                <td class="num mono">{pct(t.uno, 1)}</td>
+                <td class="num mono">{pct(t.piu, 1)}</td>
+                <td class="num mono">{num(r.totale.gol)}</td>
+                <td class="num mono">{r.totale.partite.toLocaleString("it-IT")}</td>
+              </tr>
+            ))
+          }
+        </tbody>
+      </table>
+    </div>
+
+    <h2 class="sotto-titolo">Stagione per stagione</h2>
+    <p class="nota">
+      Percentuale di pareggi in ogni stagione. L'ultima colonna è la stagione in corso, con il
+      numero di partite giocate finora: con poche partite il dato balla.
+    </p>
+    <div class="scorri">
+      <table class="dati">
+        <thead>
+          <tr>
+            <th>Campionato</th>
+            {stagioni.map((s) => <th class="num">{s}</th>)}
+            <th class="num">{inCorso}</th>
+          </tr>
+        </thead>
+        <tbody>
+          {
+            righe.map((r) => (
+              <tr class:list={{ ita: italiani.has(r.slug) }}>
+                <td><Bandiera e={r.bandiera} /> {r.nome}</td>
+                {stagioni.map((s) => (
+                  <td class="num mono">
+                    {r.per_stagione[s] ? pct(r.per_stagione[s].pareggi, 1) : "—"}
+                  </td>
+                ))}
+                <td class="num mono adesso">
+                  {r.in_corso ? (
+                    <>
+                      {pct(r.in_corso.pareggi, 1)} <small>({r.in_corso.partite})</small>
+                    </>
+                  ) : (
+                    "—"
+                  )}
+                </td>
+              </tr>
+            ))
+          }
+        </tbody>
+      </table>
+    </div>
+
+    {
+      oggi.length > 0 && (
+        <>
+          <h2 class="sotto-titolo">Chi pareggia di più oggi, in Serie A e in Serie B</h2>
+          <p class="nota">
+            Le squadre con più pareggi nella stagione {inCorso}, dalla classifica di oggi. Ogni nome
+            porta alla pagina della squadra.
+          </p>
+          <div class="due">
+            {oggi.map((l) => (
+              <div class="scorri">
+                <table class="dati">
+                  <thead>
+                    <tr>
+                      <th>{l.nome}</th>
+                      <th class="num">Pareggi</th>
+                      <th class="num">Partite</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {l.righe.map((r) => (
+                      <tr>
+                        <td>
+                          <a href={`/calcio/${l.slug}/squadra/${lumacaSquadra(r.squadra)}/`}>{r.squadra}</a>
+                        </td>
+                        <td class="num mono">{r.pareggiate}</td>
+                        <td class="num mono">{r.giocate}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            ))}
+          </div>
+        </>
+      )
+    }
+
+    <h2 class="sotto-titolo">Come sono fatti questi numeri</h2>
+    <div class="prosa piccola">
+      <p>
+        Sono {partiteTotali.toLocaleString("it-IT")} partite: tutte quelle dei {N} campionati
+        nelle stagioni {stagioni.join(", ")}, come le pubblica football-data.co.uk. Per la stagione
+        in corso si aggiungono i risultati che ESPN ha già e football-data non ancora. Ogni
+        percentuale è il numero di partite finite in parità diviso il totale delle partite del
+        campionato, non la media delle percentuali delle squadre.
+      </p>
+      <p>
+        La classifica usa solo stagioni intere, quasi mille partite per campionato in media: su
+        poche partite l'ordine dipende dal caso. La stagione in corso si vede nelle tabelle ma non
+        entra nella classifica, e nel testo se ne parla solo dopo almeno {MINIMO_IN_CORSO} partite.
+        Le seconde divisioni sono {elenco(seconde.map((r) => (r.nome === "Championship" ? "Championship inglese" : chiaro(r.nome))))}.
+      </p>
+      <p>
+        Per i risultati esatti c'è la classifica dei
+        {" "}<a href="/statistiche/risultati-piu-frequenti/">risultati più frequenti</a>; per cosa
+        succede dopo un primo tempo in parità, <a href="/statistiche/primo-tempo-e-rimonte/">chi è
+        avanti all'intervallo vince la partita?</a>; per dove si segna di più, i
+        {" "}<a href="/statistiche/campionati-con-piu-gol/">campionati con più gol</a>. La pagina si
+        aggiorna da sola ogni notte, insieme al resto del sito.
+      </p>
+    </div>
+
+    <AltriArticoli qui="/statistiche/campionati-con-piu-pareggi/" />
+  </article>
+</Base>
+
+<style>
+  .sotto-titolo {
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    margin: 38px 0 4px;
+  }
+  .nota {
+    font-size: 12.5px;
+    color: var(--ink-3);
+    line-height: 1.5;
+    margin: 0 0 6px;
+    max-width: 62ch;
+  }
+  .prosa {
+    margin-top: 6px;
+  }
+  .prosa.piccola {
+    font-size: 15px;
+    color: var(--ink-2);
+  }
+  tr.ita td {
+    font-weight: 600;
+  }
+  td.adesso small {
+    color: var(--ink-3);
+    font-weight: 400;
+  }
+  .due {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 8px 28px;
+  }
+  /* Tre colonne sole: la larghezza minima delle tabelle del sito (520px) le
+     taglierebbe quando stanno affiancate. */
+  .due table.dati {
+    min-width: 0;
+  }
+</style>
