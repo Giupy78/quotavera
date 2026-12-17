@@ -1,0 +1,414 @@
+---
+import Base from "../../layouts/Base.astro";
+import Bandiera from "../../components/Bandiera.astro";
+import AltriArticoli from "../../components/AltriArticoli.astro";
+import Aggiornato from "../../components/Aggiornato.astro";
+import fra from "../../dati/fra_campionati.json";
+import classifiche from "../../dati/classifiche.json";
+import verifica from "../../dati/punti_attesi.json";
+import { lumacaSquadra } from "../../lib/indirizzi";
+import { num, ilp, chiaro } from "../../lib/testo";
+
+/* La classifica dei punti attesi dai tiri in porta, e la prova che serve a
+   qualcosa. Tre fonti, tutte rigenerate ogni notte:
+
+   - `classifiche.json`: punti, punti attesi e posizione attesa della stagione
+     in corso, da `engine/classifica.py`. Lo scarto si misura sui punti delle
+     sole partite con i tiri (`punti_con_statistiche`), le stesse degli attesi;
+   - `punti_attesi.json`: la verifica su undici stagioni concluse, andata
+     contro ritorno, da `engine/punti_attesi.py`;
+   - `fra_campionati.json`: quanti tiri in porta servono per un gol.
+
+   Le posizioni si scrivono "al 10° posto", mai "decima" o "decimo": il genere
+   delle squadre cambia (README, regola dei nomi senza articolo). */
+
+const V = verifica as any;
+const leghe = fra.campionati as any[];
+const perSlug = Object.fromEntries(leghe.map((c) => [c.slug, c]));
+const tab = classifiche.campionati as Record<string, any[]>;
+const MINIMO = 10;
+
+const posto = (n: number) => (n === 1 ? "in testa" : `al ${n}° posto`);
+const segno = (x: number, d = 1) => `${x > 0.04 ? "+" : x < -0.04 ? "−" : ""}${num(Math.abs(x), d)}`;
+const migliaia = (n: number) => n.toLocaleString("it-IT");
+
+const righe = (slug: string) =>
+  (tab[slug] ?? [])
+    .filter((r) => typeof r.con_statistiche === "number" && r.con_statistiche > 0)
+    .map((r) => ({
+      ...r,
+      slug,
+      lega: perSlug[slug],
+      differenza_attesi: r.punti_con_statistiche - r.punti_attesi,
+      scarto: (r.punti_con_statistiche - r.punti_attesi) / r.con_statistiche,
+      href: `/calcio/${slug}/squadra/${lumacaSquadra(r.squadra)}/`,
+    }));
+const tutte = Object.keys(tab)
+  .filter((s) => perSlug[s])
+  .flatMap(righe)
+  .filter((r) => r.con_statistiche >= MINIMO);
+const piuSopra = [...tutte].sort((a, b) => b.scarto - a.scarto).slice(0, 10);
+const piuSotto = [...tutte].sort((a, b) => a.scarto - b.scarto).slice(0, 10);
+
+const italia = ["serie-a", "serie-b"]
+  .map((slug) => ({ slug, nome: perSlug[slug]?.nome, righe: righe(slug) }))
+  .filter((l) => l.righe.length);
+const SA = (italia.find((l) => l.slug === "serie-a")?.righe ?? []).filter((r) => r.con_statistiche >= MINIMO);
+const fortunata = [...SA].sort((a, b) => b.scarto - a.scarto)[0];
+const sfortunata = [...SA].sort((a, b) => a.scarto - b.scarto)[0];
+/* "nelle stesse partite": serve solo se qualche partita non ha i tiri. */
+const punti = (r: any) => r.punti_con_statistiche;
+const parziale = (r: any) =>
+  r.con_statistiche < r.giocate ? ` (sulle ${r.con_statistiche} partite con i tiri in porta)` : "";
+
+const golPerTiro = perSlug["serie-a"]?.totale?.campo?.gol_per_tiro_in_porta;
+const haVerifica = typeof V.squadre === "number";
+const sopraOggi = haVerifica && fortunata ? (V.scarti as number[]).filter((s) => s >= fortunata.scarto).length : null;
+const controesempio = haVerifica
+  ? (V.serie_a_sopra as any[]).find((c) => c.posizione_dopo <= c.posizione && c.posizione_attesa > c.posizione)
+  : null;
+
+const titolo = "Classifica dei punti attesi: la Serie A secondo i tiri in porta";
+const descrizione =
+  (fortunata
+    ? `${fortunata.squadra}, ${posto(fortunata.posizione)} in Serie A con ${fortunata.punti} punti, secondo i tiri ` +
+      `ne avrebbe ${num(fortunata.punti_attesi, 1)}. `
+    : "") +
+  `Punti veri e punti attesi in Serie A, Serie B e in Europa` +
+  (haVerifica ? `, e la prova su ${migliaia(V.squadre)} squadre.` : ".");
+
+const canonico = new URL("/statistiche/classifica-punti-attesi/", Astro.site).href;
+const datiStrutturati = {
+  "@context": "https://schema.org",
+  "@type": "Article",
+  headline: "La classifica dei punti attesi: chi ha più punti di quanti ne dicono i tiri",
+  description: descrizione,
+  datePublished: "2026-12-17",
+  dateModified: fra.generato_il,
+  inLanguage: "it-IT",
+  image: new URL("/sociale.png", Astro.site).href,
+  mainEntityOfPage: canonico,
+  author: { "@type": "Organization", name: "Quota Vera", url: new URL("/", Astro.site).href },
+  publisher: { "@type": "Organization", name: "Quota Vera", url: new URL("/", Astro.site).href },
+};
+const briciole = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    { "@type": "ListItem", position: 1, name: "Quota Vera", item: new URL("/", Astro.site).href },
+    { "@type": "ListItem", position: 2, name: "Statistiche fra campionati", item: new URL("/statistiche/", Astro.site).href },
+    { "@type": "ListItem", position: 3, name: "Classifica dei punti attesi" },
+  ],
+};
+---
+
+<Base titolo={titolo} descrizione={descrizione}>
+  <script type="application/ld+json" set:html={JSON.stringify(datiStrutturati)} />
+  <script type="application/ld+json" set:html={JSON.stringify(briciole)} />
+
+  <article>
+    <p class="occhiello">
+      <a href="/statistiche/" style="color:inherit">Statistiche fra campionati</a> · <Aggiornato />
+    </p>
+    <div class="hd">
+      <h1>La classifica dei punti attesi: chi ha più punti di quanti ne dicono i tiri</h1>
+    </div>
+
+    <div class="prosa">
+      {
+        fortunata && sfortunata && (
+          <p>
+            <strong>{fortunata.squadra}</strong>, {posto(fortunata.posizione)} in Serie A con
+            {" "}{punti(fortunata)} punti{parziale(fortunata)}, secondo i tiri in porta ne avrebbe fatti
+            {" "}{num(fortunata.punti_attesi, 1)}: sarebbe {posto(fortunata.posizione_attesa)}. All'opposto,
+            {" "}<strong>{sfortunata.squadra}</strong>: {posto(sfortunata.posizione)} con {punti(sfortunata)} punti,
+            ma con i tiri da {num(sfortunata.punti_attesi, 1)} punti, che varrebbero il
+            {" "}{sfortunata.posizione_attesa}° posto.
+          </p>
+        )
+      }
+      <p>
+        I punti attesi rifanno ogni partita con i soli tiri in porta.
+        {golPerTiro && (
+          <>
+            {" "}In Serie A, nelle ultime tre stagioni, è diventato gol circa un tiro in porta su
+            {" "}{["", "uno", "due", "tre", "quattro", "cinque"][Math.round(1 / golPerTiro)] ?? Math.round(1 / golPerTiro)}.
+          </>
+        )}
+        {" "}Da lì si stima quanti gol valevano i tiri di ciascuna squadra, e con che probabilità la
+        partita sarebbe finita in una vittoria, un pareggio o una sconfitta: i punti attesi sono tre
+        volte la probabilità di vincere più una volta quella di pareggiare. Non sono gli xG che si
+        vedono in televisione, che pesano ogni tiro in base a dove parte: qui conta solo quanti tiri
+        finiscono nello specchio.
+      </p>
+    </div>
+
+    {
+      haVerifica && (
+        <>
+          <h2 class="sotto-titolo">Servono davvero? La prova su {V.numero_stagioni} stagioni</h2>
+          <div class="prosa">
+            <p>
+              Per saperlo abbiamo tagliato a metà ognuna delle {V.campionati_stagione} stagioni
+              concluse di {V.campionati} campionati, dal {V.stagioni[0]} al {V.stagioni[1]}:
+              {" "}{migliaia(V.squadre)} squadre. Per ognuna abbiamo messo a confronto i punti a partita
+              dell'andata, quelli attesi dai tiri e quelli del ritorno.
+            </p>
+            <p>
+              {V.errore_attesi < V.errore_punti ? (
+                <>
+                  <strong>Per indovinare il ritorno i punti attesi funzionano meglio dei punti veri</strong>:
+                  {" "}sbagliano in media di {num(V.errore_attesi)} punti a partita, i punti veri di
+                  {" "}{num(V.errore_punti)}.
+                </>
+              ) : (
+                <>
+                  Per indovinare il ritorno i punti attesi non funzionano meglio dei punti veri:
+                  {" "}sbagliano in media di {num(V.errore_attesi)} punti a partita, i punti veri di
+                  {" "}{num(V.errore_punti)}.
+                </>
+              )}
+              {V.sopra.squadre > 0 && V.sopra.calano > 0.5 && (
+                <>
+                  {" "}E chi è molto sopra i propri tiri di solito scende: le {V.sopra.squadre} squadre
+                  che a metà stagione avevano almeno {num(V.soglia, 1)} punti a partita in più degli
+                  attesi sono calate {ilp(V.sopra.calano)} delle volte, da {num(V.sopra.prima)} a
+                  {" "}{num(V.sopra.dopo)} punti a partita.
+                </>
+              )}
+              {V.sotto.squadre > 0 && V.sotto.salgono > 0.5 && (
+                <>
+                  {" "}Le {V.sotto.squadre} che ne avevano almeno {num(V.soglia, 1)} in meno sono
+                  risalite {ilp(V.sotto.salgono)} delle volte, da {num(V.sotto.prima)} a
+                  {" "}{num(V.sotto.dopo)}.
+                </>
+              )}
+            </p>
+            {fortunata && fortunata.scarto >= V.soglia && sopraOggi !== null && (
+              <p>
+                Oggi {fortunata.squadra} ha {num(fortunata.scarto)} punti a partita in più dei tiri.
+                {" "}A metà stagione, in {V.numero_stagioni} stagioni,
+                {" "}{sopraOggi === 0
+                  ? "nessuna squadra era così in alto"
+                  : sopraOggi === 1
+                    ? `una sola squadra su ${migliaia(V.squadre)} era più in alto` +
+                      (V.europa_sopra?.[0] ? ` (${V.europa_sopra[0].squadra}, ${chiaro(perSlug[V.europa_sopra[0].campionato]?.nome ?? "")}, ${V.europa_sopra[0].stagione})` : "")
+                    : `solo ${sopraOggi} squadre su ${migliaia(V.squadre)} erano più in alto`}.
+                {" "}Il confronto è approssimativo, perché {fortunata.con_statistiche} partite non sono
+                ancora metà stagione e su meno partite lo scarto balla di più.
+              </p>
+            )}
+            <p>
+              Non è una legge.
+              {controesempio && (
+                <>
+                  {" "}{controesempio.squadra} nel {controesempio.stagione} era
+                  {" "}{posto(controesempio.posizione)} a metà stagione con i punti attesi da
+                  {" "}{controesempio.posizione_attesa}° posto, e nel girone di ritorno
+                  {controesempio.posizione_dopo === 1
+                    ? " ha fatto più punti di tutti."
+                    : ` è stata ${posto(controesempio.posizione_dopo)} per punti.`}
+                </>
+              )}
+              {" "}Una squadra può avere davvero attaccanti più precisi della media o un grande
+              portiere, e i tiri in porta non lo vedono. Ma su mezza stagione la fortuna pesa più di
+              quanto sembri.
+            </p>
+          </div>
+        </>
+      )
+    }
+
+    {
+      italia.map((l) => (
+        <>
+          <h2 class="sotto-titolo">{l.nome}: punti veri e punti attesi</h2>
+          <p class="nota">
+            Stagione in corso. «Differenza» sono i punti in più (o in meno) degli attesi, sulle
+            partite con i tiri in porta. Ogni nome porta alla pagina della squadra.
+          </p>
+          <div class="scorri">
+            <table class="dati">
+              <thead>
+                <tr>
+                  <th class="num">#</th>
+                  <th>Squadra</th>
+                  <th class="num">Punti</th>
+                  <th class="num">Punti attesi</th>
+                  <th class="num">Differenza</th>
+                  <th class="num">Posto secondo i tiri</th>
+                </tr>
+              </thead>
+              <tbody>
+                {l.righe.map((r) => (
+                  <tr>
+                    <td class="num mono">{r.posizione}</td>
+                    <td><a href={r.href}>{r.squadra}</a></td>
+                    <td class="num mono">{r.punti}</td>
+                    <td class="num mono">{num(r.punti_attesi, 1)}</td>
+                    <td class="num mono">{segno(r.differenza_attesi)}</td>
+                    <td class="num mono">{r.posizione_attesa}°</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </>
+      ))
+    }
+
+    {
+      tutte.length > 0 && (
+        <>
+          <h2 class="sotto-titolo">In Europa: chi è più sopra e più sotto i tiri</h2>
+          <p class="nota">
+            Tutti i 22 campionati, stagione in corso, squadre con almeno {MINIMO} partite con i tiri
+            in porta. La differenza è per partita, così si confrontano squadre che hanno giocato un
+            numero diverso di partite.
+          </p>
+          <div class="due">
+            {[
+              { titolo: "Più punti dei tiri", lista: piuSopra },
+              { titolo: "Meno punti dei tiri", lista: piuSotto },
+            ].map((g) => (
+              <div class="scorri">
+                <table class="dati">
+                  <thead>
+                    <tr>
+                      <th>{g.titolo}</th>
+                      <th class="num">Punti</th>
+                      <th class="num">Attesi</th>
+                      <th class="num">A partita</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {g.lista.map((r) => (
+                      <tr class:list={{ ita: r.slug === "serie-a" || r.slug === "serie-b" }}>
+                        <td>
+                          <a href={r.href}>{r.squadra}</a>{" "}
+                          <small><Bandiera e={r.lega.bandiera} /> {chiaro(r.lega.nome)}</small>
+                        </td>
+                        <td class="num mono">{punti(r)}</td>
+                        <td class="num mono">{num(r.punti_attesi, 1)}</td>
+                        <td class="num mono">{segno(r.scarto, 2)}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            ))}
+          </div>
+        </>
+      )
+    }
+
+    {
+      haVerifica && V.serie_a_sopra?.length > 0 && (
+        <>
+          <h2 class="sotto-titolo">In Serie A, a metà stagione: com'è andata a chi era più sopra i tiri</h2>
+          <p class="nota">
+            Le {V.serie_a_sopra.length} squadre di Serie A con più punti a partita in più degli attesi
+            a metà stagione, dal {V.stagioni[0]} al {V.stagioni[1]}. «Ritorno» è la classifica dei
+            soli punti del girone di ritorno.
+          </p>
+          <div class="scorri">
+            <table class="dati">
+              <thead>
+                <tr>
+                  <th>Stagione</th>
+                  <th>Squadra</th>
+                  <th class="num">Posto all'andata</th>
+                  <th class="num">Secondo i tiri</th>
+                  <th class="num">Punti a partita, andata</th>
+                  <th class="num">Ritorno</th>
+                  <th class="num">Posto nel ritorno</th>
+                </tr>
+              </thead>
+              <tbody>
+                {V.serie_a_sopra.map((c: any) => (
+                  <tr>
+                    <td class="mono">{c.stagione}</td>
+                    <td>{c.squadra}</td>
+                    <td class="num mono">{c.posizione}°</td>
+                    <td class="num mono">{c.posizione_attesa}°</td>
+                    <td class="num mono">{num(c.punti)} <small>(attesi {num(c.attesi)})</small></td>
+                    <td class="num mono">{num(c.punti_dopo)}</td>
+                    <td class="num mono">{c.posizione_dopo}°</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </>
+      )
+    }
+
+    <h2 class="sotto-titolo">Come sono fatti questi numeri</h2>
+    <div class="prosa piccola">
+      <p>
+        I tiri in porta e i risultati vengono da football-data.co.uk. Per ogni partita i tiri in
+        porta di ciascuna squadra si moltiplicano per i gol che un tiro in porta vale in media nel
+        suo campionato; con quei gol attesi un modello di Poisson dà le probabilità di vittoria,
+        pareggio e sconfitta, e quindi i punti attesi. Le partite senza i tiri in porta contano per
+        la classifica vera ma non per i punti attesi, e la differenza si misura solo sulle partite
+        che li hanno.
+      </p>
+      {haVerifica && (
+        <p>
+          Nella prova sulle stagioni passate la «metà stagione» è la data in cui si è giocata metà
+          delle partite del campionato; entrano le squadre con almeno dieci partite in tutte e due le
+          metà, e le stagioni in cui quasi tutte le partite hanno i tiri in porta. La prova si rifà
+          ogni notte: se un giorno i punti attesi smettessero di funzionare, questa pagina lo direbbe.
+        </p>
+      )}
+      <p>
+        Sono statistiche, non pronostici: dicono come sono andate le partite, non come andranno.
+        La stessa classifica, campionato per campionato, è nella pagina di ogni campionato. Per i gol
+        e i tiri c'è l'articolo sui <a href="/statistiche/calci-d-angolo-e-tiri/">calci d'angolo e
+        i tiri</a>; per chi segna e chi subisce di più, quello sui
+        {" "}<a href="/statistiche/migliori-attacchi-e-difese/">migliori attacchi e le migliori
+        difese</a>.
+      </p>
+    </div>
+
+    <AltriArticoli qui="/statistiche/classifica-punti-attesi/" />
+  </article>
+</Base>
+
+<style>
+  .sotto-titolo {
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    margin: 38px 0 4px;
+  }
+  .nota {
+    font-size: 12.5px;
+    color: var(--ink-3);
+    line-height: 1.5;
+    margin: 0 0 6px;
+    max-width: 62ch;
+  }
+  .prosa {
+    margin-top: 6px;
+  }
+  .prosa.piccola {
+    font-size: 15px;
+    color: var(--ink-2);
+  }
+  tr.ita td {
+    font-weight: 600;
+  }
+  td small {
+    color: var(--ink-3);
+    font-weight: 400;
+  }
+  /* Le due tabelle una sotto l'altra: affiancate, con il nome del campionato
+     accanto a quello della squadra, uscivano dal margine. */
+  .due .scorri + .scorri {
+    margin-top: 18px;
+  }
+  .due table.dati {
+    min-width: 0;
+  }
+</style>

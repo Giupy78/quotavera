@@ -4,6 +4,7 @@ import fra from "../../dati/fra_campionati.json";
 import minuti from "../../dati/minuti.json";
 import marcatori from "../../dati/marcatori.json";
 import classifiche from "../../dati/classifiche.json";
+import verificaAttesi from "../../dati/punti_attesi.json";
 import { num, pct, art, nella, ilRisultato, ilp, chiaro } from "../../lib/testo";
 
 /* L'indice degli articoli con i dati. La sezione esiste anche perche'
@@ -33,6 +34,13 @@ const vinceSenzaSubire = (() => {
   }
   return cs ? vinte / cs : 0;
 })();
+/* Punti attesi: la squadra di Serie A piu' sopra i suoi tiri, come nell'articolo. */
+const VA = verificaAttesi as any;
+const sopraTiri = ((classifiche.campionati as Record<string, any[]>)["serie-a"] ?? [])
+  .filter((r) => typeof r.con_statistiche === "number" && r.con_statistiche >= 10)
+  .sort((a, b) => (b.punti_con_statistiche - b.punti_attesi) / b.con_statistiche -
+                  (a.punti_con_statistiche - a.punti_attesi) / a.con_statistiche)[0];
+const postoDi = (n: number) => (n === 1 ? "in testa" : `al ${n}° posto`);
 const elencoNomi = (v: string[]) => (v.length > 1 ? `${v.slice(0, -1).join(", ")} e ${v[v.length - 1]}` : v.join(""));
 const primoCampo = [...righe].sort((a, b) => b.totale.vantaggio - a.totale.vantaggio)[0];
 
@@ -153,12 +161,23 @@ const articoli = [
           `partite su ${testaCs[0].giocate} senza subire gol; chi non prende gol vince ${ilp(vinceSenzaSubire)} delle partite.`,
       }]
     : []),
+  ...(sopraTiri && typeof VA.squadre === "number"
+    ? [{
+        href: "/statistiche/classifica-punti-attesi/",
+        titolo: "La classifica dei punti attesi: chi ha più punti di quanti ne dicono i tiri",
+        sintesi:
+          `${sopraTiri.squadra} è ${postoDi(sopraTiri.posizione)} in Serie A, secondo i tiri sarebbe ${postoDi(sopraTiri.posizione_attesa)}. ` +
+          (VA.errore_attesi < VA.errore_punti
+            ? `Su ${VA.squadre.toLocaleString("it-IT")} squadre, i punti attesi prevedono il ritorno meglio dei punti veri.`
+            : `La prova su ${VA.squadre.toLocaleString("it-IT")} squadre di ${VA.numero_stagioni} stagioni.`),
+      }]
+    : []),
 ];
 ---
 
 <Base
   titolo="Statistiche fra campionati europei"
-  descrizione="Ventidue campionati europei messi a confronto: gol, fattore campo, rimonte, risultati più frequenti, cartellini, calci d'angolo, minuti dei gol, capocannonieri, migliori attacchi e difese, pareggi, porte inviolate. Aggiornati ogni notte."
+  descrizione="Ventidue campionati europei messi a confronto: gol, fattore campo, rimonte, risultati più frequenti, cartellini, calci d'angolo, minuti dei gol, capocannonieri, migliori attacchi e difese, pareggi, porte inviolate, punti attesi. Aggiornati ogni notte."
 >
   <section>
     <div class="hd">

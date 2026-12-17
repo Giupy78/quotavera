@@ -234,6 +234,7 @@ testa.
 | `migliori-attacchi-e-difese` (26 nov) | chi segna e chi subisce di più | gol a partita, squadre con almeno 8 partite |
 | `campionati-con-piu-pareggi` (17 dic) | dove si pareggia di più | **Serie B 1ª (32,4%), Serie A 2ª** ma in calo da tre stagioni; le seconde divisioni pareggiano più delle prime; in fondo, chi pareggia di più oggi in Serie A e B |
 | `squadre-che-non-prendono-gol` (17 dic) | chi chiude senza subire gol | Serie A e Serie B squadra per squadra, prime 20 in Europa; **chi non prende gol fa 2,48 punti a partita, chi ne prende uno 0,97**; Serie A prima fra i massimi campionati |
+| `classifica-punti-attesi` (17 dic) | chi ha più punti di quanti ne dicono i tiri? e serve saperlo? | punti attesi di Serie A, Serie B ed Europa; **la prova su 11 stagioni concluse (2.497 squadre, andata contro ritorno): i punti attesi dell'andata sbagliano il ritorno di 0,28 punti a partita, i punti veri di 0,32; chi è 0,4 punti a partita sopra i tiri cala l'87% delle volte**. Da `engine/punti_attesi.py` → `punti_attesi.json`, rifatta ogni notte dai CSV dal 2015/16 in `data/grezzi/` |
 
 Gli ultimi tre parlano della **stagione in corso**, non di tre stagioni intere, e
 cambiano dopo ogni giornata. `minuti-dei-gol` viene da `engine/minuti.py` →

@@ -25,13 +25,15 @@ from engine import chicche as motore_chicche
 from engine import fra_campionati
 from engine import indirizzi
 from engine import minuti as minuti_dei_gol
+from engine import punti_attesi as verifica_attesi
 from engine.dati import coppe
 from engine.classifica import calcola as calcola_classifica
 from engine.classifica import giornate, posizioni_attese
 from engine.core.market import margine, probabilita_implicite
 from engine.core.types import Fixture
 from engine.dati.catalogo import CAMPIONATI, PER_SLUG
-from engine.dati.football_data import PartitaFutura, calendario, carica, stagioni
+from engine.dati.football_data import CARTELLA as GREZZI
+from engine.dati.football_data import PartitaFutura, calendario, carica, leggi, stagioni
 from engine.dati import espn, openfootball
 from engine.dati.unione import allinea_calendario, fondi
 from engine.sports.football.model import ModelloCalcio
@@ -644,6 +646,8 @@ def elabora(c, storico, stagione, cal, nomi_estesi: dict | None = None,
             "porta_inviolata_casa": r.porta_inviolata_casa,
             "giocate_casa": r.giocate_casa,
             "punti_attesi": arrotonda(r.punti_attesi, 1),
+            "con_statistiche": r.con_statistiche,
+            "punti_con_statistiche": r.punti_con_statistiche,
             "scarto_punti": arrotonda(r.scarto_punti, 1),
             "posizione_attesa": attese[r.squadra],
             "salto": attese[r.squadra] - n,
@@ -1204,6 +1208,23 @@ def main() -> int:
         })
     except Exception as errore:
         print(f"  ! minuti dei gol: {errore!r}")
+
+    # La verifica dei punti attesi sulle stagioni concluse: andata contro
+    # ritorno, dieci stagioni dai CSV che stanno nel repository. Protetta come
+    # i minuti: se si rompe resta il file di ieri.
+    try:
+        concluse = []
+        for c in CAMPIONATI:
+            for s in stagioni(2015, INIZIO_STAGIONE.year):
+                csv = GREZZI / f"{c.slug}-{s}.csv"     # solo quelle gia' su disco
+                if csv.exists():
+                    concluse.append((c.slug, f"20{s[:2]}/{s[2:]}", leggi(csv, c.slug)))
+        scrivi("punti_attesi.json", {
+            "generato_il": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+            **verifica_attesi.per_il_sito(concluse),
+        })
+    except Exception as errore:
+        print(f"  ! punti attesi: {errore!r}")
 
     # Le coppe sono un di piu': un guasto qui non deve fermare i campionati. Se
     # ESPN e' giu', `coppe` costruisce dall'archivio; se va storto qualcos'altro

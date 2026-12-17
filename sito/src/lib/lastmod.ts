@@ -113,6 +113,7 @@ export function mappaLastmod(): Map<string, string> {
   segna('/statistiche/migliori-attacchi-e-difese/', GENERATO);
   segna('/statistiche/campionati-con-piu-pareggi/', GENERATO);
   segna('/statistiche/squadre-che-non-prendono-gol/', GENERATO);
+  segna('/statistiche/classifica-punti-attesi/', GENERATO);
 
   // Il blog esce con i dati del giorno.
   segna('/blog/', ARTICOLI);

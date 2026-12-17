@@ -56,6 +56,9 @@ class Riga:
     reti_attese_fatte: float = 0.0
     reti_attese_subite: float = 0.0
     con_statistiche: int = 0
+    # I punti veri delle sole partite con i tiri in porta: gli unici da mettere
+    # accanto ai punti attesi (`engine/punti_attesi.py`).
+    punti_con_statistiche: int = 0
 
     @property
     def differenza(self) -> int:
@@ -144,6 +147,13 @@ def calcola(
         ospite.reti_attese_subite += rc
         casa.con_statistiche += 1
         ospite.con_statistiche += 1
+        if i.punti_casa > i.punti_ospite:
+            casa.punti_con_statistiche += 3
+        elif i.punti_casa < i.punti_ospite:
+            ospite.punti_con_statistiche += 3
+        else:
+            casa.punti_con_statistiche += 1
+            ospite.punti_con_statistiche += 1
 
     return sorted(
         righe.values(),
