@@ -2,90 +2,6 @@
  "campionati": {
   "serie-a": [
    {
-    "id": "milan-como",
-    "casa": "Milan",
-    "ospite": "Como",
-    "data": "2026-12-19",
-    "ora": "18:00",
-    "quote": {
-     "betfair": [
-      2.66,
-      3.6,
-      2.82
-     ],
-     "bet365": [
-      2.55,
-      3.5,
-      2.7
-     ],
-     "massimo": [
-      2.6,
-      3.55,
-      2.7
-     ],
-     "media": [
-      2.52,
-      3.47,
-      2.64
-     ]
-    },
-    "p_mercato": [
-     0.3731,
-     0.2751,
-     0.3518
-    ],
-    "p_modello": [
-     0.3765,
-     0.2732,
-     0.3503
-    ],
-    "margine": 0.0083,
-    "margine_migliore": 0.0367,
-    "quote_da": "confronto"
-   },
-   {
-    "id": "roma-juventus",
-    "casa": "Roma",
-    "ospite": "Juventus",
-    "data": "2026-12-19",
-    "ora": "20:45",
-    "quote": {
-     "betfair": [
-      2.0,
-      3.7,
-      4.2
-     ],
-     "bet365": [
-      1.91,
-      3.6,
-      3.9
-     ],
-     "massimo": [
-      1.95,
-      3.65,
-      4.0
-     ],
-     "media": [
-      1.92,
-      3.53,
-      3.83
-     ]
-    },
-    "p_mercato": [
-     0.4969,
-     0.2676,
-     0.2355
-    ],
-    "p_modello": [
-     0.4855,
-     0.2586,
-     0.2559
-    ],
-    "margine": 0.0084,
-    "margine_migliore": 0.0368,
-    "quote_da": "confronto"
-   },
-   {
     "id": "fiorentina-bologna",
     "casa": "Fiorentina",
     "ospite": "Bologna",
@@ -119,9 +35,9 @@
      0.2862
     ],
     "p_modello": [
-     0.34,
-     0.2633,
-     0.3968
+     0.3382,
+     0.2642,
+     0.3976
     ],
     "margine": 0.0113,
     "margine_migliore": 0.0319,
@@ -161,9 +77,9 @@
      0.2238
     ],
     "p_modello": [
-     0.4485,
-     0.2727,
-     0.2788
+     0.4463,
+     0.274,
+     0.2798
     ],
     "margine": 0.0112,
     "margine_migliore": 0.0362,
@@ -203,9 +119,9 @@
      0.3053
     ],
     "p_modello": [
-     0.3105,
-     0.2751,
-     0.4144
+     0.3093,
+     0.2761,
+     0.4146
     ],
     "margine": 0.0074,
     "margine_migliore": 0.0235,
@@ -245,9 +161,9 @@
      0.2707
     ],
     "p_modello": [
-     0.4268,
-     0.2744,
-     0.2988
+     0.4247,
+     0.2756,
+     0.2997
     ],
     "margine": 0.0102,
     "margine_migliore": 0.038,
@@ -287,9 +203,9 @@
      0.3676
     ],
     "p_modello": [
-     0.383,
-     0.2677,
-     0.3493
+     0.3809,
+     0.2688,
+     0.3503
     ],
     "margine": 0.008,
     "margine_migliore": 0.0268,
@@ -297,174 +213,6 @@
    }
   ],
   "premier-league": [
-   {
-    "id": "bournemouth-coventry",
-    "casa": "Bournemouth",
-    "ospite": "Coventry",
-    "data": "2026-12-19",
-    "ora": "16:00",
-    "quote": {
-     "betfair": [
-      1.43,
-      5.2,
-      9.0
-     ],
-     "bet365": [
-      1.38,
-      5.0,
-      7.5
-     ],
-     "massimo": [
-      1.4,
-      5.25,
-      8.8
-     ],
-     "media": [
-      1.38,
-      4.99,
-      7.33
-     ]
-    },
-    "p_mercato": [
-     0.6981,
-     0.1915,
-     0.1104
-    ],
-    "p_modello": [
-     0.7088,
-     0.1756,
-     0.1156
-    ],
-    "margine": 0.0027,
-    "margine_migliore": 0.0184,
-    "quote_da": "confronto"
-   },
-   {
-    "id": "leeds-fulham",
-    "casa": "Leeds",
-    "ospite": "Fulham",
-    "data": "2026-12-19",
-    "ora": "16:00",
-    "quote": {
-     "betfair": [
-      1.86,
-      3.85,
-      4.8
-     ],
-     "bet365": [
-      1.8,
-      3.7,
-      4.33
-     ],
-     "massimo": [
-      1.84,
-      3.75,
-      4.5
-     ],
-     "media": [
-      1.8,
-      3.58,
-      4.38
-     ]
-    },
-    "p_mercato": [
-     0.5354,
-     0.2579,
-     0.2066
-    ],
-    "p_modello": [
-     0.4588,
-     0.3043,
-     0.2369
-    ],
-    "margine": 0.0057,
-    "margine_migliore": 0.0324,
-    "quote_da": "confronto"
-   },
-   {
-    "id": "man-city-hull",
-    "casa": "Man City",
-    "ospite": "Hull",
-    "data": "2026-12-19",
-    "ora": "16:00",
-    "quote": {
-     "betfair": [
-      1.28,
-      7.6,
-      11.0
-     ],
-     "bet365": [
-      1.25,
-      6.5,
-      9.5
-     ],
-     "massimo": [
-      1.28,
-      7.0,
-      11.0
-     ],
-     "media": [
-      1.24,
-      6.47,
-      9.55
-     ]
-    },
-    "p_mercato": [
-     0.7796,
-     0.1305,
-     0.0899
-    ],
-    "p_modello": [
-     0.4669,
-     0.294,
-     0.2391
-    ],
-    "margine": 0.0037,
-    "margine_migliore": 0.015,
-    "quote_da": "confronto"
-   },
-   {
-    "id": "liverpool-tottenham",
-    "casa": "Liverpool",
-    "ospite": "Tottenham",
-    "data": "2026-12-19",
-    "ora": "18:30",
-    "quote": {
-     "betfair": [
-      1.91,
-      3.95,
-      4.3
-     ],
-     "bet365": [
-      1.83,
-      3.9,
-      4.1
-     ],
-     "massimo": [
-      1.88,
-      3.9,
-      4.1
-     ],
-     "media": [
-      1.84,
-      3.79,
-      3.9
-     ]
-    },
-    "p_mercato": [
-     0.52,
-     0.2503,
-     0.2297
-    ],
-    "p_modello": [
-     0.5831,
-     0.2342,
-     0.1827
-    ],
-    "margine": 0.0093,
-    "margine_migliore": 0.0322,
-    "quote_da": "confronto"
-   },
    {
     "id": "brighton-ipswich",
     "casa": "Brighton",
@@ -499,9 +247,9 @@
      0.098
     ],
     "p_modello": [
-     0.7425,
-     0.167,
-     0.0905
+     0.7428,
+     0.1672,
+     0.09
     ],
     "margine": 0.0074,
     "margine_migliore": 0.0311,
@@ -541,9 +289,9 @@
      0.2669
     ],
     "p_modello": [
-     0.4101,
-     0.3108,
-     0.2791
+     0.4105,
+     0.3116,
+     0.2779
     ],
     "margine": 0.0106,
     "margine_migliore": 0.0226,
@@ -583,9 +331,9 @@
      0.3021
     ],
     "p_modello": [
-     0.3992,
-     0.3012,
-     0.2997
+     0.4,
+     0.3019,
+     0.2981
     ],
     "margine": 0.0027,
     "margine_migliore": 0.0321,
@@ -625,9 +373,9 @@
      0.1293
     ],
     "p_modello": [
-     0.699,
-     0.1982,
-     0.1028
+     0.6994,
+     0.1985,
+     0.1021
     ],
     "margine": 0.0082,
     "margine_migliore": 0.0211,
@@ -668,8 +416,8 @@
     ],
     "p_modello": [
      0.4484,
-     0.2389,
-     0.3127
+     0.2397,
+     0.3119
     ],
     "margine": 0.0094,
     "margine_migliore": 0.0381,
@@ -694,9 +442,9 @@
      0.3075
     ],
     "p_modello": [
-     0.421,
-     0.283,
-     0.296
+     0.4038,
+     0.2843,
+     0.3119
     ],
     "margine": 0.0622,
     "margine_migliore": null,
@@ -721,9 +469,9 @@
      0.2144
     ],
     "p_modello": [
-     0.4199,
-     0.328,
-     0.2521
+     0.4191,
+     0.3289,
+     0.252
     ],
     "margine": 0.0598,
     "margine_migliore": null,
@@ -748,9 +496,9 @@
      0.478
     ],
     "p_modello": [
-     0.2888,
-     0.2945,
-     0.4167
+     0.2794,
+     0.2932,
+     0.4274
     ],
     "margine": 0.0595,
     "margine_migliore": null,
@@ -775,9 +523,9 @@
      0.5331
     ],
     "p_modello": [
-     0.164,
-     0.2092,
-     0.6268
+     0.1646,
+     0.2104,
+     0.625
     ],
     "margine": 0.0587,
     "margine_migliore": null,
@@ -802,9 +550,9 @@
      0.2835
     ],
     "p_modello": [
-     0.3626,
-     0.2758,
-     0.3616
+     0.368,
+     0.2784,
+     0.3536
     ],
     "margine": 0.0609,
     "margine_migliore": null,
@@ -819,21 +567,21 @@
     "quote": {
      "mercato_unico": [
       5.25,
-      4.4,
-      1.556
+      4.3,
+      1.588
      ]
     },
     "p_mercato": [
-     0.1728,
-     0.2089,
-     0.6183
+     0.175,
+     0.2165,
+     0.6086
     ],
     "p_modello": [
-     0.3955,
-     0.3054,
-     0.2991
+     0.3871,
+     0.3032,
+     0.3097
     ],
-    "margine": 0.0604,
+    "margine": 0.0528,
     "margine_migliore": null,
     "quote_da": "unico"
    },
@@ -856,9 +604,9 @@
      0.5342
     ],
     "p_modello": [
-     0.2767,
-     0.2518,
-     0.4715
+     0.2755,
+     0.2519,
+     0.4726
     ],
     "margine": 0.0559,
     "margine_migliore": null,
@@ -883,9 +631,9 @@
      0.5623
     ],
     "p_modello": [
-     0.1675,
-     0.1919,
-     0.6407
+     0.1805,
+     0.203,
+     0.6165
     ],
     "margine": 0.0541,
     "margine_migliore": null,
@@ -899,22 +647,22 @@
     "ora": "17:30",
     "quote": {
      "mercato_unico": [
-      2.1,
-      3.5,
-      3.2
+      2.15,
+      3.55,
+      3.25
      ]
     },
     "p_mercato": [
-     0.4493,
-     0.2622,
-     0.2885
+     0.4454,
+     0.2645,
+     0.2901
     ],
     "p_modello": [
-     0.4152,
-     0.2743,
-     0.3105
+     0.4154,
+     0.2751,
+     0.3095
     ],
-    "margine": 0.0744,
+    "margine": 0.0545,
     "margine_migliore": null,
     "quote_da": "unico"
    },
@@ -928,20 +676,20 @@
      "mercato_unico": [
       6.5,
       4.7,
-      1.435
+      1.444
      ]
     },
     "p_mercato": [
-     0.1359,
-     0.1937,
-     0.6704
+     0.1371,
+     0.195,
+     0.6679
     ],
     "p_modello": [
-     0.1274,
-     0.2271,
-     0.6454
+     0.1273,
+     0.2281,
+     0.6446
     ],
-    "margine": 0.0635,
+    "margine": 0.0591,
     "margine_migliore": null,
     "quote_da": "unico"
    },
@@ -954,9 +702,9 @@
     "quote": {},
     "p_mercato": null,
     "p_modello": [
-     0.4485,
-     0.3259,
-     0.2256
+     0.4269,
+     0.3264,
+     0.2467
     ],
     "margine": null,
     "margine_migliore": null,
@@ -971,9 +719,9 @@
     "quote": {},
     "p_mercato": null,
     "p_modello": [
-     0.3006,
-     0.2812,
-     0.4182
+     0.3005,
+     0.2822,
+     0.4173
     ],
     "margine": null,
     "margine_migliore": null,
@@ -988,9 +736,128 @@
     "quote": {},
     "p_mercato": null,
     "p_modello": [
-     0.2077,
+     0.2065,
      0.269,
-     0.5233
+     0.5245
+    ],
+    "margine": null,
+    "margine_migliore": null,
+    "quote_da": null
+   },
+   {
+    "id": "coventry-brentford",
+    "casa": "Coventry",
+    "ospite": "Brentford",
+    "data": "2026-12-30",
+    "ora": "20:30",
+    "quote": {},
+    "p_mercato": null,
+    "p_modello": [
+     0.1722,
+     0.2118,
+     0.616
+    ],
+    "margine": null,
+    "margine_migliore": null,
+    "quote_da": null
+   },
+   {
+    "id": "crystal-palace-bournemouth",
+    "casa": "Crystal Palace",
+    "ospite": "Bournemouth",
+    "data": "2026-12-30",
+    "ora": "20:30",
+    "quote": {},
+    "p_mercato": null,
+    "p_modello": [
+     0.3201,
+     0.2684,
+     0.4115
+    ],
+    "margine": null,
+    "margine_migliore": null,
+    "quote_da": null
+   },
+   {
+    "id": "fulham-arsenal",
+    "casa": "Fulham",
+    "ospite": "Arsenal",
+    "data": "2026-12-30",
+    "ora": "20:30",
+    "quote": {},
+    "p_mercato": null,
+    "p_modello": [
+     0.1474,
+     0.2666,
+     0.586
+    ],
+    "margine": null,
+    "margine_migliore": null,
+    "quote_da": null
+   },
+   {
+    "id": "man-united-sunderland",
+    "casa": "Man United",
+    "ospite": "Sunderland",
+    "data": "2026-12-30",
+    "ora": "20:30",
+    "quote": {},
+    "p_mercato": null,
+    "p_modello": [
+     0.4687,
+     0.2842,
+     0.2471
+    ],
+    "margine": null,
+    "margine_migliore": null,
+    "quote_da": null
+   },
+   {
+    "id": "newcastle-nottm-forest",
+    "casa": "Newcastle",
+    "ospite": "Nott'm Forest",
+    "data": "2026-12-30",
+    "ora": "20:30",
+    "quote": {},
+    "p_mercato": null,
+    "p_modello": [
+     0.4784,
+     0.2679,
+     0.2537
+    ],
+    "margine": null,
+    "margine_migliore": null,
+    "quote_da": null
+   },
+   {
+    "id": "aston-villa-liverpool",
+    "casa": "Aston Villa",
+    "ospite": "Liverpool",
+    "data": "2026-12-30",
+    "ora": "21:15",
+    "quote": {},
+    "p_mercato": null,
+    "p_modello": [
+     0.3499,
+     0.2575,
+     0.3926
+    ],
+    "margine": null,
+    "margine_migliore": null,
+    "quote_da": null
+   },
+   {
+    "id": "ipswich-chelsea",
+    "casa": "Ipswich",
+    "ospite": "Chelsea",
+    "data": "2026-12-30",
+    "ora": "21:15",
+    "quote": {},
+    "p_mercato": null,
+    "p_modello": [
+     0.1724,
+     0.2016,
+     0.626
     ],
     "margine": null,
     "margine_migliore": null,
@@ -998,132 +865,6 @@
    }
   ],
   "laliga": [
-   {
-    "id": "valencia-espanol",
-    "casa": "Valencia",
-    "ospite": "Espanol",
-    "data": "2026-12-19",
-    "ora": "16:15",
-    "quote": {
-     "betfair": [
-      2.28,
-      3.4,
-      3.6
-     ],
-     "bet365": [
-      2.2,
-      3.3,
-      3.4
-     ],
-     "massimo": [
-      2.2,
-      3.35,
-      3.5
-     ],
-     "media": [
-      2.15,
-      3.28,
-      3.37
-     ]
-    },
-    "p_mercato": [
-     0.4348,
-     0.2907,
-     0.2744
-    ],
-    "p_modello": [
-     0.417,
-     0.3075,
-     0.2756
-    ],
-    "margine": 0.0105,
-    "margine_migliore": 0.0388,
-    "quote_da": "confronto"
-   },
-   {
-    "id": "osasuna-villarreal",
-    "casa": "Osasuna",
-    "ospite": "Villarreal",
-    "data": "2026-12-19",
-    "ora": "18:30",
-    "quote": {
-     "betfair": [
-      3.3,
-      3.75,
-      2.28
-     ],
-     "bet365": [
-      3.2,
-      3.5,
-      2.2
-     ],
-     "massimo": [
-      3.2,
-      3.6,
-      2.25
-     ],
-     "media": [
-      3.09,
-      3.52,
-      2.18
-     ]
-    },
-    "p_mercato": [
-     0.3003,
-     0.264,
-     0.4356
-    ],
-    "p_modello": [
-     0.2639,
-     0.2515,
-     0.4846
-    ],
-    "margine": 0.0083,
-    "margine_migliore": 0.0347,
-    "quote_da": "confronto"
-   },
-   {
-    "id": "barcelona-sociedad",
-    "casa": "Barcelona",
-    "ospite": "Sociedad",
-    "data": "2026-12-19",
-    "ora": "21:00",
-    "quote": {
-     "betfair": [
-      1.14,
-      12.5,
-      20.0
-     ],
-     "bet365": [
-      1.14,
-      11.0,
-      13.0
-     ],
-     "massimo": [
-      1.14,
-      11.0,
-      16.5
-     ],
-     "media": [
-      1.12,
-      9.94,
-      14.41
-     ]
-    },
-    "p_mercato": [
-     0.8738,
-     0.0781,
-     0.0481
-    ],
-    "p_modello": [
-     0.8554,
-     0.0915,
-     0.0531
-    ],
-    "margine": 0.0072,
-    "margine_migliore": 0.0287,
-    "quote_da": "confronto"
-   },
    {
     "id": "vallecano-malaga",
     "casa": "Vallecano",
@@ -1158,9 +899,9 @@
      0.1649
     ],
     "p_modello": [
-     0.6706,
-     0.2101,
-     0.1193
+     0.6688,
+     0.2109,
+     0.1204
     ],
     "margine": 0.0062,
     "margine_migliore": 0.0288,
@@ -1200,9 +941,9 @@
      0.4976
     ],
     "p_modello": [
-     0.2819,
-     0.2659,
-     0.4522
+     0.2807,
+     0.2656,
+     0.4537
     ],
     "margine": 0.0065,
     "margine_migliore": 0.0398,
@@ -1242,9 +983,9 @@
      0.204
     ],
     "p_modello": [
-     0.4611,
-     0.2722,
-     0.2667
+     0.4595,
+     0.2725,
+     0.2681
     ],
     "margine": 0.0145,
     "margine_migliore": 0.0373,
@@ -1284,9 +1025,9 @@
      0.3037
     ],
     "p_modello": [
-     0.3573,
-     0.3188,
-     0.3239
+     0.3558,
+     0.3189,
+     0.3254
     ],
     "margine": 0.0122,
     "margine_migliore": 0.0284,
@@ -1326,9 +1067,9 @@
      0.7962
     ],
     "p_modello": [
-     0.1353,
-     0.209,
-     0.6558
+     0.1345,
+     0.2084,
+     0.6571
     ],
     "margine": 0.0085,
     "margine_migliore": 0.0229,
@@ -1368,9 +1109,9 @@
      0.257
     ],
     "p_modello": [
-     0.455,
-     0.2643,
-     0.2806
+     0.4536,
+     0.2645,
+     0.2819
     ],
     "margine": 0.0087,
     "margine_migliore": 0.0357,
@@ -1378,48 +1119,6 @@
    }
   ],
   "bundesliga": [
-   {
-    "id": "rb-leipzig-dortmund",
-    "casa": "RB Leipzig",
-    "ospite": "Dortmund",
-    "data": "2026-12-19",
-    "ora": "18:30",
-    "quote": {
-     "betfair": [
-      2.06,
-      4.4,
-      3.35
-     ],
-     "bet365": [
-      1.95,
-      4.1,
-      3.3
-     ],
-     "massimo": [
-      2.02,
-      4.2,
-      3.3
-     ],
-     "media": [
-      1.97,
-      4.1,
-      3.13
-     ]
-    },
-    "p_mercato": [
-     0.4813,
-     0.2238,
-     0.2949
-    ],
-    "p_modello": [
-     0.3683,
-     0.2491,
-     0.3826
-    ],
-    "margine": 0.0112,
-    "margine_migliore": 0.0362,
-    "quote_da": "confronto"
-   },
    {
     "id": "freiburg-stuttgart",
     "casa": "Freiburg",
@@ -1454,9 +1153,9 @@
      0.2517
     ],
     "p_modello": [
-     0.4005,
-     0.245,
-     0.3544
+     0.4021,
+     0.2449,
+     0.3531
     ],
     "margine": 0.0047,
     "margine_migliore": 0.0295,
@@ -1496,9 +1195,9 @@
      0.5393
     ],
     "p_modello": [
-     0.3025,
+     0.3038,
      0.2541,
-     0.4434
+     0.4421
     ],
     "margine": 0.0109,
     "margine_migliore": 0.0365,
@@ -1538,9 +1237,9 @@
      0.3066
     ],
     "p_modello": [
-     0.2747,
-     0.3055,
-     0.4198
+     0.2757,
+     0.3054,
+     0.419
     ],
     "margine": 0.0033,
     "margine_migliore": 0.0352,
@@ -1549,132 +1248,6 @@
   ],
   "ligue-1": [],
   "eredivisie": [
-   {
-    "id": "excelsior-az-alkmaar",
-    "casa": "Excelsior",
-    "ospite": "AZ Alkmaar",
-    "data": "2026-12-19",
-    "ora": "16:30",
-    "quote": {
-     "betfair": [
-      4.2,
-      4.2,
-      1.83
-     ],
-     "bet365": [
-      4.0,
-      3.9,
-      1.8
-     ],
-     "massimo": [
-      4.1,
-      4.0,
-      1.81
-     ],
-     "media": [
-      3.93,
-      3.9,
-      1.77
-     ]
-    },
-    "p_mercato": [
-     0.2311,
-     0.2311,
-     0.5378
-    ],
-    "p_modello": [
-     0.2481,
-     0.2425,
-     0.5094
-    ],
-    "margine": 0.0226,
-    "margine_migliore": 0.0464,
-    "quote_da": "confronto"
-   },
-   {
-    "id": "for-sittard-sparta-rotterdam",
-    "casa": "For Sittard",
-    "ospite": "Sparta Rotterdam",
-    "data": "2026-12-19",
-    "ora": "18:45",
-    "quote": {
-     "betfair": [
-      2.72,
-      3.75,
-      2.6
-     ],
-     "bet365": [
-      2.63,
-      3.4,
-      2.63
-     ],
-     "massimo": [
-      2.63,
-      3.6,
-      2.63
-     ],
-     "media": [
-      2.54,
-      3.52,
-      2.51
-     ]
-    },
-    "p_mercato": [
-     0.3612,
-     0.2607,
-     0.3781
-    ],
-    "p_modello": [
-     0.4514,
-     0.2621,
-     0.2865
-    ],
-    "margine": 0.0189,
-    "margine_migliore": 0.0382,
-    "quote_da": "confronto"
-   },
-   {
-    "id": "utrecht-heerenveen",
-    "casa": "Utrecht",
-    "ospite": "Heerenveen",
-    "data": "2026-12-19",
-    "ora": "21:00",
-    "quote": {
-     "betfair": [
-      3.05,
-      4.0,
-      2.24
-     ],
-     "bet365": [
-      3.0,
-      3.9,
-      2.15
-     ],
-     "massimo": [
-      3.0,
-      3.9,
-      2.2
-     ],
-     "media": [
-      2.91,
-      3.75,
-      2.14
-     ]
-    },
-    "p_mercato": [
-     0.3198,
-     0.2425,
-     0.4377
-    ],
-    "p_modello": [
-     0.3858,
-     0.2413,
-     0.3729
-    ],
-    "margine": 0.0243,
-    "margine_migliore": 0.0443,
-    "quote_da": "confronto"
-   },
    {
     "id": "nijmegen-den-haag",
     "casa": "Nijmegen",
@@ -1709,9 +1282,9 @@
      0.1515
     ],
     "p_modello": [
-     0.6626,
-     0.1876,
-     0.1498
+     0.6606,
+     0.1894,
+     0.15
     ],
     "margine": 0.0339,
     "margine_migliore": 0.0333,
@@ -1751,9 +1324,9 @@
      0.3868
     ],
     "p_modello": [
-     0.4623,
-     0.2002,
-     0.3375
+     0.4606,
+     0.2012,
+     0.3382
     ],
     "margine": 0.0288,
     "margine_migliore": 0.041,
@@ -1793,9 +1366,9 @@
      0.3211
     ],
     "p_modello": [
-     0.4508,
-     0.2367,
-     0.3124
+     0.4488,
+     0.2387,
+     0.3126
     ],
     "margine": 0.0203,
     "margine_migliore": 0.0484,
@@ -1835,9 +1408,9 @@
      0.5956
     ],
     "p_modello": [
-     0.2197,
-     0.2223,
-     0.558
+     0.2176,
+     0.2235,
+     0.5588
     ],
     "margine": 0.0355,
     "margine_migliore": 0.0395,
@@ -1877,9 +1450,9 @@
      0.0514
     ],
     "p_modello": [
-     0.876,
-     0.0827,
-     0.0413
+     0.8753,
+     0.0835,
+     0.0412
     ],
     "margine": 0.016,
     "margine_migliore": 0.0251,
@@ -1887,90 +1460,6 @@
    }
   ],
   "primeira-liga": [
-   {
-    "id": "alverca-gil-vicente",
-    "casa": "Alverca",
-    "ospite": "Gil Vicente",
-    "data": "2026-12-19",
-    "ora": "19:00",
-    "quote": {
-     "betfair": [
-      2.68,
-      3.2,
-      2.96
-     ],
-     "bet365": [
-      2.5,
-      3.25,
-      2.7
-     ],
-     "massimo": [
-      2.63,
-      3.3,
-      2.8
-     ],
-     "media": [
-      2.55,
-      3.13,
-      2.74
-     ]
-    },
-    "p_mercato": [
-     0.3651,
-     0.3048,
-     0.33
-    ],
-    "p_modello": [
-     0.3838,
-     0.2694,
-     0.3467
-    ],
-    "margine": 0.0235,
-    "margine_migliore": 0.0404,
-    "quote_da": "confronto"
-   },
-   {
-    "id": "arouca-casa-pia",
-    "casa": "Arouca",
-    "ospite": "Casa Pia",
-    "data": "2026-12-19",
-    "ora": "21:30",
-    "quote": {
-     "betfair": [
-      1.95,
-      3.4,
-      4.7
-     ],
-     "bet365": [
-      1.81,
-      3.3,
-      4.33
-     ],
-     "massimo": [
-      1.92,
-      3.45,
-      4.33
-     ],
-     "media": [
-      1.85,
-      3.36,
-      4.18
-     ]
-    },
-    "p_mercato": [
-     0.5054,
-     0.2878,
-     0.2068
-    ],
-    "p_modello": [
-     0.5369,
-     0.2436,
-     0.2196
-    ],
-    "margine": 0.0197,
-    "margine_migliore": 0.0416,
-    "quote_da": "confronto"
-   },
    {
     "id": "nacional-moreirense",
     "casa": "Nacional",
@@ -2005,9 +1494,9 @@
      0.3309
     ],
     "p_modello": [
-     0.3907,
-     0.2678,
-     0.3414
+     0.39,
+     0.2674,
+     0.3425
     ],
     "margine": 0.0277,
     "margine_migliore": 0.0505,
@@ -2047,9 +1536,9 @@
      0.2436
     ],
     "p_modello": [
-     0.5416,
+     0.5406,
      0.215,
-     0.2434
+     0.2445
     ],
     "margine": 0.0206,
     "margine_migliore": 0.0402,
@@ -2089,9 +1578,9 @@
      0.3151
     ],
     "p_modello": [
-     0.4157,
-     0.3003,
-     0.284
+     0.4152,
+     0.2999,
+     0.285
     ],
     "margine": 0.0388,
     "margine_migliore": 0.053,
@@ -2131,9 +1620,9 @@
      0.8627
     ],
     "p_modello": [
-     0.0732,
-     0.1247,
-     0.8021
+     0.0728,
+     0.124,
+     0.8032
     ],
     "margine": 0.0148,
     "margine_migliore": 0.0298,
@@ -2173,9 +1662,9 @@
      0.6849
     ],
     "p_modello": [
-     0.1853,
-     0.2482,
-     0.5666
+     0.1847,
+     0.2474,
+     0.5679
     ],
     "margine": 0.0226,
     "margine_migliore": 0.0359,
@@ -2189,22 +1678,22 @@
     "ora": "19:45",
     "quote": {
      "mercato_unico": [
-      1.4,
-      4.5,
+      1.408,
+      4.6,
       7.0
      ]
     },
     "p_mercato": [
-     0.6811,
-     0.1982,
-     0.1208
+     0.6807,
+     0.1961,
+     0.1232
     ],
     "p_modello": [
-     0.5555,
-     0.2247,
-     0.2198
+     0.5554,
+     0.2244,
+     0.2202
     ],
-    "margine": 0.0794,
+    "margine": 0.0705,
     "margine_migliore": null,
     "quote_da": "unico"
    },
@@ -2216,22 +1705,22 @@
     "ora": "21:45",
     "quote": {
      "mercato_unico": [
-      1.174,
-      7.0,
+      1.182,
+      7.5,
       11.0
      ]
     },
     "p_mercato": [
-     0.8133,
-     0.1183,
-     0.0684
+     0.8143,
+     0.1134,
+     0.0723
     ],
     "p_modello": [
-     0.8411,
-     0.0989,
-     0.06
+     0.8407,
+     0.099,
+     0.0603
     ],
-    "margine": 0.0856,
+    "margine": 0.0703,
     "margine_migliore": null,
     "quote_da": "unico"
    },
@@ -2244,9 +1733,9 @@
     "quote": {},
     "p_mercato": null,
     "p_modello": [
-     0.5322,
-     0.2561,
-     0.2117
+     0.5317,
+     0.2559,
+     0.2124
     ],
     "margine": null,
     "margine_migliore": null,
@@ -2261,9 +1750,9 @@
     "quote": {},
     "p_mercato": null,
     "p_modello": [
-     0.1377,
-     0.1669,
-     0.6954
+     0.1373,
+     0.1664,
+     0.6962
     ],
     "margine": null,
     "margine_migliore": null,
@@ -2278,9 +1767,9 @@
     "quote": {},
     "p_mercato": null,
     "p_modello": [
-     0.4353,
-     0.2647,
-     0.3
+     0.4415,
+     0.266,
+     0.2925
     ],
     "margine": null,
     "margine_migliore": null,
@@ -2295,9 +1784,9 @@
     "quote": {},
     "p_mercato": null,
     "p_modello": [
-     0.7812,
-     0.1495,
-     0.0693
+     0.781,
+     0.1494,
+     0.0695
     ],
     "margine": null,
     "margine_migliore": null,
@@ -2312,9 +1801,9 @@
     "quote": {},
     "p_mercato": null,
     "p_modello": [
-     0.2388,
-     0.2704,
-     0.4908
+     0.2405,
+     0.271,
+     0.4885
     ],
     "margine": null,
     "margine_migliore": null,
@@ -2329,9 +1818,26 @@
     "quote": {},
     "p_mercato": null,
     "p_modello": [
-     0.4559,
-     0.2234,
-     0.3207
+     0.4552,
+     0.2232,
+     0.3216
+    ],
+    "margine": null,
+    "margine_migliore": null,
+    "quote_da": null
+   },
+   {
+    "id": "estoril-alverca",
+    "casa": "Estoril",
+    "ospite": "Alverca",
+    "data": "2026-12-30",
+    "ora": "21:15",
+    "quote": {},
+    "p_mercato": null,
+    "p_modello": [
+     0.4022,
+     0.2377,
+     0.3602
     ],
     "margine": null,
     "margine_migliore": null,
@@ -2339,48 +1845,6 @@
    }
   ],
   "superlig": [
-   {
-    "id": "galatasaray-alanyaspor",
-    "casa": "Galatasaray",
-    "ospite": "Alanyaspor",
-    "data": "2026-12-19",
-    "ora": "17:00",
-    "quote": {
-     "betfair": [
-      1.22,
-      8.2,
-      14.5
-     ],
-     "bet365": [
-      1.17,
-      6.5,
-      11.0
-     ],
-     "massimo": [
-      1.22,
-      8.0,
-      14.5
-     ],
-     "media": [
-      1.18,
-      6.83,
-      11.09
-     ]
-    },
-    "p_mercato": [
-     0.8149,
-     0.119,
-     0.0662
-    ],
-    "p_modello": [
-     0.7714,
-     0.1557,
-     0.0728
-    ],
-    "margine": 0.0106,
-    "margine_migliore": 0.0136,
-    "quote_da": "confronto"
-   },
    {
     "id": "genclerbirligi-corum",
     "casa": "Genclerbirligi",
@@ -2415,9 +1879,9 @@
      0.3681
     ],
     "p_modello": [
-     0.4247,
-     0.2549,
-     0.3204
+     0.4237,
+     0.2556,
+     0.3206
     ],
     "margine": 0.0229,
     "margine_migliore": 0.0491,
@@ -2457,9 +1921,9 @@
      0.2709
     ],
     "p_modello": [
-     0.5242,
-     0.2543,
-     0.2214
+     0.523,
+     0.2553,
+     0.2217
     ],
     "margine": 0.0338,
     "margine_migliore": 0.0513,
@@ -2499,8 +1963,8 @@
      0.1362
     ],
     "p_modello": [
-     0.6279,
-     0.2129,
+     0.627,
+     0.2138,
      0.1592
     ],
     "margine": 0.0381,
@@ -2541,9 +2005,9 @@
      0.1561
     ],
     "p_modello": [
-     0.5442,
-     0.2932,
-     0.1626
+     0.5433,
+     0.2942,
+     0.1625
     ],
     "margine": 0.0564,
     "margine_migliore": 0.0403,
@@ -2551,174 +2015,6 @@
    }
   ],
   "jupiler": [
-   {
-    "id": "beveren-mechelen",
-    "casa": "Beveren",
-    "ospite": "Mechelen",
-    "data": "2026-12-19",
-    "ora": "16:00",
-    "quote": {
-     "betfair": [
-      1.99,
-      3.85,
-      3.85
-     ],
-     "bet365": [
-      1.9,
-      3.6,
-      3.4
-     ],
-     "massimo": [
-      1.95,
-      3.8,
-      3.7
-     ],
-     "media": [
-      1.91,
-      3.66,
-      3.5
-     ]
-    },
-    "p_mercato": [
-     0.4943,
-     0.2529,
-     0.2529
-    ],
-    "p_modello": [
-     0.4429,
-     0.2428,
-     0.3143
-    ],
-    "margine": 0.022,
-    "margine_migliore": 0.0462,
-    "quote_da": "confronto"
-   },
-   {
-    "id": "cercle-brugge-waregem",
-    "casa": "Cercle Brugge",
-    "ospite": "Waregem",
-    "data": "2026-12-19",
-    "ora": "18:15",
-    "quote": {
-     "betfair": [
-      2.4,
-      3.6,
-      3.0
-     ],
-     "bet365": [
-      2.3,
-      3.4,
-      2.75
-     ],
-     "massimo": [
-      2.35,
-      3.6,
-      2.9
-     ],
-     "media": [
-      2.28,
-      3.44,
-      2.82
-     ]
-    },
-    "p_mercato": [
-     0.4069,
-     0.269,
-     0.3241
-    ],
-    "p_modello": [
-     0.4202,
-     0.2368,
-     0.343
-    ],
-    "margine": 0.0278,
-    "margine_migliore": 0.0481,
-    "quote_da": "confronto"
-   },
-   {
-    "id": "charleroi-genk",
-    "casa": "Charleroi",
-    "ospite": "Genk",
-    "data": "2026-12-19",
-    "ora": "20:45",
-    "quote": {
-     "betfair": [
-      2.4,
-      3.65,
-      2.86
-     ],
-     "bet365": [
-      2.25,
-      3.5,
-      2.8
-     ],
-     "massimo": [
-      2.3,
-      3.6,
-      2.87
-     ],
-     "media": [
-      2.27,
-      3.51,
-      2.79
-     ]
-    },
-    "p_mercato": [
-     0.4025,
-     0.2613,
-     0.3362
-    ],
-    "p_modello": [
-     0.3967,
-     0.2656,
-     0.3377
-    ],
-    "margine": 0.0403,
-    "margine_migliore": 0.061,
-    "quote_da": "confronto"
-   },
-   {
-    "id": "lommel-sk-raal-la-louviere",
-    "casa": "Lommel SK",
-    "ospite": "RAAL La Louviere",
-    "data": "2026-12-19",
-    "ora": "20:45",
-    "quote": {
-     "betfair": [
-      2.5,
-      3.5,
-      2.98
-     ],
-     "bet365": [
-      2.3,
-      3.4,
-      2.75
-     ],
-     "massimo": [
-      2.38,
-      3.5,
-      2.88
-     ],
-     "media": [
-      2.33,
-      3.38,
-      2.8
-     ]
-    },
-    "p_mercato": [
-     0.3926,
-     0.2789,
-     0.3285
-    ],
-    "p_modello": [
-     0.5454,
-     0.2577,
-     0.1969
-    ],
-    "margine": 0.0213,
-    "margine_migliore": 0.0531,
-    "quote_da": "confronto"
-   },
    {
     "id": "standard-anderlecht",
     "casa": "Standard",
@@ -2753,9 +2049,9 @@
      0.457
     ],
     "p_modello": [
-     0.3198,
-     0.2855,
-     0.3947
+     0.3173,
+     0.2874,
+     0.3952
     ],
     "margine": 0.0405,
     "margine_migliore": 0.0459,
@@ -2795,9 +2091,9 @@
      0.1318
     ],
     "p_modello": [
-     0.7225,
-     0.1722,
-     0.1054
+     0.7193,
+     0.1748,
+     0.1059
     ],
     "margine": 0.039,
     "margine_migliore": 0.0302,
@@ -2837,9 +2133,9 @@
      0.3237
     ],
     "p_modello": [
-     0.5135,
-     0.2505,
-     0.236
+     0.5096,
+     0.2531,
+     0.2373
     ],
     "margine": 0.0497,
     "margine_migliore": 0.0555,
@@ -2879,9 +2175,9 @@
      0.4069
     ],
     "p_modello": [
-     0.3686,
-     0.2394,
-     0.392
+     0.3656,
+     0.2412,
+     0.3932
     ],
     "margine": 0.0278,
     "margine_migliore": 0.0556,
@@ -2896,9 +2192,9 @@
     "quote": {},
     "p_mercato": null,
     "p_modello": [
-     0.6947,
-     0.1769,
-     0.1284
+     0.7009,
+     0.1741,
+     0.1251
     ],
     "margine": null,
     "margine_migliore": null,
@@ -2913,9 +2209,9 @@
     "quote": {},
     "p_mercato": null,
     "p_modello": [
-     0.2541,
-     0.259,
-     0.4869
+     0.2514,
+     0.2577,
+     0.4909
     ],
     "margine": null,
     "margine_migliore": null,
@@ -2930,9 +2226,9 @@
     "quote": {},
     "p_mercato": null,
     "p_modello": [
-     0.3974,
-     0.255,
-     0.3476
+     0.3943,
+     0.2571,
+     0.3486
     ],
     "margine": null,
     "margine_migliore": null,
@@ -2944,16 +2240,26 @@
     "ospite": "Beveren",
     "data": "2026-12-26",
     "ora": "20:45",
-    "quote": {},
-    "p_mercato": null,
-    "p_modello": [
-     0.3892,
-     0.2603,
-     0.3506
+    "quote": {
+     "mercato_unico": [
+      2.75,
+      3.4,
+      2.4
+     ]
+    },
+    "p_mercato": [
+     0.3387,
+     0.2705,
+     0.3908
     ],
-    "margine": null,
+    "p_modello": [
+     0.4062,
+     0.2604,
+     0.3335
+    ],
+    "margine": 0.0744,
     "margine_migliore": null,
-    "quote_da": null
+    "quote_da": "unico"
    },
    {
     "id": "standard-st-gilloise",
@@ -2964,9 +2270,9 @@
     "quote": {},
     "p_mercato": null,
     "p_modello": [
-     0.1477,
-     0.2529,
-     0.5994
+     0.1465,
+     0.2546,
+     0.5989
     ],
     "margine": null,
     "margine_migliore": null,
@@ -2981,9 +2287,9 @@
     "quote": {},
     "p_mercato": null,
     "p_modello": [
-     0.5203,
-     0.2322,
-     0.2475
+     0.5178,
+     0.2341,
+     0.2482
     ],
     "margine": null,
     "margine_migliore": null,
@@ -2998,9 +2304,9 @@
     "quote": {},
     "p_mercato": null,
     "p_modello": [
-     0.5014,
-     0.265,
-     0.2337
+     0.5373,
+     0.2416,
+     0.2211
     ],
     "margine": null,
     "margine_migliore": null,
@@ -3015,9 +2321,9 @@
     "quote": {},
     "p_mercato": null,
     "p_modello": [
-     0.4885,
-     0.2573,
-     0.2542
+     0.4855,
+     0.2599,
+     0.2546
     ],
     "margine": null,
     "margine_migliore": null,
@@ -3032,9 +2338,9 @@
     "quote": {},
     "p_mercato": null,
     "p_modello": [
-     0.4046,
-     0.2381,
-     0.3573
+     0.4017,
+     0.2374,
+     0.3609
     ],
     "margine": null,
     "margine_migliore": null,
@@ -3042,132 +2348,6 @@
    }
   ],
   "super-league-grecia": [
-   {
-    "id": "volos-nfc-levadeiakos",
-    "casa": "Volos NFC",
-    "ospite": "Levadeiakos",
-    "data": "2026-12-19",
-    "ora": "16:00",
-    "quote": {
-     "betfair": [
-      3.1,
-      3.2,
-      2.52
-     ],
-     "bet365": [
-      3.1,
-      3.1,
-      2.4
-     ],
-     "massimo": [
-      3.1,
-      3.25,
-      2.4
-     ],
-     "media": [
-      2.86,
-      3.1,
-      2.35
-     ]
-    },
-    "p_mercato": [
-     0.3121,
-     0.3021,
-     0.3858
-    ],
-    "p_modello": [
-     0.2553,
-     0.3071,
-     0.4376
-    ],
-    "margine": 0.0319,
-    "margine_migliore": 0.0469,
-    "quote_da": "confronto"
-   },
-   {
-    "id": "asteras-tripolis-paok",
-    "casa": "Asteras Tripolis",
-    "ospite": "PAOK",
-    "data": "2026-12-19",
-    "ora": "18:30",
-    "quote": {
-     "betfair": [
-      6.2,
-      4.1,
-      1.59
-     ],
-     "bet365": [
-      6.0,
-      3.8,
-      1.53
-     ],
-     "massimo": [
-      6.0,
-      4.1,
-      1.58
-     ],
-     "media": [
-      5.32,
-      3.85,
-      1.54
-     ]
-    },
-    "p_mercato": [
-     0.1515,
-     0.2333,
-     0.6152
-    ],
-    "p_modello": [
-     0.121,
-     0.2309,
-     0.6482
-    ],
-    "margine": 0.0341,
-    "margine_migliore": 0.0435,
-    "quote_da": "confronto"
-   },
-   {
-    "id": "kifisia-atromitos",
-    "casa": "Kifisia",
-    "ospite": "Atromitos",
-    "data": "2026-12-19",
-    "ora": "19:00",
-    "quote": {
-     "betfair": [
-      2.26,
-      3.3,
-      3.5
-     ],
-     "bet365": [
-      2.1,
-      3.25,
-      3.4
-     ],
-     "massimo": [
-      2.16,
-      3.4,
-      3.4
-     ],
-     "media": [
-      2.12,
-      3.25,
-      3.15
-     ]
-    },
-    "p_mercato": [
-     0.4313,
-     0.2929,
-     0.2758
-    ],
-    "p_modello": [
-     0.4055,
-     0.292,
-     0.3025
-    ],
-    "margine": 0.0312,
-    "margine_migliore": 0.0512,
-    "quote_da": "confronto"
-   },
    {
     "id": "olympiakos-panetolikos",
     "casa": "Olympiakos",
@@ -3202,9 +2382,9 @@
      0.0289
     ],
     "p_modello": [
-     0.8012,
-     0.165,
-     0.0338
+     0.8011,
+     0.1652,
+     0.0337
     ],
     "margine": 0.0223,
     "margine_migliore": 0.0263,
@@ -3244,9 +2424,9 @@
      0.0426
     ],
     "p_modello": [
-     0.76,
+     0.7602,
      0.1711,
-     0.0689
+     0.0687
     ],
     "margine": 0.0342,
     "margine_migliore": 0.0331,
@@ -3286,9 +2466,9 @@
      0.2046
     ],
     "p_modello": [
-     0.4402,
-     0.257,
-     0.3027
+     0.4411,
+     0.2575,
+     0.3015
     ],
     "margine": 0.0423,
     "margine_migliore": 0.0422,
@@ -3328,9 +2508,9 @@
      0.5167
     ],
     "p_modello": [
-     0.1587,
-     0.296,
-     0.5453
+     0.1593,
+     0.297,
+     0.5438
     ],
     "margine": 0.0403,
     "margine_migliore": 0.0478,
@@ -3345,9 +2525,9 @@
     "quote": {},
     "p_mercato": null,
     "p_modello": [
-     0.3886,
-     0.3597,
-     0.2517
+     0.389,
+     0.36,
+     0.251
     ],
     "margine": null,
     "margine_migliore": null,
@@ -3355,174 +2535,6 @@
    }
   ],
   "premiership": [
-   {
-    "id": "dundee-united-kilmarnock",
-    "casa": "Dundee United",
-    "ospite": "Kilmarnock",
-    "data": "2026-12-19",
-    "ora": "16:00",
-    "quote": {
-     "betfair": [
-      2.0,
-      4.3,
-      3.45
-     ],
-     "bet365": [
-      1.9,
-      4.1,
-      3.4
-     ],
-     "massimo": [
-      1.95,
-      4.1,
-      3.4
-     ],
-     "media": [
-      1.92,
-      3.99,
-      3.29
-     ]
-    },
-    "p_mercato": [
-     0.4916,
-     0.2257,
-     0.2827
-    ],
-    "p_modello": [
-     0.4723,
-     0.2311,
-     0.2965
-    ],
-    "margine": 0.0224,
-    "margine_migliore": 0.0508,
-    "quote_da": "confronto"
-   },
-   {
-    "id": "hibernian-st-johnstone",
-    "casa": "Hibernian",
-    "ospite": "St Johnstone",
-    "data": "2026-12-19",
-    "ora": "16:00",
-    "quote": {
-     "betfair": [
-      1.85,
-      4.0,
-      4.4
-     ],
-     "bet365": [
-      1.8,
-      3.9,
-      4.1
-     ],
-     "massimo": [
-      1.8,
-      3.9,
-      4.45
-     ],
-     "media": [
-      1.76,
-      3.75,
-      4.17
-     ]
-    },
-    "p_mercato": [
-     0.5337,
-     0.2445,
-     0.2218
-    ],
-    "p_modello": [
-     0.5773,
-     0.2168,
-     0.2059
-    ],
-    "margine": 0.0178,
-    "margine_migliore": 0.0367,
-    "quote_da": "confronto"
-   },
-   {
-    "id": "motherwell-dundee",
-    "casa": "Motherwell",
-    "ospite": "Dundee",
-    "data": "2026-12-19",
-    "ora": "16:00",
-    "quote": {
-     "betfair": [
-      1.87,
-      3.95,
-      4.3
-     ],
-     "bet365": [
-      1.8,
-      3.9,
-      4.1
-     ],
-     "massimo": [
-      1.84,
-      3.9,
-      4.1
-     ],
-     "media": [
-      1.81,
-      3.7,
-      3.98
-     ]
-    },
-    "p_mercato": [
-     0.5269,
-     0.2468,
-     0.2263
-    ],
-    "p_modello": [
-     0.5523,
-     0.2283,
-     0.2194
-    ],
-    "margine": 0.0205,
-    "margine_migliore": 0.0438,
-    "quote_da": "confronto"
-   },
-   {
-    "id": "st-mirren-falkirk",
-    "casa": "St Mirren",
-    "ospite": "Falkirk",
-    "data": "2026-12-19",
-    "ora": "16:00",
-    "quote": {
-     "betfair": [
-      2.3,
-      3.7,
-      3.2
-     ],
-     "bet365": [
-      2.2,
-      3.6,
-      3.0
-     ],
-     "massimo": [
-      2.25,
-      3.6,
-      3.1
-     ],
-     "media": [
-      2.2,
-      3.46,
-      3.01
-     ]
-    },
-    "p_mercato": [
-     0.4285,
-     0.2647,
-     0.3068
-    ],
-    "p_modello": [
-     0.2922,
-     0.2679,
-     0.4399
-    ],
-    "margine": 0.0176,
-    "margine_migliore": 0.0448,
-    "quote_da": "confronto"
-   },
    {
     "id": "aberdeen-celtic",
     "casa": "Aberdeen",
@@ -3557,9 +2569,9 @@
      0.6551
     ],
     "p_modello": [
-     0.1365,
-     0.1861,
-     0.6774
+     0.1377,
+     0.185,
+     0.6773
     ],
     "margine": 0.028,
     "margine_migliore": 0.0507,
@@ -3599,9 +2611,9 @@
      0.1895
     ],
     "p_modello": [
-     0.4871,
-     0.2278,
-     0.285
+     0.4889,
+     0.2261,
+     0.2851
     ],
     "margine": 0.0222,
     "margine_migliore": 0.0371,
@@ -3616,9 +2628,9 @@
     "quote": {},
     "p_mercato": null,
     "p_modello": [
-     0.6976,
-     0.1777,
-     0.1247
+     0.6927,
+     0.1792,
+     0.1281
     ],
     "margine": null,
     "margine_migliore": null,
@@ -3630,16 +2642,26 @@
     "ospite": "St Mirren",
     "data": "2026-12-26",
     "ora": "16:00",
-    "quote": {},
-    "p_mercato": null,
-    "p_modello": [
-     0.4453,
-     0.2521,
-     0.3026
+    "quote": {
+     "mercato_unico": [
+      2.25,
+      3.45,
+      2.9
+     ]
+    },
+    "p_mercato": [
+     0.4164,
+     0.2648,
+     0.3187
     ],
-    "margine": null,
+    "p_modello": [
+     0.4395,
+     0.25,
+     0.3105
+    ],
+    "margine": 0.0791,
     "margine_migliore": null,
-    "quote_da": null
+    "quote_da": "unico"
    },
    {
     "id": "falkirk-dundee-united",
@@ -3647,16 +2669,26 @@
     "ospite": "Dundee United",
     "data": "2026-12-26",
     "ora": "16:00",
-    "quote": {},
-    "p_mercato": null,
-    "p_modello": [
-     0.5066,
-     0.2407,
-     0.2527
+    "quote": {
+     "mercato_unico": [
+      2.7,
+      3.55,
+      2.35
+     ]
+    },
+    "p_mercato": [
+     0.3443,
+     0.2573,
+     0.3984
     ],
-    "margine": null,
+    "p_modello": [
+     0.5053,
+     0.2393,
+     0.2554
+    ],
+    "margine": 0.0776,
     "margine_migliore": null,
-    "quote_da": null
+    "quote_da": "unico"
    },
    {
     "id": "st-johnstone-aberdeen",
@@ -3667,9 +2699,9 @@
     "quote": {},
     "p_mercato": null,
     "p_modello": [
-     0.399,
-     0.2526,
-     0.3484
+     0.409,
+     0.2483,
+     0.3427
     ],
     "margine": null,
     "margine_migliore": null,
@@ -3684,9 +2716,9 @@
     "quote": {},
     "p_mercato": null,
     "p_modello": [
-     0.161,
+     0.1608,
      0.1845,
-     0.6544
+     0.6547
     ],
     "margine": null,
     "margine_migliore": null,
@@ -3701,9 +2733,111 @@
     "quote": {},
     "p_mercato": null,
     "p_modello": [
-     0.5959,
-     0.2105,
-     0.1936
+     0.6024,
+     0.2065,
+     0.1911
+    ],
+    "margine": null,
+    "margine_migliore": null,
+    "quote_da": null
+   },
+   {
+    "id": "aberdeen-motherwell",
+    "casa": "Aberdeen",
+    "ospite": "Motherwell",
+    "data": "2026-12-30",
+    "ora": "20:45",
+    "quote": {},
+    "p_mercato": null,
+    "p_modello": [
+     0.3289,
+     0.2692,
+     0.4018
+    ],
+    "margine": null,
+    "margine_migliore": null,
+    "quote_da": null
+   },
+   {
+    "id": "dundee-united-celtic",
+    "casa": "Dundee United",
+    "ospite": "Celtic",
+    "data": "2026-12-30",
+    "ora": "20:45",
+    "quote": {},
+    "p_mercato": null,
+    "p_modello": [
+     0.1464,
+     0.1806,
+     0.673
+    ],
+    "margine": null,
+    "margine_migliore": null,
+    "quote_da": null
+   },
+   {
+    "id": "hibernian-st-mirren",
+    "casa": "Hibernian",
+    "ospite": "St Mirren",
+    "data": "2026-12-30",
+    "ora": "20:45",
+    "quote": {},
+    "p_mercato": null,
+    "p_modello": [
+     0.5644,
+     0.2324,
+     0.2032
+    ],
+    "margine": null,
+    "margine_migliore": null,
+    "quote_da": null
+   },
+   {
+    "id": "kilmarnock-falkirk",
+    "casa": "Kilmarnock",
+    "ospite": "Falkirk",
+    "data": "2026-12-30",
+    "ora": "20:45",
+    "quote": {},
+    "p_mercato": null,
+    "p_modello": [
+     0.3293,
+     0.2441,
+     0.4266
+    ],
+    "margine": null,
+    "margine_migliore": null,
+    "quote_da": null
+   },
+   {
+    "id": "rangers-dundee",
+    "casa": "Rangers",
+    "ospite": "Dundee",
+    "data": "2026-12-30",
+    "ora": "20:45",
+    "quote": {},
+    "p_mercato": null,
+    "p_modello": [
+     0.7784,
+     0.1344,
+     0.0872
+    ],
+    "margine": null,
+    "margine_migliore": null,
+    "quote_da": null
+   },
+   {
+    "id": "st-johnstone-hearts",
+    "casa": "St Johnstone",
+    "ospite": "Hearts",
+    "data": "2026-12-30",
+    "ora": "20:45",
+    "quote": {},
+    "p_mercato": null,
+    "p_modello": [
+     0.1811,
+     0.1915,
+     0.6274
     ],
     "margine": null,
     "margine_migliore": null,
@@ -3711,90 +2845,6 @@
    }
   ],
   "serie-b": [
-   {
-    "id": "empoli-sampdoria",
-    "casa": "Empoli",
-    "ospite": "Sampdoria",
-    "data": "2026-12-19",
-    "ora": "17:15",
-    "quote": {
-     "betfair": [
-      3.6,
-      3.25,
-      2.28
-     ],
-     "bet365": [
-      3.25,
-      3.1,
-      2.1
-     ],
-     "massimo": [
-      3.5,
-      3.25,
-      2.22
-     ],
-     "media": [
-      3.29,
-      3.1,
-      2.14
-     ]
-    },
-    "p_mercato": [
-     0.2701,
-     0.2999,
-     0.43
-    ],
-    "p_modello": [
-     0.3799,
-     0.291,
-     0.3291
-    ],
-    "margine": 0.0241,
-    "margine_migliore": 0.0439,
-    "quote_da": "confronto"
-   },
-   {
-    "id": "ascoli-modena",
-    "casa": "Ascoli",
-    "ospite": "Modena",
-    "data": "2026-12-19",
-    "ora": "19:30",
-    "quote": {
-     "betfair": [
-      3.25,
-      3.5,
-      2.32
-     ],
-     "bet365": [
-      3.1,
-      3.3,
-      2.2
-     ],
-     "massimo": [
-      3.15,
-      3.4,
-      2.25
-     ],
-     "media": [
-      2.98,
-      3.32,
-      2.2
-     ]
-    },
-    "p_mercato": [
-     0.2997,
-     0.2779,
-     0.4223
-    ],
-    "p_modello": [
-     0.3812,
-     0.2992,
-     0.3196
-    ],
-    "margine": 0.0244,
-    "margine_migliore": 0.056,
-    "quote_da": "confronto"
-   },
    {
     "id": "catanzaro-arezzo",
     "casa": "Catanzaro",
@@ -3829,9 +2879,9 @@
      0.1922
     ],
     "p_modello": [
-     0.682,
-     0.2006,
-     0.1174
+     0.6826,
+     0.2002,
+     0.1172
     ],
     "margine": 0.0399,
     "margine_migliore": 0.0501,
@@ -3871,9 +2921,9 @@
      0.1286
     ],
     "p_modello": [
-     0.6889,
+     0.6887,
      0.2079,
-     0.1032
+     0.1034
     ],
     "margine": 0.0366,
     "margine_migliore": 0.05,
@@ -3885,16 +2935,26 @@
     "ospite": "Juve Stabia",
     "data": "2026-12-26",
     "ora": "17:15",
-    "quote": {},
-    "p_mercato": null,
-    "p_modello": [
-     0.4506,
-     0.2903,
-     0.2591
+    "quote": {
+     "mercato_unico": [
+      1.833,
+      3.6,
+      3.95
+     ]
+    },
+    "p_mercato": [
+     0.5166,
+     0.2538,
+     0.2296
     ],
-    "margine": null,
+    "p_modello": [
+     0.451,
+     0.29,
+     0.259
+    ],
+    "margine": 0.0765,
     "margine_migliore": null,
-    "quote_da": null
+    "quote_da": "unico"
    },
    {
     "id": "modena-palermo",
@@ -3905,9 +2965,9 @@
     "quote": {},
     "p_mercato": null,
     "p_modello": [
-     0.3852,
-     0.2888,
-     0.326
+     0.3953,
+     0.2889,
+     0.3158
     ],
     "margine": null,
     "margine_migliore": null,
@@ -3922,9 +2982,9 @@
     "quote": {},
     "p_mercato": null,
     "p_modello": [
-     0.4208,
-     0.2791,
-     0.3
+     0.4211,
+     0.2788,
+     0.3001
     ],
     "margine": null,
     "margine_migliore": null,
@@ -3939,9 +2999,9 @@
     "quote": {},
     "p_mercato": null,
     "p_modello": [
-     0.6188,
-     0.2093,
-     0.172
+     0.6065,
+     0.2134,
+     0.1802
     ],
     "margine": null,
     "margine_migliore": null,
@@ -3956,9 +3016,9 @@
     "quote": {},
     "p_mercato": null,
     "p_modello": [
-     0.4501,
-     0.2787,
-     0.2713
+     0.4728,
+     0.2748,
+     0.2525
     ],
     "margine": null,
     "margine_migliore": null,
@@ -3974,8 +3034,8 @@
     "p_mercato": null,
     "p_modello": [
      0.5135,
-     0.2709,
-     0.2156
+     0.2707,
+     0.2157
     ],
     "margine": null,
     "margine_migliore": null,
@@ -3990,9 +3050,9 @@
     "quote": {},
     "p_mercato": null,
     "p_modello": [
-     0.3965,
-     0.3145,
-     0.2891
+     0.3964,
+     0.3143,
+     0.2893
     ],
     "margine": null,
     "margine_migliore": null,
@@ -4007,9 +3067,9 @@
     "quote": {},
     "p_mercato": null,
     "p_modello": [
-     0.2456,
-     0.2867,
-     0.4677
+     0.2464,
+     0.2865,
+     0.4671
     ],
     "margine": null,
     "margine_migliore": null,
@@ -4024,9 +3084,9 @@
     "quote": {},
     "p_mercato": null,
     "p_modello": [
-     0.352,
-     0.2782,
-     0.3698
+     0.3529,
+     0.2781,
+     0.3691
     ],
     "margine": null,
     "margine_migliore": null,
@@ -4041,9 +3101,9 @@
     "quote": {},
     "p_mercato": null,
     "p_modello": [
-     0.3667,
-     0.2906,
-     0.3427
+     0.3573,
+     0.2916,
+     0.3511
     ],
     "margine": null,
     "margine_migliore": null,
@@ -4052,273 +3112,31 @@
   ],
   "championship": [
    {
-    "id": "burnley-stoke",
-    "casa": "Burnley",
-    "ospite": "Stoke",
-    "data": "2026-12-19",
-    "ora": "16:00",
-    "quote": {
-     "betfair": [
-      2.74,
-      3.6,
-      2.74
-     ],
-     "bet365": [
-      2.55,
-      3.4,
-      2.7
-     ],
-     "massimo": [
-      2.56,
-      3.55,
-      2.74
-     ],
-     "media": [
-      2.5,
-      3.39,
-      2.66
-     ]
-    },
-    "p_mercato": [
-     0.3623,
-     0.2753,
-     0.3623
-    ],
-    "p_modello": [
-     0.4716,
-     0.2749,
-     0.2535
-    ],
-    "margine": 0.0077,
-    "margine_migliore": 0.0373,
-    "quote_da": "confronto"
-   },
-   {
-    "id": "derby-lincoln",
-    "casa": "Derby",
-    "ospite": "Lincoln",
-    "data": "2026-12-19",
-    "ora": "16:00",
-    "quote": {
-     "betfair": [
-      2.42,
-      3.45,
-      3.2
-     ],
-     "bet365": [
-      2.3,
-      3.3,
-      3.1
-     ],
-     "massimo": [
-      2.35,
-      3.5,
-      3.1
-     ],
-     "media": [
-      2.29,
-      3.3,
-      3.03
-     ]
-    },
-    "p_mercato": [
-     0.4077,
-     0.2849,
-     0.3074
-    ],
-    "p_modello": [
-     0.5482,
-     0.2477,
-     0.2041
-    ],
-    "margine": 0.0156,
-    "margine_migliore": 0.0338,
-    "quote_da": "confronto"
-   },
-   {
-    "id": "middlesbrough-portsmouth",
-    "casa": "Middlesbrough",
-    "ospite": "Portsmouth",
-    "data": "2026-12-19",
-    "ora": "16:00",
-    "quote": {
-     "betfair": [
-      1.46,
-      4.8,
-      8.0
-     ],
-     "bet365": [
-      1.42,
-      4.5,
-      7.5
-     ],
-     "massimo": [
-      1.44,
-      4.85,
-      7.7
-     ],
-     "media": [
-      1.41,
-      4.6,
-      6.93
-     ]
-    },
-    "p_mercato": [
-     0.6773,
-     0.2028,
-     0.1199
-    ],
-    "p_modello": [
-     0.5894,
-     0.2355,
-     0.1751
-    ],
-    "margine": 0.0183,
-    "margine_migliore": 0.0305,
-    "quote_da": "confronto"
-   },
-   {
-    "id": "norwich-wolves",
-    "casa": "Norwich",
-    "ospite": "Wolves",
-    "data": "2026-12-19",
-    "ora": "16:00",
-    "quote": {
-     "betfair": [
-      3.25,
-      3.75,
-      2.3
-     ],
-     "bet365": [
-      3.1,
-      3.6,
-      2.2
-     ],
-     "massimo": [
-      3.2,
-      3.6,
-      2.25
-     ],
-     "media": [
-      3.06,
-      3.48,
-      2.19
-     ]
-    },
-    "p_mercato": [
-     0.3047,
-     0.2638,
-     0.4315
-    ],
-    "p_modello": [
-     0.3163,
-     0.2509,
-     0.4328
-    ],
-    "margine": 0.0091,
-    "margine_migliore": 0.0347,
-    "quote_da": "confronto"
-   },
-   {
-    "id": "southampton-blackburn",
-    "casa": "Southampton",
-    "ospite": "Blackburn",
-    "data": "2026-12-19",
-    "ora": "16:00",
-    "quote": {
-     "betfair": [
-      1.69,
-      4.4,
-      5.2
-     ],
-     "bet365": [
-      1.65,
-      4.2,
-      4.75
-     ],
-     "massimo": [
-      1.67,
-      4.33,
-      5.3
-     ],
-     "media": [
-      1.63,
-      4.14,
-      4.73
-     ]
-    },
-    "p_mercato": [
-     0.5872,
-     0.2238,
-     0.1889
-    ],
-    "p_modello": [
-     0.6156,
-     0.2177,
-     0.1667
-    ],
-    "margine": 0.0113,
-    "margine_migliore": 0.0184,
-    "quote_da": "confronto"
-   },
-   {
-    "id": "wrexham-qpr",
-    "casa": "Wrexham",
-    "ospite": "QPR",
-    "data": "2026-12-19",
-    "ora": "16:00",
-    "quote": {
-     "betfair": [
-      2.44,
-      3.35,
-      3.35
-     ],
-     "bet365": [
-      2.3,
-      3.2,
-      3.2
-     ],
-     "massimo": [
-      2.32,
-      3.4,
-      3.2
-     ],
-     "media": [
-      2.28,
-      3.24,
-      3.1
-     ]
-    },
-    "p_mercato": [
-     0.4074,
-     0.2963,
-     0.2963
-    ],
-    "p_modello": [
-     0.4828,
-     0.2572,
-     0.2601
-    ],
-    "margine": 0.0069,
-    "margine_migliore": 0.0377,
-    "quote_da": "confronto"
-   },
-   {
     "id": "bolton-burnley",
     "casa": "Bolton",
     "ospite": "Burnley",
     "data": "2026-12-26",
     "ora": "13:30",
-    "quote": {},
-    "p_mercato": null,
-    "p_modello": [
-     0.3851,
-     0.2331,
-     0.3818
+    "quote": {
+     "mercato_unico": [
+      2.2,
+      3.6,
+      3.0
+     ]
+    },
+    "p_mercato": [
+     0.4311,
+     0.2571,
+     0.3118
     ],
-    "margine": null,
+    "p_modello": [
+     0.3929,
+     0.2278,
+     0.3793
+    ],
+    "margine": 0.0657,
     "margine_migliore": null,
-    "quote_da": null
+    "quote_da": "unico"
    },
    {
     "id": "sheffield-united-middlesbrough",
@@ -4326,16 +3144,26 @@
     "ospite": "Middlesbrough",
     "data": "2026-12-26",
     "ora": "13:30",
-    "quote": {},
-    "p_mercato": null,
-    "p_modello": [
-     0.3844,
-     0.2636,
-     0.352
+    "quote": {
+     "mercato_unico": [
+      3.1,
+      3.5,
+      2.15
+     ]
+    },
+    "p_mercato": [
+     0.2987,
+     0.2625,
+     0.4387
     ],
-    "margine": null,
+    "p_modello": [
+     0.3817,
+     0.266,
+     0.3523
+    ],
+    "margine": 0.0734,
     "margine_migliore": null,
-    "quote_da": null
+    "quote_da": "unico"
    },
    {
     "id": "blackburn-birmingham",
@@ -4343,16 +3171,26 @@
     "ospite": "Birmingham",
     "data": "2026-12-26",
     "ora": "16:00",
-    "quote": {},
-    "p_mercato": null,
-    "p_modello": [
-     0.3485,
-     0.2865,
-     0.365
+    "quote": {
+     "mercato_unico": [
+      3.45,
+      3.5,
+      2.05
+     ]
+    },
+    "p_mercato": [
+     0.2697,
+     0.2657,
+     0.4646
     ],
-    "margine": null,
+    "p_modello": [
+     0.3504,
+     0.2848,
+     0.3648
+    ],
+    "margine": 0.0634,
     "margine_migliore": null,
-    "quote_da": null
+    "quote_da": "unico"
    },
    {
     "id": "cardiff-millwall",
@@ -4360,16 +3198,26 @@
     "ospite": "Millwall",
     "data": "2026-12-26",
     "ora": "16:00",
-    "quote": {},
-    "p_mercato": null,
-    "p_modello": [
-     0.39,
-     0.2485,
-     0.3615
+    "quote": {
+     "mercato_unico": [
+      1.952,
+      4.0,
+      3.3
+     ]
+    },
+    "p_mercato": [
+     0.488,
+     0.2299,
+     0.2821
     ],
-    "margine": null,
+    "p_modello": [
+     0.3897,
+     0.2492,
+     0.3612
+    ],
+    "margine": 0.0653,
     "margine_migliore": null,
-    "quote_da": null
+    "quote_da": "unico"
    },
    {
     "id": "charlton-southampton",
@@ -4377,16 +3225,26 @@
     "ospite": "Southampton",
     "data": "2026-12-26",
     "ora": "16:00",
-    "quote": {},
-    "p_mercato": null,
-    "p_modello": [
-     0.234,
-     0.2564,
-     0.5095
+    "quote": {
+     "mercato_unico": [
+      3.5,
+      3.7,
+      1.952
+     ]
+    },
+    "p_mercato": [
+     0.2641,
+     0.2489,
+     0.4869
     ],
-    "margine": null,
+    "p_modello": [
+     0.236,
+     0.2551,
+     0.5089
+    ],
+    "margine": 0.0683,
     "margine_migliore": null,
-    "quote_da": null
+    "quote_da": "unico"
    },
    {
     "id": "lincoln-west-brom",
@@ -4394,16 +3252,26 @@
     "ospite": "West Brom",
     "data": "2026-12-26",
     "ora": "16:00",
-    "quote": {},
-    "p_mercato": null,
-    "p_modello": [
-     0.2338,
-     0.2741,
-     0.4921
+    "quote": {
+     "mercato_unico": [
+      3.75,
+      3.4,
+      1.952
+     ]
+    },
+    "p_mercato": [
+     0.2439,
+     0.2709,
+     0.4852
     ],
-    "margine": null,
+    "p_modello": [
+     0.2382,
+     0.2781,
+     0.4837
+    ],
+    "margine": 0.0731,
     "margine_migliore": null,
-    "quote_da": null
+    "quote_da": "unico"
    },
    {
     "id": "portsmouth-watford",
@@ -4411,16 +3279,26 @@
     "ospite": "Watford",
     "data": "2026-12-26",
     "ora": "16:00",
-    "quote": {},
-    "p_mercato": null,
-    "p_modello": [
-     0.47,
-     0.275,
-     0.2549
+    "quote": {
+     "mercato_unico": [
+      1.87,
+      3.55,
+      4.0
+     ]
+    },
+    "p_mercato": [
+     0.5097,
+     0.2607,
+     0.2296
     ],
-    "margine": null,
+    "p_modello": [
+     0.4669,
+     0.2781,
+     0.255
+    ],
+    "margine": 0.0664,
     "margine_migliore": null,
-    "quote_da": null
+    "quote_da": "unico"
    },
    {
     "id": "preston-derby",
@@ -4428,16 +3306,26 @@
     "ospite": "Derby",
     "data": "2026-12-26",
     "ora": "16:00",
-    "quote": {},
-    "p_mercato": null,
-    "p_modello": [
-     0.3894,
-     0.2793,
-     0.3313
+    "quote": {
+     "mercato_unico": [
+      2.45,
+      3.35,
+      2.75
+     ]
+    },
+    "p_mercato": [
+     0.3838,
+     0.2761,
+     0.3401
     ],
-    "margine": null,
+    "p_modello": [
+     0.3922,
+     0.2806,
+     0.3272
+    ],
+    "margine": 0.0703,
     "margine_migliore": null,
-    "quote_da": null
+    "quote_da": "unico"
    },
    {
     "id": "qpr-bristol-city",
@@ -4445,16 +3333,26 @@
     "ospite": "Bristol City",
     "data": "2026-12-26",
     "ora": "16:00",
-    "quote": {},
-    "p_mercato": null,
-    "p_modello": [
-     0.4864,
-     0.2596,
-     0.254
+    "quote": {
+     "mercato_unico": [
+      1.645,
+      4.0,
+      4.8
+     ]
+    },
+    "p_mercato": [
+     0.5818,
+     0.2296,
+     0.1887
     ],
-    "margine": null,
+    "p_modello": [
+     0.4846,
+     0.2603,
+     0.2552
+    ],
+    "margine": 0.0662,
     "margine_migliore": null,
-    "quote_da": null
+    "quote_da": "unico"
    },
    {
     "id": "stoke-wrexham",
@@ -4462,16 +3360,26 @@
     "ospite": "Wrexham",
     "data": "2026-12-26",
     "ora": "16:00",
-    "quote": {},
-    "p_mercato": null,
-    "p_modello": [
-     0.3808,
-     0.2889,
-     0.3303
+    "quote": {
+     "mercato_unico": [
+      2.2,
+      3.0,
+      3.55
+     ]
+    },
+    "p_mercato": [
+     0.4297,
+     0.3105,
+     0.2598
     ],
-    "margine": null,
+    "p_modello": [
+     0.3835,
+     0.2848,
+     0.3317
+    ],
+    "margine": 0.0696,
     "margine_migliore": null,
-    "quote_da": null
+    "quote_da": "unico"
    },
    {
     "id": "west-ham-norwich",
@@ -4479,16 +3387,26 @@
     "ospite": "Norwich",
     "data": "2026-12-26",
     "ora": "16:00",
-    "quote": {},
-    "p_mercato": null,
-    "p_modello": [
-     0.5772,
-     0.2014,
-     0.2214
+    "quote": {
+     "mercato_unico": [
+      1.714,
+      4.0,
+      4.2
+     ]
+    },
+    "p_mercato": [
+     0.5557,
+     0.228,
+     0.2163
     ],
-    "margine": null,
+    "p_modello": [
+     0.5684,
+     0.2035,
+     0.2281
+    ],
+    "margine": 0.0715,
     "margine_migliore": null,
-    "quote_da": null
+    "quote_da": "unico"
    },
    {
     "id": "wolves-swansea",
@@ -4496,16 +3414,26 @@
     "ospite": "Swansea",
     "data": "2026-12-26",
     "ora": "16:00",
-    "quote": {},
-    "p_mercato": null,
-    "p_modello": [
-     0.6028,
-     0.2281,
-     0.1691
+    "quote": {
+     "mercato_unico": [
+      1.5,
+      4.3,
+      5.75
+     ]
+    },
+    "p_mercato": [
+     0.6368,
+     0.2103,
+     0.1529
     ],
-    "margine": null,
+    "p_modello": [
+     0.5771,
+     0.2337,
+     0.1892
+    ],
+    "margine": 0.0731,
     "margine_migliore": null,
-    "quote_da": null
+    "quote_da": "unico"
    },
    {
     "id": "wrexham-blackburn",
@@ -4516,9 +3444,9 @@
     "quote": {},
     "p_mercato": null,
     "p_modello": [
-     0.4914,
-     0.269,
-     0.2396
+     0.4954,
+     0.2663,
+     0.2383
     ],
     "margine": null,
     "margine_migliore": null,
@@ -4533,9 +3461,9 @@
     "quote": {},
     "p_mercato": null,
     "p_modello": [
-     0.3712,
-     0.2932,
-     0.3356
+     0.3714,
+     0.2897,
+     0.3389
     ],
     "margine": null,
     "margine_migliore": null,
@@ -4550,9 +3478,9 @@
     "quote": {},
     "p_mercato": null,
     "p_modello": [
-     0.6308,
-     0.2157,
-     0.1535
+     0.6263,
+     0.2146,
+     0.159
     ],
     "margine": null,
     "margine_migliore": null,
@@ -4567,9 +3495,9 @@
     "quote": {},
     "p_mercato": null,
     "p_modello": [
-     0.3355,
-     0.2723,
-     0.3923
+     0.3321,
+     0.2736,
+     0.3943
     ],
     "margine": null,
     "margine_migliore": null,
@@ -4584,9 +3512,9 @@
     "quote": {},
     "p_mercato": null,
     "p_modello": [
-     0.6445,
-     0.1853,
-     0.1702
+     0.6448,
+     0.1864,
+     0.1688
     ],
     "margine": null,
     "margine_migliore": null,
@@ -4601,9 +3529,9 @@
     "quote": {},
     "p_mercato": null,
     "p_modello": [
-     0.4729,
-     0.2779,
-     0.2491
+     0.4718,
+     0.2806,
+     0.2476
     ],
     "margine": null,
     "margine_migliore": null,
@@ -4618,9 +3546,9 @@
     "quote": {},
     "p_mercato": null,
     "p_modello": [
-     0.5786,
-     0.2356,
-     0.1858
+     0.5861,
+     0.233,
+     0.1808
     ],
     "margine": null,
     "margine_migliore": null,
@@ -4635,9 +3563,9 @@
     "quote": {},
     "p_mercato": null,
     "p_modello": [
-     0.4678,
-     0.2592,
-     0.273
+     0.4701,
+     0.259,
+     0.2708
     ],
     "margine": null,
     "margine_migliore": null,
@@ -4652,9 +3580,9 @@
     "quote": {},
     "p_mercato": null,
     "p_modello": [
-     0.1966,
-     0.2454,
-     0.558
+     0.219,
+     0.2496,
+     0.5314
     ],
     "margine": null,
     "margine_migliore": null,
@@ -4669,9 +3597,9 @@
     "quote": {},
     "p_mercato": null,
     "p_modello": [
-     0.5546,
-     0.2589,
-     0.1865
+     0.5539,
+     0.2597,
+     0.1864
     ],
     "margine": null,
     "margine_migliore": null,
@@ -4686,9 +3614,9 @@
     "quote": {},
     "p_mercato": null,
     "p_modello": [
-     0.5549,
-     0.2208,
-     0.2243
+     0.555,
+     0.2213,
+     0.2237
     ],
     "margine": null,
     "margine_migliore": null,
@@ -4703,9 +3631,9 @@
     "quote": {},
     "p_mercato": null,
     "p_modello": [
-     0.4568,
-     0.2238,
-     0.3194
+     0.457,
+     0.2226,
+     0.3205
     ],
     "margine": null,
     "margine_migliore": null,
@@ -4714,399 +3642,31 @@
   ],
   "league-one": [
    {
-    "id": "afc-wimbledon-oxford",
-    "casa": "AFC Wimbledon",
-    "ospite": "Oxford",
-    "data": "2026-12-19",
-    "ora": "16:00",
-    "quote": {
-     "betfair": [
-      3.9,
-      3.7,
-      1.97
-     ],
-     "bet365": [
-      3.75,
-      3.6,
-      1.9
-     ],
-     "massimo": [
-      3.9,
-      3.75,
-      1.95
-     ],
-     "media": [
-      3.69,
-      3.57,
-      1.91
-     ]
-    },
-    "p_mercato": [
-     0.2457,
-     0.2595,
-     0.4948
-    ],
-    "p_modello": [
-     0.1716,
-     0.2259,
-     0.6025
-    ],
-    "margine": 0.0343,
-    "margine_migliore": 0.0359,
-    "quote_da": "confronto"
-   },
-   {
-    "id": "blackpool-burton",
-    "casa": "Blackpool",
-    "ospite": "Burton",
-    "data": "2026-12-19",
-    "ora": "16:00",
-    "quote": {
-     "betfair": [
-      2.08,
-      3.8,
-      3.6
-     ],
-     "bet365": [
-      1.95,
-      3.5,
-      3.6
-     ],
-     "massimo": [
-      2.02,
-      3.85,
-      3.6
-     ],
-     "media": [
-      1.96,
-      3.66,
-      3.41
-     ]
-    },
-    "p_mercato": [
-     0.4728,
-     0.2563,
-     0.2709
-    ],
-    "p_modello": [
-     0.4722,
-     0.2614,
-     0.2664
-    ],
-    "margine": 0.0217,
-    "margine_migliore": 0.0326,
-    "quote_da": "confronto"
-   },
-   {
-    "id": "bromley-bradford",
-    "casa": "Bromley",
-    "ospite": "Bradford",
-    "data": "2026-12-19",
-    "ora": "16:00",
-    "quote": {
-     "betfair": [
-      5.0,
-      3.9,
-      1.75
-     ],
-     "bet365": [
-      5.0,
-      3.7,
-      1.65
-     ],
-     "massimo": [
-      5.1,
-      4.0,
-      1.68
-     ],
-     "media": [
-      4.75,
-      3.8,
-      1.66
-     ]
-    },
-    "p_mercato": [
-     0.1917,
-     0.2477,
-     0.5606
-    ],
-    "p_modello": [
-     0.169,
-     0.2482,
-     0.5828
-    ],
-    "margine": 0.0278,
-    "margine_migliore": 0.0413,
-    "quote_da": "confronto"
-   },
-   {
-    "id": "leyton-orient-notts-county",
-    "casa": "Leyton Orient",
-    "ospite": "Notts County",
-    "data": "2026-12-19",
-    "ora": "16:00",
-    "quote": {
-     "betfair": [
-      2.58,
-      3.55,
-      2.84
-     ],
-     "bet365": [
-      2.55,
-      3.3,
-      2.63
-     ],
-     "massimo": [
-      2.6,
-      3.5,
-      2.75
-     ],
-     "media": [
-      2.5,
-      3.34,
-      2.66
-     ]
-    },
-    "p_mercato": [
-     0.3802,
-     0.2749,
-     0.3449
-    ],
-    "p_modello": [
-     0.3549,
-     0.3124,
-     0.3326
-    ],
-    "margine": 0.0214,
-    "margine_migliore": 0.034,
-    "quote_da": "confronto"
-   },
-   {
-    "id": "plymouth-mansfield",
-    "casa": "Plymouth",
-    "ospite": "Mansfield",
-    "data": "2026-12-19",
-    "ora": "16:00",
-    "quote": {
-     "betfair": [
-      2.28,
-      3.7,
-      3.15
-     ],
-     "bet365": [
-      2.1,
-      3.5,
-      3.1
-     ],
-     "massimo": [
-      2.2,
-      3.75,
-      3.25
-     ],
-     "media": [
-      2.11,
-      3.58,
-      3.08
-     ]
-    },
-    "p_mercato": [
-     0.4292,
-     0.262,
-     0.3088
-    ],
-    "p_modello": [
-     0.445,
-     0.2544,
-     0.3006
-    ],
-    "margine": 0.0263,
-    "margine_migliore": 0.0289,
-    "quote_da": "confronto"
-   },
-   {
-    "id": "reading-leicester",
-    "casa": "Reading",
-    "ospite": "Leicester",
-    "data": "2026-12-19",
-    "ora": "16:00",
-    "quote": {
-     "betfair": [
-      2.56,
-      3.85,
-      2.7
-     ],
-     "bet365": [
-      2.55,
-      3.5,
-      2.55
-     ],
-     "massimo": [
-      2.55,
-      3.9,
-      2.55
-     ],
-     "media": [
-      2.48,
-      3.65,
-      2.5
-     ]
-    },
-    "p_mercato": [
-     0.3835,
-     0.2532,
-     0.3633
-    ],
-    "p_modello": [
-     0.4291,
-     0.2527,
-     0.3182
-    ],
-    "margine": 0.0207,
-    "margine_migliore": 0.0407,
-    "quote_da": "confronto"
-   },
-   {
-    "id": "stockport-milton-keynes-dons",
-    "casa": "Stockport",
-    "ospite": "Milton Keynes Dons",
-    "data": "2026-12-19",
-    "ora": "16:00",
-    "quote": {
-     "betfair": [
-      1.73,
-      4.2,
-      4.9
-     ],
-     "bet365": [
-      1.67,
-      3.8,
-      4.75
-     ],
-     "massimo": [
-      1.7,
-      4.1,
-      5.1
-     ],
-     "media": [
-      1.65,
-      3.96,
-      4.63
-     ]
-    },
-    "p_mercato": [
-     0.5701,
-     0.2319,
-     0.198
-    ],
-    "p_modello": [
-     0.498,
-     0.2297,
-     0.2724
-    ],
-    "margine": 0.0202,
-    "margine_migliore": 0.0282,
-    "quote_da": "confronto"
-   },
-   {
-    "id": "wigan-peterboro",
-    "casa": "Wigan",
-    "ospite": "Peterboro",
-    "data": "2026-12-19",
-    "ora": "16:00",
-    "quote": {
-     "betfair": [
-      2.2,
-      3.85,
-      3.3
-     ],
-     "bet365": [
-      2.15,
-      3.5,
-      3.1
-     ],
-     "massimo": [
-      2.2,
-      3.75,
-      3.1
-     ],
-     "media": [
-      2.16,
-      3.56,
-      3.03
-     ]
-    },
-    "p_mercato": [
-     0.4483,
-     0.2543,
-     0.2974
-    ],
-    "p_modello": [
-     0.4231,
-     0.2779,
-     0.299
-    ],
-    "margine": 0.0173,
-    "margine_migliore": 0.0438,
-    "quote_da": "confronto"
-   },
-   {
-    "id": "wycombe-doncaster",
-    "casa": "Wycombe",
-    "ospite": "Doncaster",
-    "data": "2026-12-19",
-    "ora": "16:00",
-    "quote": {
-     "betfair": [
-      1.92,
-      4.0,
-      4.0
-     ],
-     "bet365": [
-      1.8,
-      4.0,
-      3.8
-     ],
-     "massimo": [
-      1.85,
-      4.0,
-      4.1
-     ],
-     "media": [
-      1.82,
-      3.81,
-      3.81
-     ]
-    },
-    "p_mercato": [
-     0.513,
-     0.2435,
-     0.2435
-    ],
-    "p_modello": [
-     0.5665,
-     0.2291,
-     0.2045
-    ],
-    "margine": 0.0208,
-    "margine_migliore": 0.0344,
-    "quote_da": "confronto"
-   },
-   {
     "id": "mansfield-leyton-orient",
     "casa": "Mansfield",
     "ospite": "Leyton Orient",
     "data": "2026-12-22",
     "ora": "20:45",
-    "quote": {},
-    "p_mercato": null,
-    "p_modello": [
-     0.3999,
-     0.2719,
-     0.3282
+    "quote": {
+     "mercato_unico": [
+      2.05,
+      3.65,
+      3.3
+     ]
+    },
+    "p_mercato": [
+     0.4641,
+     0.2537,
+     0.2822
     ],
-    "margine": null,
+    "p_modello": [
+     0.4063,
+     0.2677,
+     0.326
+    ],
+    "margine": 0.0648,
     "margine_migliore": null,
-    "quote_da": null
+    "quote_da": "unico"
    },
    {
     "id": "bradford-stockport",
@@ -5114,16 +3674,26 @@
     "ospite": "Stockport",
     "data": "2026-12-26",
     "ora": "16:00",
-    "quote": {},
-    "p_mercato": null,
-    "p_modello": [
-     0.3399,
-     0.3041,
-     0.356
+    "quote": {
+     "mercato_unico": [
+      3.05,
+      3.5,
+      2.15
+     ]
+    },
+    "p_mercato": [
+     0.3022,
+     0.2609,
+     0.4369
     ],
-    "margine": null,
+    "p_modello": [
+     0.3342,
+     0.3049,
+     0.3609
+    ],
+    "margine": 0.0787,
     "margine_migliore": null,
-    "quote_da": null
+    "quote_da": "unico"
    },
    {
     "id": "burton-sheffield-weds",
@@ -5131,16 +3701,26 @@
     "ospite": "Sheffield Weds",
     "data": "2026-12-26",
     "ora": "16:00",
-    "quote": {},
-    "p_mercato": null,
-    "p_modello": [
-     0.2875,
-     0.2643,
-     0.4482
+    "quote": {
+     "mercato_unico": [
+      3.55,
+      3.6,
+      1.909
+     ]
+    },
+    "p_mercato": [
+     0.2555,
+     0.2517,
+     0.4928
     ],
-    "margine": null,
+    "p_modello": [
+     0.2918,
+     0.2625,
+     0.4457
+    ],
+    "margine": 0.0833,
     "margine_migliore": null,
-    "quote_da": null
+    "quote_da": "unico"
    },
    {
     "id": "doncaster-wigan",
@@ -5148,16 +3728,26 @@
     "ospite": "Wigan",
     "data": "2026-12-26",
     "ora": "16:00",
-    "quote": {},
-    "p_mercato": null,
-    "p_modello": [
-     0.3708,
-     0.2986,
-     0.3306
+    "quote": {
+     "mercato_unico": [
+      2.1,
+      3.4,
+      3.15
+     ]
+    },
+    "p_mercato": [
+     0.4445,
+     0.2663,
+     0.2892
     ],
-    "margine": null,
+    "p_modello": [
+     0.3795,
+     0.2976,
+     0.323
+    ],
+    "margine": 0.0878,
     "margine_migliore": null,
-    "quote_da": null
+    "quote_da": "unico"
    },
    {
     "id": "huddersfield-blackpool",
@@ -5165,16 +3755,26 @@
     "ospite": "Blackpool",
     "data": "2026-12-26",
     "ora": "16:00",
-    "quote": {},
-    "p_mercato": null,
-    "p_modello": [
-     0.5534,
-     0.2336,
-     0.213
+    "quote": {
+     "mercato_unico": [
+      1.339,
+      5.0,
+      7.5
+     ]
+    },
+    "p_mercato": [
+     0.7127,
+     0.1761,
+     0.1112
     ],
-    "margine": null,
+    "p_modello": [
+     0.5596,
+     0.2305,
+     0.2099
+    ],
+    "margine": 0.0802,
     "margine_migliore": null,
-    "quote_da": null
+    "quote_da": "unico"
    },
    {
     "id": "leicester-afc-wimbledon",
@@ -5182,16 +3782,26 @@
     "ospite": "AFC Wimbledon",
     "data": "2026-12-26",
     "ora": "16:00",
-    "quote": {},
-    "p_mercato": null,
-    "p_modello": [
-     0.6241,
-     0.2217,
-     0.1542
+    "quote": {
+     "mercato_unico": [
+      1.256,
+      5.75,
+      9.0
+     ]
+    },
+    "p_mercato": [
+     0.7606,
+     0.1502,
+     0.0892
     ],
-    "margine": null,
+    "p_modello": [
+     0.6154,
+     0.2238,
+     0.1608
+    ],
+    "margine": 0.0812,
     "margine_migliore": null,
-    "quote_da": null
+    "quote_da": "unico"
    },
    {
     "id": "luton-bromley",
@@ -5199,16 +3809,26 @@
     "ospite": "Bromley",
     "data": "2026-12-26",
     "ora": "16:00",
-    "quote": {},
-    "p_mercato": null,
-    "p_modello": [
-     0.7803,
-     0.1367,
-     0.083
+    "quote": {
+     "mercato_unico": [
+      1.235,
+      6.0,
+      9.0
+     ]
+    },
+    "p_mercato": [
+     0.7712,
+     0.1412,
+     0.0876
     ],
-    "margine": null,
+    "p_modello": [
+     0.7847,
+     0.1348,
+     0.0805
+    ],
+    "margine": 0.0875,
     "margine_migliore": null,
-    "quote_da": null
+    "quote_da": "unico"
    },
    {
     "id": "mansfield-barnsley",
@@ -5219,9 +3839,9 @@
     "quote": {},
     "p_mercato": null,
     "p_modello": [
-     0.5084,
-     0.2388,
-     0.2528
+     0.5128,
+     0.2341,
+     0.2532
     ],
     "margine": null,
     "margine_migliore": null,
@@ -5236,9 +3856,9 @@
     "quote": {},
     "p_mercato": null,
     "p_modello": [
-     0.5106,
-     0.2281,
-     0.2612
+     0.4968,
+     0.2308,
+     0.2724
     ],
     "margine": null,
     "margine_migliore": null,
@@ -5250,16 +3870,26 @@
     "ospite": "Cambridge",
     "data": "2026-12-26",
     "ora": "16:00",
-    "quote": {},
-    "p_mercato": null,
-    "p_modello": [
-     0.5304,
-     0.28,
-     0.1896
+    "quote": {
+     "mercato_unico": [
+      2.1,
+      3.3,
+      3.3
+     ]
+    },
+    "p_mercato": [
+     0.4465,
+     0.2768,
+     0.2768
     ],
-    "margine": null,
+    "p_modello": [
+     0.5464,
+     0.2759,
+     0.1777
+    ],
+    "margine": 0.0823,
     "margine_migliore": null,
-    "quote_da": null
+    "quote_da": "unico"
    },
    {
     "id": "oxford-plymouth",
@@ -5267,16 +3897,26 @@
     "ospite": "Plymouth",
     "data": "2026-12-26",
     "ora": "16:00",
-    "quote": {},
-    "p_mercato": null,
-    "p_modello": [
-     0.5872,
-     0.2147,
-     0.1981
+    "quote": {
+     "mercato_unico": [
+      1.87,
+      3.55,
+      3.75
+     ]
+    },
+    "p_mercato": [
+     0.5036,
+     0.2556,
+     0.2409
     ],
-    "margine": null,
+    "p_modello": [
+     0.5921,
+     0.2125,
+     0.1954
+    ],
+    "margine": 0.0831,
     "margine_migliore": null,
-    "quote_da": null
+    "quote_da": "unico"
    },
    {
     "id": "peterboro-wycombe",
@@ -5284,16 +3924,26 @@
     "ospite": "Wycombe",
     "data": "2026-12-26",
     "ora": "16:00",
-    "quote": {},
-    "p_mercato": null,
-    "p_modello": [
-     0.3391,
-     0.2426,
-     0.4183
+    "quote": {
+     "mercato_unico": [
+      2.5,
+      3.6,
+      2.45
+     ]
+    },
+    "p_mercato": [
+     0.3705,
+     0.2509,
+     0.3785
     ],
-    "margine": null,
+    "p_modello": [
+     0.3462,
+     0.2417,
+     0.4121
+    ],
+    "margine": 0.0859,
     "margine_migliore": null,
-    "quote_da": null
+    "quote_da": "unico"
    },
    {
     "id": "stevenage-reading",
@@ -5301,16 +3951,26 @@
     "ospite": "Reading",
     "data": "2026-12-26",
     "ora": "16:00",
-    "quote": {},
-    "p_mercato": null,
-    "p_modello": [
-     0.3646,
-     0.3037,
-     0.3317
+    "quote": {
+     "mercato_unico": [
+      3.3,
+      3.7,
+      1.952
+     ]
+    },
+    "p_mercato": [
+     0.2757,
+     0.2437,
+     0.4807
     ],
-    "margine": null,
+    "p_modello": [
+     0.3637,
+     0.2997,
+     0.3367
+    ],
+    "margine": 0.0856,
     "margine_migliore": null,
-    "quote_da": null
+    "quote_da": "unico"
    },
    {
     "id": "afc-wimbledon-luton",
@@ -5321,9 +3981,9 @@
     "quote": {},
     "p_mercato": null,
     "p_modello": [
-     0.2214,
-     0.2393,
-     0.5393
+     0.2199,
+     0.2375,
+     0.5425
     ],
     "margine": null,
     "margine_migliore": null,
@@ -5338,9 +3998,9 @@
     "quote": {},
     "p_mercato": null,
     "p_modello": [
-     0.4582,
-     0.2446,
-     0.2972
+     0.4532,
+     0.2434,
+     0.3034
     ],
     "margine": null,
     "margine_migliore": null,
@@ -5355,9 +4015,9 @@
     "quote": {},
     "p_mercato": null,
     "p_modello": [
-     0.3179,
-     0.3062,
-     0.3759
+     0.3107,
+     0.3067,
+     0.3825
     ],
     "margine": null,
     "margine_migliore": null,
@@ -5372,9 +4032,9 @@
     "quote": {},
     "p_mercato": null,
     "p_modello": [
-     0.1095,
-     0.166,
-     0.7245
+     0.1047,
+     0.1664,
+     0.7289
     ],
     "margine": null,
     "margine_migliore": null,
@@ -5389,9 +4049,9 @@
     "quote": {},
     "p_mercato": null,
     "p_modello": [
-     0.43,
-     0.2667,
-     0.3033
+     0.4199,
+     0.2663,
+     0.3138
     ],
     "margine": null,
     "margine_migliore": null,
@@ -5406,9 +4066,9 @@
     "quote": {},
     "p_mercato": null,
     "p_modello": [
-     0.3936,
-     0.2655,
-     0.3408
+     0.4015,
+     0.262,
+     0.3366
     ],
     "margine": null,
     "margine_migliore": null,
@@ -5423,9 +4083,9 @@
     "quote": {},
     "p_mercato": null,
     "p_modello": [
-     0.3767,
-     0.2287,
-     0.3946
+     0.3908,
+     0.2267,
+     0.3824
     ],
     "margine": null,
     "margine_migliore": null,
@@ -5440,9 +4100,9 @@
     "quote": {},
     "p_mercato": null,
     "p_modello": [
-     0.4805,
-     0.2617,
-     0.2578
+     0.4817,
+     0.257,
+     0.2613
     ],
     "margine": null,
     "margine_migliore": null,
@@ -5457,9 +4117,9 @@
     "quote": {},
     "p_mercato": null,
     "p_modello": [
-     0.4837,
-     0.2472,
-     0.2691
+     0.4911,
+     0.2442,
+     0.2646
     ],
     "margine": null,
     "margine_migliore": null,
@@ -5474,9 +4134,9 @@
     "quote": {},
     "p_mercato": null,
     "p_modello": [
-     0.2831,
-     0.3439,
-     0.373
+     0.2659,
+     0.3451,
+     0.389
     ],
     "margine": null,
     "margine_migliore": null,
@@ -5491,9 +4151,9 @@
     "quote": {},
     "p_mercato": null,
     "p_modello": [
-     0.4277,
-     0.2974,
-     0.275
+     0.4223,
+     0.2963,
+     0.2814
     ],
     "margine": null,
     "margine_migliore": null,
@@ -5508,9 +4168,9 @@
     "quote": {},
     "p_mercato": null,
     "p_modello": [
-     0.5637,
-     0.2187,
-     0.2175
+     0.5666,
+     0.2157,
+     0.2177
     ],
     "margine": null,
     "margine_migliore": null,
@@ -5518,384 +4178,6 @@
    }
   ],
   "league-two": [
-   {
-    "id": "accrington-chesterfield",
-    "casa": "Accrington",
-    "ospite": "Chesterfield",
-    "data": "2026-12-19",
-    "ora": "16:00",
-    "quote": {
-     "betfair": [
-      4.1,
-      3.65,
-      1.99
-     ],
-     "bet365": [
-      3.9,
-      3.6,
-      1.9
-     ],
-     "massimo": [
-      4.0,
-      3.9,
-      1.95
-     ],
-     "media": [
-      3.75,
-      3.49,
-      1.9
-     ]
-    },
-    "p_mercato": [
-     0.2376,
-     0.2675,
-     0.4949
-    ],
-    "p_modello": [
-     0.307,
-     0.2614,
-     0.4316
-    ],
-    "margine": 0.0204,
-    "margine_migliore": 0.0192,
-    "quote_da": "confronto"
-   },
-   {
-    "id": "gillingham-cheltenham",
-    "casa": "Gillingham",
-    "ospite": "Cheltenham",
-    "data": "2026-12-19",
-    "ora": "16:00",
-    "quote": {
-     "betfair": [
-      1.98,
-      3.5,
-      4.4
-     ],
-     "bet365": [
-      1.8,
-      3.5,
-      4.33
-     ],
-     "massimo": [
-      1.91,
-      3.6,
-      4.33
-     ],
-     "media": [
-      1.85,
-      3.46,
-      3.98
-     ]
-    },
-    "p_mercato": [
-     0.4983,
-     0.2799,
-     0.2218
-    ],
-    "p_modello": [
-     0.4533,
-     0.2475,
-     0.2992
-    ],
-    "margine": 0.018,
-    "margine_migliore": 0.0323,
-    "quote_da": "confronto"
-   },
-   {
-    "id": "grimsby-barnet",
-    "casa": "Grimsby",
-    "ospite": "Barnet",
-    "data": "2026-12-19",
-    "ora": "16:00",
-    "quote": {
-     "betfair": [
-      2.14,
-      4.0,
-      3.1
-     ],
-     "bet365": [
-      2.1,
-      3.75,
-      3.1
-     ],
-     "massimo": [
-      2.15,
-      4.0,
-      3.1
-     ],
-     "media": [
-      2.08,
-      3.72,
-      3.01
-     ]
-    },
-    "p_mercato": [
-     0.4528,
-     0.2377,
-     0.3095
-    ],
-    "p_modello": [
-     0.3991,
-     0.2494,
-     0.3515
-    ],
-    "margine": 0.0399,
-    "margine_migliore": 0.0377,
-    "quote_da": "confronto"
-   },
-   {
-    "id": "newport-county-oldham",
-    "casa": "Newport County",
-    "ospite": "Oldham",
-    "data": "2026-12-19",
-    "ora": "16:00",
-    "quote": {
-     "betfair": [
-      2.32,
-      3.35,
-      3.45
-     ],
-     "bet365": [
-      2.2,
-      3.4,
-      3.2
-     ],
-     "massimo": [
-      2.2,
-      3.4,
-      3.3
-     ],
-     "media": [
-      2.17,
-      3.28,
-      3.15
-     ]
-    },
-    "p_mercato": [
-     0.4241,
-     0.2922,
-     0.2836
-    ],
-    "p_modello": [
-     0.3547,
-     0.2727,
-     0.3726
-    ],
-    "margine": 0.0194,
-    "margine_migliore": 0.0517,
-    "quote_da": "confronto"
-   },
-   {
-    "id": "port-vale-rotherham",
-    "casa": "Port Vale",
-    "ospite": "Rotherham",
-    "data": "2026-12-19",
-    "ora": "16:00",
-    "quote": {
-     "betfair": [
-      1.66,
-      4.0,
-      5.9
-     ],
-     "bet365": [
-      1.62,
-      3.8,
-      5.25
-     ],
-     "massimo": [
-      1.67,
-      4.0,
-      5.25
-     ],
-     "media": [
-      1.63,
-      3.79,
-      4.84
-     ]
-    },
-    "p_mercato": [
-     0.5937,
-     0.2432,
-     0.1631
-    ],
-    "p_modello": [
-     0.603,
-     0.2137,
-     0.1833
-    ],
-    "margine": 0.0219,
-    "margine_migliore": 0.0393,
-    "quote_da": "confronto"
-   },
-   {
-    "id": "rochdale-bristol-rvs",
-    "casa": "Rochdale",
-    "ospite": "Bristol Rvs",
-    "data": "2026-12-19",
-    "ora": "16:00",
-    "quote": {
-     "betfair": [
-      3.5,
-      3.6,
-      2.2
-     ],
-     "bet365": [
-      3.4,
-      3.5,
-      2.05
-     ],
-     "massimo": [
-      3.4,
-      3.6,
-      2.1
-     ],
-     "media": [
-      3.29,
-      3.46,
-      2.04
-     ]
-    },
-    "p_mercato": [
-     0.2799,
-     0.272,
-     0.448
-    ],
-    "p_modello": [
-     0.396,
-     0.2396,
-     0.3644
-    ],
-    "margine": 0.018,
-    "margine_migliore": 0.0481,
-    "quote_da": "confronto"
-   },
-   {
-    "id": "swindon-tranmere",
-    "casa": "Swindon",
-    "ospite": "Tranmere",
-    "data": "2026-12-19",
-    "ora": "16:00",
-    "quote": {
-     "betfair": [
-      2.88,
-      3.8,
-      2.44
-     ],
-     "bet365": [
-      2.75,
-      3.5,
-      2.4
-     ],
-     "massimo": [
-      2.75,
-      3.8,
-      2.4
-     ],
-     "media": [
-      2.67,
-      3.57,
-      2.34
-     ]
-    },
-    "p_mercato": [
-     0.3404,
-     0.2568,
-     0.4027
-    ],
-    "p_modello": [
-     0.4819,
-     0.2473,
-     0.2708
-    ],
-    "margine": 0.0202,
-    "margine_migliore": 0.0435,
-    "quote_da": "confronto"
-   },
-   {
-    "id": "walsall-shrewsbury",
-    "casa": "Walsall",
-    "ospite": "Shrewsbury",
-    "data": "2026-12-19",
-    "ora": "16:00",
-    "quote": {
-     "betfair": [
-      1.95,
-      3.95,
-      3.85
-     ],
-     "bet365": [
-      1.91,
-      3.75,
-      3.6
-     ],
-     "massimo": [
-      1.98,
-      3.75,
-      3.75
-     ],
-     "media": [
-      1.9,
-      3.62,
-      3.58
-     ]
-    },
-    "p_mercato": [
-     0.5032,
-     0.2452,
-     0.2517
-    ],
-    "p_modello": [
-     0.6319,
-     0.2134,
-     0.1547
-    ],
-    "margine": 0.0257,
-    "margine_migliore": 0.0384,
-    "quote_da": "confronto"
-   },
-   {
-    "id": "york-crawley-town",
-    "casa": "York",
-    "ospite": "Crawley Town",
-    "data": "2026-12-19",
-    "ora": "16:00",
-    "quote": {
-     "betfair": [
-      1.47,
-      5.1,
-      6.6
-     ],
-     "bet365": [
-      1.4,
-      5.0,
-      6.5
-     ],
-     "massimo": [
-      1.44,
-      5.1,
-      6.5
-     ],
-     "media": [
-      1.4,
-      4.89,
-      6.14
-     ]
-    },
-    "p_mercato": [
-     0.6687,
-     0.1878,
-     0.1436
-    ],
-    "p_modello": [
-     0.5695,
-     0.2258,
-     0.2048
-    ],
-    "margine": 0.0279,
-    "margine_migliore": 0.0444,
-    "quote_da": "confronto"
-   },
    {
     "id": "colchester-fleetwood-town",
     "casa": "Colchester",
@@ -5930,9 +4212,9 @@
      0.3855
     ],
     "p_modello": [
-     0.4132,
-     0.2922,
-     0.2946
+     0.4156,
+     0.2919,
+     0.2926
     ],
     "margine": 0.0236,
     "margine_migliore": 0.0515,
@@ -5947,9 +4229,9 @@
     "quote": {},
     "p_mercato": null,
     "p_modello": [
-     0.5338,
-     0.2489,
-     0.2173
+     0.5355,
+     0.2496,
+     0.2149
     ],
     "margine": null,
     "margine_migliore": null,
@@ -5961,16 +4243,26 @@
     "ospite": "Walsall",
     "data": "2026-12-26",
     "ora": "16:00",
-    "quote": {},
-    "p_mercato": null,
-    "p_modello": [
-     0.3134,
-     0.2686,
-     0.418
+    "quote": {
+     "mercato_unico": [
+      2.45,
+      3.5,
+      2.6
+     ]
+    },
+    "p_mercato": [
+     0.3811,
+     0.261,
+     0.358
     ],
-    "margine": null,
+    "p_modello": [
+     0.3148,
+     0.2723,
+     0.4129
+    ],
+    "margine": 0.0785,
     "margine_migliore": null,
-    "quote_da": null
+    "quote_da": "unico"
    },
    {
     "id": "cheltenham-port-vale",
@@ -5978,16 +4270,26 @@
     "ospite": "Port Vale",
     "data": "2026-12-26",
     "ora": "16:00",
-    "quote": {},
-    "p_mercato": null,
-    "p_modello": [
-     0.3092,
-     0.2444,
-     0.4464
+    "quote": {
+     "mercato_unico": [
+      3.7,
+      3.55,
+      1.909
+     ]
+    },
+    "p_mercato": [
+     0.2466,
+     0.2578,
+     0.4955
     ],
-    "margine": null,
+    "p_modello": [
+     0.2998,
+     0.2438,
+     0.4564
+    ],
+    "margine": 0.0758,
     "margine_migliore": null,
-    "quote_da": null
+    "quote_da": "unico"
    },
    {
     "id": "chesterfield-northampton",
@@ -5995,16 +4297,26 @@
     "ospite": "Northampton",
     "data": "2026-12-26",
     "ora": "16:00",
-    "quote": {},
-    "p_mercato": null,
-    "p_modello": [
-     0.5689,
-     0.2724,
-     0.1587
+    "quote": {
+     "mercato_unico": [
+      1.571,
+      4.0,
+      5.0
+     ]
+    },
+    "p_mercato": [
+     0.602,
+     0.2234,
+     0.1746
     ],
-    "margine": null,
+    "p_modello": [
+     0.5613,
+     0.2743,
+     0.1643
+    ],
+    "margine": 0.0865,
     "margine_migliore": null,
-    "quote_da": null
+    "quote_da": "unico"
    },
    {
     "id": "crawley-town-gillingham",
@@ -6012,16 +4324,26 @@
     "ospite": "Gillingham",
     "data": "2026-12-26",
     "ora": "16:00",
-    "quote": {},
-    "p_mercato": null,
-    "p_modello": [
-     0.39,
-     0.282,
-     0.3279
+    "quote": {
+     "mercato_unico": [
+      2.95,
+      3.25,
+      2.3
+     ]
+    },
+    "p_mercato": [
+     0.3122,
+     0.2816,
+     0.4062
     ],
-    "margine": null,
+    "p_modello": [
+     0.3814,
+     0.2823,
+     0.3363
+    ],
+    "margine": 0.0815,
     "margine_migliore": null,
-    "quote_da": null
+    "quote_da": "unico"
    },
    {
     "id": "exeter-newport-county",
@@ -6029,16 +4351,26 @@
     "ospite": "Newport County",
     "data": "2026-12-26",
     "ora": "16:00",
-    "quote": {},
-    "p_mercato": null,
-    "p_modello": [
-     0.4722,
-     0.3204,
-     0.2074
+    "quote": {
+     "mercato_unico": [
+      2.45,
+      3.0,
+      2.9
+     ]
+    },
+    "p_mercato": [
+     0.3784,
+     0.3052,
+     0.3164
     ],
-    "margine": null,
+    "p_modello": [
+     0.4727,
+     0.3231,
+     0.2043
+    ],
+    "margine": 0.0863,
     "margine_migliore": null,
-    "quote_da": null
+    "quote_da": "unico"
    },
    {
     "id": "fleetwood-town-crewe",
@@ -6049,9 +4381,9 @@
     "quote": {},
     "p_mercato": null,
     "p_modello": [
-     0.4187,
-     0.2757,
-     0.3056
+     0.4198,
+     0.2756,
+     0.3046
     ],
     "margine": null,
     "margine_migliore": null,
@@ -6063,16 +4395,26 @@
     "ospite": "York",
     "data": "2026-12-26",
     "ora": "16:00",
-    "quote": {},
-    "p_mercato": null,
-    "p_modello": [
-     0.4117,
-     0.2587,
-     0.3296
+    "quote": {
+     "mercato_unico": [
+      2.75,
+      3.5,
+      2.35
+     ]
+    },
+    "p_mercato": [
+     0.3386,
+     0.2621,
+     0.3993
     ],
-    "margine": null,
+    "p_modello": [
+     0.3906,
+     0.2585,
+     0.3509
+    ],
+    "margine": 0.0749,
     "margine_migliore": null,
-    "quote_da": null
+    "quote_da": "unico"
    },
    {
     "id": "rotherham-rochdale",
@@ -6080,16 +4422,26 @@
     "ospite": "Rochdale",
     "data": "2026-12-26",
     "ora": "16:00",
-    "quote": {},
-    "p_mercato": null,
-    "p_modello": [
-     0.4933,
-     0.2163,
-     0.2905
+    "quote": {
+     "mercato_unico": [
+      1.87,
+      3.6,
+      3.7
+     ]
+    },
+    "p_mercato": [
+     0.5037,
+     0.2518,
+     0.2445
     ],
-    "margine": null,
+    "p_modello": [
+     0.4702,
+     0.222,
+     0.3078
+    ],
+    "margine": 0.0828,
     "margine_migliore": null,
-    "quote_da": null
+    "quote_da": "unico"
    },
    {
     "id": "salford-grimsby",
@@ -6097,16 +4449,26 @@
     "ospite": "Grimsby",
     "data": "2026-12-26",
     "ora": "16:00",
-    "quote": {},
-    "p_mercato": null,
-    "p_modello": [
-     0.4251,
-     0.2595,
-     0.3153
+    "quote": {
+     "mercato_unico": [
+      2.25,
+      3.3,
+      2.95
+     ]
+    },
+    "p_mercato": [
+     0.4139,
+     0.2755,
+     0.3106
     ],
-    "margine": null,
+    "p_modello": [
+     0.4255,
+     0.2606,
+     0.3139
+    ],
+    "margine": 0.0865,
     "margine_migliore": null,
-    "quote_da": null
+    "quote_da": "unico"
    },
    {
     "id": "shrewsbury-swindon",
@@ -6114,16 +4476,26 @@
     "ospite": "Swindon",
     "data": "2026-12-26",
     "ora": "16:00",
-    "quote": {},
-    "p_mercato": null,
-    "p_modello": [
-     0.3075,
-     0.2562,
-     0.4364
+    "quote": {
+     "mercato_unico": [
+      1.952,
+      3.5,
+      3.5
+     ]
+    },
+    "p_mercato": [
+     0.4813,
+     0.2593,
+     0.2593
     ],
-    "margine": null,
+    "p_modello": [
+     0.322,
+     0.2579,
+     0.4201
+    ],
+    "margine": 0.0837,
     "margine_migliore": null,
-    "quote_da": null
+    "quote_da": "unico"
    },
    {
     "id": "tranmere-accrington",
@@ -6131,16 +4503,26 @@
     "ospite": "Accrington",
     "data": "2026-12-26",
     "ora": "16:00",
-    "quote": {},
-    "p_mercato": null,
-    "p_modello": [
-     0.4073,
-     0.265,
-     0.3277
+    "quote": {
+     "mercato_unico": [
+      2.2,
+      3.3,
+      3.05
+     ]
+    },
+    "p_mercato": [
+     0.4241,
+     0.2758,
+     0.3001
     ],
-    "margine": null,
+    "p_modello": [
+     0.4017,
+     0.2649,
+     0.3334
+    ],
+    "margine": 0.0854,
     "margine_migliore": null,
-    "quote_da": null
+    "quote_da": "unico"
    },
    {
     "id": "accrington-rotherham",
@@ -6151,9 +4533,9 @@
     "quote": {},
     "p_mercato": null,
     "p_modello": [
-     0.5078,
-     0.2402,
-     0.2521
+     0.5337,
+     0.2315,
+     0.2348
     ],
     "margine": null,
     "margine_migliore": null,
@@ -6168,9 +4550,9 @@
     "quote": {},
     "p_mercato": null,
     "p_modello": [
-     0.5053,
-     0.2724,
-     0.2223
+     0.5184,
+     0.2669,
+     0.2146
     ],
     "margine": null,
     "margine_migliore": null,
@@ -6185,9 +4567,9 @@
     "quote": {},
     "p_mercato": null,
     "p_modello": [
-     0.4947,
-     0.2498,
-     0.2555
+     0.4944,
+     0.2507,
+     0.2549
     ],
     "margine": null,
     "margine_migliore": null,
@@ -6202,9 +4584,9 @@
     "quote": {},
     "p_mercato": null,
     "p_modello": [
-     0.2691,
-     0.2534,
-     0.4775
+     0.2701,
+     0.2574,
+     0.4725
     ],
     "margine": null,
     "margine_migliore": null,
@@ -6219,9 +4601,9 @@
     "quote": {},
     "p_mercato": null,
     "p_modello": [
-     0.491,
-     0.2594,
-     0.2496
+     0.4884,
+     0.2643,
+     0.2474
     ],
     "margine": null,
     "margine_migliore": null,
@@ -6236,9 +4618,9 @@
     "quote": {},
     "p_mercato": null,
     "p_modello": [
-     0.5136,
-     0.2412,
-     0.2452
+     0.4999,
+     0.2454,
+     0.2547
     ],
     "margine": null,
     "margine_migliore": null,
@@ -6253,9 +4635,9 @@
     "quote": {},
     "p_mercato": null,
     "p_modello": [
-     0.3821,
-     0.3032,
-     0.3147
+     0.3869,
+     0.3055,
+     0.3076
     ],
     "margine": null,
     "margine_migliore": null,
@@ -6270,9 +4652,9 @@
     "quote": {},
     "p_mercato": null,
     "p_modello": [
-     0.5545,
-     0.2413,
-     0.2042
+     0.5687,
+     0.2386,
+     0.1926
     ],
     "margine": null,
     "margine_migliore": null,
@@ -6287,9 +4669,9 @@
     "quote": {},
     "p_mercato": null,
     "p_modello": [
-     0.27,
-     0.2298,
-     0.5002
+     0.2798,
+     0.2377,
+     0.4825
     ],
     "margine": null,
     "margine_migliore": null,
@@ -6304,9 +4686,9 @@
     "quote": {},
     "p_mercato": null,
     "p_modello": [
-     0.3358,
-     0.3465,
-     0.3177
+     0.3338,
+     0.348,
+     0.3182
     ],
     "margine": null,
     "margine_migliore": null,
@@ -6321,9 +4703,9 @@
     "quote": {},
     "p_mercato": null,
     "p_modello": [
-     0.3873,
-     0.2631,
-     0.3495
+     0.3921,
+     0.2613,
+     0.3466
     ],
     "margine": null,
     "margine_migliore": null,
@@ -6338,9 +4720,9 @@
     "quote": {},
     "p_mercato": null,
     "p_modello": [
-     0.4657,
-     0.2502,
-     0.2841
+     0.4971,
+     0.2404,
+     0.2624
     ],
     "margine": null,
     "margine_migliore": null,
@@ -6348,174 +4730,6 @@
    }
   ],
   "national-league": [
-   {
-    "id": "altrincham-boreham-wood",
-    "casa": "Altrincham",
-    "ospite": "Boreham Wood",
-    "data": "2026-12-19",
-    "ora": "18:30",
-    "quote": {
-     "betfair": [
-      4.2,
-      4.5,
-      1.7
-     ],
-     "bet365": [
-      3.8,
-      4.33,
-      1.67
-     ],
-     "massimo": [
-      4.2,
-      4.33,
-      1.68
-     ],
-     "media": [
-      4.01,
-      4.13,
-      1.65
-     ]
-    },
-    "p_mercato": [
-     0.2232,
-     0.2076,
-     0.5692
-    ],
-    "p_modello": [
-     0.2705,
-     0.223,
-     0.5065
-    ],
-    "margine": 0.0486,
-    "margine_migliore": 0.0643,
-    "quote_da": "confronto"
-   },
-   {
-    "id": "forest-green-scunthorpe",
-    "casa": "Forest Green",
-    "ospite": "Scunthorpe",
-    "data": "2026-12-19",
-    "ora": "18:30",
-    "quote": {
-     "betfair": [
-      1.7,
-      4.5,
-      4.3
-     ],
-     "bet365": [
-      1.67,
-      4.1,
-      4.0
-     ],
-     "massimo": [
-      1.67,
-      4.2,
-      4.33
-     ],
-     "media": [
-      1.64,
-      4.01,
-      4.1
-     ]
-    },
-    "p_mercato": [
-     0.5714,
-     0.2092,
-     0.2194
-    ],
-    "p_modello": [
-     0.5698,
-     0.208,
-     0.2222
-    ],
-    "margine": 0.043,
-    "margine_migliore": 0.0678,
-    "quote_da": "confronto"
-   },
-   {
-    "id": "worthing-gateshead",
-    "casa": "Worthing",
-    "ospite": "Gateshead",
-    "data": "2026-12-19",
-    "ora": "18:30",
-    "quote": {
-     "betfair": [
-      1.48,
-      4.9,
-      6.0
-     ],
-     "bet365": [
-      1.42,
-      4.75,
-      5.5
-     ],
-     "massimo": [
-      1.45,
-      4.75,
-      6.0
-     ],
-     "media": [
-      1.42,
-      4.59,
-      5.48
-     ]
-    },
-    "p_mercato": [
-     0.6565,
-     0.1902,
-     0.1533
-    ],
-    "p_modello": [
-     0.6856,
-     0.1614,
-     0.153
-    ],
-    "margine": 0.0464,
-    "margine_migliore": 0.0668,
-    "quote_da": "confronto"
-   },
-   {
-    "id": "tamworth-hartlepool",
-    "casa": "Tamworth",
-    "ospite": "Hartlepool",
-    "data": "2026-12-19",
-    "ora": "20:45",
-    "quote": {
-     "betfair": [
-      2.82,
-      3.6,
-      2.42
-     ],
-     "bet365": [
-      2.6,
-      3.5,
-      2.35
-     ],
-     "massimo": [
-      2.71,
-      3.5,
-      2.4
-     ],
-     "media": [
-      2.6,
-      3.43,
-      2.34
-     ]
-    },
-    "p_mercato": [
-     0.3393,
-     0.2634,
-     0.3973
-    ],
-    "p_modello": [
-     0.4191,
-     0.2479,
-     0.333
-    ],
-    "margine": 0.0456,
-    "margine_migliore": 0.0714,
-    "quote_da": "confronto"
-   },
    {
     "id": "halifax-solihull",
     "casa": "Halifax",
@@ -6550,9 +4764,9 @@
      0.2065
     ],
     "p_modello": [
-     0.5463,
-     0.2284,
-     0.2253
+     0.5475,
+     0.2272,
+     0.2254
     ],
     "margine": 0.052,
     "margine_migliore": 0.0797,
@@ -6592,9 +4806,9 @@
      0.4339
     ],
     "p_modello": [
-     0.2408,
-     0.2326,
-     0.5266
+     0.2415,
+     0.2315,
+     0.527
     ],
     "margine": 0.0577,
     "margine_migliore": 0.0734,
@@ -6634,8 +4848,8 @@
      0.0818
     ],
     "p_modello": [
-     0.6908,
-     0.1724,
+     0.6916,
+     0.1716,
      0.1368
     ],
     "margine": 0.0502,
@@ -6651,9 +4865,9 @@
     "quote": {},
     "p_mercato": null,
     "p_modello": [
-     0.3595,
-     0.2445,
-     0.396
+     0.3602,
+     0.2435,
+     0.3963
     ],
     "margine": null,
     "margine_migliore": null,
@@ -6665,16 +4879,26 @@
     "ospite": "Worthing",
     "data": "2026-12-26",
     "ora": "13:30",
-    "quote": {},
-    "p_mercato": null,
-    "p_modello": [
-     0.309,
-     0.2106,
-     0.4804
+    "quote": {
+     "mercato_unico": [
+      2.95,
+      3.6,
+      2.05
+     ]
+    },
+    "p_mercato": [
+     0.3048,
+     0.2452,
+     0.4499
     ],
-    "margine": null,
+    "p_modello": [
+     0.3106,
+     0.2151,
+     0.4743
+    ],
+    "margine": 0.1046,
     "margine_migliore": null,
-    "quote_da": null
+    "quote_da": "unico"
    },
    {
     "id": "barrow-fylde",
@@ -6685,9 +4909,9 @@
     "quote": {},
     "p_mercato": null,
     "p_modello": [
-     0.6238,
-     0.201,
-     0.1753
+     0.6247,
+     0.1999,
+     0.1755
     ],
     "margine": null,
     "margine_migliore": null,
@@ -6702,9 +4926,9 @@
     "quote": {},
     "p_mercato": null,
     "p_modello": [
-     0.7119,
-     0.1557,
-     0.1324
+     0.7071,
+     0.1578,
+     0.1352
     ],
     "margine": null,
     "margine_migliore": null,
@@ -6719,9 +4943,9 @@
     "quote": {},
     "p_mercato": null,
     "p_modello": [
-     0.1782,
-     0.1983,
-     0.6235
+     0.1786,
+     0.1995,
+     0.6218
     ],
     "margine": null,
     "margine_migliore": null,
@@ -6736,9 +4960,9 @@
     "quote": {},
     "p_mercato": null,
     "p_modello": [
-     0.5282,
-     0.2232,
-     0.2486
+     0.5292,
+     0.2219,
+     0.2489
     ],
     "margine": null,
     "margine_migliore": null,
@@ -6750,16 +4974,26 @@
     "ospite": "Boston Utd",
     "data": "2026-12-26",
     "ora": "16:00",
-    "quote": {},
-    "p_mercato": null,
-    "p_modello": [
-     0.4712,
-     0.2578,
-     0.271
+    "quote": {
+     "mercato_unico": [
+      1.833,
+      3.7,
+      3.45
+     ]
+    },
+    "p_mercato": [
+     0.5059,
+     0.2376,
+     0.2566
     ],
-    "margine": null,
+    "p_modello": [
+     0.472,
+     0.2573,
+     0.2707
+    ],
+    "margine": 0.1057,
     "margine_migliore": null,
-    "quote_da": null
+    "quote_da": "unico"
    },
    {
     "id": "kidderminster-forest-green",
@@ -6767,16 +5001,26 @@
     "ospite": "Forest Green",
     "data": "2026-12-26",
     "ora": "16:00",
-    "quote": {},
-    "p_mercato": null,
-    "p_modello": [
-     0.3281,
-     0.2829,
-     0.389
+    "quote": {
+     "mercato_unico": [
+      2.95,
+      3.45,
+      2.1
+     ]
+    },
+    "p_mercato": [
+     0.3047,
+     0.2569,
+     0.4385
     ],
-    "margine": null,
+    "p_modello": [
+     0.3305,
+     0.2831,
+     0.3864
+    ],
+    "margine": 0.105,
     "margine_migliore": null,
-    "quote_da": null
+    "quote_da": "unico"
    },
    {
     "id": "scunthorpe-altrincham",
@@ -6784,16 +5028,26 @@
     "ospite": "Altrincham",
     "data": "2026-12-26",
     "ora": "16:00",
-    "quote": {},
-    "p_mercato": null,
-    "p_modello": [
-     0.4298,
-     0.2387,
-     0.3315
+    "quote": {
+     "mercato_unico": [
+      2.5,
+      3.5,
+      2.4
+     ]
+    },
+    "p_mercato": [
+     0.365,
+     0.2537,
+     0.3813
     ],
-    "margine": null,
+    "p_modello": [
+     0.4266,
+     0.2409,
+     0.3324
+    ],
+    "margine": 0.1024,
     "margine_migliore": null,
-    "quote_da": null
+    "quote_da": "unico"
    },
    {
     "id": "solihull-tamworth",
@@ -6804,9 +5058,9 @@
     "quote": {},
     "p_mercato": null,
     "p_modello": [
-     0.4575,
-     0.2265,
-     0.316
+     0.4589,
+     0.226,
+     0.3151
     ],
     "margine": null,
     "margine_migliore": null,
@@ -6818,16 +5072,26 @@
     "ospite": "Hornchurch",
     "data": "2026-12-26",
     "ora": "16:00",
-    "quote": {},
-    "p_mercato": null,
-    "p_modello": [
-     0.6764,
-     0.1939,
-     0.1297
+    "quote": {
+     "mercato_unico": [
+      1.333,
+      4.8,
+      6.5
+     ]
+    },
+    "p_mercato": [
+     0.7027,
+     0.1749,
+     0.1225
     ],
-    "margine": null,
+    "p_modello": [
+     0.6777,
+     0.1927,
+     0.1296
+    ],
+    "margine": 0.1124,
     "margine_migliore": null,
-    "quote_da": null
+    "quote_da": "unico"
    },
    {
     "id": "yeovil-sutton",
@@ -6835,16 +5099,26 @@
     "ospite": "Sutton",
     "data": "2026-12-26",
     "ora": "16:00",
-    "quote": {},
-    "p_mercato": null,
+    "quote": {
+     "mercato_unico": [
+      2.05,
+      3.4,
+      3.1
+     ]
+    },
+    "p_mercato": [
+     0.45,
+     0.2612,
+     0.2889
+    ],
     "p_modello": [
-     0.496,
-     0.2515,
+     0.4974,
+     0.2501,
      0.2525
     ],
-    "margine": null,
+    "margine": 0.1045,
     "margine_migliore": null,
-    "quote_da": null
+    "quote_da": "unico"
    },
    {
     "id": "fylde-gateshead",
@@ -6855,9 +5129,9 @@
     "quote": {},
     "p_mercato": null,
     "p_modello": [
-     0.5759,
-     0.2045,
-     0.2197
+     0.5753,
+     0.2054,
+     0.2193
     ],
     "margine": null,
     "margine_migliore": null,
@@ -6872,9 +5146,9 @@
     "quote": {},
     "p_mercato": null,
     "p_modello": [
-     0.1753,
-     0.2018,
-     0.6229
+     0.1783,
+     0.2037,
+     0.618
     ],
     "margine": null,
     "margine_migliore": null,
@@ -6889,9 +5163,9 @@
     "quote": {},
     "p_mercato": null,
     "p_modello": [
-     0.2782,
-     0.2585,
-     0.4633
+     0.2831,
+     0.2601,
+     0.4568
     ],
     "margine": null,
     "margine_migliore": null,
@@ -6906,9 +5180,9 @@
     "quote": {},
     "p_mercato": null,
     "p_modello": [
-     0.6377,
-     0.2041,
-     0.1582
+     0.6373,
+     0.2039,
+     0.1587
     ],
     "margine": null,
     "margine_migliore": null,
@@ -6923,9 +5197,9 @@
     "quote": {},
     "p_mercato": null,
     "p_modello": [
-     0.5231,
-     0.2287,
-     0.2482
+     0.5188,
+     0.2298,
+     0.2514
     ],
     "margine": null,
     "margine_migliore": null,
@@ -6940,9 +5214,9 @@
     "quote": {},
     "p_mercato": null,
     "p_modello": [
-     0.2487,
-     0.2436,
-     0.5077
+     0.2491,
+     0.2425,
+     0.5084
     ],
     "margine": null,
     "margine_migliore": null,
@@ -6957,9 +5231,9 @@
     "quote": {},
     "p_mercato": null,
     "p_modello": [
-     0.382,
-     0.2739,
-     0.344
+     0.3815,
+     0.2736,
+     0.3449
     ],
     "margine": null,
     "margine_migliore": null,
@@ -6974,9 +5248,9 @@
     "quote": {},
     "p_mercato": null,
     "p_modello": [
-     0.4561,
-     0.2516,
-     0.2923
+     0.4571,
+     0.2504,
+     0.2925
     ],
     "margine": null,
     "margine_migliore": null,
@@ -6991,9 +5265,9 @@
     "quote": {},
     "p_mercato": null,
     "p_modello": [
-     0.6181,
-     0.1799,
-     0.202
+     0.6103,
+     0.1848,
+     0.2049
     ],
     "margine": null,
     "margine_migliore": null,
@@ -7008,9 +5282,9 @@
     "quote": {},
     "p_mercato": null,
     "p_modello": [
-     0.5935,
-     0.206,
-     0.2005
+     0.5906,
+     0.2068,
+     0.2026
     ],
     "margine": null,
     "margine_migliore": null,
@@ -7025,9 +5299,9 @@
     "quote": {},
     "p_mercato": null,
     "p_modello": [
-     0.2385,
-     0.2159,
-     0.5455
+     0.2393,
+     0.2148,
+     0.5459
     ],
     "margine": null,
     "margine_migliore": null,
@@ -7042,9 +5316,9 @@
     "quote": {},
     "p_mercato": null,
     "p_modello": [
-     0.4686,
-     0.2318,
-     0.2996
+     0.4694,
+     0.2309,
+     0.2997
     ],
     "margine": null,
     "margine_migliore": null,
@@ -7052,174 +5326,6 @@
    }
   ],
   "laliga-2": [
-   {
-    "id": "ceuta-eibar",
-    "casa": "Ceuta",
-    "ospite": "Eibar",
-    "data": "2026-12-19",
-    "ora": "16:15",
-    "quote": {
-     "betfair": [
-      3.65,
-      3.6,
-      2.12
-     ],
-     "bet365": [
-      3.6,
-      3.4,
-      2.0
-     ],
-     "massimo": [
-      3.6,
-      3.5,
-      2.08
-     ],
-     "media": [
-      3.33,
-      3.39,
-      2.01
-     ]
-    },
-    "p_mercato": [
-     0.2665,
-     0.2703,
-     0.4631
-    ],
-    "p_modello": [
-     0.2278,
-     0.2572,
-     0.515
-    ],
-    "margine": 0.0234,
-    "margine_migliore": 0.0443,
-    "quote_da": "confronto"
-   },
-   {
-    "id": "burgos-girona",
-    "casa": "Burgos",
-    "ospite": "Girona",
-    "data": "2026-12-19",
-    "ora": "18:30",
-    "quote": {
-     "betfair": [
-      2.96,
-      3.25,
-      2.66
-     ],
-     "bet365": [
-      2.75,
-      3.2,
-      2.45
-     ],
-     "massimo": [
-      2.8,
-      3.25,
-      2.5
-     ],
-     "media": [
-      2.74,
-      3.15,
-      2.43
-     ]
-    },
-    "p_mercato": [
-     0.3307,
-     0.3007,
-     0.3686
-    ],
-    "p_modello": [
-     0.2987,
-     0.3,
-     0.4013
-    ],
-    "margine": 0.0215,
-    "margine_migliore": 0.0648,
-    "quote_da": "confronto"
-   },
-   {
-    "id": "sociedad-b-cordoba",
-    "casa": "Sociedad B",
-    "ospite": "Cordoba",
-    "data": "2026-12-19",
-    "ora": "18:30",
-    "quote": {
-     "betfair": [
-      3.0,
-      4.0,
-      2.28
-     ],
-     "bet365": [
-      2.87,
-      3.6,
-      2.2
-     ],
-     "massimo": [
-      2.87,
-      3.8,
-      2.25
-     ],
-     "media": [
-      2.8,
-      3.68,
-      2.16
-     ]
-    },
-    "p_mercato": [
-     0.3261,
-     0.2432,
-     0.4308
-    ],
-    "p_modello": [
-     0.3764,
-     0.2315,
-     0.3921
-    ],
-    "margine": 0.0219,
-    "margine_migliore": 0.056,
-    "quote_da": "confronto"
-   },
-   {
-    "id": "almeria-valladolid",
-    "casa": "Almeria",
-    "ospite": "Valladolid",
-    "data": "2026-12-19",
-    "ora": "21:00",
-    "quote": {
-     "betfair": [
-      1.89,
-      3.85,
-      4.2
-     ],
-     "bet365": [
-      1.76,
-      3.8,
-      4.1
-     ],
-     "massimo": [
-      1.81,
-      3.8,
-      4.1
-     ],
-     "media": [
-      1.79,
-      3.65,
-      3.84
-     ]
-    },
-    "p_mercato": [
-     0.5189,
-     0.2513,
-     0.2298
-    ],
-    "p_modello": [
-     0.6182,
-     0.2028,
-     0.179
-    ],
-    "margine": 0.0269,
-    "margine_migliore": 0.0595,
-    "quote_da": "confronto"
-   },
    {
     "id": "albacete-mallorca",
     "casa": "Albacete",
@@ -7254,9 +5360,9 @@
      0.3289
     ],
     "p_modello": [
-     0.2476,
-     0.3422,
-     0.4102
+     0.2478,
+     0.3429,
+     0.4094
     ],
     "margine": 0.0408,
     "margine_migliore": 0.0648,
@@ -7296,9 +5402,9 @@
      0.2764
     ],
     "p_modello": [
-     0.3357,
-     0.297,
-     0.3673
+     0.3347,
+     0.2974,
+     0.3679
     ],
     "margine": 0.0421,
     "margine_migliore": 0.0511,
@@ -7333,9 +5439,9 @@
      0.1779
     ],
     "p_modello": [
-     0.5082,
-     0.2387,
-     0.2531
+     0.5072,
+     0.2391,
+     0.2537
     ],
     "margine": 0.0891,
     "margine_migliore": 0.0379,
@@ -7375,9 +5481,9 @@
      0.232
     ],
     "p_modello": [
-     0.5009,
-     0.2718,
-     0.2273
+     0.4997,
+     0.2723,
+     0.228
     ],
     "margine": 0.0388,
     "margine_migliore": 0.0581,
@@ -7417,9 +5523,9 @@
      0.1178
     ],
     "p_modello": [
-     0.597,
-     0.2273,
-     0.1757
+     0.5956,
+     0.2279,
+     0.1764
     ],
     "margine": 0.0374,
     "margine_migliore": 0.0481,
@@ -7459,9 +5565,9 @@
      0.3572
     ],
     "p_modello": [
-     0.4729,
-     0.2404,
-     0.2867
+     0.4702,
+     0.2412,
+     0.2885
     ],
     "margine": 0.0635,
     "margine_migliore": 0.0488,
@@ -7469,48 +5575,6 @@
    }
   ],
   "bundesliga-2": [
-   {
-    "id": "bochum-magdeburg",
-    "casa": "Bochum",
-    "ospite": "Magdeburg",
-    "data": "2026-12-19",
-    "ora": "20:30",
-    "quote": {
-     "betfair": [
-      2.4,
-      3.8,
-      2.84
-     ],
-     "bet365": [
-      2.3,
-      3.6,
-      2.63
-     ],
-     "massimo": [
-      2.38,
-      3.7,
-      2.82
-     ],
-     "media": [
-      2.3,
-      3.53,
-      2.69
-     ]
-    },
-    "p_mercato": [
-     0.4054,
-     0.2532,
-     0.3414
-    ],
-    "p_modello": [
-     0.4166,
-     0.2599,
-     0.3236
-    ],
-    "margine": 0.0319,
-    "margine_migliore": 0.045,
-    "quote_da": "confronto"
-   },
    {
     "id": "darmstadt-greuther-furth",
     "casa": "Darmstadt",
@@ -7545,9 +5609,9 @@
      0.3147
     ],
     "p_modello": [
-     0.5353,
-     0.2398,
-     0.2248
+     0.5343,
+     0.2402,
+     0.2255
     ],
     "margine": 0.0239,
     "margine_migliore": 0.0459,
@@ -7587,9 +5651,9 @@
      0.319
     ],
     "p_modello": [
-     0.4549,
-     0.2667,
-     0.2785
+     0.4539,
+     0.267,
+     0.2791
     ],
     "margine": 0.0435,
     "margine_migliore": 0.0487,
@@ -7629,9 +5693,9 @@
      0.2415
     ],
     "p_modello": [
-     0.5267,
-     0.2222,
-     0.2511
+     0.525,
+     0.2226,
+     0.2524
     ],
     "margine": 0.0377,
     "margine_migliore": 0.0374,
@@ -7641,189 +5705,31 @@
   "ligue-2": [],
   "championship-scozia": [
    {
-    "id": "livingston-dunfermline",
-    "casa": "Livingston",
-    "ospite": "Dunfermline",
-    "data": "2026-12-19",
-    "ora": "16:00",
-    "quote": {
-     "betfair": [
-      2.58,
-      3.4,
-      2.96
-     ],
-     "bet365": [
-      2.25,
-      3.3,
-      2.7
-     ],
-     "massimo": [
-      2.4,
-      3.3,
-      2.8
-     ],
-     "media": [
-      2.35,
-      3.2,
-      2.73
-     ]
-    },
-    "p_mercato": [
-     0.3808,
-     0.2878,
-     0.3313
-    ],
-    "p_modello": [
-     0.4702,
-     0.3281,
-     0.2016
-    ],
-    "margine": 0.0196,
-    "margine_migliore": 0.0768,
-    "quote_da": "confronto"
-   },
-   {
-    "id": "morton-arbroath",
-    "casa": "Morton",
-    "ospite": "Arbroath",
-    "data": "2026-12-19",
-    "ora": "16:00",
-    "quote": {
-     "betfair": [
-      2.52,
-      3.2,
-      2.98
-     ],
-     "bet365": [
-      2.3,
-      3.2,
-      2.75
-     ],
-     "massimo": [
-      2.4,
-      3.3,
-      2.85
-     ],
-     "media": [
-      2.31,
-      3.2,
-      2.78
-     ]
-    },
-    "p_mercato": [
-     0.3813,
-     0.2979,
-     0.3207
-    ],
-    "p_modello": [
-     0.4506,
-     0.2829,
-     0.2665
-    ],
-    "margine": 0.0449,
-    "margine_migliore": 0.0706,
-    "quote_da": "confronto"
-   },
-   {
-    "id": "partick-ayr",
-    "casa": "Partick",
-    "ospite": "Ayr",
-    "data": "2026-12-19",
-    "ora": "16:00",
-    "quote": {
-     "betfair": [
-      1.47,
-      4.6,
-      7.2
-     ],
-     "bet365": [
-      1.45,
-      4.33,
-      5.25
-     ],
-     "massimo": [
-      1.46,
-      4.5,
-      6.0
-     ],
-     "media": [
-      1.44,
-      4.3,
-      5.63
-     ]
-    },
-    "p_mercato": [
-     0.6651,
-     0.2063,
-     0.1286
-    ],
-    "p_modello": [
-     0.5549,
-     0.2768,
-     0.1684
-    ],
-    "margine": 0.0366,
-    "margine_migliore": 0.0738,
-    "quote_da": "confronto"
-   },
-   {
-    "id": "stenhousemuir-inverness-c",
-    "casa": "Stenhousemuir",
-    "ospite": "Inverness C",
-    "data": "2026-12-19",
-    "ora": "16:00",
-    "quote": {
-     "betfair": [
-      6.4,
-      3.8,
-      1.6
-     ],
-     "bet365": [
-      4.75,
-      3.75,
-      1.55
-     ],
-     "massimo": [
-      5.75,
-      3.85,
-      1.6
-     ],
-     "media": [
-      5.18,
-      3.69,
-      1.56
-     ]
-    },
-    "p_mercato": [
-     0.1436,
-     0.2492,
-     0.6072
-    ],
-    "p_modello": [
-     0.3143,
-     0.3079,
-     0.3778
-    ],
-    "margine": 0.0444,
-    "margine_migliore": 0.0587,
-    "quote_da": "confronto"
-   },
-   {
     "id": "arbroath-inverness-c",
     "casa": "Arbroath",
     "ospite": "Inverness C",
     "data": "2026-12-23",
     "ora": "20:30",
-    "quote": {},
-    "p_mercato": null,
-    "p_modello": [
-     0.2731,
-     0.2906,
-     0.4363
+    "quote": {
+     "mercato_unico": [
+      4.9,
+      3.95,
+      1.606
+     ]
+    },
+    "p_mercato": [
+     0.1805,
+     0.2285,
+     0.591
     ],
-    "margine": null,
+    "p_modello": [
+     0.2888,
+     0.2915,
+     0.4197
+    ],
+    "margine": 0.0799,
     "margine_migliore": null,
-    "quote_da": null
+    "quote_da": "unico"
    },
    {
     "id": "ayr-morton",
@@ -7831,16 +5737,26 @@
     "ospite": "Morton",
     "data": "2026-12-23",
     "ora": "20:45",
-    "quote": {},
-    "p_mercato": null,
-    "p_modello": [
-     0.4916,
-     0.2802,
-     0.2282
+    "quote": {
+     "mercato_unico": [
+      1.625,
+      3.9,
+      4.8
+     ]
+    },
+    "p_mercato": [
+     0.5837,
+     0.2316,
+     0.1846
     ],
-    "margine": null,
+    "p_modello": [
+     0.4966,
+     0.2782,
+     0.2252
+    ],
+    "margine": 0.0801,
     "margine_migliore": null,
-    "quote_da": null
+    "quote_da": "unico"
    },
    {
     "id": "dunfermline-raith-rvs",
@@ -7848,16 +5764,26 @@
     "ospite": "Raith Rvs",
     "data": "2026-12-26",
     "ora": "16:00",
-    "quote": {},
-    "p_mercato": null,
-    "p_modello": [
-     0.4459,
-     0.3196,
-     0.2345
+    "quote": {
+     "mercato_unico": [
+      1.8,
+      3.55,
+      4.1
+     ]
+    },
+    "p_mercato": [
+     0.5247,
+     0.2561,
+     0.2192
     ],
-    "margine": null,
+    "p_modello": [
+     0.4566,
+     0.3147,
+     0.2287
+    ],
+    "margine": 0.0811,
     "margine_migliore": null,
-    "quote_da": null
+    "quote_da": "unico"
    },
    {
     "id": "livingston-stenhousemuir",
@@ -7865,16 +5791,26 @@
     "ospite": "Stenhousemuir",
     "data": "2026-12-26",
     "ora": "16:00",
-    "quote": {},
-    "p_mercato": null,
-    "p_modello": [
-     0.6289,
-     0.2519,
-     0.1192
+    "quote": {
+     "mercato_unico": [
+      1.351,
+      4.8,
+      7.5
+     ]
+    },
+    "p_mercato": [
+     0.7054,
+     0.1838,
+     0.1108
     ],
-    "margine": null,
+    "p_modello": [
+     0.5971,
+     0.2611,
+     0.1418
+    ],
+    "margine": 0.0819,
     "margine_migliore": null,
-    "quote_da": null
+    "quote_da": "unico"
    },
    {
     "id": "partick-queens-park",
@@ -7882,441 +5818,29 @@
     "ospite": "Queens Park",
     "data": "2026-12-26",
     "ora": "16:00",
-    "quote": {},
-    "p_mercato": null,
-    "p_modello": [
-     0.6882,
-     0.2204,
-     0.0913
+    "quote": {
+     "mercato_unico": [
+      1.222,
+      6.0,
+      10.5
+     ]
+    },
+    "p_mercato": [
+     0.7828,
+     0.1432,
+     0.0741
     ],
-    "margine": null,
+    "p_modello": [
+     0.6883,
+     0.2183,
+     0.0933
+    ],
+    "margine": 0.0802,
     "margine_migliore": null,
-    "quote_da": null
+    "quote_da": "unico"
    }
   ],
-  "league-one-scozia": [
-   {
-    "id": "airdrie-utd-ross-county",
-    "casa": "Airdrie Utd",
-    "ospite": "Ross County",
-    "data": "2026-12-19",
-    "ora": "16:00",
-    "quote": {
-     "betfair": [
-      4.9,
-      4.1,
-      1.58
-     ],
-     "bet365": [
-      4.5,
-      3.8,
-      1.57
-     ],
-     "massimo": [
-      4.8,
-      4.2,
-      1.62
-     ],
-     "media": [
-      4.48,
-      3.98,
-      1.57
-     ]
-    },
-    "p_mercato": [
-     0.1802,
-     0.2191,
-     0.6006
-    ],
-    "p_modello": [
-     0.0847,
-     0.1716,
-     0.7437
-    ],
-    "margine": 0.0809,
-    "margine_migliore": 0.0637,
-    "quote_da": "confronto"
-   },
-   {
-    "id": "east-fife-cove-rangers",
-    "casa": "East Fife",
-    "ospite": "Cove Rangers",
-    "data": "2026-12-19",
-    "ora": "16:00",
-    "quote": {
-     "betfair": [
-      2.74,
-      3.3,
-      2.52
-     ],
-     "bet365": [
-      2.5,
-      3.3,
-      2.38
-     ],
-     "massimo": [
-      2.7,
-      3.4,
-      2.45
-     ],
-     "media": [
-      2.62,
-      3.23,
-      2.4
-     ]
-    },
-    "p_mercato": [
-     0.3432,
-     0.2823,
-     0.3746
-    ],
-    "p_modello": [
-     0.2519,
-     0.3022,
-     0.4458
-    ],
-    "margine": 0.0648,
-    "margine_migliore": 0.0727,
-    "quote_da": "confronto"
-   },
-   {
-    "id": "hamilton-alloa",
-    "casa": "Hamilton",
-    "ospite": "Alloa",
-    "data": "2026-12-19",
-    "ora": "16:00",
-    "quote": {
-     "betfair": [
-      1.46,
-      4.4,
-      6.4
-     ],
-     "bet365": [
-      1.48,
-      4.0,
-      5.25
-     ],
-     "massimo": [
-      1.5,
-      4.35,
-      6.0
-     ],
-     "media": [
-      1.46,
-      4.17,
-      5.42
-     ]
-    },
-    "p_mercato": [
-     0.6567,
-     0.2065,
-     0.1369
-    ],
-    "p_modello": [
-     0.5662,
-     0.2526,
-     0.1812
-    ],
-    "margine": 0.0685,
-    "margine_migliore": 0.0632,
-    "quote_da": "confronto"
-   },
-   {
-    "id": "montrose-east-kilbride",
-    "casa": "Montrose",
-    "ospite": "East Kilbride",
-    "data": "2026-12-19",
-    "ora": "16:00",
-    "quote": {
-     "betfair": [
-      5.1,
-      4.5,
-      1.54
-     ],
-     "bet365": [
-      5.0,
-      4.2,
-      1.48
-     ],
-     "massimo": [
-      5.0,
-      4.35,
-      1.54
-     ],
-     "media": [
-      4.73,
-      4.16,
-      1.52
-     ]
-    },
-    "p_mercato": [
-     0.1762,
-     0.2018,
-     0.622
-    ],
-    "p_modello": [
-     0.1828,
-     0.2237,
-     0.5935
-    ],
-    "margine": 0.0677,
-    "margine_migliore": 0.0792,
-    "quote_da": "confronto"
-   },
-   {
-    "id": "queen-of-sth-peterhead",
-    "casa": "Queen of Sth",
-    "ospite": "Peterhead",
-    "data": "2026-12-19",
-    "ora": "16:00",
-    "quote": {
-     "betfair": [
-      2.56,
-      3.35,
-      2.58
-     ],
-     "bet365": [
-      2.5,
-      3.4,
-      2.38
-     ],
-     "massimo": [
-      2.6,
-      3.4,
-      2.5
-     ],
-     "media": [
-      2.52,
-      3.26,
-      2.46
-     ]
-    },
-    "p_mercato": [
-     0.3644,
-     0.2741,
-     0.3615
-    ],
-    "p_modello": [
-     0.4782,
-     0.2606,
-     0.2612
-    ],
-    "margine": 0.0767,
-    "margine_migliore": 0.0787,
-    "quote_da": "confronto"
-   }
-  ],
-  "league-two-scozia": [
-   {
-    "id": "edinburgh-city-stranraer",
-    "casa": "Edinburgh City",
-    "ospite": "Stranraer",
-    "data": "2026-12-19",
-    "ora": "16:00",
-    "quote": {
-     "betfair": [
-      4.2,
-      3.65,
-      1.78
-     ],
-     "bet365": [
-      3.7,
-      3.5,
-      1.8
-     ],
-     "massimo": [
-      4.1,
-      3.75,
-      1.84
-     ],
-     "media": [
-      3.83,
-      3.56,
-      1.76
-     ]
-    },
-    "p_mercato": [
-     0.2156,
-     0.2508,
-     0.5335
-    ],
-    "p_modello": [
-     0.2737,
-     0.2723,
-     0.4541
-    ],
-    "margine": 0.0739,
-    "margine_migliore": 0.054,
-    "quote_da": "confronto"
-   },
-   {
-    "id": "elgin-spartans",
-    "casa": "Elgin",
-    "ospite": "Spartans",
-    "data": "2026-12-19",
-    "ora": "16:00",
-    "quote": {
-     "betfair": [
-      2.5,
-      3.45,
-      2.72
-     ],
-     "bet365": [
-      2.2,
-      3.4,
-      2.7
-     ],
-     "massimo": [
-      2.45,
-      3.5,
-      2.7
-     ],
-     "media": [
-      2.37,
-      3.32,
-      2.58
-     ]
-    },
-    "p_mercato": [
-     0.3802,
-     0.2716,
-     0.3483
-    ],
-    "p_modello": [
-     0.3726,
-     0.2528,
-     0.3746
-    ],
-    "margine": 0.0575,
-    "margine_migliore": 0.0642,
-    "quote_da": "confronto"
-   },
-   {
-    "id": "forfar-dumbarton",
-    "casa": "Forfar",
-    "ospite": "Dumbarton",
-    "data": "2026-12-19",
-    "ora": "16:00",
-    "quote": {
-     "betfair": [
-      2.32,
-      3.9,
-      2.82
-     ],
-     "bet365": [
-      2.3,
-      3.5,
-      2.5
-     ],
-     "massimo": [
-      2.38,
-      3.65,
-      2.63
-     ],
-     "media": [
-      2.32,
-      3.52,
-      2.53
-     ]
-    },
-    "p_mercato": [
-     0.4161,
-     0.2433,
-     0.3405
-    ],
-    "p_modello": [
-     0.4468,
-     0.2777,
-     0.2755
-    ],
-    "margine": 0.0421,
-    "margine_migliore": 0.0744,
-    "quote_da": "confronto"
-   },
-   {
-    "id": "kelty-hearts-clyde",
-    "casa": "Kelty Hearts",
-    "ospite": "Clyde",
-    "data": "2026-12-19",
-    "ora": "16:00",
-    "quote": {
-     "betfair": [
-      2.64,
-      3.65,
-      2.4
-     ],
-     "bet365": [
-      2.55,
-      3.4,
-      2.3
-     ],
-     "massimo": [
-      2.7,
-      3.65,
-      2.35
-     ],
-     "media": [
-      2.58,
-      3.5,
-      2.29
-     ]
-    },
-    "p_mercato": [
-     0.3553,
-     0.2523,
-     0.3925
-    ],
-    "p_modello": [
-     0.2865,
-     0.2361,
-     0.4775
-    ],
-    "margine": 0.0694,
-    "margine_migliore": 0.0699,
-    "quote_da": "confronto"
-   },
-   {
-    "id": "stirling-annan-athletic",
-    "casa": "Stirling",
-    "ospite": "Annan Athletic",
-    "data": "2026-12-19",
-    "ora": "16:00",
-    "quote": {
-     "betfair": [
-      2.26,
-      3.7,
-      2.78
-     ],
-     "bet365": [
-      2.2,
-      3.5,
-      2.63
-     ],
-     "massimo": [
-      2.3,
-      3.5,
-      2.75
-     ],
-     "media": [
-      2.25,
-      3.43,
-      2.67
-     ]
-    },
-    "p_mercato": [
-     0.4168,
-     0.2477,
-     0.3355
-    ],
-    "p_modello": [
-     0.4349,
-     0.2438,
-     0.3213
-    ],
-    "margine": 0.0725,
-    "margine_migliore": 0.0841,
-    "quote_da": "confronto"
-   }
-  ]
+  "league-one-scozia": [],
+  "league-two-scozia": []
  }
 }
