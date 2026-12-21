@@ -26,6 +26,7 @@ from engine import fra_campionati
 from engine import indirizzi
 from engine import minuti as minuti_dei_gol
 from engine import punti_attesi as verifica_attesi
+from engine import salvezza
 from engine.dati import coppe
 from engine.classifica import calcola as calcola_classifica
 from engine.classifica import giornate, posizioni_attese
@@ -1225,6 +1226,26 @@ def main() -> int:
         })
     except Exception as errore:
         print(f"  ! punti attesi: {errore!r}")
+
+    # La quota salvezza della Serie A sulle stagioni concluse, dagli stessi CSV.
+    # Le retrocesse sono le squadre che la stagione dopo non ci sono piu'.
+    try:
+        anni = stagioni(2015, INIZIO_STAGIONE.year + 1)    # l'ultima e' quella in corso
+        storia = []
+        for s, dopo in zip(anni, anni[1:]):
+            csv, poi = GREZZI / f"serie-a-{s}.csv", GREZZI / f"serie-a-{dopo}.csv"
+            if not csv.exists():
+                continue
+            nomi = None
+            if poi.exists():
+                nomi = {x for p in leggi(poi, "serie-a") for x in (p.incontro.casa, p.incontro.ospite)}
+            storia.append((f"20{s[:2]}/{s[2:]}", leggi(csv, "serie-a"), nomi))
+        scrivi("salvezza.json", {
+            "generato_il": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+            **salvezza.per_il_sito(storia),
+        })
+    except Exception as errore:
+        print(f"  ! quota salvezza: {errore!r}")
 
     # Le coppe sono un di piu': un guasto qui non deve fermare i campionati. Se
     # ESPN e' giu', `coppe` costruisce dall'archivio; se va storto qualcos'altro

@@ -5,6 +5,7 @@ import minuti from "../../dati/minuti.json";
 import marcatori from "../../dati/marcatori.json";
 import classifiche from "../../dati/classifiche.json";
 import verificaAttesi from "../../dati/punti_attesi.json";
+import salvezza from "../../dati/salvezza.json";
 import { num, pct, art, nella, ilRisultato, ilp, chiaro } from "../../lib/testo";
 
 /* L'indice degli articoli con i dati. La sezione esiste anche perche'
@@ -36,6 +37,11 @@ const vinceSenzaSubire = (() => {
 })();
 /* Punti attesi: la squadra di Serie A piu' sopra i suoi tiri, come nell'articolo. */
 const VA = verificaAttesi as any;
+/* Quota salvezza: la media dell'ultima salva e i punti del 17° posto di oggi. */
+const VS = salvezza as any;
+const tabA = ((classifiche.campionati as Record<string, any[]>)["serie-a"] ?? []) as any[];
+const al17 = tabA.find((r) => r.posizione === 17);
+const giornateA = tabA.length ? Math.min(...tabA.map((r) => r.giocate)) : 0;
 const sopraTiri = ((classifiche.campionati as Record<string, any[]>)["serie-a"] ?? [])
   .filter((r) => typeof r.con_statistiche === "number" && r.con_statistiche >= 10)
   .sort((a, b) => (b.punti_con_statistiche - b.punti_attesi) / b.con_statistiche -
@@ -172,12 +178,23 @@ const articoli = [
             : `La prova su ${VA.squadre.toLocaleString("it-IT")} squadre di ${VA.numero_stagioni} stagioni.`),
       }]
     : []),
+  ...(typeof VS.numero_stagioni === "number"
+    ? [{
+        href: "/statistiche/quota-salvezza-serie-a/",
+        titolo: "Quota salvezza in Serie A: quanti punti servono davvero",
+        sintesi:
+          `In media ${num(VS.quota_media, 1)} punti negli ultimi ${VS.numero_stagioni} campionati; con ${VS.retrocessa_max + 1} o più non è mai retrocesso nessuno.` +
+          (al17 && giornateA > 0 && giornateA < 38
+            ? ` Oggi il 17° posto ne ha ${al17.punti} dopo ${giornateA} giornate.`
+            : ""),
+      }]
+    : []),
 ];
 ---
 
 <Base
   titolo="Statistiche fra campionati europei"
-  descrizione="Ventidue campionati europei messi a confronto: gol, fattore campo, rimonte, risultati più frequenti, cartellini, calci d'angolo, minuti dei gol, capocannonieri, migliori attacchi e difese, pareggi, porte inviolate, punti attesi. Aggiornati ogni notte."
+  descrizione="Ventidue campionati europei messi a confronto: gol, fattore campo, rimonte, risultati più frequenti, cartellini, calci d'angolo, minuti dei gol, capocannonieri, migliori attacchi e difese, pareggi, porte inviolate, punti attesi, quota salvezza. Aggiornati ogni notte."
 >
   <section>
     <div class="hd">

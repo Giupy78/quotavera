@@ -1,0 +1,385 @@
+---
+import Base from "../../layouts/Base.astro";
+import AltriArticoli from "../../components/AltriArticoli.astro";
+import Aggiornato from "../../components/Aggiornato.astro";
+import salvezza from "../../dati/salvezza.json";
+import classifiche from "../../dati/classifiche.json";
+import { lumacaSquadra } from "../../lib/indirizzi";
+import { num } from "../../lib/testo";
+
+/* Quota salvezza in Serie A. Due fonti, rigenerate ogni notte:
+
+   - `salvezza.json`: le stagioni concluse dal 2015/16, da `engine/salvezza.py`.
+     Le retrocesse sono le squadre che la stagione dopo non c'erano piu';
+   - `classifiche.json`: la classifica della stagione in corso.
+
+   "Dopo N giornate" e' il numero di partite giocate da tutte le squadre (il
+   minimo): il confronto con il passato usa le prime N partite di ogni squadra.
+   Le posizioni si scrivono "al 17° posto", mai al femminile o al maschile, e i
+   nomi delle squadre senza articolo (README). */
+
+const V = salvezza as any;
+const ha = typeof V.numero_stagioni === "number";
+const PARTITE = ha ? 2 * (V.squadre - 1) : 38;
+const SALVE = ha ? V.squadre - V.retrocesse : 17;
+
+const tabella = ((classifiche.campionati as Record<string, any[]>)["serie-a"] ?? []) as any[];
+const N = tabella.length ? Math.min(...tabella.map((r) => r.giocate)) : 0;
+const D = ha && N >= 1 && N <= V.dopo.length ? V.dopo[N - 1] : null;
+const diciassettesima = tabella.find((r) => r.posizione === SALVE);
+const capolista = tabella.find((r) => r.posizione === 1);
+
+const quota = ha ? Math.round(V.quota_media) : 0;
+const sicura = ha ? V.retrocessa_max + 1 : 0;
+const sottoSicura = ha ? V.elenco.filter((e: any) => e.quota < sicura).length : 0;
+/* I punti con cui si sono salvate tutte, sotto la retrocessa con piu' punti:
+   dicono che la linea non e' netta. */
+const sempreSalve = ha
+  ? V.per_punti.filter((p: any) => p.punti < V.retrocessa_max && p.squadre > 0 && p.retrocesse === 0)
+  : [];
+const sempreSalveSquadre = sempreSalve.reduce((s: number, p: any) => s + p.squadre, 0);
+
+const PAROLE = ["", "una", "due", "tre", "quattro", "cinque", "sei", "sette", "otto", "nove", "dieci"];
+const elenco = (v: string[], e = "e") =>
+  v.length > 1
+    ? `${v.slice(0, -1).join(", ")} ${e === "e" && /^[Ee]/.test(v[v.length - 1]) ? "ed" : e} ${v[v.length - 1]}`
+    : v.join("");
+/* "11: una su tre" se la frazione e' tonda, altrimenti solo il numero. */
+const quante = (k: number, n: number) => {
+  const r = n / k;
+  return k > 0 && Number.isInteger(r) && r > 1 && r <= 10 ? `${k}: una su ${PAROLE[r]}` : `${k}`;
+};
+/* "dagli 82 punti", "dai 95 punti". */
+const gli = (n: number) => String(n).startsWith("8") || n === 11;
+const daI = (n: number) => (gli(n) ? "dagli" : "dai");
+const aI = (n: number) => (gli(n) ? "agli" : "ai");
+const chiNel = (r: any) => `${r.squadra} nel ${r.stagione}`;
+const negli = (n: number) => (gli(n) ? "Negli" : "Nei");
+
+const sotto = tabella
+  .filter((r) => r.posizione > tabella.length / 2)
+  .map((r) => {
+    const restano = PARTITE - r.giocate;
+    const mancano = Math.max(0, quota - r.punti);
+    return {
+      ...r,
+      restano,
+      mancano,
+      ritmo: r.giocate ? r.punti / r.giocate : 0,
+      serve: restano ? mancano / restano : null,
+      href: `/calcio/serie-a/squadra/${lumacaSquadra(r.squadra)}/`,
+    };
+  });
+
+const scartoCapolista =
+  capolista && capolista.con_statistiche
+    ? (capolista.punti_con_statistiche - capolista.punti_attesi) / capolista.con_statistiche
+    : 0;
+
+const titolo = "Quota salvezza in Serie A: quanti punti servono davvero per salvarsi";
+const descrizione = ha
+  ? `Negli ultimi ${V.numero_stagioni} campionati di Serie A per salvarsi sono bastati in media ` +
+    `${num(V.quota_media, 1)} punti, e con ${sicura} o più non è mai retrocesso nessuno. ` +
+    `Stagione per stagione, e quanti punti mancano oggi.`
+  : "Quanti punti servono per salvarsi in Serie A, stagione per stagione.";
+
+const canonico = new URL("/statistiche/quota-salvezza-serie-a/", Astro.site).href;
+const datiStrutturati = {
+  "@context": "https://schema.org",
+  "@type": "Article",
+  headline: titolo,
+  description: descrizione,
+  datePublished: "2026-12-22",
+  dateModified: V.generato_il,
+  inLanguage: "it-IT",
+  image: new URL("/sociale.png", Astro.site).href,
+  mainEntityOfPage: canonico,
+  author: { "@type": "Organization", name: "Quota Vera", url: new URL("/", Astro.site).href },
+  publisher: { "@type": "Organization", name: "Quota Vera", url: new URL("/", Astro.site).href },
+};
+const briciole = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    { "@type": "ListItem", position: 1, name: "Quota Vera", item: new URL("/", Astro.site).href },
+    { "@type": "ListItem", position: 2, name: "Statistiche", item: new URL("/statistiche/", Astro.site).href },
+    { "@type": "ListItem", position: 3, name: "Quota salvezza in Serie A" },
+  ],
+};
+---
+
+<Base titolo="Quota salvezza Serie A: quanti punti servono per salvarsi" descrizione={descrizione}>
+  <script type="application/ld+json" set:html={JSON.stringify(datiStrutturati)} />
+  <script type="application/ld+json" set:html={JSON.stringify(briciole)} />
+
+  <article>
+    <p class="occhiello">
+      <a href="/statistiche/" style="color:inherit">Statistiche</a> · <Aggiornato />
+    </p>
+    <div class="hd">
+      <h1>{titolo}</h1>
+    </div>
+
+    {
+      ha && (
+        <div class="prosa">
+          <p>
+            «Con quaranta punti ci si salva», si dice. Negli ultimi {V.numero_stagioni} campionati di
+            Serie A, dal {V.stagioni[0]} al {V.stagioni[1]}, ne sono bastati in media
+            {" "}<strong>{num(V.quota_media, 1)}</strong>: tanti ne aveva l'ultima squadra salva, quella
+            al {SALVE}° posto. Il minimo è stato {V.quota_min}, il massimo {V.quota_max}.
+            {sicura <= 40 ? (
+              <>
+                {" "}<strong>Con {sicura} punti o più non è mai retrocesso nessuno</strong>, e in
+                {" "}{sottoSicura} stagioni su {V.numero_stagioni} ne sono bastati meno: quota 40 è
+                prudente.
+              </>
+            ) : (
+              <>
+                {" "}Quota 40 però non è bastata sempre: con {V.retrocessa_max} punti è retrocessa
+                {" "}{elenco(V.retrocesse_piu_alte.map(chiNel))}.
+              </>
+            )}
+          </p>
+          {sempreSalve.length > 0 && sicura <= 40 && (
+            <p>
+              La linea però non è netta. Con {elenco(sempreSalve.map((p: any) => String(p.punti)), "o")} punti
+              si sono salvate tutte le {sempreSalveSquadre} squadre che li hanno fatti, mentre con
+              {" "}{V.retrocessa_max}{" "}
+              {V.retrocesse_piu_alte.length === 1
+                ? `è retrocessa ${chiNel(V.retrocesse_piu_alte[0])}`
+                : `sono retrocesse ${elenco(V.retrocesse_piu_alte.map(chiNel))}`}
+              . Dipende da quanti punti fanno le altre: in alcune annate le ultime tre staccano tutte,
+              in altre la lotta resta aperta fino all'ultima giornata.
+            </p>
+          )}
+        </div>
+      )
+    }
+
+    {
+      D && diciassettesima && (
+        <>
+          <h2 class="sotto-titolo">Quest'anno, dopo {N} giornate</h2>
+          <div class="prosa">
+            <p>
+              Oggi il {SALVE}° posto, l'ultimo che salverebbe, è di {diciassettesima.squadra} con
+              {" "}{diciassettesima.punti} punti. {negli(V.numero_stagioni)} {V.numero_stagioni} campionati passati, dopo {N}
+              {" "}giornate, al {SALVE}° posto c'erano in media {num(D.media_ultima_salva, 1)} punti
+              {diciassettesima.punti < D.media_ultima_salva - 0.5
+                ? ": quest'anno la zona salvezza è più bassa del solito."
+                : diciassettesima.punti > D.media_ultima_salva + 0.5
+                  ? ": quest'anno per stare fuori dalla zona retrocessione ne servono di più."
+                  : ", come quest'anno."}
+            </p>
+            <p>
+              E a questo punto non è ancora deciso niente. Delle {D.in_zona} squadre che dopo {N}
+              {" "}giornate erano nelle ultime {PAROLE[V.retrocesse] ?? V.retrocesse} posizioni se ne sono
+              salvate {quante(D.salve_in_zona, D.in_zona)}. L'ultima in classifica si è salvata
+              {" "}{D.ultimi_salvi === 0 ? "mai" : D.ultimi_salvi === 1 ? "una volta" : `${D.ultimi_salvi} volte`}
+              {" "}su {V.numero_stagioni}.
+              {D.stagioni_con_cadute > 0 && (
+                <>
+                  {" "}E in {D.stagioni_con_cadute} stagioni su {V.numero_stagioni} almeno una squadra che
+                  a questo punto era fuori dalla zona è poi retrocessa.
+                  {D.retrocesse_piu_alte[0].punti > D.media_ultima_salva && (
+                    <>
+                      {" "}{D.retrocesse_piu_alte.length === 1 ? "Il caso più clamoroso" : "I casi più clamorosi"}:
+                      {" "}{elenco(D.retrocesse_piu_alte.map(chiNel))}, che dopo {N} giornate
+                      {" "}{D.retrocesse_piu_alte.length === 1 ? "aveva" : "avevano"} {D.retrocesse_piu_alte[0].punti}
+                      {" "}punti.
+                    </>
+                  )}
+                </>
+              )}
+            </p>
+          </div>
+
+          <p class="nota">
+            La parte bassa della classifica di oggi. «Per arrivare a {quota}» sono i punti che mancano
+            alla media dell'ultima salva degli ultimi {V.numero_stagioni} campionati: un riferimento,
+            non una soglia garantita. Ogni nome porta alla pagina della squadra.
+          </p>
+          <div class="scorri">
+            <table class="dati">
+              <thead>
+                <tr>
+                  <th class="num">#</th>
+                  <th>Squadra</th>
+                  <th class="num">Punti</th>
+                  <th class="num">Da giocare</th>
+                  <th class="num">Per arrivare a {quota}</th>
+                  <th class="num">Punti a partita finora</th>
+                  <th class="num">Punti a partita che servono</th>
+                </tr>
+              </thead>
+              <tbody>
+                {sotto.map((r) => (
+                  <tr class:list={{ zona: r.posizione > SALVE }}>
+                    <td class="num mono">{r.posizione}</td>
+                    <td><a href={r.href}>{r.squadra}</a></td>
+                    <td class="num mono">{r.punti}</td>
+                    <td class="num mono">{r.restano}</td>
+                    <td class="num mono">{r.mancano || "—"}</td>
+                    <td class="num mono">{num(r.ritmo)}</td>
+                    <td class="num mono">{r.mancano && r.serve !== null ? num(r.serve) : "—"}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </>
+      )
+    }
+
+    {
+      ha && (
+        <>
+          <h2 class="sotto-titolo">Con quanti punti ci si salva</h2>
+          <p class="nota">
+            Tutte le squadre di Serie A dal {V.stagioni[0]} al {V.stagioni[1]} che hanno chiuso il
+            campionato con questi punti, e come è andata.
+          </p>
+          <div class="scorri stretta">
+            <table class="dati">
+              <thead>
+                <tr>
+                  <th class="num">Punti a fine stagione</th>
+                  <th class="num">Squadre</th>
+                  <th class="num">Salve</th>
+                  <th class="num">Retrocesse</th>
+                </tr>
+              </thead>
+              <tbody>
+                {[...V.per_punti].reverse().map((p: any) => (
+                  <tr class:list={{ zona: p.retrocesse > 0 }}>
+                    <td class="num mono">{p.punti}</td>
+                    <td class="num mono">{p.squadre}</td>
+                    <td class="num mono">{p.squadre - p.retrocesse}</td>
+                    <td class="num mono">{p.retrocesse || "—"}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+
+          <h2 class="sotto-titolo">Stagione per stagione</h2>
+          <p class="nota">
+            I punti dell'ultima squadra salva, le retrocesse con i loro punti, e chi ha vinto lo scudetto.
+          </p>
+          <div class="scorri">
+            <table class="dati">
+              <thead>
+                <tr>
+                  <th>Stagione</th>
+                  <th class="num">Ultima salva (punti)</th>
+                  <th>Retrocesse</th>
+                  <th>Campione</th>
+                </tr>
+              </thead>
+              <tbody>
+                {V.elenco.map((e: any) => (
+                  <tr>
+                    <td class="mono">{e.stagione}</td>
+                    <td class="num mono">{e.quota}</td>
+                    <td>
+                      {e.retrocesse.map((r: any, i: number) => (
+                        <>
+                          {i > 0 && ", "}
+                          {r.squadra} <small>{r.punti}</small>
+                        </>
+                      ))}
+                    </td>
+                    <td>
+                      {e.campione} <small>{e.punti_campione}</small>
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+
+          <h2 class="sotto-titolo">E per lo scudetto?</h2>
+          <div class="prosa">
+            <p>
+              Per vincere il campionato, negli stessi {V.numero_stagioni} anni, sono serviti in media
+              {" "}{num(V.campione_media, 1)} punti: {daI(V.campione_min.punti)} {V.campione_min.punti} di
+              {" "}{chiNel(V.campione_min)} {aI(V.campione_max.punti)} {V.campione_max.punti} di
+              {" "}{chiNel(V.campione_max)}.
+              {D && capolista && (
+                <>
+                  {" "}Dopo {N} giornate il futuro campione aveva in media {num(D.media_campione, 1)} punti,
+                  e la squadra in testa a questo punto ha poi vinto lo scudetto {D.capolista_campione} volte
+                  su {V.numero_stagioni}. Oggi in testa c'è {capolista.squadra}, con {capolista.punti} punti
+                  {scartoCapolista >= 0.4 ? (
+                    <>
+                      : molti più di quanti ne dicano i tiri in porta, come racconta la
+                      {" "}<a href="/statistiche/classifica-punti-attesi/">classifica dei punti attesi</a>.
+                    </>
+                  ) : (
+                    "."
+                  )}
+                </>
+              )}
+            </p>
+          </div>
+        </>
+      )
+    }
+
+    <h2 class="sotto-titolo">Come sono fatti questi numeri</h2>
+    <div class="prosa piccola">
+      <p>
+        I risultati vengono da football-data.co.uk. I punti sono ricalcolati dai risultati delle
+        partite, quindi senza eventuali penalizzazioni. Le retrocesse sono le squadre che la stagione
+        dopo non erano più in Serie A: così, a parità di punti, scontri diretti e spareggi contano
+        come sono andati davvero. «Dopo {N || "N"} giornate» vuol dire dopo le prime {N || "N"} partite
+        di ogni squadra, così una partita rinviata conta quando è stata giocata. I numeri si
+        aggiornano ogni notte, e ogni estate entra la stagione appena finita.
+      </p>
+      <p>
+        Sono statistiche, non pronostici: dicono com'è andata, non come andrà. Per la classifica
+        rifatta con i tiri in porta c'è l'articolo sui
+        {" "}<a href="/statistiche/classifica-punti-attesi/">punti attesi</a>; per chi pareggia di più,
+        quello sui <a href="/statistiche/campionati-con-piu-pareggi/">campionati con più pareggi</a>.
+        La classifica completa è nella pagina della <a href="/calcio/serie-a/">Serie A</a>.
+      </p>
+    </div>
+
+    <AltriArticoli qui="/statistiche/quota-salvezza-serie-a/" />
+  </article>
+</Base>
+
+<style>
+  .sotto-titolo {
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    margin: 38px 0 4px;
+  }
+  .nota {
+    font-size: 12.5px;
+    color: var(--ink-3);
+    line-height: 1.5;
+    margin: 0 0 6px;
+    max-width: 62ch;
+  }
+  .prosa {
+    margin-top: 6px;
+  }
+  .prosa.piccola {
+    font-size: 15px;
+    color: var(--ink-2);
+  }
+  tr.zona td {
+    font-weight: 600;
+  }
+  td small {
+    color: var(--ink-3);
+    font-weight: 400;
+  }
+  .stretta table.dati {
+    min-width: 0;
+    max-width: 420px;
+  }
+</style>
