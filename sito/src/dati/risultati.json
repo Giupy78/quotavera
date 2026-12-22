@@ -7,30 +7,21 @@
     "partite": [
      {
       "data": "2026-12-18",
+      "casa": "Frosinone",
+      "ospite": "Lazio",
+      "gol_casa": 2,
+      "gol_ospite": 6,
+      "in_porta_casa": 8,
+      "in_porta_ospite": 9
+     },
+     {
+      "data": "2026-12-18",
       "casa": "Lecce",
       "ospite": "Inter",
       "gol_casa": 1,
       "gol_ospite": 5,
       "in_porta_casa": 8,
       "in_porta_ospite": 7
-     },
-     {
-      "data": "2026-12-18",
-      "casa": "Frosinone",
-      "ospite": "Lazio",
-      "gol_casa": 2,
-      "gol_ospite": 6,
-      "in_porta_casa": 8,
-      "in_porta_ospite": 10
-     },
-     {
-      "data": "2026-12-19",
-      "casa": "Roma",
-      "ospite": "Juventus",
-      "gol_casa": 0,
-      "gol_ospite": 3,
-      "in_porta_casa": 5,
-      "in_porta_ospite": 10
      },
      {
       "data": "2026-12-19",
@@ -51,22 +42,13 @@
       "in_porta_ospite": 3
      },
      {
-      "data": "2026-12-20",
-      "casa": "Atalanta",
-      "ospite": "Napoli",
-      "gol_casa": 2,
-      "gol_ospite": 2,
-      "in_porta_casa": 4,
-      "in_porta_ospite": 5
-     },
-     {
-      "data": "2026-12-20",
-      "casa": "Torino",
-      "ospite": "Cagliari",
-      "gol_casa": 1,
-      "gol_ospite": 0,
+      "data": "2026-12-19",
+      "casa": "Roma",
+      "ospite": "Juventus",
+      "gol_casa": 0,
+      "gol_ospite": 3,
       "in_porta_casa": 5,
-      "in_porta_ospite": 5
+      "in_porta_ospite": 10
      },
      {
       "data": "2026-12-20",
@@ -79,12 +61,12 @@
      },
      {
       "data": "2026-12-20",
-      "casa": "Genoa",
-      "ospite": "Udinese",
-      "gol_casa": 0,
-      "gol_ospite": 2,
-      "in_porta_casa": 2,
-      "in_porta_ospite": 8
+      "casa": "Torino",
+      "ospite": "Cagliari",
+      "gol_casa": 1,
+      "gol_ospite": 0,
+      "in_porta_casa": 5,
+      "in_porta_ospite": 5
      },
      {
       "data": "2026-12-20",
@@ -94,6 +76,24 @@
       "gol_ospite": 2,
       "in_porta_casa": 3,
       "in_porta_ospite": 4
+     },
+     {
+      "data": "2026-12-20",
+      "casa": "Genoa",
+      "ospite": "Udinese",
+      "gol_casa": 0,
+      "gol_ospite": 2,
+      "in_porta_casa": 2,
+      "in_porta_ospite": 8
+     },
+     {
+      "data": "2026-12-20",
+      "casa": "Atalanta",
+      "ospite": "Napoli",
+      "gol_casa": 2,
+      "gol_ospite": 2,
+      "in_porta_casa": 4,
+      "in_porta_ospite": 5
      }
     ]
    },
@@ -777,12 +777,30 @@
     "partite": [
      {
       "data": "2026-12-19",
+      "casa": "Brentford",
+      "ospite": "Newcastle",
+      "gol_casa": 1,
+      "gol_ospite": 4,
+      "in_porta_casa": 3,
+      "in_porta_ospite": 10
+     },
+     {
+      "data": "2026-12-19",
       "casa": "Bournemouth",
       "ospite": "Coventry",
       "gol_casa": 1,
       "gol_ospite": 1,
       "in_porta_casa": 8,
       "in_porta_ospite": 3
+     },
+     {
+      "data": "2026-12-19",
+      "casa": "Leeds",
+      "ospite": "Fulham",
+      "gol_casa": 3,
+      "gol_ospite": 0,
+      "in_porta_casa": 7,
+      "in_porta_ospite": 2
      },
      {
       "data": "2026-12-19",
@@ -803,33 +821,6 @@
       "in_porta_ospite": 7
      },
      {
-      "data": "2026-12-19",
-      "casa": "Leeds",
-      "ospite": "Fulham",
-      "gol_casa": 3,
-      "gol_ospite": 0,
-      "in_porta_casa": 7,
-      "in_porta_ospite": 2
-     },
-     {
-      "data": "2026-12-19",
-      "casa": "Brentford",
-      "ospite": "Newcastle",
-      "gol_casa": 1,
-      "gol_ospite": 4,
-      "in_porta_casa": 3,
-      "in_porta_ospite": 10
-     },
-     {
-      "data": "2026-12-20",
-      "casa": "Sunderland",
-      "ospite": "Crystal Palace",
-      "gol_casa": 2,
-      "gol_ospite": 2,
-      "in_porta_casa": 5,
-      "in_porta_ospite": 4
-     },
-     {
       "data": "2026-12-20",
       "casa": "Brighton",
       "ospite": "Ipswich",
@@ -846,6 +837,15 @@
       "gol_ospite": 1,
       "in_porta_casa": 5,
       "in_porta_ospite": 3
+     },
+     {
+      "data": "2026-12-20",
+      "casa": "Sunderland",
+      "ospite": "Crystal Palace",
+      "gol_casa": 2,
+      "gol_ospite": 2,
+      "in_porta_casa": 5,
+      "in_porta_ospite": 4
      },
      {
       "data": "2026-12-20",
@@ -1565,20 +1565,20 @@
      },
      {
       "data": "2026-12-20",
-      "casa": "La Coruna",
-      "ospite": "Real Madrid",
-      "gol_casa": 0,
-      "gol_ospite": 3,
-      "in_porta_casa": 7,
-      "in_porta_ospite": 6
-     },
-     {
-      "data": "2026-12-20",
       "casa": "Celta",
       "ospite": "Ath Madrid",
       "gol_casa": 0,
       "gol_ospite": 2,
       "in_porta_casa": 3,
+      "in_porta_ospite": 6
+     },
+     {
+      "data": "2026-12-20",
+      "casa": "La Coruna",
+      "ospite": "Real Madrid",
+      "gol_casa": 0,
+      "gol_ospite": 3,
+      "in_porta_casa": 7,
       "in_porta_ospite": 6
      },
      {
@@ -1652,21 +1652,21 @@
      },
      {
       "data": "2026-12-19",
-      "casa": "Valencia",
-      "ospite": "Espanol",
-      "gol_casa": 0,
-      "gol_ospite": 2,
-      "in_porta_casa": 4,
-      "in_porta_ospite": 6
-     },
-     {
-      "data": "2026-12-19",
       "casa": "Sevilla",
       "ospite": "Santander",
       "gol_casa": 4,
       "gol_ospite": 0,
       "in_porta_casa": 10,
       "in_porta_ospite": 3
+     },
+     {
+      "data": "2026-12-19",
+      "casa": "Valencia",
+      "ospite": "Espanol",
+      "gol_casa": 0,
+      "gol_ospite": 2,
+      "in_porta_casa": 4,
+      "in_porta_ospite": 6
      },
      {
       "data": "2026-12-19",
@@ -1679,20 +1679,20 @@
      },
      {
       "data": "2026-12-20",
-      "casa": "Getafe",
-      "ospite": "Levante",
-      "gol_casa": 1,
-      "gol_ospite": 0,
-      "in_porta_casa": 2,
-      "in_porta_ospite": 2
-     },
-     {
-      "data": "2026-12-20",
       "casa": "Alaves",
       "ospite": "Elche",
       "gol_casa": 2,
       "gol_ospite": 0,
       "in_porta_casa": 7,
+      "in_porta_ospite": 2
+     },
+     {
+      "data": "2026-12-20",
+      "casa": "Getafe",
+      "ospite": "Levante",
+      "gol_casa": 1,
+      "gol_ospite": 0,
+      "in_porta_casa": 2,
       "in_porta_ospite": 2
      }
     ]
@@ -2263,9 +2263,27 @@
      },
      {
       "data": "2026-12-19",
+      "casa": "Augsburg",
+      "ospite": "Paderborn",
+      "gol_casa": 3,
+      "gol_ospite": 2,
+      "in_porta_casa": 6,
+      "in_porta_ospite": 7
+     },
+     {
+      "data": "2026-12-19",
       "casa": "Elversberg",
       "ospite": "Hamburg",
       "gol_casa": 1,
+      "gol_ospite": 1,
+      "in_porta_casa": 7,
+      "in_porta_ospite": 3
+     },
+     {
+      "data": "2026-12-19",
+      "casa": "Leverkusen",
+      "ospite": "Ein Frankfurt",
+      "gol_casa": 4,
       "gol_ospite": 1,
       "in_porta_casa": 7,
       "in_porta_ospite": 3
@@ -2281,24 +2299,6 @@
      },
      {
       "data": "2026-12-19",
-      "casa": "Augsburg",
-      "ospite": "Paderborn",
-      "gol_casa": 3,
-      "gol_ospite": 2,
-      "in_porta_casa": 6,
-      "in_porta_ospite": 7
-     },
-     {
-      "data": "2026-12-19",
-      "casa": "Leverkusen",
-      "ospite": "Ein Frankfurt",
-      "gol_casa": 4,
-      "gol_ospite": 1,
-      "in_porta_casa": 7,
-      "in_porta_ospite": 3
-     },
-     {
-      "data": "2026-12-19",
       "casa": "RB Leipzig",
       "ospite": "Dortmund",
       "gol_casa": 2,
@@ -2308,12 +2308,12 @@
      },
      {
       "data": "2026-12-20",
-      "casa": "Schalke 04",
-      "ospite": "M'gladbach",
+      "casa": "Freiburg",
+      "ospite": "Stuttgart",
       "gol_casa": 2,
       "gol_ospite": 1,
-      "in_porta_casa": 4,
-      "in_porta_ospite": 6
+      "in_porta_casa": 8,
+      "in_porta_ospite": 5
      },
      {
       "data": "2026-12-20",
@@ -2326,12 +2326,12 @@
      },
      {
       "data": "2026-12-20",
-      "casa": "Freiburg",
-      "ospite": "Stuttgart",
+      "casa": "Schalke 04",
+      "ospite": "M'gladbach",
       "gol_casa": 2,
       "gol_ospite": 1,
-      "in_porta_casa": 8,
-      "in_porta_ospite": 5
+      "in_porta_casa": 4,
+      "in_porta_ospite": 6
      }
     ]
    },
@@ -3659,6 +3659,15 @@
      },
      {
       "data": "2026-12-19",
+      "casa": "Excelsior",
+      "ospite": "AZ Alkmaar",
+      "gol_casa": 1,
+      "gol_ospite": 3,
+      "in_porta_casa": 3,
+      "in_porta_ospite": 3
+     },
+     {
+      "data": "2026-12-19",
       "casa": "For Sittard",
       "ospite": "Sparta Rotterdam",
       "gol_casa": 1,
@@ -3676,13 +3685,13 @@
       "in_porta_ospite": 6
      },
      {
-      "data": "2026-12-19",
-      "casa": "Excelsior",
-      "ospite": "AZ Alkmaar",
-      "gol_casa": 1,
-      "gol_ospite": 3,
-      "in_porta_casa": 3,
-      "in_porta_ospite": 3
+      "data": "2026-12-20",
+      "casa": "Nijmegen",
+      "ospite": "Den Haag",
+      "gol_casa": 3,
+      "gol_ospite": 0,
+      "in_porta_casa": 7,
+      "in_porta_ospite": 0
      },
      {
       "data": "2026-12-20",
@@ -3695,21 +3704,12 @@
      },
      {
       "data": "2026-12-20",
-      "casa": "PSV Eindhoven",
-      "ospite": "Zwolle",
+      "casa": "Feyenoord",
+      "ospite": "Twente",
       "gol_casa": 1,
-      "gol_ospite": 0,
-      "in_porta_casa": 4,
-      "in_porta_ospite": 1
-     },
-     {
-      "data": "2026-12-20",
-      "casa": "Nijmegen",
-      "ospite": "Den Haag",
-      "gol_casa": 3,
-      "gol_ospite": 0,
-      "in_porta_casa": 7,
-      "in_porta_ospite": 0
+      "gol_ospite": 4,
+      "in_porta_casa": 3,
+      "in_porta_ospite": 7
      },
      {
       "data": "2026-12-20",
@@ -3722,12 +3722,12 @@
      },
      {
       "data": "2026-12-20",
-      "casa": "Feyenoord",
-      "ospite": "Twente",
+      "casa": "PSV Eindhoven",
+      "ospite": "Zwolle",
       "gol_casa": 1,
-      "gol_ospite": 4,
-      "in_porta_casa": 3,
-      "in_porta_ospite": 7
+      "gol_ospite": 0,
+      "in_porta_casa": 4,
+      "in_porta_ospite": 1
      }
     ]
    },
@@ -4330,15 +4330,6 @@
     "partite": [
      {
       "data": "2026-12-19",
-      "casa": "Arouca",
-      "ospite": "Casa Pia",
-      "gol_casa": 1,
-      "gol_ospite": 1,
-      "in_porta_casa": 4,
-      "in_porta_ospite": 5
-     },
-     {
-      "data": "2026-12-19",
       "casa": "Alverca",
       "ospite": "Gil Vicente",
       "gol_casa": 0,
@@ -4347,13 +4338,13 @@
       "in_porta_ospite": 4
      },
      {
-      "data": "2026-12-20",
-      "casa": "Santa Clara",
-      "ospite": "Guimaraes",
+      "data": "2026-12-19",
+      "casa": "Arouca",
+      "ospite": "Casa Pia",
       "gol_casa": 1,
       "gol_ospite": 1,
-      "in_porta_casa": 5,
-      "in_porta_ospite": 3
+      "in_porta_casa": 4,
+      "in_porta_ospite": 5
      },
      {
       "data": "2026-12-20",
@@ -4372,6 +4363,15 @@
       "gol_ospite": 1,
       "in_porta_casa": 5,
       "in_porta_ospite": 5
+     },
+     {
+      "data": "2026-12-20",
+      "casa": "Santa Clara",
+      "ospite": "Guimaraes",
+      "gol_casa": 1,
+      "gol_ospite": 1,
+      "in_porta_casa": 5,
+      "in_porta_ospite": 3
      },
      {
       "data": "2026-12-21",
@@ -5010,15 +5010,6 @@
     "partite": [
      {
       "data": "2026-12-18",
-      "casa": "Kasimpasa",
-      "ospite": "Fenerbahce",
-      "gol_casa": 0,
-      "gol_ospite": 0,
-      "in_porta_casa": 3,
-      "in_porta_ospite": 3
-     },
-     {
-      "data": "2026-12-18",
       "casa": "Amedspor",
       "ospite": "Goztep",
       "gol_casa": 3,
@@ -5027,13 +5018,13 @@
       "in_porta_ospite": 5
      },
      {
-      "data": "2026-12-19",
-      "casa": "Galatasaray",
-      "ospite": "Alanyaspor",
-      "gol_casa": 1,
-      "gol_ospite": 1,
-      "in_porta_casa": 5,
-      "in_porta_ospite": 4
+      "data": "2026-12-18",
+      "casa": "Kasimpasa",
+      "ospite": "Fenerbahce",
+      "gol_casa": 0,
+      "gol_ospite": 0,
+      "in_porta_casa": 3,
+      "in_porta_ospite": 3
      },
      {
       "data": "2026-12-19",
@@ -5054,6 +5045,24 @@
       "in_porta_ospite": 2
      },
      {
+      "data": "2026-12-19",
+      "casa": "Galatasaray",
+      "ospite": "Alanyaspor",
+      "gol_casa": 1,
+      "gol_ospite": 1,
+      "in_porta_casa": 5,
+      "in_porta_ospite": 4
+     },
+     {
+      "data": "2026-12-20",
+      "casa": "Genclerbirligi",
+      "ospite": "Corum",
+      "gol_casa": 2,
+      "gol_ospite": 1,
+      "in_porta_casa": 7,
+      "in_porta_ospite": 4
+     },
+     {
       "data": "2026-12-20",
       "casa": "Samsunspor",
       "ospite": "Gaziantep",
@@ -5070,15 +5079,6 @@
       "gol_ospite": 0,
       "in_porta_casa": 7,
       "in_porta_ospite": 1
-     },
-     {
-      "data": "2026-12-20",
-      "casa": "Genclerbirligi",
-      "ospite": "Corum",
-      "gol_casa": 2,
-      "gol_ospite": 1,
-      "in_porta_casa": 7,
-      "in_porta_ospite": 4
      },
      {
       "data": "2026-12-21",
@@ -5717,21 +5717,12 @@
      },
      {
       "data": "2026-12-19",
-      "casa": "Lommel SK",
-      "ospite": "RAAL La Louviere",
-      "gol_casa": 3,
-      "gol_ospite": 3,
-      "in_porta_casa": 7,
-      "in_porta_ospite": 5
-     },
-     {
-      "data": "2026-12-19",
-      "casa": "Charleroi",
-      "ospite": "Genk",
-      "gol_casa": 2,
-      "gol_ospite": 3,
-      "in_porta_casa": 7,
-      "in_porta_ospite": 7
+      "casa": "Beveren",
+      "ospite": "Mechelen",
+      "gol_casa": 1,
+      "gol_ospite": 1,
+      "in_porta_casa": 6,
+      "in_porta_ospite": 3
      },
      {
       "data": "2026-12-19",
@@ -5744,30 +5735,30 @@
      },
      {
       "data": "2026-12-19",
-      "casa": "Beveren",
-      "ospite": "Mechelen",
-      "gol_casa": 1,
-      "gol_ospite": 1,
-      "in_porta_casa": 6,
-      "in_porta_ospite": 3
-     },
-     {
-      "data": "2026-12-20",
-      "casa": "Westerlo",
-      "ospite": "Gent",
-      "gol_casa": 3,
-      "gol_ospite": 2,
-      "in_porta_casa": 8,
-      "in_porta_ospite": 10
-     },
-     {
-      "data": "2026-12-20",
-      "casa": "St. Gilloise",
-      "ospite": "Club Brugge",
+      "casa": "Charleroi",
+      "ospite": "Genk",
       "gol_casa": 2,
+      "gol_ospite": 3,
+      "in_porta_casa": 7,
+      "in_porta_ospite": 7
+     },
+     {
+      "data": "2026-12-19",
+      "casa": "Lommel SK",
+      "ospite": "RAAL La Louviere",
+      "gol_casa": 3,
+      "gol_ospite": 3,
+      "in_porta_casa": 7,
+      "in_porta_ospite": 5
+     },
+     {
+      "data": "2026-12-20",
+      "casa": "Standard",
+      "ospite": "Anderlecht",
+      "gol_casa": 0,
       "gol_ospite": 2,
-      "in_porta_casa": 8,
-      "in_porta_ospite": 2
+      "in_porta_casa": 1,
+      "in_porta_ospite": 6
      },
      {
       "data": "2026-12-20",
@@ -5780,12 +5771,21 @@
      },
      {
       "data": "2026-12-20",
-      "casa": "Standard",
-      "ospite": "Anderlecht",
-      "gol_casa": 0,
+      "casa": "St. Gilloise",
+      "ospite": "Club Brugge",
+      "gol_casa": 2,
       "gol_ospite": 2,
-      "in_porta_casa": 1,
-      "in_porta_ospite": 6
+      "in_porta_casa": 8,
+      "in_porta_ospite": 2
+     },
+     {
+      "data": "2026-12-20",
+      "casa": "Westerlo",
+      "ospite": "Gent",
+      "gol_casa": 3,
+      "gol_ospite": 2,
+      "in_porta_casa": 8,
+      "in_porta_ospite": 10
      }
     ]
    },
@@ -6406,15 +6406,6 @@
     "partite": [
      {
       "data": "2026-12-19",
-      "casa": "Kifisia",
-      "ospite": "Atromitos",
-      "gol_casa": 2,
-      "gol_ospite": 1,
-      "in_porta_casa": 5,
-      "in_porta_ospite": 1
-     },
-     {
-      "data": "2026-12-19",
       "casa": "Volos NFC",
       "ospite": "Levadeiakos",
       "gol_casa": 2,
@@ -6432,6 +6423,15 @@
       "in_porta_ospite": 5
      },
      {
+      "data": "2026-12-19",
+      "casa": "Kifisia",
+      "ospite": "Atromitos",
+      "gol_casa": 2,
+      "gol_ospite": 1,
+      "in_porta_casa": 5,
+      "in_porta_ospite": 1
+     },
+     {
       "data": "2026-12-20",
       "casa": "Olympiakos",
       "ospite": "Panetolikos",
@@ -6439,15 +6439,6 @@
       "gol_ospite": 0,
       "in_porta_casa": 11,
       "in_porta_ospite": 1
-     },
-     {
-      "data": "2026-12-20",
-      "casa": "Aris",
-      "ospite": "AEK",
-      "gol_casa": 0,
-      "gol_ospite": 0,
-      "in_porta_casa": 3,
-      "in_porta_ospite": 5
      },
      {
       "data": "2026-12-20",
@@ -6466,6 +6457,15 @@
       "gol_ospite": 0,
       "in_porta_casa": 6,
       "in_porta_ospite": 2
+     },
+     {
+      "data": "2026-12-20",
+      "casa": "Aris",
+      "ospite": "AEK",
+      "gol_casa": 0,
+      "gol_ospite": 0,
+      "in_porta_casa": 3,
+      "in_porta_ospite": 5
      }
     ]
    },
@@ -6960,12 +6960,12 @@
     "partite": [
      {
       "data": "2026-12-19",
-      "casa": "St Mirren",
-      "ospite": "Falkirk",
-      "gol_casa": 2,
-      "gol_ospite": 2,
+      "casa": "Dundee United",
+      "ospite": "Kilmarnock",
+      "gol_casa": 1,
+      "gol_ospite": 0,
       "in_porta_casa": 7,
-      "in_porta_ospite": 5
+      "in_porta_ospite": 4
      },
      {
       "data": "2026-12-19",
@@ -6978,12 +6978,12 @@
      },
      {
       "data": "2026-12-19",
-      "casa": "Dundee United",
-      "ospite": "Kilmarnock",
-      "gol_casa": 1,
-      "gol_ospite": 0,
+      "casa": "St Mirren",
+      "ospite": "Falkirk",
+      "gol_casa": 2,
+      "gol_ospite": 2,
       "in_porta_casa": 7,
-      "in_porta_ospite": 4
+      "in_porta_ospite": 5
      },
      {
       "data": "2026-12-20",
@@ -7424,6 +7424,33 @@
      },
      {
       "data": "2026-12-19",
+      "casa": "Benevento",
+      "ospite": "Pisa",
+      "gol_casa": 4,
+      "gol_ospite": 1,
+      "in_porta_casa": 7,
+      "in_porta_ospite": 6
+     },
+     {
+      "data": "2026-12-19",
+      "casa": "Carrarese",
+      "ospite": "Avellino",
+      "gol_casa": 1,
+      "gol_ospite": 1,
+      "in_porta_casa": 4,
+      "in_porta_ospite": 6
+     },
+     {
+      "data": "2026-12-19",
+      "casa": "Juve Stabia",
+      "ospite": "Mantova",
+      "gol_casa": 1,
+      "gol_ospite": 2,
+      "in_porta_casa": 2,
+      "in_porta_ospite": 4
+     },
+     {
+      "data": "2026-12-19",
       "casa": "Padova",
       "ospite": "Cesena",
       "gol_casa": 2,
@@ -7442,39 +7469,12 @@
      },
      {
       "data": "2026-12-19",
-      "casa": "Juve Stabia",
-      "ospite": "Mantova",
-      "gol_casa": 1,
-      "gol_ospite": 2,
-      "in_porta_casa": 2,
-      "in_porta_ospite": 4
-     },
-     {
-      "data": "2026-12-19",
       "casa": "Empoli",
       "ospite": "Sampdoria",
       "gol_casa": 2,
       "gol_ospite": 0,
       "in_porta_casa": 5,
       "in_porta_ospite": 3
-     },
-     {
-      "data": "2026-12-19",
-      "casa": "Carrarese",
-      "ospite": "Avellino",
-      "gol_casa": 1,
-      "gol_ospite": 1,
-      "in_porta_casa": 4,
-      "in_porta_ospite": 6
-     },
-     {
-      "data": "2026-12-19",
-      "casa": "Benevento",
-      "ospite": "Pisa",
-      "gol_casa": 4,
-      "gol_ospite": 1,
-      "in_porta_casa": 7,
-      "in_porta_ospite": 6
      },
      {
       "data": "2026-12-19",
@@ -7487,21 +7487,21 @@
      },
      {
       "data": "2026-12-20",
-      "casa": "Palermo",
-      "ospite": "Virtus Entella",
-      "gol_casa": 5,
-      "gol_ospite": 0,
-      "in_porta_casa": 11,
-      "in_porta_ospite": 3
-     },
-     {
-      "data": "2026-12-20",
       "casa": "Catanzaro",
       "ospite": "Arezzo",
       "gol_casa": 1,
       "gol_ospite": 1,
       "in_porta_casa": 5,
       "in_porta_ospite": 2
+     },
+     {
+      "data": "2026-12-20",
+      "casa": "Palermo",
+      "ospite": "Virtus Entella",
+      "gol_casa": 5,
+      "gol_ospite": 0,
+      "in_porta_casa": 11,
+      "in_porta_ospite": 3
      }
     ]
    },
@@ -8194,84 +8194,12 @@
      },
      {
       "data": "2026-12-19",
-      "casa": "Wrexham",
-      "ospite": "QPR",
-      "gol_casa": 2,
-      "gol_ospite": 1,
-      "in_porta_casa": 4,
-      "in_porta_ospite": 1
-     },
-     {
-      "data": "2026-12-19",
-      "casa": "Watford",
-      "ospite": "Bolton",
-      "gol_casa": 3,
+      "casa": "Birmingham",
+      "ospite": "West Ham",
+      "gol_casa": 0,
       "gol_ospite": 2,
-      "in_porta_casa": 7,
-      "in_porta_ospite": 4
-     },
-     {
-      "data": "2026-12-19",
-      "casa": "Swansea",
-      "ospite": "Preston",
-      "gol_casa": 1,
-      "gol_ospite": 1,
-      "in_porta_casa": 5,
-      "in_porta_ospite": 4
-     },
-     {
-      "data": "2026-12-19",
-      "casa": "Southampton",
-      "ospite": "Blackburn",
-      "gol_casa": 3,
-      "gol_ospite": 2,
-      "in_porta_casa": 9,
-      "in_porta_ospite": 7
-     },
-     {
-      "data": "2026-12-19",
-      "casa": "Norwich",
-      "ospite": "Wolves",
-      "gol_casa": 3,
-      "gol_ospite": 1,
-      "in_porta_casa": 4,
-      "in_porta_ospite": 7
-     },
-     {
-      "data": "2026-12-19",
-      "casa": "Millwall",
-      "ospite": "Charlton",
-      "gol_casa": 1,
-      "gol_ospite": 1,
-      "in_porta_casa": 9,
-      "in_porta_ospite": 2
-     },
-     {
-      "data": "2026-12-19",
-      "casa": "Middlesbrough",
-      "ospite": "Portsmouth",
-      "gol_casa": 1,
-      "gol_ospite": 0,
-      "in_porta_casa": 3,
-      "in_porta_ospite": 1
-     },
-     {
-      "data": "2026-12-19",
-      "casa": "Derby",
-      "ospite": "Lincoln",
-      "gol_casa": 1,
-      "gol_ospite": 1,
-      "in_porta_casa": 3,
-      "in_porta_ospite": 3
-     },
-     {
-      "data": "2026-12-19",
-      "casa": "Burnley",
-      "ospite": "Stoke",
-      "gol_casa": 3,
-      "gol_ospite": 3,
-      "in_porta_casa": 5,
-      "in_porta_ospite": 11
+      "in_porta_casa": 2,
+      "in_porta_ospite": 6
      },
      {
       "data": "2026-12-19",
@@ -8284,12 +8212,84 @@
      },
      {
       "data": "2026-12-19",
-      "casa": "Birmingham",
-      "ospite": "West Ham",
-      "gol_casa": 0,
+      "casa": "Millwall",
+      "ospite": "Charlton",
+      "gol_casa": 1,
+      "gol_ospite": 1,
+      "in_porta_casa": 9,
+      "in_porta_ospite": 2
+     },
+     {
+      "data": "2026-12-19",
+      "casa": "Swansea",
+      "ospite": "Preston",
+      "gol_casa": 1,
+      "gol_ospite": 1,
+      "in_porta_casa": 5,
+      "in_porta_ospite": 4
+     },
+     {
+      "data": "2026-12-19",
+      "casa": "Watford",
+      "ospite": "Bolton",
+      "gol_casa": 3,
       "gol_ospite": 2,
-      "in_porta_casa": 2,
-      "in_porta_ospite": 6
+      "in_porta_casa": 7,
+      "in_porta_ospite": 4
+     },
+     {
+      "data": "2026-12-19",
+      "casa": "Burnley",
+      "ospite": "Stoke",
+      "gol_casa": 3,
+      "gol_ospite": 3,
+      "in_porta_casa": 5,
+      "in_porta_ospite": 11
+     },
+     {
+      "data": "2026-12-19",
+      "casa": "Derby",
+      "ospite": "Lincoln",
+      "gol_casa": 1,
+      "gol_ospite": 1,
+      "in_porta_casa": 3,
+      "in_porta_ospite": 3
+     },
+     {
+      "data": "2026-12-19",
+      "casa": "Middlesbrough",
+      "ospite": "Portsmouth",
+      "gol_casa": 1,
+      "gol_ospite": 0,
+      "in_porta_casa": 3,
+      "in_porta_ospite": 1
+     },
+     {
+      "data": "2026-12-19",
+      "casa": "Norwich",
+      "ospite": "Wolves",
+      "gol_casa": 3,
+      "gol_ospite": 1,
+      "in_porta_casa": 4,
+      "in_porta_ospite": 7
+     },
+     {
+      "data": "2026-12-19",
+      "casa": "Southampton",
+      "ospite": "Blackburn",
+      "gol_casa": 3,
+      "gol_ospite": 2,
+      "in_porta_casa": 9,
+      "in_porta_ospite": 7
+     },
+     {
+      "data": "2026-12-19",
+      "casa": "Wrexham",
+      "ospite": "QPR",
+      "gol_casa": 2,
+      "gol_ospite": 1,
+      "in_porta_casa": 4,
+      "in_porta_ospite": 1
      }
     ]
    },
@@ -9099,21 +9099,12 @@
     "partite": [
      {
       "data": "2026-12-19",
-      "casa": "Wigan",
-      "ospite": "Peterboro",
-      "gol_casa": 1,
-      "gol_ospite": 1,
-      "in_porta_casa": 7,
-      "in_porta_ospite": 3
-     },
-     {
-      "data": "2026-12-19",
-      "casa": "Stockport",
-      "ospite": "Milton Keynes Dons",
-      "gol_casa": 2,
-      "gol_ospite": 0,
-      "in_porta_casa": 4,
-      "in_porta_ospite": 2
+      "casa": "Barnsley",
+      "ospite": "Huddersfield",
+      "gol_casa": 3,
+      "gol_ospite": 4,
+      "in_porta_casa": 6,
+      "in_porta_ospite": 6
      },
      {
       "data": "2026-12-19",
@@ -9126,21 +9117,12 @@
      },
      {
       "data": "2026-12-19",
-      "casa": "Reading",
-      "ospite": "Leicester",
-      "gol_casa": 2,
+      "casa": "AFC Wimbledon",
+      "ospite": "Oxford",
+      "gol_casa": 0,
       "gol_ospite": 1,
-      "in_porta_casa": 6,
+      "in_porta_casa": 3,
       "in_porta_ospite": 4
-     },
-     {
-      "data": "2026-12-19",
-      "casa": "Plymouth",
-      "ospite": "Mansfield",
-      "gol_casa": 2,
-      "gol_ospite": 2,
-      "in_porta_casa": 6,
-      "in_porta_ospite": 5
      },
      {
       "data": "2026-12-19",
@@ -9153,21 +9135,39 @@
      },
      {
       "data": "2026-12-19",
-      "casa": "Barnsley",
-      "ospite": "Huddersfield",
-      "gol_casa": 3,
-      "gol_ospite": 4,
+      "casa": "Plymouth",
+      "ospite": "Mansfield",
+      "gol_casa": 2,
+      "gol_ospite": 2,
       "in_porta_casa": 6,
-      "in_porta_ospite": 6
+      "in_porta_ospite": 5
      },
      {
       "data": "2026-12-19",
-      "casa": "AFC Wimbledon",
-      "ospite": "Oxford",
-      "gol_casa": 0,
+      "casa": "Reading",
+      "ospite": "Leicester",
+      "gol_casa": 2,
       "gol_ospite": 1,
-      "in_porta_casa": 3,
+      "in_porta_casa": 6,
       "in_porta_ospite": 4
+     },
+     {
+      "data": "2026-12-19",
+      "casa": "Stockport",
+      "ospite": "Milton Keynes Dons",
+      "gol_casa": 2,
+      "gol_ospite": 0,
+      "in_porta_casa": 4,
+      "in_porta_ospite": 2
+     },
+     {
+      "data": "2026-12-19",
+      "casa": "Wigan",
+      "ospite": "Peterboro",
+      "gol_casa": 1,
+      "gol_ospite": 1,
+      "in_porta_casa": 7,
+      "in_porta_ospite": 3
      }
     ]
    },
@@ -9258,20 +9258,20 @@
      },
      {
       "data": "2026-12-19",
-      "casa": "Wycombe",
-      "ospite": "Doncaster",
-      "gol_casa": 0,
-      "gol_ospite": 1,
-      "in_porta_casa": 5,
-      "in_porta_ospite": 2
-     },
-     {
-      "data": "2026-12-19",
       "casa": "Bromley",
       "ospite": "Bradford",
       "gol_casa": 0,
       "gol_ospite": 1,
       "in_porta_casa": 2,
+      "in_porta_ospite": 2
+     },
+     {
+      "data": "2026-12-19",
+      "casa": "Wycombe",
+      "ospite": "Doncaster",
+      "gol_casa": 0,
+      "gol_ospite": 1,
+      "in_porta_casa": 5,
       "in_porta_ospite": 2
      }
     ]
@@ -9968,29 +9968,56 @@
      },
      {
       "data": "2026-12-19",
-      "casa": "York",
-      "ospite": "Crawley Town",
-      "gol_casa": 4,
-      "gol_ospite": 1,
-      "in_porta_casa": 11,
+      "casa": "Northampton",
+      "ospite": "Exeter",
+      "gol_casa": 2,
+      "gol_ospite": 2,
+      "in_porta_casa": 3,
       "in_porta_ospite": 3
      },
      {
       "data": "2026-12-19",
-      "casa": "Walsall",
-      "ospite": "Shrewsbury",
-      "gol_casa": 1,
-      "gol_ospite": 2,
-      "in_porta_casa": 4,
-      "in_porta_ospite": 5
+      "casa": "Accrington",
+      "ospite": "Chesterfield",
+      "gol_casa": 3,
+      "gol_ospite": 1,
+      "in_porta_casa": 3,
+      "in_porta_ospite": 1
      },
      {
       "data": "2026-12-19",
-      "casa": "Swindon",
-      "ospite": "Tranmere",
+      "casa": "Gillingham",
+      "ospite": "Cheltenham",
+      "gol_casa": 1,
+      "gol_ospite": 0,
+      "in_porta_casa": 6,
+      "in_porta_ospite": 3
+     },
+     {
+      "data": "2026-12-19",
+      "casa": "Grimsby",
+      "ospite": "Barnet",
       "gol_casa": 1,
       "gol_ospite": 1,
-      "in_porta_casa": 2,
+      "in_porta_casa": 3,
+      "in_porta_ospite": 2
+     },
+     {
+      "data": "2026-12-19",
+      "casa": "Newport County",
+      "ospite": "Oldham",
+      "gol_casa": 0,
+      "gol_ospite": 0,
+      "in_porta_casa": 1,
+      "in_porta_ospite": 0
+     },
+     {
+      "data": "2026-12-19",
+      "casa": "Port Vale",
+      "ospite": "Rotherham",
+      "gol_casa": 3,
+      "gol_ospite": 1,
+      "in_porta_casa": 7,
       "in_porta_ospite": 3
      },
      {
@@ -10004,57 +10031,30 @@
      },
      {
       "data": "2026-12-19",
-      "casa": "Port Vale",
-      "ospite": "Rotherham",
-      "gol_casa": 3,
+      "casa": "Swindon",
+      "ospite": "Tranmere",
+      "gol_casa": 1,
       "gol_ospite": 1,
-      "in_porta_casa": 7,
+      "in_porta_casa": 2,
       "in_porta_ospite": 3
      },
      {
       "data": "2026-12-19",
-      "casa": "Northampton",
-      "ospite": "Exeter",
-      "gol_casa": 2,
+      "casa": "Walsall",
+      "ospite": "Shrewsbury",
+      "gol_casa": 1,
       "gol_ospite": 2,
-      "in_porta_casa": 3,
-      "in_porta_ospite": 3
+      "in_porta_casa": 4,
+      "in_porta_ospite": 5
      },
      {
       "data": "2026-12-19",
-      "casa": "Newport County",
-      "ospite": "Oldham",
-      "gol_casa": 0,
-      "gol_ospite": 0,
-      "in_porta_casa": 1,
-      "in_porta_ospite": 0
-     },
-     {
-      "data": "2026-12-19",
-      "casa": "Grimsby",
-      "ospite": "Barnet",
-      "gol_casa": 1,
+      "casa": "York",
+      "ospite": "Crawley Town",
+      "gol_casa": 4,
       "gol_ospite": 1,
-      "in_porta_casa": 3,
-      "in_porta_ospite": 2
-     },
-     {
-      "data": "2026-12-19",
-      "casa": "Gillingham",
-      "ospite": "Cheltenham",
-      "gol_casa": 1,
-      "gol_ospite": 0,
-      "in_porta_casa": 6,
+      "in_porta_casa": 11,
       "in_porta_ospite": 3
-     },
-     {
-      "data": "2026-12-19",
-      "casa": "Accrington",
-      "ospite": "Chesterfield",
-      "gol_casa": 3,
-      "gol_ospite": 1,
-      "in_porta_casa": 3,
-      "in_porta_ospite": 1
      },
      {
       "data": "2026-12-20",
@@ -10886,7 +10886,52 @@
       "ospite": "Southend",
       "gol_casa": 2,
       "gol_ospite": 1,
-      "in_porta_casa": 0,
+      "in_porta_casa": 3,
+      "in_porta_ospite": 5
+     },
+     {
+      "data": "2026-12-19",
+      "casa": "Boston Utd",
+      "ospite": "Yeovil",
+      "gol_casa": 1,
+      "gol_ospite": 3,
+      "in_porta_casa": 2,
+      "in_porta_ospite": 6
+     },
+     {
+      "data": "2026-12-19",
+      "casa": "Hornchurch",
+      "ospite": "Harrogate",
+      "gol_casa": 2,
+      "gol_ospite": 2,
+      "in_porta_casa": 3,
+      "in_porta_ospite": 3
+     },
+     {
+      "data": "2026-12-19",
+      "casa": "Woking",
+      "ospite": "Eastleigh",
+      "gol_casa": 4,
+      "gol_ospite": 2,
+      "in_porta_casa": 7,
+      "in_porta_ospite": 5
+     },
+     {
+      "data": "2026-12-19",
+      "casa": "Altrincham",
+      "ospite": "Boreham Wood",
+      "gol_casa": 1,
+      "gol_ospite": 0,
+      "in_porta_casa": 6,
+      "in_porta_ospite": 2
+     },
+     {
+      "data": "2026-12-19",
+      "casa": "Worthing",
+      "ospite": "Gateshead",
+      "gol_casa": 1,
+      "gol_ospite": 0,
+      "in_porta_casa": 3,
       "in_porta_ospite": 0
      },
      {
@@ -10895,71 +10940,8 @@
       "ospite": "Hartlepool",
       "gol_casa": 1,
       "gol_ospite": 1,
-      "in_porta_casa": 0,
-      "in_porta_ospite": 0
-     },
-     {
-      "data": "2026-12-19",
-      "casa": "Worthing",
-      "ospite": "Gateshead",
-      "gol_casa": 1,
-      "gol_ospite": 0,
-      "in_porta_casa": null,
-      "in_porta_ospite": null
-     },
-     {
-      "data": "2026-12-19",
-      "casa": "Altrincham",
-      "ospite": "Boreham Wood",
-      "gol_casa": 1,
-      "gol_ospite": 0,
-      "in_porta_casa": null,
-      "in_porta_ospite": null
-     },
-     {
-      "data": "2026-12-19",
-      "casa": "Woking",
-      "ospite": "Eastleigh",
-      "gol_casa": 4,
-      "gol_ospite": 2,
-      "in_porta_casa": null,
-      "in_porta_ospite": null
-     },
-     {
-      "data": "2026-12-19",
-      "casa": "Boston Utd",
-      "ospite": "Yeovil",
-      "gol_casa": 1,
-      "gol_ospite": 3,
-      "in_porta_casa": 0,
-      "in_porta_ospite": 0
-     },
-     {
-      "data": "2026-12-19",
-      "casa": "Hornchurch",
-      "ospite": "Harrogate",
-      "gol_casa": 2,
-      "gol_ospite": 2,
-      "in_porta_casa": 0,
-      "in_porta_ospite": 0
-     },
-     {
-      "data": "2026-12-20",
-      "casa": "Carlisle",
-      "ospite": "Aldershot",
-      "gol_casa": 3,
-      "gol_ospite": 2,
-      "in_porta_casa": null,
-      "in_porta_ospite": null
-     },
-     {
-      "data": "2026-12-20",
-      "casa": "Wealdstone",
-      "ospite": "Barrow",
-      "gol_casa": 1,
-      "gol_ospite": 1,
-      "in_porta_casa": 0,
-      "in_porta_ospite": 0
+      "in_porta_casa": 3,
+      "in_porta_ospite": 4
      },
      {
       "data": "2026-12-20",
@@ -10967,8 +10949,26 @@
       "ospite": "Solihull",
       "gol_casa": 2,
       "gol_ospite": 1,
-      "in_porta_casa": 0,
-      "in_porta_ospite": 0
+      "in_porta_casa": 4,
+      "in_porta_ospite": 8
+     },
+     {
+      "data": "2026-12-20",
+      "casa": "Wealdstone",
+      "ospite": "Barrow",
+      "gol_casa": 1,
+      "gol_ospite": 1,
+      "in_porta_casa": 5,
+      "in_porta_ospite": 4
+     },
+     {
+      "data": "2026-12-20",
+      "casa": "Carlisle",
+      "ospite": "Aldershot",
+      "gol_casa": 3,
+      "gol_ospite": 2,
+      "in_porta_casa": 9,
+      "in_porta_ospite": 5
      }
     ]
    },
@@ -11036,8 +11036,8 @@
       "ospite": "Kidderminster",
       "gol_casa": 1,
       "gol_ospite": 2,
-      "in_porta_casa": 0,
-      "in_porta_ospite": 0
+      "in_porta_casa": 3,
+      "in_porta_ospite": 8
      }
     ]
    },
@@ -11177,8 +11177,8 @@
       "ospite": "Scunthorpe",
       "gol_casa": 1,
       "gol_ospite": 1,
-      "in_porta_casa": null,
-      "in_porta_ospite": null
+      "in_porta_casa": 1,
+      "in_porta_ospite": 9
      }
     ]
    },
@@ -11742,15 +11742,6 @@
     "partite": [
      {
       "data": "2026-12-19",
-      "casa": "Sociedad B",
-      "ospite": "Cordoba",
-      "gol_casa": 2,
-      "gol_ospite": 2,
-      "in_porta_casa": 3,
-      "in_porta_ospite": 6
-     },
-     {
-      "data": "2026-12-19",
       "casa": "Sabadell",
       "ospite": "Las Palmas",
       "gol_casa": 2,
@@ -11778,21 +11769,21 @@
      },
      {
       "data": "2026-12-19",
+      "casa": "Sociedad B",
+      "ospite": "Cordoba",
+      "gol_casa": 2,
+      "gol_ospite": 2,
+      "in_porta_casa": 3,
+      "in_porta_ospite": 6
+     },
+     {
+      "data": "2026-12-19",
       "casa": "Almeria",
       "ospite": "Valladolid",
       "gol_casa": 1,
       "gol_ospite": 3,
       "in_porta_casa": 9,
       "in_porta_ospite": 3
-     },
-     {
-      "data": "2026-12-20",
-      "casa": "Castellon",
-      "ospite": "Granada",
-      "gol_casa": 1,
-      "gol_ospite": 0,
-      "in_porta_casa": 1,
-      "in_porta_ospite": 7
      },
      {
       "data": "2026-12-20",
@@ -11814,6 +11805,15 @@
      },
      {
       "data": "2026-12-20",
+      "casa": "Andorra",
+      "ospite": "Cadiz",
+      "gol_casa": 1,
+      "gol_ospite": 0,
+      "in_porta_casa": 4,
+      "in_porta_ospite": 1
+     },
+     {
+      "data": "2026-12-20",
       "casa": "Sp Gijon",
       "ospite": "Leganes",
       "gol_casa": 3,
@@ -11823,12 +11823,12 @@
      },
      {
       "data": "2026-12-20",
-      "casa": "Andorra",
-      "ospite": "Cadiz",
+      "casa": "Castellon",
+      "ospite": "Granada",
       "gol_casa": 1,
       "gol_ospite": 0,
-      "in_porta_casa": 4,
-      "in_porta_ospite": 1
+      "in_porta_casa": 1,
+      "in_porta_ospite": 7
      },
      {
       "data": "2026-12-21",
@@ -12611,15 +12611,6 @@
      },
      {
       "data": "2026-12-19",
-      "casa": "Bochum",
-      "ospite": "Magdeburg",
-      "gol_casa": 2,
-      "gol_ospite": 3,
-      "in_porta_casa": 3,
-      "in_porta_ospite": 10
-     },
-     {
-      "data": "2026-12-19",
       "casa": "St Pauli",
       "ospite": "Hertha",
       "gol_casa": 1,
@@ -12635,6 +12626,15 @@
       "gol_ospite": 1,
       "in_porta_casa": 8,
       "in_porta_ospite": 4
+     },
+     {
+      "data": "2026-12-19",
+      "casa": "Bochum",
+      "ospite": "Magdeburg",
+      "gol_casa": 2,
+      "gol_ospite": 3,
+      "in_porta_casa": 3,
+      "in_porta_ospite": 10
      },
      {
       "data": "2026-12-20",
@@ -13984,26 +13984,8 @@
       "ospite": "Raith Rvs",
       "gol_casa": 1,
       "gol_ospite": 1,
-      "in_porta_casa": 0,
-      "in_porta_ospite": 0
-     },
-     {
-      "data": "2026-12-19",
-      "casa": "Stenhousemuir",
-      "ospite": "Inverness C",
-      "gol_casa": 2,
-      "gol_ospite": 1,
-      "in_porta_casa": 0,
-      "in_porta_ospite": 0
-     },
-     {
-      "data": "2026-12-19",
-      "casa": "Partick",
-      "ospite": "Ayr",
-      "gol_casa": 2,
-      "gol_ospite": 1,
-      "in_porta_casa": 0,
-      "in_porta_ospite": 0
+      "in_porta_casa": 1,
+      "in_porta_ospite": 4
      },
      {
       "data": "2026-12-19",
@@ -14011,8 +13993,8 @@
       "ospite": "Dunfermline",
       "gol_casa": 0,
       "gol_ospite": 2,
-      "in_porta_casa": 0,
-      "in_porta_ospite": 0
+      "in_porta_casa": 2,
+      "in_porta_ospite": 5
      },
      {
       "data": "2026-12-19",
@@ -14020,8 +14002,26 @@
       "ospite": "Arbroath",
       "gol_casa": 0,
       "gol_ospite": 1,
-      "in_porta_casa": 0,
-      "in_porta_ospite": 0
+      "in_porta_casa": 3,
+      "in_porta_ospite": 4
+     },
+     {
+      "data": "2026-12-19",
+      "casa": "Partick",
+      "ospite": "Ayr",
+      "gol_casa": 2,
+      "gol_ospite": 1,
+      "in_porta_casa": 6,
+      "in_porta_ospite": 2
+     },
+     {
+      "data": "2026-12-19",
+      "casa": "Stenhousemuir",
+      "ospite": "Inverness C",
+      "gol_casa": 2,
+      "gol_ospite": 1,
+      "in_porta_casa": 2,
+      "in_porta_ospite": 1
      }
     ]
    },
@@ -14384,6 +14384,57 @@
    }
   ],
   "league-one-scozia": [
+   {
+    "giornata": 19,
+    "stagione_scorsa": false,
+    "partite": [
+     {
+      "data": "2026-12-19",
+      "casa": "Airdrie Utd",
+      "ospite": "Ross County",
+      "gol_casa": 0,
+      "gol_ospite": 1,
+      "in_porta_casa": 1,
+      "in_porta_ospite": 3
+     },
+     {
+      "data": "2026-12-19",
+      "casa": "East Fife",
+      "ospite": "Cove Rangers",
+      "gol_casa": 0,
+      "gol_ospite": 4,
+      "in_porta_casa": 1,
+      "in_porta_ospite": 5
+     },
+     {
+      "data": "2026-12-19",
+      "casa": "Hamilton",
+      "ospite": "Alloa",
+      "gol_casa": 3,
+      "gol_ospite": 0,
+      "in_porta_casa": 6,
+      "in_porta_ospite": 1
+     },
+     {
+      "data": "2026-12-19",
+      "casa": "Montrose",
+      "ospite": "East Kilbride",
+      "gol_casa": 0,
+      "gol_ospite": 6,
+      "in_porta_casa": 0,
+      "in_porta_ospite": 17
+     },
+     {
+      "data": "2026-12-19",
+      "casa": "Queen of Sth",
+      "ospite": "Peterhead",
+      "gol_casa": 1,
+      "gol_ospite": 4,
+      "in_porta_casa": 2,
+      "in_porta_ospite": 5
+     }
+    ]
+   },
    {
     "giornata": 18,
     "stagione_scorsa": false,
@@ -14749,60 +14800,60 @@
       "in_porta_ospite": 3
      }
     ]
-   },
-   {
-    "giornata": 11,
-    "stagione_scorsa": false,
-    "partite": [
-     {
-      "data": "2026-10-17",
-      "casa": "East Fife",
-      "ospite": "Alloa",
-      "gol_casa": 0,
-      "gol_ospite": 3,
-      "in_porta_casa": 1,
-      "in_porta_ospite": 9
-     },
-     {
-      "data": "2026-10-17",
-      "casa": "East Kilbride",
-      "ospite": "Montrose",
-      "gol_casa": 1,
-      "gol_ospite": 1,
-      "in_porta_casa": 2,
-      "in_porta_ospite": 4
-     },
-     {
-      "data": "2026-10-17",
-      "casa": "Peterhead",
-      "ospite": "Cove Rangers",
-      "gol_casa": 2,
-      "gol_ospite": 0,
-      "in_porta_casa": 7,
-      "in_porta_ospite": 0
-     },
-     {
-      "data": "2026-10-17",
-      "casa": "Queen of Sth",
-      "ospite": "Ross County",
-      "gol_casa": 1,
-      "gol_ospite": 7,
-      "in_porta_casa": 3,
-      "in_porta_ospite": 18
-     },
-     {
-      "data": "2026-10-17",
-      "casa": "Airdrie Utd",
-      "ospite": "Hamilton",
-      "gol_casa": 1,
-      "gol_ospite": 2,
-      "in_porta_casa": 2,
-      "in_porta_ospite": 3
-     }
-    ]
    }
   ],
   "league-two-scozia": [
+   {
+    "giornata": 18,
+    "stagione_scorsa": false,
+    "partite": [
+     {
+      "data": "2026-12-19",
+      "casa": "Edinburgh City",
+      "ospite": "Stranraer",
+      "gol_casa": 0,
+      "gol_ospite": 3,
+      "in_porta_casa": 4,
+      "in_porta_ospite": 5
+     },
+     {
+      "data": "2026-12-19",
+      "casa": "Elgin",
+      "ospite": "Spartans",
+      "gol_casa": 3,
+      "gol_ospite": 3,
+      "in_porta_casa": 7,
+      "in_porta_ospite": 6
+     },
+     {
+      "data": "2026-12-19",
+      "casa": "Forfar",
+      "ospite": "Dumbarton",
+      "gol_casa": 1,
+      "gol_ospite": 3,
+      "in_porta_casa": 3,
+      "in_porta_ospite": 9
+     },
+     {
+      "data": "2026-12-19",
+      "casa": "Kelty Hearts",
+      "ospite": "Clyde",
+      "gol_casa": 0,
+      "gol_ospite": 5,
+      "in_porta_casa": 2,
+      "in_porta_ospite": 7
+     },
+     {
+      "data": "2026-12-19",
+      "casa": "Stirling",
+      "ospite": "Annan Athletic",
+      "gol_casa": 2,
+      "gol_ospite": 3,
+      "in_porta_casa": 3,
+      "in_porta_ospite": 6
+     }
+    ]
+   },
    {
     "giornata": 17,
     "stagione_scorsa": false,
@@ -15148,57 +15199,6 @@
       "gol_ospite": 2,
       "in_porta_casa": 5,
       "in_porta_ospite": 8
-     }
-    ]
-   },
-   {
-    "giornata": 10,
-    "stagione_scorsa": false,
-    "partite": [
-     {
-      "data": "2026-10-10",
-      "casa": "Annan Athletic",
-      "ospite": "Stranraer",
-      "gol_casa": 1,
-      "gol_ospite": 6,
-      "in_porta_casa": 2,
-      "in_porta_ospite": 6
-     },
-     {
-      "data": "2026-10-10",
-      "casa": "Clyde",
-      "ospite": "Dumbarton",
-      "gol_casa": 2,
-      "gol_ospite": 1,
-      "in_porta_casa": 5,
-      "in_porta_ospite": 2
-     },
-     {
-      "data": "2026-10-10",
-      "casa": "Edinburgh City",
-      "ospite": "Spartans",
-      "gol_casa": 1,
-      "gol_ospite": 3,
-      "in_porta_casa": 3,
-      "in_porta_ospite": 9
-     },
-     {
-      "data": "2026-10-10",
-      "casa": "Forfar",
-      "ospite": "Elgin",
-      "gol_casa": 1,
-      "gol_ospite": 2,
-      "in_porta_casa": 5,
-      "in_porta_ospite": 4
-     },
-     {
-      "data": "2026-10-10",
-      "casa": "Stirling",
-      "ospite": "Kelty Hearts",
-      "gol_casa": 2,
-      "gol_ospite": 1,
-      "in_porta_casa": 7,
-      "in_porta_ospite": 3
      }
     ]
    }
