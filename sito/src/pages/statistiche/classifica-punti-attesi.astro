@@ -7,7 +7,7 @@ import fra from "../../dati/fra_campionati.json";
 import classifiche from "../../dati/classifiche.json";
 import verifica from "../../dati/punti_attesi.json";
 import { lumacaSquadra } from "../../lib/indirizzi";
-import { num, ilp, chiaro } from "../../lib/testo";
+import { num, ilp, chiaro, alPosto, ilPosto } from "../../lib/testo";
 
 /* La classifica dei punti attesi dai tiri in porta, e la prova che serve a
    qualcosa. Tre fonti, tutte rigenerate ogni notte:
@@ -28,7 +28,7 @@ const perSlug = Object.fromEntries(leghe.map((c) => [c.slug, c]));
 const tab = classifiche.campionati as Record<string, any[]>;
 const MINIMO = 10;
 
-const posto = (n: number) => (n === 1 ? "in testa" : `al ${n}° posto`);
+const posto = alPosto;
 const segno = (x: number, d = 1) => `${x > 0.04 ? "+" : x < -0.04 ? "−" : ""}${num(Math.abs(x), d)}`;
 const migliaia = (n: number) => n.toLocaleString("it-IT");
 
@@ -122,8 +122,8 @@ const briciole = {
             {" "}{punti(fortunata)} punti{parziale(fortunata)}, secondo i tiri in porta ne avrebbe fatti
             {" "}{num(fortunata.punti_attesi, 1)}: sarebbe {posto(fortunata.posizione_attesa)}. All'opposto,
             {" "}<strong>{sfortunata.squadra}</strong>: {posto(sfortunata.posizione)} con {punti(sfortunata)} punti,
-            ma con i tiri da {num(sfortunata.punti_attesi, 1)} punti, che varrebbero il
-            {" "}{sfortunata.posizione_attesa}° posto.
+            ma con i tiri da {num(sfortunata.punti_attesi, 1)} punti, che varrebbero
+            {" "}{ilPosto(sfortunata.posizione_attesa)}.
           </p>
         )
       }

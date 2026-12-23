@@ -27,6 +27,7 @@ from engine import indirizzi
 from engine import minuti as minuti_dei_gol
 from engine import punti_attesi as verifica_attesi
 from engine import salvezza
+from engine import neopromosse
 from engine.dati import coppe
 from engine.classifica import calcola as calcola_classifica
 from engine.classifica import giornate, posizioni_attese
@@ -1246,6 +1247,21 @@ def main() -> int:
         })
     except Exception as errore:
         print(f"  ! quota salvezza: {errore!r}")
+
+    # Le neopromosse, in tutti i campionati: chi sale e chi torna subito giu',
+    # dalla presenza delle squadre nelle stagioni dei CSV, fino a quella in corso.
+    try:
+        anni = stagioni(2015, INIZIO_STAGIONE.year + 1)
+        per_campionato = {}
+        for c in CAMPIONATI:
+            file = [(f"20{s[:2]}/{s[2:]}", GREZZI / f"{c.slug}-{s}.csv") for s in anni]
+            per_campionato[c.slug] = [(nome, leggi(f, c.slug) if f.exists() else None) for nome, f in file]
+        scrivi("neopromosse.json", {
+            "generato_il": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+            **neopromosse.per_il_sito(per_campionato),
+        })
+    except Exception as errore:
+        print(f"  ! neopromosse: {errore!r}")
 
     # Le coppe sono un di piu': un guasto qui non deve fermare i campionati. Se
     # ESPN e' giu', `coppe` costruisce dall'archivio; se va storto qualcos'altro

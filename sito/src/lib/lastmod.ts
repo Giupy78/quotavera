@@ -115,6 +115,7 @@ export function mappaLastmod(): Map<string, string> {
   segna('/statistiche/squadre-che-non-prendono-gol/', GENERATO);
   segna('/statistiche/classifica-punti-attesi/', GENERATO);
   segna('/statistiche/quota-salvezza-serie-a/', GENERATO);
+  segna('/statistiche/neopromosse/', GENERATO);
 
   // Il blog esce con i dati del giorno.
   segna('/blog/', ARTICOLI);

@@ -1,0 +1,346 @@
+---
+import Base from "../../layouts/Base.astro";
+import Bandiera from "../../components/Bandiera.astro";
+import AltriArticoli from "../../components/AltriArticoli.astro";
+import Aggiornato from "../../components/Aggiornato.astro";
+import neopromosse from "../../dati/neopromosse.json";
+import fra from "../../dati/fra_campionati.json";
+import classifiche from "../../dati/classifiche.json";
+import { lumacaSquadra } from "../../lib/indirizzi";
+import { num, pct, ilp, chiaro, nella, alPosto } from "../../lib/testo";
+
+/* Le neopromosse: quante si salvano al primo anno. Tre fonti, rigenerate ogni
+   notte:
+
+   - `neopromosse.json`: le stagioni concluse dal 2016/17, da
+     `engine/neopromosse.py`. Neopromossa = non c'era la stagione prima;
+     retrocessa subito = non c'e' piu' la stagione dopo;
+   - `classifiche.json`: dove sono oggi le neopromosse della stagione in corso;
+   - `fra_campionati.json`: nomi e bandiere dei campionati.
+
+   Le posizioni si scrivono "al 6° posto" e i nomi delle squadre senza articolo
+   (README). */
+
+const V = neopromosse as any;
+const perSlug = Object.fromEntries((fra.campionati as any[]).map((c) => [c.slug, c]));
+const tab = classifiche.campionati as Record<string, any[]>;
+const R = V.racconto ?? {};
+const ha = Array.isArray(R.elenco) && R.elenco.length > 0;
+const confronto = (V.campionati as any[]).filter((c) => perSlug[c.slug]);
+const A = confronto.find((c) => c.slug === "serie-a");
+const posA = A ? confronto.indexOf(A) : -1;
+const peggio = posA > 0 ? confronto.slice(0, posA) : [];
+const grandi = ["laliga", "bundesliga", "ligue-1"]
+  .map((s) => confronto.find((c) => c.slug === s))
+  .filter(Boolean) as any[];
+
+const PAROLE = ["", "una", "due", "tre", "quattro", "cinque", "sei", "sette", "otto", "nove", "dieci"];
+/* 15 su 30 -> "una neopromossa su due torna"; altrimenti "15 neopromosse su 32 sono tornate". */
+const tonda = (k: number, n: number) => k > 0 && Number.isInteger(n / k) && n / k <= 10;
+const fraseA = (k: number, n: number) =>
+  tonda(k, n)
+    ? `una neopromossa su ${PAROLE[n / k]} torna subito in Serie B`
+    : `${k} neopromosse su ${n} sono tornate subito in Serie B`;
+const gli = (n: number) => String(n).startsWith("8") || n === 11;
+const elenco = (v: string[]) =>
+  v.length > 1
+    ? `${v.slice(0, -1).join(", ")} ${/^[Ee]/.test(v[v.length - 1]) ? "ed" : "e"} ${v[v.length - 1]}`
+    : v.join("");
+const nome = (slug: string) => chiaro(perSlug[slug]?.nome ?? slug);
+const posto = alPosto;
+const chiNel = (r: any) => `${r.squadra} nel ${r.stagione}`;
+const inStagioni = (n: number) => `in ${PAROLE[n] ?? n} ${n === 1 ? "stagione" : "stagioni"}`;
+/* Quante stagioni con le neopromosse tutte salve e tutte retrocesse, in una frase. */
+const tutteONessuna = (c: any) =>
+  c.nessuna_giu === 0 && c.tutte_giu === 0
+    ? "è tornata giù ogni anno almeno una neopromossa, ma mai tutte"
+    : [
+        c.tutte_giu > 0 ? `${inStagioni(c.tutte_giu)} sono retrocesse tutte` : "",
+        c.nessuna_giu > 0 ? `${c.tutte_giu > 0 ? "in altre" : "in"} ${PAROLE[c.nessuna_giu] ?? c.nessuna_giu} si sono salvate tutte` : "",
+      ].filter(Boolean).join(", e ");
+
+/* Le neopromosse di quest'anno, con la loro riga di classifica. */
+const oggi = (slug: string) => {
+  const righe = tab[slug] ?? [];
+  return ((V.in_corso?.[slug] ?? []) as string[])
+    .map((s) => righe.find((r) => r.squadra === s))
+    .filter(Boolean)
+    .sort((a: any, b: any) => a.posizione - b.posizione)
+    .map((r: any) => ({ ...r, href: `/calcio/${slug}/squadra/${lumacaSquadra(r.squadra)}/` }));
+};
+const oggiA = oggi("serie-a");
+const N = (tab["serie-a"] ?? []).length ? Math.min(...tab["serie-a"].map((r) => r.giocate)) : 0;
+const D = ha && N >= 1 && N <= R.dopo.length ? R.dopo[N - 1] : null;
+
+const perStagione = ha
+  ? [...new Set(R.elenco.map((e: any) => e.stagione))].map((s) => ({
+      stagione: s,
+      salve: R.elenco.filter((e: any) => e.stagione === s && !e.retrocessa),
+      giu: R.elenco.filter((e: any) => e.stagione === s && e.retrocessa),
+    }))
+  : [];
+
+const titolo = "Neopromosse: quante si salvano al primo anno, in Serie A e in Europa";
+const descrizione = A
+  ? `In Serie A ${A.retrocesse} neopromosse su ${A.neopromosse} sono tornate subito in Serie B ` +
+    `nelle ultime ${A.stagioni} stagioni. Il confronto con Premier League, LaLiga, Bundesliga e ` +
+    `gli altri campionati, e dove sono le neopromosse di quest'anno.`
+  : "Quante neopromosse si salvano al primo anno, in Serie A e in Europa.";
+
+const canonico = new URL("/statistiche/neopromosse/", Astro.site).href;
+const datiStrutturati = {
+  "@context": "https://schema.org",
+  "@type": "Article",
+  headline: titolo,
+  description: descrizione,
+  datePublished: "2026-12-22",
+  dateModified: V.generato_il,
+  inLanguage: "it-IT",
+  image: new URL("/sociale.png", Astro.site).href,
+  mainEntityOfPage: canonico,
+  author: { "@type": "Organization", name: "Quota Vera", url: new URL("/", Astro.site).href },
+  publisher: { "@type": "Organization", name: "Quota Vera", url: new URL("/", Astro.site).href },
+};
+const briciole = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    { "@type": "ListItem", position: 1, name: "Quota Vera", item: new URL("/", Astro.site).href },
+    { "@type": "ListItem", position: 2, name: "Statistiche fra campionati", item: new URL("/statistiche/", Astro.site).href },
+    { "@type": "ListItem", position: 3, name: "Neopromosse" },
+  ],
+};
+---
+
+<Base titolo="Neopromosse in Serie A: quante si salvano al primo anno" descrizione={descrizione}>
+  <script type="application/ld+json" set:html={JSON.stringify(datiStrutturati)} />
+  <script type="application/ld+json" set:html={JSON.stringify(briciole)} />
+
+  <article>
+    <p class="occhiello">
+      <a href="/statistiche/" style="color:inherit">Statistiche fra campionati</a> · <Aggiornato />
+    </p>
+    <div class="hd">
+      <h1>{titolo}</h1>
+    </div>
+
+    {
+      A && (
+        <div class="prosa">
+          <p>
+            <strong>In Serie A {fraseA(A.retrocesse, A.neopromosse)}</strong>
+            {tonda(A.retrocesse, A.neopromosse) ? `: ${A.retrocesse} su ${A.neopromosse}` : ""} nelle ultime
+            {" "}{A.stagioni} stagioni, dal {V.stagioni[0]} al {V.stagioni[1]}.
+            {posA === 0 ? (
+              <> Fra {gli(confronto.length) ? "gli" : "i"} {confronto.length} campionati europei che abbiamo messo a confronto, nessuno fa peggio.</>
+            ) : (
+              <>
+                {" "}Fra {gli(confronto.length) ? "gli" : "i"} {confronto.length} campionati europei che abbiamo messo a confronto
+                {peggio.length === 1 ? ", solo " : ", "}
+                {nella(nome(peggio[0].slug))}{nome(peggio[0].slug)}
+                {peggio.length > 1 ? ` e in altri ${peggio.length - 1}` : ""} va peggio
+                ({peggio[0].retrocesse} su {peggio[0].neopromosse}).
+              </>
+            )}
+            {grandi.length > 0 && (
+              <>
+                {" "}{grandi.every((c) => c.quota < A.quota) ? "Negli altri grandi campionati sono molte meno: in" : "In"}
+                {" "}{grandi.map((c) => `${nome(c.slug)} ${ilp(c.quota)}`).join(", in ").replace(/, in ([^,]*)$/, " e in $1")}.
+              </>
+            )}
+          </p>
+          <p>
+            In Serie A, in queste {A.stagioni} stagioni, {tutteONessuna(A)}.
+            {(() => {
+              const pl = confronto.find((c) => c.slug === "premier-league");
+              return pl && (pl.tutte_giu > 0 || pl.nessuna_giu > 0) ? (
+                <> In Premier League invece {tutteONessuna(pl)}.</>
+              ) : null;
+            })()}
+            {ha && R.media_salve != null && R.media_retrocesse != null && (
+              <>
+                {" "}Le neopromosse di Serie A che si sono salvate hanno chiuso in media con
+                {" "}{num(R.media_salve, 1)} punti, quelle retrocesse con {num(R.media_retrocesse, 1)}.
+              </>
+            )}
+          </p>
+        </div>
+      )
+    }
+
+    {
+      oggiA.length > 0 && (
+        <>
+          <h2 class="sotto-titolo">Le neopromosse di quest'anno in Serie A</h2>
+          <div class="prosa">
+            <p>
+              {oggiA.map((r: any, i: number) => (
+                <>
+                  {i > 0 && (i === oggiA.length - 1 ? " e " : ", ")}
+                  <a href={r.href}>{r.squadra}</a> {i === 0 ? "è " : ""}{posto(r.posizione)} con {r.punti} punti
+                </>
+              ))}
+              .
+              {D && (
+                <>
+                  {" "}Dopo {N} giornate le neopromosse delle ultime stagioni avevano in media {num(D.media, 1)}
+                  {" "}punti: {num(D.media_salve, 1)} quelle che poi si sono salvate,
+                  {" "}{num(D.media_retrocesse, 1)} quelle poi retrocesse.
+                </>
+              )}
+            </p>
+            {ha && (
+              <p>
+                La neopromossa con più punti delle ultime {A?.stagioni} stagioni:
+                {" "}{elenco(R.migliori.map((r: any) => `${chiNel(r)}, ${posto(r.posizione)}`))} con
+                {" "}{R.migliori[0].punti}. Quella con meno: {elenco(R.peggiori.map(chiNel))}, con
+                {" "}{R.peggiori[0].punti}.
+              </p>
+            )}
+          </div>
+        </>
+      )
+    }
+
+    {
+      perStagione.length > 0 && (
+        <>
+          <h2 class="sotto-titolo">Tutte le neopromosse di Serie A, stagione per stagione</h2>
+          <p class="nota">Posizione e punti a fine campionato.</p>
+          <div class="scorri">
+            <table class="dati">
+              <thead>
+                <tr>
+                  <th>Stagione</th>
+                  <th>Salve</th>
+                  <th>Tornate in Serie B</th>
+                </tr>
+              </thead>
+              <tbody>
+                {perStagione.map((s) => (
+                  <tr>
+                    <td class="mono">{s.stagione}</td>
+                    {[s.salve, s.giu].map((v: any[]) => (
+                      <td>
+                        {v.length === 0
+                          ? "—"
+                          : v.map((e: any, i: number) => (
+                              <>
+                                {i > 0 && ", "}
+                                {e.squadra} <small>{e.posizione}° · {e.punti}</small>
+                              </>
+                            ))}
+                      </td>
+                    ))}
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </>
+      )
+    }
+
+    {
+      confronto.length > 0 && (
+        <>
+          <h2 class="sotto-titolo">In Europa: dove le neopromosse tornano giù</h2>
+          <p class="nota">
+            Le neopromosse dal {V.stagioni[0]} al {V.stagioni[1]} nei campionati con almeno cinque
+            stagioni di dati, e quante sono retrocesse al primo anno. Nell'ultima colonna, dove sono
+            le neopromosse di quest'anno.
+          </p>
+          <div class="scorri">
+            <table class="dati">
+              <thead>
+                <tr>
+                  <th>Campionato</th>
+                  <th class="num">Neopromosse</th>
+                  <th class="num">Tornate giù subito</th>
+                  <th class="num">%</th>
+                  <th>Quest'anno, oggi</th>
+                </tr>
+              </thead>
+              <tbody>
+                {confronto.map((c) => (
+                  <tr class:list={{ ita: c.slug === "serie-a" }}>
+                    <td>
+                      <Bandiera e={perSlug[c.slug].bandiera} /> <a href={`/calcio/${c.slug}/`}>{nome(c.slug)}</a>
+                    </td>
+                    <td class="num mono">{c.neopromosse}</td>
+                    <td class="num mono">{c.retrocesse}</td>
+                    <td class="num mono">{pct(c.quota)}</td>
+                    <td class="oggi">
+                      {oggi(c.slug).map((r: any, i: number) => (
+                        <>
+                          {i > 0 && ", "}
+                          <a href={r.href}>{r.squadra}</a> <small>{r.posizione}°</small>
+                        </>
+                      ))}
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </>
+      )
+    }
+
+    <h2 class="sotto-titolo">Come sono fatti questi numeri</h2>
+    <div class="prosa piccola">
+      <p>
+        I risultati vengono da football-data.co.uk. Neopromossa è la squadra che la stagione prima
+        non era nel campionato; retrocessa subito è quella che la stagione dopo non c'è più. Così
+        spareggi, playoff e ripescaggi contano come sono andati davvero; una squadra esclusa o fallita
+        conta però come retrocessa. Dove il campionato ha cambiato numero di squadre, in una stagione
+        le retrocessioni possono essere state più o meno del solito.
+      </p>
+      <p>
+        I punti sono ricalcolati dai risultati, senza eventuali penalizzazioni, e a pari punti la
+        posizione è la più alta, tranne fra salve e retrocesse. Le seconde divisioni restano fuori
+        dal confronto finché non avranno abbastanza stagioni. I numeri si aggiornano ogni notte.
+      </p>
+      <p>
+        Sono statistiche, non pronostici: dicono com'è andata, non come andrà. Quanti punti servono
+        per salvarsi lo racconta l'articolo sulla
+        {" "}<a href="/statistiche/quota-salvezza-serie-a/">quota salvezza in Serie A</a>.
+      </p>
+    </div>
+
+    <AltriArticoli qui="/statistiche/neopromosse/" />
+  </article>
+</Base>
+
+<style>
+  .sotto-titolo {
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    margin: 38px 0 4px;
+  }
+  .nota {
+    font-size: 12.5px;
+    color: var(--ink-3);
+    line-height: 1.5;
+    margin: 0 0 6px;
+    max-width: 62ch;
+  }
+  .prosa {
+    margin-top: 6px;
+  }
+  .prosa.piccola {
+    font-size: 15px;
+    color: var(--ink-2);
+  }
+  tr.ita td {
+    font-weight: 600;
+  }
+  td small {
+    color: var(--ink-3);
+    font-weight: 400;
+  }
+  td.oggi {
+    font-weight: 400;
+  }
+</style>

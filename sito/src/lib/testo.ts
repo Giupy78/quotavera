@@ -56,6 +56,14 @@ const QUALIFICA: Record<string, string> = {
 /** "Super League" -> "Super League greca", dentro una frase. */
 export const chiaro = (nome: string) => QUALIFICA[nome] ?? nome;
 
+/** "in testa", "al 6° posto", "all'8° posto", "all'11° posto": la posizione
+ *  senza dire "sesta" o "sesto", che dipende dal genere della squadra. */
+export const alPosto = (n: number) =>
+  n === 1 ? 'in testa' : `${n === 8 || n === 11 ? "all'" : 'al '}${n}° posto`;
+
+/** "il 9° posto", "l'8° posto", "l'11° posto". */
+export const ilPosto = (n: number) => `${n === 8 || n === 11 ? "l'" : 'il '}${n}° posto`;
+
 /** L'articolo davanti a un punteggio: "l'1-1", "lo 0-0", "il 2-1", "l'8-0". */
 export const ilRisultato = (s: string) =>
   s.startsWith('0') ? 'lo ' : /^(1|8|11)-/.test(s) ? "l'" : 'il ';

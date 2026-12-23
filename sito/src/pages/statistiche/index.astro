@@ -6,7 +6,8 @@ import marcatori from "../../dati/marcatori.json";
 import classifiche from "../../dati/classifiche.json";
 import verificaAttesi from "../../dati/punti_attesi.json";
 import salvezza from "../../dati/salvezza.json";
-import { num, pct, art, nella, ilRisultato, ilp, chiaro } from "../../lib/testo";
+import neopromosse from "../../dati/neopromosse.json";
+import { num, pct, art, nella, ilRisultato, ilp, chiaro, alPosto } from "../../lib/testo";
 
 /* L'indice degli articoli con i dati. La sezione esiste anche perche'
    l'indirizzo di ogni articolo la nomina, e chi accorcia l'URL deve trovare
@@ -39,6 +40,10 @@ const vinceSenzaSubire = (() => {
 const VA = verificaAttesi as any;
 /* Quota salvezza: la media dell'ultima salva e i punti del 17° posto di oggi. */
 const VS = salvezza as any;
+/* Neopromosse: la quota della Serie A e i campionati che fanno peggio. */
+const VN = neopromosse as any;
+const neoA = (VN.campionati ?? []).find((c: any) => c.slug === "serie-a");
+const neoPeggio = neoA ? (VN.campionati as any[]).slice(0, (VN.campionati as any[]).indexOf(neoA)) : [];
 const tabA = ((classifiche.campionati as Record<string, any[]>)["serie-a"] ?? []) as any[];
 const al17 = tabA.find((r) => r.posizione === 17);
 const giornateA = tabA.length ? Math.min(...tabA.map((r) => r.giocate)) : 0;
@@ -46,7 +51,7 @@ const sopraTiri = ((classifiche.campionati as Record<string, any[]>)["serie-a"] 
   .filter((r) => typeof r.con_statistiche === "number" && r.con_statistiche >= 10)
   .sort((a, b) => (b.punti_con_statistiche - b.punti_attesi) / b.con_statistiche -
                   (a.punti_con_statistiche - a.punti_attesi) / a.con_statistiche)[0];
-const postoDi = (n: number) => (n === 1 ? "in testa" : `al ${n}° posto`);
+const postoDi = alPosto;
 const elencoNomi = (v: string[]) => (v.length > 1 ? `${v.slice(0, -1).join(", ")} e ${v[v.length - 1]}` : v.join(""));
 const primoCampo = [...righe].sort((a, b) => b.totale.vantaggio - a.totale.vantaggio)[0];
 
@@ -189,12 +194,25 @@ const articoli = [
             : ""),
       }]
     : []),
+  ...(neoA
+    ? [{
+        href: "/statistiche/neopromosse/",
+        titolo: "Neopromosse: quante si salvano al primo anno",
+        sintesi:
+          `In Serie A ${neoA.retrocesse} neopromosse su ${neoA.neopromosse} sono tornate subito giù in ${neoA.stagioni} stagioni` +
+          (neoPeggio.length === 0
+            ? ": nessun campionato fa peggio."
+            : neoPeggio.length === 1
+              ? `; fa peggio solo ${art(righe.find((r) => r.slug === neoPeggio[0].slug)?.nome ?? "")}${righe.find((r) => r.slug === neoPeggio[0].slug)?.nome ?? ""}.`
+              : "."),
+      }]
+    : []),
 ];
 ---
 
 <Base
   titolo="Statistiche fra campionati europei"
-  descrizione="Ventidue campionati europei messi a confronto: gol, fattore campo, rimonte, risultati più frequenti, cartellini, calci d'angolo, minuti dei gol, capocannonieri, migliori attacchi e difese, pareggi, porte inviolate, punti attesi, quota salvezza. Aggiornati ogni notte."
+  descrizione="Ventidue campionati europei messi a confronto: gol, fattore campo, rimonte, risultati più frequenti, cartellini, calci d'angolo, minuti dei gol, capocannonieri, migliori attacchi e difese, pareggi, porte inviolate, punti attesi, quota salvezza, neopromosse. Aggiornati ogni notte."
 >
   <section>
     <div class="hd">
