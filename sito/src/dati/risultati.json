@@ -14305,42 +14305,6 @@
      },
      {
       "data": "2026-12-22",
-      "casa": "Sp Lisbon",
-      "ospite": "Estoril",
-      "gol_casa": 3,
-      "gol_ospite": 1,
-      "in_porta_casa": 7,
-      "in_porta_ospite": 4,
-      "casa_espn": "Sporting CP",
-      "gol": [
-       {
-        "minuto": "36'",
-        "marcatore": "Yanis Begraoui",
-        "squadra": "Estoril",
-        "tipo": "Goal"
-       },
-       {
-        "minuto": "49'",
-        "marcatore": "Rodrigo Zalazar",
-        "squadra": "Sporting CP",
-        "tipo": "Goal"
-       },
-       {
-        "minuto": "62'",
-        "marcatore": "Luis Guilherme",
-        "squadra": "Sporting CP",
-        "tipo": "Goal"
-       },
-       {
-        "minuto": "75'",
-        "marcatore": "Fotis Ioannidis",
-        "squadra": "Sporting CP",
-        "tipo": "Goal - Header"
-       }
-      ]
-     },
-     {
-      "data": "2026-12-22",
       "casa": "Sp Braga",
       "ospite": "Academico Viseu",
       "gol_casa": 3,
@@ -14378,6 +14342,42 @@
         "marcatore": "Ricardo Horta",
         "squadra": "Braga",
         "tipo": "Penalty - Scored"
+       }
+      ]
+     },
+     {
+      "data": "2026-12-22",
+      "casa": "Sp Lisbon",
+      "ospite": "Estoril",
+      "gol_casa": 3,
+      "gol_ospite": 1,
+      "in_porta_casa": 7,
+      "in_porta_ospite": 4,
+      "casa_espn": "Sporting CP",
+      "gol": [
+       {
+        "minuto": "36'",
+        "marcatore": "Yanis Begraoui",
+        "squadra": "Estoril",
+        "tipo": "Goal"
+       },
+       {
+        "minuto": "49'",
+        "marcatore": "Rodrigo Zalazar",
+        "squadra": "Sporting CP",
+        "tipo": "Goal"
+       },
+       {
+        "minuto": "62'",
+        "marcatore": "Luis Guilherme",
+        "squadra": "Sporting CP",
+        "tipo": "Goal"
+       },
+       {
+        "minuto": "75'",
+        "marcatore": "Fotis Ioannidis",
+        "squadra": "Sporting CP",
+        "tipo": "Goal - Header"
        }
       ]
      }
@@ -44327,8 +44327,8 @@
       "ospite": "Inverness C",
       "gol_casa": 0,
       "gol_ospite": 1,
-      "in_porta_casa": 0,
-      "in_porta_ospite": 0,
+      "in_porta_casa": 1,
+      "in_porta_ospite": 3,
       "casa_espn": "Arbroath",
       "gol": [
        {
@@ -44477,8 +44477,8 @@
       "ospite": "Morton",
       "gol_casa": 1,
       "gol_ospite": 0,
-      "in_porta_casa": 0,
-      "in_porta_ospite": 0,
+      "in_porta_casa": 6,
+      "in_porta_ospite": 1,
       "casa_espn": "Ayr United",
       "gol": [
        {
@@ -45476,6 +45476,34 @@
   ],
   "league-one-scozia": [
    {
+    "giornata": 20,
+    "stagione_scorsa": false,
+    "partite": [
+     {
+      "data": "2026-12-23",
+      "casa": "Alloa",
+      "ospite": "East Fife",
+      "gol_casa": 0,
+      "gol_ospite": 1,
+      "in_porta_casa": 1,
+      "in_porta_ospite": 2,
+      "casa_espn": null,
+      "gol": []
+     },
+     {
+      "data": "2026-12-23",
+      "casa": "Ross County",
+      "ospite": "Montrose",
+      "gol_casa": 0,
+      "gol_ospite": 0,
+      "in_porta_casa": 3,
+      "in_porta_ospite": 0,
+      "casa_espn": null,
+      "gol": []
+     }
+    ]
+   },
+   {
     "giornata": 19,
     "stagione_scorsa": false,
     "partite": [
@@ -45912,70 +45940,37 @@
       "gol": []
      }
     ]
-   },
+   }
+  ],
+  "league-two-scozia": [
    {
-    "giornata": 12,
+    "giornata": 19,
     "stagione_scorsa": false,
     "partite": [
      {
-      "data": "2026-10-24",
-      "casa": "Alloa",
-      "ospite": "Queen of Sth",
+      "data": "2026-12-23",
+      "casa": "Elgin",
+      "ospite": "Forfar",
       "gol_casa": 0,
-      "gol_ospite": 1,
+      "gol_ospite": 4,
       "in_porta_casa": 3,
-      "in_porta_ospite": 3,
+      "in_porta_ospite": 5,
       "casa_espn": null,
       "gol": []
      },
      {
-      "data": "2026-10-24",
-      "casa": "Hamilton",
-      "ospite": "East Fife",
+      "data": "2026-12-23",
+      "casa": "Stranraer",
+      "ospite": "Annan Athletic",
       "gol_casa": 2,
-      "gol_ospite": 1,
-      "in_porta_casa": 3,
-      "in_porta_ospite": 3,
-      "casa_espn": null,
-      "gol": []
-     },
-     {
-      "data": "2026-10-24",
-      "casa": "Montrose",
-      "ospite": "Peterhead",
-      "gol_casa": 3,
-      "gol_ospite": 0,
-      "in_porta_casa": 6,
-      "in_porta_ospite": 1,
-      "casa_espn": null,
-      "gol": []
-     },
-     {
-      "data": "2026-10-24",
-      "casa": "Ross County",
-      "ospite": "Airdrie Utd",
-      "gol_casa": 4,
-      "gol_ospite": 0,
-      "in_porta_casa": 7,
-      "in_porta_ospite": 0,
-      "casa_espn": null,
-      "gol": []
-     },
-     {
-      "data": "2026-10-27",
-      "casa": "Ross County",
-      "ospite": "Hamilton",
-      "gol_casa": 1,
-      "gol_ospite": 1,
-      "in_porta_casa": 4,
-      "in_porta_ospite": 3,
+      "gol_ospite": 4,
+      "in_porta_casa": 2,
+      "in_porta_ospite": 6,
       "casa_espn": null,
       "gol": []
      }
     ]
-   }
-  ],
-  "league-two-scozia": [
+   },
    {
     "giornata": 18,
     "stagione_scorsa": false,
@@ -46387,67 +46382,6 @@
       "gol_ospite": 0,
       "in_porta_casa": 2,
       "in_porta_ospite": 3,
-      "casa_espn": null,
-      "gol": []
-     }
-    ]
-   },
-   {
-    "giornata": 11,
-    "stagione_scorsa": false,
-    "partite": [
-     {
-      "data": "2026-10-17",
-      "casa": "Clyde",
-      "ospite": "Annan Athletic",
-      "gol_casa": 4,
-      "gol_ospite": 1,
-      "in_porta_casa": 7,
-      "in_porta_ospite": 3,
-      "casa_espn": null,
-      "gol": []
-     },
-     {
-      "data": "2026-10-17",
-      "casa": "Dumbarton",
-      "ospite": "Stirling",
-      "gol_casa": 1,
-      "gol_ospite": 1,
-      "in_porta_casa": 2,
-      "in_porta_ospite": 4,
-      "casa_espn": null,
-      "gol": []
-     },
-     {
-      "data": "2026-10-17",
-      "casa": "Elgin",
-      "ospite": "Edinburgh City",
-      "gol_casa": 0,
-      "gol_ospite": 0,
-      "in_porta_casa": 3,
-      "in_porta_ospite": 4,
-      "casa_espn": null,
-      "gol": []
-     },
-     {
-      "data": "2026-10-17",
-      "casa": "Kelty Hearts",
-      "ospite": "Forfar",
-      "gol_casa": 2,
-      "gol_ospite": 1,
-      "in_porta_casa": 4,
-      "in_porta_ospite": 7,
-      "casa_espn": null,
-      "gol": []
-     },
-     {
-      "data": "2026-10-17",
-      "casa": "Spartans",
-      "ospite": "Stranraer",
-      "gol_casa": 0,
-      "gol_ospite": 2,
-      "in_porta_casa": 5,
-      "in_porta_ospite": 8,
       "casa_espn": null,
       "gol": []
      }
