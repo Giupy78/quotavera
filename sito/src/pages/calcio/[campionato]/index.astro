@@ -14,6 +14,7 @@ import fra from "../../../dati/fra_campionati.json";
 import minuti from "../../../dati/minuti.json";
 import { lumacaSquadra } from "../../../lib/indirizzi";
 import { ilRisultato, ilNumero, ilp } from "../../../lib/testo";
+import { reti } from "../../../lib/reti";
 
 export function getStaticPaths() {
   const cal = calendario.campionati as Record<string, any[]>;
@@ -464,6 +465,7 @@ const squadreOrdinate = [...team].sort((a, b) => b.gol_fatti - a.gol_fatti);
             const controcorrente =
               scarto !== null &&
               ((vinceCasa && scarto <= -3) || (vinceOspite && scarto >= 3));
+            const chi = reti(r.gol, r.casa_espn, r.gol_casa, r.gol_ospite);
             return (
               <div class:list={["risultato", { controcorrente }]}>
                 <span class="quando mono">
@@ -479,6 +481,16 @@ const squadreOrdinate = [...team].sort((a, b) => b.gol_fatti - a.gol_fatti);
                     ? `${r.in_porta_casa}–${r.in_porta_ospite}`
                     : "—"}
                 </span>
+                {chi && (chi.casa.length > 0 || chi.ospite.length > 0) && (
+                  <>
+                    <span class="reti di-casa">
+                      {chi.casa.map((x) => <span>{x}</span>)}
+                    </span>
+                    <span class="reti di-fuori">
+                      {chi.ospite.map((x) => <span>{x}</span>)}
+                    </span>
+                  </>
+                )}
               </div>
             );
           })}
@@ -486,6 +498,8 @@ const squadreOrdinate = [...team].sort((a, b) => b.gol_fatti - a.gol_fatti);
         </div>
         ))}
         <p style="font-size:12.5px;color:var(--ink-3);margin-top:12px;line-height:1.5">
+          Sotto il punteggio, chi ha segnato e al minuto: (rig.) è un rigore, (aut.)
+          un autogol, messo dalla parte della squadra che ne ha approfittato.
           L'ultima colonna sono i tiri in porta. Le righe evidenziate sono quelle
           in cui ha vinto chi ne ha fatti almeno tre in meno. La giornata non è
           pubblicata dalla fonte: si deduce contando le partite già giocate da
@@ -1035,6 +1049,22 @@ const squadreOrdinate = [...team].sort((a, b) => b.gol_fatti - a.gol_fatti);
     font-size: 12px;
     color: var(--ink-3);
   }
+  /* I marcatori, sotto la squadra per cui contano: uno per riga. */
+  .risultato .reti {
+    grid-column: 2;
+    font-size: 12px;
+    line-height: 1.45;
+    color: var(--ink-2);
+    text-align: right;
+    margin-top: -6px;
+  }
+  .risultato .reti.di-fuori {
+    grid-column: 4;
+    text-align: left;
+  }
+  .risultato .reti > span {
+    display: block;
+  }
   @media (max-width: 640px) {
     .risultato {
       grid-template-columns: 46px 1fr 54px 1fr;
@@ -1042,6 +1072,16 @@ const squadreOrdinate = [...team].sort((a, b) => b.gol_fatti - a.gol_fatti);
     .risultato .tiri {
       grid-column: 2 / -1;
       text-align: left;
+      order: 1;
+    }
+    /* Sul telefono le colonne delle squadre sono strette: i marcatori si
+       prendono mezza riga ciascuno, e i tiri in porta scendono sotto. */
+    .risultato .reti {
+      grid-column: 1 / 3;
+      margin-top: 0;
+    }
+    .risultato .reti.di-fuori {
+      grid-column: 3 / -1;
     }
   }
 

@@ -1,9 +1,9 @@
 {
- "generato_il": "2026-12-23T18:40:50+00:00",
+ "generato_il": "2026-12-24T01:14:02+00:00",
  "dal": "2026-07-01",
  "tutti": {
-  "partite": 3192,
-  "gol": 9424,
+  "partite": 3193,
+  "gol": 9426,
   "gol_a_partita": 2.952,
   "fasce": [
    {
@@ -14,8 +14,8 @@
    },
    {
     "etichetta": "16'-30'",
-    "gol": 1317,
-    "quota": 0.1397,
+    "gol": 1318,
+    "quota": 0.1398,
     "recupero": false
    },
    {
@@ -33,13 +33,13 @@
    {
     "etichetta": "46'-60'",
     "gol": 1601,
-    "quota": 0.1699,
+    "quota": 0.1698,
     "recupero": false
    },
    {
     "etichetta": "61'-75'",
     "gol": 1518,
-    "quota": 0.1611,
+    "quota": 0.161,
     "recupero": false
    },
    {
@@ -50,20 +50,20 @@
    },
    {
     "etichetta": "recupero 2° tempo",
-    "gol": 581,
+    "gol": 582,
     "quota": 0.0617,
     "recupero": true
    }
   ],
   "primo_tempo": 0.4368,
   "secondo_tempo": 0.5632,
-  "recupero": 0.0865,
+  "recupero": 0.0866,
   "finale": 0.2323,
   "rigori": 0.0696,
   "autogol": 0.0327,
   "senza_gol": 0.0545,
   "primo_gol_medio": 29.8,
-  "primo_gol_entro_15": 0.3293
+  "primo_gol_entro_15": 0.3292
  },
  "campionati": [
   {
@@ -135,6 +135,74 @@
    "primo_gol_entro_15": 0.4206
   },
   {
+   "slug": "super-league-grecia",
+   "nome": "Super League",
+   "paese": "Grecia",
+   "bandiera": "🇬🇷",
+   "partite": 105,
+   "gol": 290,
+   "gol_a_partita": 2.762,
+   "fasce": [
+    {
+     "etichetta": "1'-15'",
+     "gol": 33,
+     "quota": 0.1138,
+     "recupero": false
+    },
+    {
+     "etichetta": "16'-30'",
+     "gol": 39,
+     "quota": 0.1345,
+     "recupero": false
+    },
+    {
+     "etichetta": "31'-45'",
+     "gol": 44,
+     "quota": 0.1517,
+     "recupero": false
+    },
+    {
+     "etichetta": "recupero 1° tempo",
+     "gol": 4,
+     "quota": 0.0138,
+     "recupero": true
+    },
+    {
+     "etichetta": "46'-60'",
+     "gol": 50,
+     "quota": 0.1724,
+     "recupero": false
+    },
+    {
+     "etichetta": "61'-75'",
+     "gol": 45,
+     "quota": 0.1552,
+     "recupero": false
+    },
+    {
+     "etichetta": "76'-90'",
+     "gol": 51,
+     "quota": 0.1759,
+     "recupero": false
+    },
+    {
+     "etichetta": "recupero 2° tempo",
+     "gol": 24,
+     "quota": 0.0828,
+     "recupero": true
+    }
+   ],
+   "primo_tempo": 0.4138,
+   "secondo_tempo": 0.5862,
+   "recupero": 0.0966,
+   "finale": 0.2586,
+   "rigori": 0.0828,
+   "autogol": 0.0207,
+   "senza_gol": 0.0667,
+   "primo_gol_medio": 31.6,
+   "primo_gol_entro_15": 0.2857
+  },
+  {
    "slug": "league-two",
    "nome": "League Two",
    "paese": "Inghilterra",
@@ -201,74 +269,6 @@
    "senza_gol": 0.0756,
    "primo_gol_medio": 31.5,
    "primo_gol_entro_15": 0.3277
-  },
-  {
-   "slug": "super-league-grecia",
-   "nome": "Super League",
-   "paese": "Grecia",
-   "bandiera": "🇬🇷",
-   "partite": 104,
-   "gol": 288,
-   "gol_a_partita": 2.769,
-   "fasce": [
-    {
-     "etichetta": "1'-15'",
-     "gol": 33,
-     "quota": 0.1146,
-     "recupero": false
-    },
-    {
-     "etichetta": "16'-30'",
-     "gol": 38,
-     "quota": 0.1319,
-     "recupero": false
-    },
-    {
-     "etichetta": "31'-45'",
-     "gol": 44,
-     "quota": 0.1528,
-     "recupero": false
-    },
-    {
-     "etichetta": "recupero 1° tempo",
-     "gol": 4,
-     "quota": 0.0139,
-     "recupero": true
-    },
-    {
-     "etichetta": "46'-60'",
-     "gol": 50,
-     "quota": 0.1736,
-     "recupero": false
-    },
-    {
-     "etichetta": "61'-75'",
-     "gol": 45,
-     "quota": 0.1562,
-     "recupero": false
-    },
-    {
-     "etichetta": "76'-90'",
-     "gol": 51,
-     "quota": 0.1771,
-     "recupero": false
-    },
-    {
-     "etichetta": "recupero 2° tempo",
-     "gol": 23,
-     "quota": 0.0799,
-     "recupero": true
-    }
-   ],
-   "primo_tempo": 0.4132,
-   "secondo_tempo": 0.5868,
-   "recupero": 0.0938,
-   "finale": 0.2569,
-   "rigori": 0.0833,
-   "autogol": 0.0208,
-   "senza_gol": 0.0673,
-   "primo_gol_medio": 31.7,
-   "primo_gol_entro_15": 0.2885
   },
   {
    "slug": "laliga",
@@ -1363,17 +1363,17 @@
   {
    "slug": "championship-scozia",
    "nome": "Championship scozzese",
-   "completezza": 0.9494
+   "completezza": 0.9259
   },
   {
    "slug": "league-one-scozia",
    "nome": "League One scozzese",
-   "completezza": 0.0455
+   "completezza": 0.0556
   },
   {
    "slug": "league-two-scozia",
    "nome": "League Two scozzese",
-   "completezza": 0.0345
+   "completezza": 0.0337
   }
  ]
 }

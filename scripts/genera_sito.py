@@ -683,14 +683,31 @@ def elabora(c, storico, stagione, cal, nomi_estesi: dict | None = None,
                 per_giornata[n - 1000].append(p)      # negative: stagione scorsa
 
     def riga_risultato(p):
+        i = p.incontro
+        # I marcatori col minuto, dal tabellino ESPN. La cronaca e' indicizzata
+        # per casa-ospite senza data, quindi per le righe della stagione scorsa
+        # la stessa coppia potrebbe essere la partita di quest'anno: si prende
+        # solo se il giorno torna. Il lato di ogni gol lo decide il sito
+        # confrontando `squadra` con `casa_espn`, e se i conti non tornano col
+        # punteggio non mostra niente.
+        cr = cronaca.get((i.casa, i.ospite)) or {}
+        stessa = bool(cr.get("data")) and abs(
+            (date.fromisoformat(cr["data"]) - i.data).days) <= 3
+        casa_espn = (((cr.get("formazioni") or {}).get("home") or {})
+                     .get("squadra") or estesi.get(i.casa) or i.casa)
         return {
-            "data": p.incontro.data.isoformat(),
-            "casa": p.incontro.casa,
-            "ospite": p.incontro.ospite,
-            "gol_casa": p.incontro.punti_casa,
-            "gol_ospite": p.incontro.punti_ospite,
+            "data": i.data.isoformat(),
+            "casa": i.casa,
+            "ospite": i.ospite,
+            "gol_casa": i.punti_casa,
+            "gol_ospite": i.punti_ospite,
             "in_porta_casa": p.stat.in_porta[0] if p.stat.completa else None,
             "in_porta_ospite": p.stat.in_porta[1] if p.stat.completa else None,
+            "casa_espn": casa_espn if stessa else None,
+            "gol": [
+                {k: g.get(k) for k in ("minuto", "marcatore", "squadra", "tipo")}
+                for g in cr.get("gol") or []
+            ] if stessa else [],
         }
 
     risultati = [

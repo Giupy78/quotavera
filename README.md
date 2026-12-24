@@ -390,6 +390,12 @@ Tre cose imparate, che non si indovinano:
 - **`dati/espn/` sta nel repository.** È la memoria dei tabellini scaricati: la
   macchina di GitHub nasce e muore ogni notte, e senza archivio rifarebbe una
   richiesta per partita su tutta la stagione, ogni volta.
+- **Marcatori col minuto negli elenchi dei risultati** (23 dic), nella pagina
+  di ogni campionato e di ogni coppa, oltre che nella scheda della partita.
+  Li raggruppa `sito/src/lib/reti.ts`; ESPN mette ogni gol dalla parte della
+  squadra che lo incassa a favore, autogol compresi (su 3.286 partite i conti
+  tornano sempre). Se i gol del tabellino non tornano col punteggio non si
+  mostra nessun nome. Restano senza le due divisioni scozzesi minori.
 
 Incrociando le due fonti è saltato fuori un difetto che c'era da sempre:
 `fixtures.csv` continua a elencare le partite già giocate finché non le sposta

@@ -2,6 +2,7 @@
 import Base from "../../../layouts/Base.astro";
 import coppe from "../../../dati/coppe.json";
 import { num } from "../../../lib/testo";
+import { reti } from "../../../lib/reti";
 
 export function getStaticPaths() {
   return (coppe.coppe as any[]).map((c) => ({ params: { coppa: c.slug }, props: { c } }));
@@ -189,14 +190,26 @@ const briciole = {
           <div class="giorno">
             <h3>{giornoLungo(data)}</h3>
             <ul class="partite">
-              {partite.map((p: any) => (
-                <li>
-                  <a href={`/coppe/${c.slug}/${p.id}/`}>
-                    <span class="ora mono">{p.gol_casa}-{p.gol_ospite}</span>
-                    <span class="chi">{p.casa} — {p.ospite}</span>
-                  </a>
-                </li>
-              ))}
+              {partite.map((p: any) => {
+                const chi = reti(p.gol, p.formazioni?.home?.squadra ?? p.casa_esteso ?? p.casa,
+                                 p.gol_casa, p.gol_ospite);
+                return (
+                  <li>
+                    <a href={`/coppe/${c.slug}/${p.id}/`}>
+                      <span class="ora mono">{p.gol_casa}-{p.gol_ospite}</span>
+                      <span class="chi">
+                        {p.casa} — {p.ospite}
+                        {chi && (chi.casa.length > 0 || chi.ospite.length > 0) && (
+                          <small class="reti">
+                            {chi.casa.length > 0 && <span>{p.casa}: {chi.casa.join(" · ")}</span>}
+                            {chi.ospite.length > 0 && <span>{p.ospite}: {chi.ospite.join(" · ")}</span>}
+                          </small>
+                        )}
+                      </span>
+                    </a>
+                  </li>
+                );
+              })}
             </ul>
           </div>
         ))}
@@ -304,6 +317,17 @@ const briciole = {
     color: inherit;
     text-decoration: none;
     font-size: 13.5px;
+  }
+  /* I marcatori sotto le squadre: una riga per chi ha segnato. */
+  .partite .reti {
+    display: block;
+    margin-top: 2px;
+    font-size: 12px;
+    line-height: 1.45;
+    color: var(--ink-2);
+  }
+  .partite .reti > span {
+    display: block;
   }
   .partite a:hover .chi {
     color: var(--s1);
