@@ -90,22 +90,22 @@
     "ora": "18:00",
     "quote": {
      "mercato_unico": [
-      1.385,
+      1.4,
       5.0,
-      5.5
+      5.25
      ]
     },
     "p_mercato": [
-     0.6787,
-     0.1695,
-     0.1519
+     0.6708,
+     0.1692,
+     0.16
     ],
     "p_modello": [
      0.6917,
      0.1539,
      0.1544
     ],
-    "margine": 0.1038,
+    "margine": 0.1048,
     "margine_migliore": null,
     "quote_da": "unico"
    },
@@ -1377,6 +1377,33 @@
     "margine": 0.0664,
     "margine_migliore": null,
     "quote_da": "unico"
+   },
+   {
+    "id": "betis-alaves",
+    "casa": "Betis",
+    "ospite": "Alaves",
+    "data": "2027-01-04",
+    "ora": "21:00",
+    "quote": {
+     "mercato_unico": [
+      1.645,
+      4.1,
+      4.6
+     ]
+    },
+    "p_mercato": [
+     0.5806,
+     0.2227,
+     0.1967
+    ],
+    "p_modello": [
+     0.5269,
+     0.2494,
+     0.2237
+    ],
+    "margine": 0.0692,
+    "margine_migliore": null,
+    "quote_da": "unico"
    }
   ],
   "bundesliga": [],
@@ -1922,6 +1949,23 @@
      0.5507,
      0.2415,
      0.2079
+    ],
+    "margine": null,
+    "margine_migliore": null,
+    "quote_da": null
+   },
+   {
+    "id": "estoril-maritimo",
+    "casa": "Estoril",
+    "ospite": "Maritimo",
+    "data": "2027-01-04",
+    "ora": "21:15",
+    "quote": {},
+    "p_mercato": null,
+    "p_modello": [
+     0.5841,
+     0.2029,
+     0.213
     ],
     "margine": null,
     "margine_migliore": null,
@@ -7089,6 +7133,50 @@
     "margine": 0.0753,
     "margine_migliore": null,
     "quote_da": "unico"
+   },
+   {
+    "id": "leganes-celta-b",
+    "casa": "Leganes",
+    "ospite": "Celta B",
+    "data": "2027-01-04",
+    "ora": "19:00",
+    "quote": {},
+    "p_mercato": null,
+    "p_modello": [
+     0.4943,
+     0.2435,
+     0.2622
+    ],
+    "margine": null,
+    "margine_migliore": null,
+    "quote_da": null
+   },
+   {
+    "id": "eldense-ceuta",
+    "casa": "Eldense",
+    "ospite": "Ceuta",
+    "data": "2027-01-04",
+    "ora": "21:00",
+    "quote": {
+     "mercato_unico": [
+      1.69,
+      3.75,
+      4.6
+     ]
+    },
+    "p_mercato": [
+     0.5622,
+     0.243,
+     0.1948
+    ],
+    "p_modello": [
+     0.5748,
+     0.2253,
+     0.1998
+    ],
+    "margine": 0.0758,
+    "margine_migliore": null,
+    "quote_da": "unico"
    }
   ],
   "bundesliga-2": [],
@@ -7252,6 +7340,87 @@
      0.3202
     ],
     "margine": 0.0817,
+    "margine_migliore": null,
+    "quote_da": "unico"
+   },
+   {
+    "id": "annecy-st-etienne",
+    "casa": "Annecy",
+    "ospite": "St Etienne",
+    "data": "2027-01-04",
+    "ora": "20:45",
+    "quote": {
+     "mercato_unico": [
+      4.5,
+      3.9,
+      1.667
+     ]
+    },
+    "p_mercato": [
+     0.1987,
+     0.2322,
+     0.5692
+    ],
+    "p_modello": [
+     0.2707,
+     0.2371,
+     0.4923
+    ],
+    "margine": 0.0785,
+    "margine_migliore": null,
+    "quote_da": "unico"
+   },
+   {
+    "id": "metz-nancy",
+    "casa": "Metz",
+    "ospite": "Nancy",
+    "data": "2027-01-04",
+    "ora": "20:45",
+    "quote": {
+     "mercato_unico": [
+      2.95,
+      3.4,
+      2.25
+     ]
+    },
+    "p_mercato": [
+     0.3135,
+     0.2695,
+     0.417
+    ],
+    "p_modello": [
+     0.5217,
+     0.2335,
+     0.2448
+    ],
+    "margine": 0.0775,
+    "margine_migliore": null,
+    "quote_da": "unico"
+   },
+   {
+    "id": "reims-laval",
+    "casa": "Reims",
+    "ospite": "Laval",
+    "data": "2027-01-04",
+    "ora": "20:45",
+    "quote": {
+     "mercato_unico": [
+      1.606,
+      4.0,
+      4.8
+     ]
+    },
+    "p_mercato": [
+     0.5906,
+     0.2251,
+     0.1844
+    ],
+    "p_modello": [
+     0.6543,
+     0.1972,
+     0.1485
+    ],
+    "margine": 0.081,
     "margine_migliore": null,
     "quote_da": "unico"
    }
