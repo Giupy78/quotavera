@@ -9,14 +9,14 @@
     "ora": "12:30",
     "quote": {
      "mercato_unico": [
-      2.6,
-      2.8,
-      2.7
+      2.65,
+      2.85,
+      2.75
      ]
     },
     "p_mercato": [
-     0.3469,
-     0.3201,
+     0.3464,
+     0.3205,
      0.333
     ],
     "p_modello": [
@@ -24,7 +24,7 @@
      0.299,
      0.3476
     ],
-    "margine": 0.1121,
+    "margine": 0.0919,
     "margine_migliore": null,
     "quote_da": "unico"
    },
@@ -37,21 +37,21 @@
     "quote": {
      "mercato_unico": [
       3.2,
-      3.6,
+      3.65,
       1.952
      ]
     },
     "p_mercato": [
-     0.2796,
-     0.2458,
-     0.4745
+     0.2808,
+     0.2433,
+     0.4759
     ],
     "p_modello": [
      0.2682,
      0.2436,
      0.4882
     ],
-    "margine": 0.1026,
+    "margine": 0.0988,
     "margine_migliore": null,
     "quote_da": "unico"
    },
@@ -64,21 +64,21 @@
     "quote": {
      "mercato_unico": [
       2.2,
-      3.1,
-      3.05
+      3.15,
+      3.1
      ]
     },
     "p_mercato": [
-     0.4174,
-     0.2887,
-     0.2939
+     0.421,
+     0.287,
+     0.292
     ],
     "p_modello": [
      0.5327,
      0.2678,
      0.1996
     ],
-    "margine": 0.105,
+    "margine": 0.0946,
     "margine_migliore": null,
     "quote_da": "unico"
    },
@@ -90,22 +90,22 @@
     "ora": "18:00",
     "quote": {
      "mercato_unico": [
-      1.4,
-      5.0,
+      1.408,
+      5.25,
       5.25
      ]
     },
     "p_mercato": [
-     0.6708,
-     0.1692,
-     0.16
+     0.6723,
+     0.1639,
+     0.1639
     ],
     "p_modello": [
      0.6917,
      0.1539,
      0.1544
     ],
-    "margine": 0.1048,
+    "margine": 0.0912,
     "margine_migliore": null,
     "quote_da": "unico"
    },
@@ -118,21 +118,21 @@
     "quote": {
      "mercato_unico": [
       4.3,
-      3.6,
+      3.7,
       1.69
      ]
     },
     "p_mercato": [
-     0.2019,
-     0.2459,
-     0.5522
+     0.2041,
+     0.2408,
+     0.5551
     ],
     "p_modello": [
      0.1856,
      0.2066,
      0.6078
     ],
-    "margine": 0.1021,
+    "margine": 0.0945,
     "margine_migliore": null,
     "quote_da": "unico"
    },
@@ -268,6 +268,87 @@
      0.4157
     ],
     "margine": 0.1073,
+    "margine_migliore": null,
+    "quote_da": "unico"
+   },
+   {
+    "id": "genoa-monza",
+    "casa": "Genoa",
+    "ospite": "Monza",
+    "data": "2027-01-05",
+    "ora": "18:30",
+    "quote": {
+     "mercato_unico": [
+      2.25,
+      3.15,
+      2.95
+     ]
+    },
+    "p_mercato": [
+     0.4089,
+     0.285,
+     0.306
+    ],
+    "p_modello": [
+     0.4349,
+     0.2563,
+     0.3088
+    ],
+    "margine": 0.1009,
+    "margine_migliore": null,
+    "quote_da": "unico"
+   },
+   {
+    "id": "venezia-roma",
+    "casa": "Venezia",
+    "ospite": "Roma",
+    "data": "2027-01-05",
+    "ora": "18:30",
+    "quote": {
+     "mercato_unico": [
+      5.5,
+      4.3,
+      1.455
+     ]
+    },
+    "p_mercato": [
+     0.1526,
+     0.2018,
+     0.6457
+    ],
+    "p_modello": [
+     0.0991,
+     0.1916,
+     0.7093
+    ],
+    "margine": 0.1017,
+    "margine_migliore": null,
+    "quote_da": "unico"
+   },
+   {
+    "id": "milan-fiorentina",
+    "casa": "Milan",
+    "ospite": "Fiorentina",
+    "data": "2027-01-05",
+    "ora": "20:45",
+    "quote": {
+     "mercato_unico": [
+      1.741,
+      3.7,
+      3.9
+     ]
+    },
+    "p_mercato": [
+     0.5357,
+     0.2389,
+     0.2254
+    ],
+    "p_modello": [
+     0.594,
+     0.2176,
+     0.1883
+    ],
+    "margine": 0.1011,
     "margine_migliore": null,
     "quote_da": "unico"
    }
@@ -1132,6 +1213,91 @@
     "margine": null,
     "margine_migliore": null,
     "quote_da": null
+   },
+   {
+    "id": "arsenal-brentford",
+    "casa": "Arsenal",
+    "ospite": "Brentford",
+    "data": "2027-01-05",
+    "ora": "20:30",
+    "quote": {},
+    "p_mercato": null,
+    "p_modello": [
+     0.6115,
+     0.2386,
+     0.1499
+    ],
+    "margine": null,
+    "margine_migliore": null,
+    "quote_da": null
+   },
+   {
+    "id": "brighton-bournemouth",
+    "casa": "Brighton",
+    "ospite": "Bournemouth",
+    "data": "2027-01-05",
+    "ora": "20:30",
+    "quote": {},
+    "p_mercato": null,
+    "p_modello": [
+     0.4962,
+     0.2649,
+     0.2389
+    ],
+    "margine": null,
+    "margine_migliore": null,
+    "quote_da": null
+   },
+   {
+    "id": "everton-aston-villa",
+    "casa": "Everton",
+    "ospite": "Aston Villa",
+    "data": "2027-01-05",
+    "ora": "20:30",
+    "quote": {},
+    "p_mercato": null,
+    "p_modello": [
+     0.3201,
+     0.2885,
+     0.3914
+    ],
+    "margine": null,
+    "margine_migliore": null,
+    "quote_da": null
+   },
+   {
+    "id": "nottm-forest-hull",
+    "casa": "Nott'm Forest",
+    "ospite": "Hull",
+    "data": "2027-01-05",
+    "ora": "20:30",
+    "quote": {},
+    "p_mercato": null,
+    "p_modello": [
+     0.2852,
+     0.3219,
+     0.3929
+    ],
+    "margine": null,
+    "margine_migliore": null,
+    "quote_da": null
+   },
+   {
+    "id": "sunderland-liverpool",
+    "casa": "Sunderland",
+    "ospite": "Liverpool",
+    "data": "2027-01-05",
+    "ora": "21:15",
+    "quote": {},
+    "p_mercato": null,
+    "p_modello": [
+     0.2261,
+     0.2815,
+     0.4924
+    ],
+    "margine": null,
+    "margine_migliore": null,
+    "quote_da": null
    }
   ],
   "laliga": [
@@ -1144,21 +1310,21 @@
     "quote": {
      "mercato_unico": [
       4.3,
-      3.85,
+      3.9,
       1.741
      ]
     },
     "p_mercato": [
-     0.2123,
-     0.239,
-     0.5486
+     0.2133,
+     0.2368,
+     0.5499
     ],
     "p_modello": [
      0.2075,
      0.2537,
      0.5388
     ],
-    "margine": 0.0667,
+    "margine": 0.0634,
     "margine_migliore": null,
     "quote_da": "unico"
    },
@@ -1170,22 +1336,22 @@
     "ora": "16:15",
     "quote": {
      "mercato_unico": [
-      2.5,
+      2.55,
       3.3,
-      2.7
+      2.75
      ]
     },
     "p_mercato": [
-     0.3748,
-     0.2796,
-     0.3457
+     0.372,
+     0.2841,
+     0.3439
     ],
     "p_modello": [
      0.4077,
      0.2732,
      0.3192
     ],
-    "margine": 0.0734,
+    "margine": 0.0588,
     "margine_migliore": null,
     "quote_da": "unico"
    },
@@ -1197,22 +1363,22 @@
     "ora": "18:30",
     "quote": {
      "mercato_unico": [
-      1.645,
-      4.0,
-      4.6
+      1.667,
+      4.1,
+      4.7
      ]
     },
     "p_mercato": [
-     0.5783,
-     0.2268,
-     0.1949
+     0.5776,
+     0.2265,
+     0.1959
     ],
     "p_modello": [
      0.5074,
      0.247,
      0.2456
     ],
-    "margine": 0.0753,
+    "margine": 0.0565,
     "margine_migliore": null,
     "quote_da": "unico"
    },
@@ -1224,22 +1390,22 @@
     "ora": "21:00",
     "quote": {
      "mercato_unico": [
-      10.5,
+      11.0,
       7.0,
       1.211
      ]
     },
     "p_mercato": [
-     0.0782,
-     0.1246,
-     0.7972
+     0.0751,
+     0.1258,
+     0.7991
     ],
     "p_modello": [
      0.1281,
      0.1878,
      0.684
     ],
-    "margine": 0.0639,
+    "margine": 0.0595,
     "margine_migliore": null,
     "quote_da": "unico"
    },
@@ -1857,22 +2023,22 @@
     "ora": "21:45",
     "quote": {
      "mercato_unico": [
-      1.714,
-      4.1,
-      4.0
+      1.645,
+      4.2,
+      4.3
      ]
     },
     "p_mercato": [
-     0.5535,
-     0.2203,
-     0.2263
+     0.577,
+     0.2142,
+     0.2088
     ],
     "p_modello": [
      0.4502,
      0.2245,
      0.3253
     ],
-    "margine": 0.0773,
+    "margine": 0.0786,
     "margine_migliore": null,
     "quote_da": "unico"
    },
@@ -6888,6 +7054,40 @@
     "margine": null,
     "margine_migliore": null,
     "quote_da": null
+   },
+   {
+    "id": "halifax-carlisle",
+    "casa": "Halifax",
+    "ospite": "Carlisle",
+    "data": "2027-01-05",
+    "ora": "20:45",
+    "quote": {},
+    "p_mercato": null,
+    "p_modello": [
+     0.332,
+     0.2516,
+     0.4163
+    ],
+    "margine": null,
+    "margine_migliore": null,
+    "quote_da": null
+   },
+   {
+    "id": "scunthorpe-forest-green",
+    "casa": "Scunthorpe",
+    "ospite": "Forest Green",
+    "data": "2027-01-05",
+    "ora": "20:45",
+    "quote": {},
+    "p_mercato": null,
+    "p_modello": [
+     0.344,
+     0.2329,
+     0.4231
+    ],
+    "margine": null,
+    "margine_migliore": null,
+    "quote_da": null
    }
   ],
   "laliga-2": [
@@ -7632,6 +7832,23 @@
      0.2516,
      0.2984,
      0.4499
+    ],
+    "margine": null,
+    "margine_migliore": null,
+    "quote_da": null
+   },
+   {
+    "id": "morton-ayr",
+    "casa": "Morton",
+    "ospite": "Ayr",
+    "data": "2027-01-05",
+    "ora": "20:45",
+    "quote": {},
+    "p_mercato": null,
+    "p_modello": [
+     0.3384,
+     0.2968,
+     0.3648
     ],
     "margine": null,
     "margine_migliore": null,

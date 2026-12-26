@@ -8,14 +8,14 @@
    "ora": "12:30",
    "quote": {
     "mercato_unico": [
-     2.6,
-     2.8,
-     2.7
+     2.65,
+     2.85,
+     2.75
     ]
    },
    "p_mercato": [
-    0.3469,
-    0.3201,
+    0.3464,
+    0.3205,
     0.333
    ],
    "p_modello": [
@@ -23,7 +23,7 @@
     0.299,
     0.3476
    ],
-   "margine": 0.1121,
+   "margine": 0.0919,
    "margine_migliore": null,
    "quote_da": "unico",
    "campionato": "serie-a",
@@ -519,21 +519,21 @@
    "quote": {
     "mercato_unico": [
      3.2,
-     3.6,
+     3.65,
      1.952
     ]
    },
    "p_mercato": [
-    0.2796,
-    0.2458,
-    0.4745
+    0.2808,
+    0.2433,
+    0.4759
    ],
    "p_modello": [
     0.2682,
     0.2436,
     0.4882
    ],
-   "margine": 0.1026,
+   "margine": 0.0988,
    "margine_migliore": null,
    "quote_da": "unico",
    "campionato": "serie-a",
@@ -1029,21 +1029,21 @@
    "quote": {
     "mercato_unico": [
      2.2,
-     3.1,
-     3.05
+     3.15,
+     3.1
     ]
    },
    "p_mercato": [
-    0.4174,
-    0.2887,
-    0.2939
+    0.421,
+    0.287,
+    0.292
    ],
    "p_modello": [
     0.5327,
     0.2678,
     0.1996
    ],
-   "margine": 0.105,
+   "margine": 0.0946,
    "margine_migliore": null,
    "quote_da": "unico",
    "campionato": "serie-a",
@@ -1510,22 +1510,22 @@
    "ora": "18:00",
    "quote": {
     "mercato_unico": [
-     1.4,
-     5.0,
+     1.408,
+     5.25,
      5.25
     ]
    },
    "p_mercato": [
-    0.6708,
-    0.1692,
-    0.16
+    0.6723,
+    0.1639,
+    0.1639
    ],
    "p_modello": [
     0.6917,
     0.1539,
     0.1544
    ],
-   "margine": 0.1048,
+   "margine": 0.0912,
    "margine_migliore": null,
    "quote_da": "unico",
    "campionato": "serie-a",
@@ -1993,21 +1993,21 @@
    "quote": {
     "mercato_unico": [
      4.3,
-     3.6,
+     3.7,
      1.69
     ]
    },
    "p_mercato": [
-    0.2019,
-    0.2459,
-    0.5522
+    0.2041,
+    0.2408,
+    0.5551
    ],
    "p_modello": [
     0.1856,
     0.2066,
     0.6078
    ],
-   "margine": 0.1021,
+   "margine": 0.0945,
    "margine_migliore": null,
    "quote_da": "unico",
    "campionato": "serie-a",
@@ -4985,6 +4985,1494 @@
      "ospite": "Bologna",
      "gol_casa": 1,
      "gol_ospite": 1
+    }
+   ]
+  },
+  {
+   "id": "genoa-monza",
+   "casa": "Genoa",
+   "ospite": "Monza",
+   "data": "2027-01-05",
+   "ora": "18:30",
+   "quote": {
+    "mercato_unico": [
+     2.25,
+     3.15,
+     2.95
+    ]
+   },
+   "p_mercato": [
+    0.4089,
+    0.285,
+    0.306
+   ],
+   "p_modello": [
+    0.4349,
+    0.2563,
+    0.3088
+   ],
+   "margine": 0.1009,
+   "margine_migliore": null,
+   "quote_da": "unico",
+   "campionato": "serie-a",
+   "casa_esteso": null,
+   "ospite_esteso": null,
+   "stadio": {
+    "nome": "Stadio Luigi Ferraris",
+    "citta": "Genova",
+    "paese": "Italy"
+   },
+   "dettaglio": {
+    "gol_attesi_casa": 1.47,
+    "gol_attesi_ospite": 1.2,
+    "matrice": [
+     [
+      0.06896,
+      0.08358,
+      0.04976,
+      0.01986,
+      0.00594,
+      0.00142
+     ],
+     [
+      0.10254,
+      0.12175,
+      0.07316,
+      0.0292,
+      0.00874,
+      0.00209
+     ],
+     [
+      0.07504,
+      0.08984,
+      0.05378,
+      0.02146,
+      0.00642,
+      0.00154
+     ],
+     [
+      0.03678,
+      0.04403,
+      0.02636,
+      0.01052,
+      0.00315,
+      0.00075
+     ],
+     [
+      0.01352,
+      0.01618,
+      0.00969,
+      0.00387,
+      0.00116,
+      0.00028
+     ],
+     [
+      0.00397,
+      0.00476,
+      0.00285,
+      0.00114,
+      0.00034,
+      8e-05
+     ]
+    ],
+    "risultati_probabili": [
+     {
+      "risultato": "1-1",
+      "p": 0.1217
+     },
+     {
+      "risultato": "1-0",
+      "p": 0.1025
+     },
+     {
+      "risultato": "2-1",
+      "p": 0.0898
+     },
+     {
+      "risultato": "0-1",
+      "p": 0.0836
+     },
+     {
+      "risultato": "2-0",
+      "p": 0.075
+     }
+    ],
+    "mercati": {
+     "1x2": {
+      "1": 0.4349,
+      "X": 0.2563,
+      "2": 0.3088
+     },
+     "btts": {
+      "si": 0.5371,
+      "no": 0.4629
+     },
+     "ou_1.5": {
+      "over": 0.7449,
+      "under": 0.2551
+     },
+     "ou_2.5": {
+      "over": 0.4984,
+      "under": 0.5016
+     },
+     "ou_3.5": {
+      "over": 0.2787,
+      "under": 0.7213
+     }
+    }
+   },
+   "stat_casa": {
+    "squadra": "Genoa",
+    "partite": 20,
+    "gol_fatti": 0.8,
+    "gol_subiti": 1.5,
+    "gol_totali": 16,
+    "in_porta_totali": 58,
+    "attesi_dai_tiri": 17.8,
+    "scarto_conversione": -1.8,
+    "vantaggio_casa": 0.6,
+    "casa": {
+     "partite": 10,
+     "gol_fatti": 1.1,
+     "gol_subiti": 1.6,
+     "tiri": 11.9,
+     "in_porta": 3.1,
+     "in_porta_subiti": 5.1,
+     "tiri_subiti": 15.0,
+     "corner": 4.4,
+     "corner_subiti": 5.1,
+     "falli": 10.8,
+     "cartellini": 2.0,
+     "gialli": 19,
+     "rossi": 1,
+     "precisione_tiri": 0.261,
+     "over_25": 0.5,
+     "gol_gol": 0.6,
+     "clean_sheet": 0.2,
+     "a_secco": 0.2,
+     "con_avanzate": 9,
+     "possesso": 43.7,
+     "passaggi": 371.0,
+     "precisione_passaggi": 0.811,
+     "precisione_cross": 0.247,
+     "precisione_lanci": 0.365,
+     "contrasti": 15.7,
+     "intercetti": 7.7,
+     "respinte": 31.9,
+     "parate": 3.6,
+     "fuorigioco": 2.3,
+     "tiri_respinti": 3.6
+    },
+    "trasferta": {
+     "partite": 10,
+     "gol_fatti": 0.5,
+     "gol_subiti": 1.4,
+     "tiri": 10.0,
+     "in_porta": 2.7,
+     "in_porta_subiti": 4.7,
+     "tiri_subiti": 15.6,
+     "corner": 3.7,
+     "corner_subiti": 4.2,
+     "falli": 9.0,
+     "cartellini": 1.2,
+     "gialli": 12,
+     "rossi": 0,
+     "precisione_tiri": 0.27,
+     "over_25": 0.4,
+     "gol_gol": 0.2,
+     "clean_sheet": 0.3,
+     "a_secco": 0.7,
+     "con_avanzate": 7,
+     "possesso": 44.0,
+     "passaggi": 413.0,
+     "precisione_passaggi": 0.81,
+     "precisione_cross": 0.245,
+     "precisione_lanci": 0.387,
+     "contrasti": 18.7,
+     "intercetti": 11.7,
+     "respinte": 21.0,
+     "parate": 3.0,
+     "fuorigioco": 1.4,
+     "tiri_respinti": 3.0
+    }
+   },
+   "stat_ospite": {
+    "squadra": "Monza",
+    "partite": 20,
+    "gol_fatti": 1.45,
+    "gol_subiti": 2.05,
+    "gol_totali": 29,
+    "in_porta_totali": 94,
+    "attesi_dai_tiri": 28.9,
+    "scarto_conversione": 0.1,
+    "vantaggio_casa": 0.39,
+    "casa": {
+     "partite": 9,
+     "gol_fatti": 1.67,
+     "gol_subiti": 1.78,
+     "tiri": 14.1,
+     "in_porta": 5.4,
+     "in_porta_subiti": 5.8,
+     "tiri_subiti": 14.7,
+     "corner": 3.3,
+     "corner_subiti": 4.9,
+     "falli": 10.7,
+     "cartellini": 1.7,
+     "gialli": 15,
+     "rossi": 0,
+     "precisione_tiri": 0.386,
+     "over_25": 0.778,
+     "gol_gol": 0.444,
+     "clean_sheet": 0.333,
+     "a_secco": 0.222,
+     "con_avanzate": 7,
+     "possesso": 41.7,
+     "passaggi": 381.0,
+     "precisione_passaggi": 0.815,
+     "precisione_cross": 0.232,
+     "precisione_lanci": 0.426,
+     "contrasti": 19.0,
+     "intercetti": 9.7,
+     "respinte": 24.6,
+     "parate": 4.9,
+     "fuorigioco": 1.3,
+     "tiri_respinti": 3.9
+    },
+    "trasferta": {
+     "partite": 11,
+     "gol_fatti": 1.27,
+     "gol_subiti": 2.27,
+     "tiri": 10.6,
+     "in_porta": 4.1,
+     "in_porta_subiti": 5.0,
+     "tiri_subiti": 13.7,
+     "corner": 3.5,
+     "corner_subiti": 4.3,
+     "falli": 10.5,
+     "cartellini": 1.6,
+     "gialli": 17,
+     "rossi": 1,
+     "precisione_tiri": 0.385,
+     "over_25": 0.818,
+     "gol_gol": 0.818,
+     "clean_sheet": 0.0,
+     "a_secco": 0.182,
+     "con_avanzate": 9,
+     "possesso": 44.5,
+     "passaggi": 382.0,
+     "precisione_passaggi": 0.787,
+     "precisione_cross": 0.276,
+     "precisione_lanci": 0.384,
+     "contrasti": 17.4,
+     "intercetti": 13.7,
+     "respinte": 20.7,
+     "parate": 2.4,
+     "fuorigioco": 2.6,
+     "tiri_respinti": 2.6
+    }
+   },
+   "forma_casa": {
+    "squadra": "Genoa",
+    "partite": 6,
+    "gol_fatti": 0.83,
+    "gol_subiti": 2.17,
+    "gol_totali": 5,
+    "in_porta_totali": 21,
+    "attesi_dai_tiri": 6.5,
+    "scarto_conversione": -1.5,
+    "vantaggio_casa": 0.33,
+    "casa": {
+     "partite": 3,
+     "gol_fatti": 1.0,
+     "gol_subiti": 2.0,
+     "tiri": 12.7,
+     "in_porta": 3.3,
+     "in_porta_subiti": 4.7,
+     "tiri_subiti": 11.3,
+     "corner": 3.7,
+     "corner_subiti": 2.0,
+     "falli": 14.0,
+     "cartellini": 1.3,
+     "gialli": 4,
+     "rossi": 0,
+     "precisione_tiri": 0.263,
+     "over_25": 0.667,
+     "gol_gol": 0.667,
+     "clean_sheet": 0.0,
+     "a_secco": 0.333,
+     "con_avanzate": 3,
+     "possesso": 49.2,
+     "passaggi": 397.0,
+     "precisione_passaggi": 0.819,
+     "precisione_cross": 0.254,
+     "precisione_lanci": 0.377,
+     "contrasti": 14.7,
+     "intercetti": 5.7,
+     "respinte": 29.7,
+     "parate": 2.7,
+     "fuorigioco": 2.3,
+     "tiri_respinti": 3.3
+    },
+    "trasferta": {
+     "partite": 3,
+     "gol_fatti": 0.67,
+     "gol_subiti": 2.33,
+     "tiri": 11.3,
+     "in_porta": 3.7,
+     "in_porta_subiti": 6.3,
+     "tiri_subiti": 20.0,
+     "corner": 4.3,
+     "corner_subiti": 4.7,
+     "falli": 8.0,
+     "cartellini": 0.7,
+     "gialli": 2,
+     "rossi": 0,
+     "precisione_tiri": 0.324,
+     "over_25": 0.667,
+     "gol_gol": 0.0,
+     "clean_sheet": 0.333,
+     "a_secco": 0.667,
+     "con_avanzate": 3,
+     "possesso": 38.2,
+     "passaggi": 399.0,
+     "precisione_passaggi": 0.827,
+     "precisione_cross": 0.256,
+     "precisione_lanci": 0.39,
+     "contrasti": 15.0,
+     "intercetti": 10.7,
+     "respinte": 22.7,
+     "parate": 3.7,
+     "fuorigioco": 0.7,
+     "tiri_respinti": 2.0
+    }
+   },
+   "forma_ospite": {
+    "squadra": "Monza",
+    "partite": 6,
+    "gol_fatti": 1.5,
+    "gol_subiti": 1.17,
+    "gol_totali": 9,
+    "in_porta_totali": 25,
+    "attesi_dai_tiri": 7.7,
+    "scarto_conversione": 1.3,
+    "vantaggio_casa": 0.33,
+    "casa": {
+     "partite": 3,
+     "gol_fatti": 1.67,
+     "gol_subiti": 0.33,
+     "tiri": 15.3,
+     "in_porta": 5.3,
+     "in_porta_subiti": 6.0,
+     "tiri_subiti": 14.7,
+     "corner": 3.7,
+     "corner_subiti": 4.7,
+     "falli": 10.7,
+     "cartellini": 1.7,
+     "gialli": 5,
+     "rossi": 0,
+     "precisione_tiri": 0.348,
+     "over_25": 0.333,
+     "gol_gol": 0.0,
+     "clean_sheet": 0.667,
+     "a_secco": 0.333,
+     "con_avanzate": 3,
+     "possesso": 42.0,
+     "passaggi": 395.0,
+     "precisione_passaggi": 0.813,
+     "precisione_cross": 0.226,
+     "precisione_lanci": 0.415,
+     "contrasti": 21.0,
+     "intercetti": 12.3,
+     "respinte": 29.0,
+     "parate": 5.7,
+     "fuorigioco": 0.7,
+     "tiri_respinti": 4.7
+    },
+    "trasferta": {
+     "partite": 3,
+     "gol_fatti": 1.33,
+     "gol_subiti": 2.0,
+     "tiri": 12.3,
+     "in_porta": 3.0,
+     "in_porta_subiti": 4.7,
+     "tiri_subiti": 12.7,
+     "corner": 3.0,
+     "corner_subiti": 2.7,
+     "falli": 8.0,
+     "cartellini": 1.7,
+     "gialli": 5,
+     "rossi": 0,
+     "precisione_tiri": 0.243,
+     "over_25": 1.0,
+     "gol_gol": 0.667,
+     "clean_sheet": 0.0,
+     "a_secco": 0.333,
+     "con_avanzate": 3,
+     "possesso": 44.3,
+     "passaggi": 394.0,
+     "precisione_passaggi": 0.767,
+     "precisione_cross": 0.206,
+     "precisione_lanci": 0.373,
+     "contrasti": 20.3,
+     "intercetti": 13.3,
+     "respinte": 19.7,
+     "parate": 2.7,
+     "fuorigioco": 0.7,
+     "tiri_respinti": 3.3
+    }
+   },
+   "incrocio": [
+    {
+     "voce": "Gol",
+     "attacco": 1.1,
+     "difesa": 2.27,
+     "media": 1.69
+    },
+    {
+     "voce": "Tiri",
+     "attacco": 11.9,
+     "difesa": 13.7,
+     "media": 12.8
+    },
+    {
+     "voce": "Tiri in porta",
+     "attacco": 3.1,
+     "difesa": 5.0,
+     "media": 4.0
+    },
+    {
+     "voce": "Calci d'angolo",
+     "attacco": 4.4,
+     "difesa": 4.3,
+     "media": 4.3
+    },
+    {
+     "voce": "Possesso",
+     "attacco": 43.7,
+     "difesa": 44.5,
+     "media": null
+    }
+   ],
+   "precedenti": [
+    {
+     "data": "2025-01-27",
+     "casa": "Genoa",
+     "ospite": "Monza",
+     "gol_casa": 2,
+     "gol_ospite": 0
+    },
+    {
+     "data": "2024-08-24",
+     "casa": "Monza",
+     "ospite": "Genoa",
+     "gol_casa": 0,
+     "gol_ospite": 1
+    },
+    {
+     "data": "2024-03-09",
+     "casa": "Genoa",
+     "ospite": "Monza",
+     "gol_casa": 2,
+     "gol_ospite": 3
+    },
+    {
+     "data": "2023-12-10",
+     "casa": "Monza",
+     "ospite": "Genoa",
+     "gol_casa": 1,
+     "gol_ospite": 0
+    }
+   ]
+  },
+  {
+   "id": "venezia-roma",
+   "casa": "Venezia",
+   "ospite": "Roma",
+   "data": "2027-01-05",
+   "ora": "18:30",
+   "quote": {
+    "mercato_unico": [
+     5.5,
+     4.3,
+     1.455
+    ]
+   },
+   "p_mercato": [
+    0.1526,
+    0.2018,
+    0.6457
+   ],
+   "p_modello": [
+    0.0991,
+    0.1916,
+    0.7093
+   ],
+   "margine": 0.1017,
+   "margine_migliore": null,
+   "quote_da": "unico",
+   "campionato": "serie-a",
+   "casa_esteso": null,
+   "ospite_esteso": "AS Roma",
+   "stadio": {
+    "nome": "Stadio Pier Luigi Penzo",
+    "citta": "Venezia",
+    "paese": "Italy"
+   },
+   "dettaglio": {
+    "gol_attesi_casa": 0.59,
+    "gol_attesi_ospite": 2.01,
+    "matrice": [
+     [
+      0.07359,
+      0.14905,
+      0.14958,
+      0.10031,
+      0.05045,
+      0.0203
+     ],
+     [
+      0.04419,
+      0.08789,
+      0.08874,
+      0.05951,
+      0.02993,
+      0.01204
+     ],
+     [
+      0.01301,
+      0.02617,
+      0.02632,
+      0.01765,
+      0.00888,
+      0.00357
+     ],
+     [
+      0.00257,
+      0.00518,
+      0.00521,
+      0.00349,
+      0.00176,
+      0.00071
+     ],
+     [
+      0.00038,
+      0.00077,
+      0.00077,
+      0.00052,
+      0.00026,
+      0.0001
+     ],
+     [
+      5e-05,
+      9e-05,
+      9e-05,
+      6e-05,
+      3e-05,
+      1e-05
+     ]
+    ],
+    "risultati_probabili": [
+     {
+      "risultato": "0-2",
+      "p": 0.1496
+     },
+     {
+      "risultato": "0-1",
+      "p": 0.149
+     },
+     {
+      "risultato": "0-3",
+      "p": 0.1003
+     },
+     {
+      "risultato": "1-2",
+      "p": 0.0887
+     },
+     {
+      "risultato": "1-1",
+      "p": 0.0879
+     }
+    ],
+    "mercati": {
+     "1x2": {
+      "1": 0.0991,
+      "X": 0.1916,
+      "2": 0.7093
+     },
+     "btts": {
+      "si": 0.3873,
+      "no": 0.6127
+     },
+     "ou_1.5": {
+      "over": 0.7332,
+      "under": 0.2668
+     },
+     "ou_2.5": {
+      "over": 0.4827,
+      "under": 0.5173
+     },
+     "ou_3.5": {
+      "over": 0.2649,
+      "under": 0.7351
+     }
+    }
+   },
+   "stat_casa": {
+    "squadra": "Venezia",
+    "partite": 20,
+    "gol_fatti": 0.8,
+    "gol_subiti": 1.8,
+    "gol_totali": 16,
+    "in_porta_totali": 75,
+    "attesi_dai_tiri": 23.1,
+    "scarto_conversione": -7.1,
+    "vantaggio_casa": 0.65,
+    "casa": {
+     "partite": 11,
+     "gol_fatti": 1.09,
+     "gol_subiti": 1.64,
+     "tiri": 13.5,
+     "in_porta": 4.8,
+     "in_porta_subiti": 4.8,
+     "tiri_subiti": 14.6,
+     "corner": 3.6,
+     "corner_subiti": 5.2,
+     "falli": 10.6,
+     "cartellini": 2.4,
+     "gialli": 26,
+     "rossi": 0,
+     "precisione_tiri": 0.358,
+     "over_25": 0.545,
+     "gol_gol": 0.545,
+     "clean_sheet": 0.182,
+     "a_secco": 0.364,
+     "con_avanzate": 9,
+     "possesso": 51.3,
+     "passaggi": 469.0,
+     "precisione_passaggi": 0.844,
+     "precisione_cross": 0.252,
+     "precisione_lanci": 0.419,
+     "contrasti": 14.7,
+     "intercetti": 6.0,
+     "respinte": 31.1,
+     "parate": 3.4,
+     "fuorigioco": 2.8,
+     "tiri_respinti": 3.7
+    },
+    "trasferta": {
+     "partite": 9,
+     "gol_fatti": 0.44,
+     "gol_subiti": 2.0,
+     "tiri": 12.2,
+     "in_porta": 2.4,
+     "in_porta_subiti": 5.9,
+     "tiri_subiti": 16.0,
+     "corner": 4.4,
+     "corner_subiti": 5.4,
+     "falli": 11.0,
+     "cartellini": 1.6,
+     "gialli": 14,
+     "rossi": 0,
+     "precisione_tiri": 0.2,
+     "over_25": 0.444,
+     "gol_gol": 0.333,
+     "clean_sheet": 0.111,
+     "a_secco": 0.667,
+     "con_avanzate": 7,
+     "possesso": 49.2,
+     "passaggi": 448.0,
+     "precisione_passaggi": 0.847,
+     "precisione_cross": 0.261,
+     "precisione_lanci": 0.527,
+     "contrasti": 16.7,
+     "intercetti": 8.4,
+     "respinte": 19.6,
+     "parate": 4.1,
+     "fuorigioco": 2.1,
+     "tiri_respinti": 5.0
+    }
+   },
+   "stat_ospite": {
+    "squadra": "Roma",
+    "partite": 20,
+    "gol_fatti": 2.6,
+    "gol_subiti": 0.95,
+    "gol_totali": 52,
+    "in_porta_totali": 128,
+    "attesi_dai_tiri": 39.4,
+    "scarto_conversione": 12.6,
+    "vantaggio_casa": 0.2,
+    "casa": {
+     "partite": 10,
+     "gol_fatti": 2.7,
+     "gol_subiti": 0.8,
+     "tiri": 19.9,
+     "in_porta": 7.1,
+     "in_porta_subiti": 3.7,
+     "tiri_subiti": 10.6,
+     "corner": 6.7,
+     "corner_subiti": 3.3,
+     "falli": 10.8,
+     "cartellini": 2.2,
+     "gialli": 20,
+     "rossi": 2,
+     "precisione_tiri": 0.357,
+     "over_25": 0.8,
+     "gol_gol": 0.3,
+     "clean_sheet": 0.6,
+     "a_secco": 0.1,
+     "con_avanzate": 8,
+     "possesso": 61.6,
+     "passaggi": 579.0,
+     "precisione_passaggi": 0.863,
+     "precisione_cross": 0.331,
+     "precisione_lanci": 0.503,
+     "contrasti": 15.5,
+     "intercetti": 8.6,
+     "respinte": 17.6,
+     "parate": 3.2,
+     "fuorigioco": 1.8,
+     "tiri_respinti": 5.5
+    },
+    "trasferta": {
+     "partite": 10,
+     "gol_fatti": 2.5,
+     "gol_subiti": 1.1,
+     "tiri": 16.8,
+     "in_porta": 5.7,
+     "in_porta_subiti": 4.7,
+     "tiri_subiti": 11.9,
+     "corner": 6.9,
+     "corner_subiti": 3.5,
+     "falli": 12.2,
+     "cartellini": 2.4,
+     "gialli": 23,
+     "rossi": 1,
+     "precisione_tiri": 0.339,
+     "over_25": 0.6,
+     "gol_gol": 0.5,
+     "clean_sheet": 0.4,
+     "a_secco": 0.2,
+     "con_avanzate": 8,
+     "possesso": 56.1,
+     "passaggi": 519.0,
+     "precisione_passaggi": 0.833,
+     "precisione_cross": 0.297,
+     "precisione_lanci": 0.407,
+     "contrasti": 17.8,
+     "intercetti": 10.8,
+     "respinte": 17.9,
+     "parate": 3.8,
+     "fuorigioco": 2.6,
+     "tiri_respinti": 3.9
+    }
+   },
+   "forma_casa": {
+    "squadra": "Venezia",
+    "partite": 6,
+    "gol_fatti": 0.83,
+    "gol_subiti": 1.33,
+    "gol_totali": 5,
+    "in_porta_totali": 22,
+    "attesi_dai_tiri": 6.8,
+    "scarto_conversione": -1.8,
+    "vantaggio_casa": 1.25,
+    "casa": {
+     "partite": 4,
+     "gol_fatti": 1.25,
+     "gol_subiti": 1.0,
+     "tiri": 16.2,
+     "in_porta": 5.0,
+     "in_porta_subiti": 4.5,
+     "tiri_subiti": 13.2,
+     "corner": 4.0,
+     "corner_subiti": 4.8,
+     "falli": 10.2,
+     "cartellini": 3.2,
+     "gialli": 13,
+     "rossi": 0,
+     "precisione_tiri": 0.308,
+     "over_25": 0.75,
+     "gol_gol": 0.75,
+     "clean_sheet": 0.25,
+     "a_secco": 0.25,
+     "con_avanzate": 4,
+     "possesso": 53.6,
+     "passaggi": 469.0,
+     "precisione_passaggi": 0.835,
+     "precisione_cross": 0.311,
+     "precisione_lanci": 0.372,
+     "contrasti": 15.8,
+     "intercetti": 3.8,
+     "respinte": 34.5,
+     "parate": 3.0,
+     "fuorigioco": 3.2,
+     "tiri_respinti": 5.5
+    },
+    "trasferta": {
+     "partite": 2,
+     "gol_fatti": 0.0,
+     "gol_subiti": 2.0,
+     "tiri": 12.0,
+     "in_porta": 1.0,
+     "in_porta_subiti": 6.0,
+     "tiri_subiti": 14.0,
+     "corner": 4.0,
+     "corner_subiti": 5.5,
+     "falli": 10.5,
+     "cartellini": 1.0,
+     "gialli": 2,
+     "rossi": 0,
+     "precisione_tiri": 0.083,
+     "over_25": 0.5,
+     "gol_gol": 0.0,
+     "clean_sheet": 0.5,
+     "a_secco": 1.0,
+     "con_avanzate": 2,
+     "possesso": 44.0,
+     "passaggi": 442.0,
+     "precisione_passaggi": 0.838,
+     "precisione_cross": 0.182,
+     "precisione_lanci": 0.491,
+     "contrasti": 16.5,
+     "intercetti": 7.5,
+     "respinte": 21.5,
+     "parate": 3.5,
+     "fuorigioco": 1.0,
+     "tiri_respinti": 5.0
+    }
+   },
+   "forma_ospite": {
+    "squadra": "Roma",
+    "partite": 6,
+    "gol_fatti": 2.17,
+    "gol_subiti": 1.17,
+    "gol_totali": 13,
+    "in_porta_totali": 37,
+    "attesi_dai_tiri": 11.4,
+    "scarto_conversione": 1.6,
+    "vantaggio_casa": 0.33,
+    "casa": {
+     "partite": 3,
+     "gol_fatti": 2.33,
+     "gol_subiti": 1.0,
+     "tiri": 20.0,
+     "in_porta": 7.3,
+     "in_porta_subiti": 4.7,
+     "tiri_subiti": 12.3,
+     "corner": 7.7,
+     "corner_subiti": 2.7,
+     "falli": 8.7,
+     "cartellini": 3.0,
+     "gialli": 8,
+     "rossi": 1,
+     "precisione_tiri": 0.367,
+     "over_25": 1.0,
+     "gol_gol": 0.0,
+     "clean_sheet": 0.667,
+     "a_secco": 0.333,
+     "con_avanzate": 3,
+     "possesso": 63.2,
+     "passaggi": 603.0,
+     "precisione_passaggi": 0.869,
+     "precisione_cross": 0.283,
+     "precisione_lanci": 0.476,
+     "contrasti": 16.3,
+     "intercetti": 6.3,
+     "respinte": 14.7,
+     "parate": 3.7,
+     "fuorigioco": 0.3,
+     "tiri_respinti": 4.3
+    },
+    "trasferta": {
+     "partite": 3,
+     "gol_fatti": 2.0,
+     "gol_subiti": 1.33,
+     "tiri": 19.3,
+     "in_porta": 5.0,
+     "in_porta_subiti": 5.0,
+     "tiri_subiti": 12.0,
+     "corner": 10.3,
+     "corner_subiti": 2.7,
+     "falli": 15.7,
+     "cartellini": 3.7,
+     "gialli": 11,
+     "rossi": 0,
+     "precisione_tiri": 0.259,
+     "over_25": 0.667,
+     "gol_gol": 0.667,
+     "clean_sheet": 0.0,
+     "a_secco": 0.333,
+     "con_avanzate": 3,
+     "possesso": 62.6,
+     "passaggi": 525.0,
+     "precisione_passaggi": 0.819,
+     "precisione_cross": 0.319,
+     "precisione_lanci": 0.408,
+     "contrasti": 15.3,
+     "intercetti": 10.0,
+     "respinte": 21.7,
+     "parate": 3.7,
+     "fuorigioco": 2.0,
+     "tiri_respinti": 4.3
+    }
+   },
+   "incrocio": [
+    {
+     "voce": "Gol",
+     "attacco": 1.09,
+     "difesa": 1.1,
+     "media": 1.1
+    },
+    {
+     "voce": "Tiri",
+     "attacco": 13.5,
+     "difesa": 11.9,
+     "media": 12.7
+    },
+    {
+     "voce": "Tiri in porta",
+     "attacco": 4.8,
+     "difesa": 4.7,
+     "media": 4.8
+    },
+    {
+     "voce": "Calci d'angolo",
+     "attacco": 3.6,
+     "difesa": 3.5,
+     "media": 3.5
+    },
+    {
+     "voce": "Possesso",
+     "attacco": 51.3,
+     "difesa": 56.1,
+     "media": null
+    }
+   ],
+   "precedenti": [
+    {
+     "data": "2025-02-09",
+     "casa": "Venezia",
+     "ospite": "Roma",
+     "gol_casa": 0,
+     "gol_ospite": 1
+    },
+    {
+     "data": "2024-09-29",
+     "casa": "Roma",
+     "ospite": "Venezia",
+     "gol_casa": 2,
+     "gol_ospite": 1
+    }
+   ]
+  },
+  {
+   "id": "milan-fiorentina",
+   "casa": "Milan",
+   "ospite": "Fiorentina",
+   "data": "2027-01-05",
+   "ora": "20:45",
+   "quote": {
+    "mercato_unico": [
+     1.741,
+     3.7,
+     3.9
+    ]
+   },
+   "p_mercato": [
+    0.5357,
+    0.2389,
+    0.2254
+   ],
+   "p_modello": [
+    0.594,
+    0.2176,
+    0.1883
+   ],
+   "margine": 0.1011,
+   "margine_migliore": null,
+   "quote_da": "unico",
+   "campionato": "serie-a",
+   "casa_esteso": "AC Milan",
+   "ospite_esteso": null,
+   "stadio": {
+    "nome": "San Siro",
+    "citta": "Milano",
+    "paese": "Italy"
+   },
+   "dettaglio": {
+    "gol_attesi_casa": 1.92,
+    "gol_attesi_ospite": 0.98,
+    "matrice": [
+     [
+      0.05431,
+      0.05411,
+      0.02637,
+      0.00863,
+      0.00212,
+      0.00042
+     ],
+     [
+      0.10564,
+      0.10296,
+      0.05075,
+      0.01661,
+      0.00408,
+      0.0008
+     ],
+     [
+      0.10125,
+      0.09943,
+      0.04882,
+      0.01598,
+      0.00392,
+      0.00077
+     ],
+     [
+      0.06494,
+      0.06377,
+      0.03131,
+      0.01025,
+      0.00252,
+      0.00049
+     ],
+     [
+      0.03124,
+      0.03067,
+      0.01506,
+      0.00493,
+      0.00121,
+      0.00024
+     ],
+     [
+      0.01202,
+      0.0118,
+      0.0058,
+      0.0019,
+      0.00047,
+      9e-05
+     ]
+    ],
+    "risultati_probabili": [
+     {
+      "risultato": "1-0",
+      "p": 0.1056
+     },
+     {
+      "risultato": "1-1",
+      "p": 0.103
+     },
+     {
+      "risultato": "2-0",
+      "p": 0.1012
+     },
+     {
+      "risultato": "2-1",
+      "p": 0.0994
+     },
+     {
+      "risultato": "3-0",
+      "p": 0.0649
+     }
+    ],
+    "mercati": {
+     "1x2": {
+      "1": 0.594,
+      "X": 0.2176,
+      "2": 0.1883
+     },
+     "btts": {
+      "si": 0.5337,
+      "no": 0.4663
+     },
+     "ou_1.5": {
+      "over": 0.7859,
+      "under": 0.2141
+     },
+     "ou_2.5": {
+      "over": 0.5554,
+      "under": 0.4446
+     },
+     "ou_3.5": {
+      "over": 0.3316,
+      "under": 0.6684
+     }
+    }
+   },
+   "stat_casa": {
+    "squadra": "Milan",
+    "partite": 20,
+    "gol_fatti": 1.85,
+    "gol_subiti": 1.2,
+    "gol_totali": 37,
+    "in_porta_totali": 95,
+    "attesi_dai_tiri": 29.2,
+    "scarto_conversione": 7.8,
+    "vantaggio_casa": 0.9,
+    "casa": {
+     "partite": 10,
+     "gol_fatti": 2.3,
+     "gol_subiti": 1.4,
+     "tiri": 13.6,
+     "in_porta": 5.0,
+     "in_porta_subiti": 4.3,
+     "tiri_subiti": 12.1,
+     "corner": 3.8,
+     "corner_subiti": 4.3,
+     "falli": 8.5,
+     "cartellini": 1.0,
+     "gialli": 10,
+     "rossi": 0,
+     "precisione_tiri": 0.368,
+     "over_25": 0.7,
+     "gol_gol": 0.7,
+     "clean_sheet": 0.3,
+     "a_secco": 0.0,
+     "con_avanzate": 8,
+     "possesso": 57.7,
+     "passaggi": 555.0,
+     "precisione_passaggi": 0.882,
+     "precisione_cross": 0.274,
+     "precisione_lanci": 0.529,
+     "contrasti": 17.5,
+     "intercetti": 7.4,
+     "respinte": 20.9,
+     "parate": 2.5,
+     "fuorigioco": 1.2,
+     "tiri_respinti": 3.1
+    },
+    "trasferta": {
+     "partite": 10,
+     "gol_fatti": 1.4,
+     "gol_subiti": 1.0,
+     "tiri": 11.6,
+     "in_porta": 4.5,
+     "in_porta_subiti": 4.3,
+     "tiri_subiti": 11.9,
+     "corner": 3.8,
+     "corner_subiti": 3.3,
+     "falli": 12.3,
+     "cartellini": 2.8,
+     "gialli": 27,
+     "rossi": 1,
+     "precisione_tiri": 0.388,
+     "over_25": 0.4,
+     "gol_gol": 0.7,
+     "clean_sheet": 0.2,
+     "a_secco": 0.1,
+     "con_avanzate": 8,
+     "possesso": 56.6,
+     "passaggi": 562.0,
+     "precisione_passaggi": 0.874,
+     "precisione_cross": 0.264,
+     "precisione_lanci": 0.471,
+     "contrasti": 15.8,
+     "intercetti": 8.9,
+     "respinte": 20.9,
+     "parate": 3.9,
+     "fuorigioco": 0.8,
+     "tiri_respinti": 3.0
+    }
+   },
+   "stat_ospite": {
+    "squadra": "Fiorentina",
+    "partite": 20,
+    "gol_fatti": 1.2,
+    "gol_subiti": 1.95,
+    "gol_totali": 24,
+    "in_porta_totali": 98,
+    "attesi_dai_tiri": 30.1,
+    "scarto_conversione": -6.1,
+    "vantaggio_casa": 0.0,
+    "casa": {
+     "partite": 10,
+     "gol_fatti": 1.2,
+     "gol_subiti": 1.8,
+     "tiri": 17.5,
+     "in_porta": 5.4,
+     "in_porta_subiti": 5.3,
+     "tiri_subiti": 11.5,
+     "corner": 5.9,
+     "corner_subiti": 4.8,
+     "falli": 12.6,
+     "cartellini": 1.8,
+     "gialli": 17,
+     "rossi": 1,
+     "precisione_tiri": 0.309,
+     "over_25": 0.7,
+     "gol_gol": 0.8,
+     "clean_sheet": 0.1,
+     "a_secco": 0.2,
+     "con_avanzate": 8,
+     "possesso": 47.9,
+     "passaggi": 420.0,
+     "precisione_passaggi": 0.853,
+     "precisione_cross": 0.197,
+     "precisione_lanci": 0.488,
+     "contrasti": 15.5,
+     "intercetti": 8.1,
+     "respinte": 20.4,
+     "parate": 3.4,
+     "fuorigioco": 1.6,
+     "tiri_respinti": 5.4
+    },
+    "trasferta": {
+     "partite": 10,
+     "gol_fatti": 1.2,
+     "gol_subiti": 2.1,
+     "tiri": 12.2,
+     "in_porta": 4.4,
+     "in_porta_subiti": 5.5,
+     "tiri_subiti": 15.7,
+     "corner": 3.6,
+     "corner_subiti": 3.8,
+     "falli": 11.9,
+     "cartellini": 2.3,
+     "gialli": 22,
+     "rossi": 1,
+     "precisione_tiri": 0.361,
+     "over_25": 0.7,
+     "gol_gol": 0.4,
+     "clean_sheet": 0.1,
+     "a_secco": 0.5,
+     "con_avanzate": 8,
+     "possesso": 47.8,
+     "passaggi": 420.0,
+     "precisione_passaggi": 0.838,
+     "precisione_cross": 0.219,
+     "precisione_lanci": 0.435,
+     "contrasti": 16.1,
+     "intercetti": 8.0,
+     "respinte": 20.2,
+     "parate": 2.8,
+     "fuorigioco": 1.6,
+     "tiri_respinti": 3.4
+    }
+   },
+   "forma_casa": {
+    "squadra": "Milan",
+    "partite": 6,
+    "gol_fatti": 1.83,
+    "gol_subiti": 0.67,
+    "gol_totali": 11,
+    "in_porta_totali": 29,
+    "attesi_dai_tiri": 8.9,
+    "scarto_conversione": 2.1,
+    "vantaggio_casa": 1.0,
+    "casa": {
+     "partite": 3,
+     "gol_fatti": 2.33,
+     "gol_subiti": 0.67,
+     "tiri": 16.0,
+     "in_porta": 5.3,
+     "in_porta_subiti": 2.0,
+     "tiri_subiti": 10.7,
+     "corner": 6.7,
+     "corner_subiti": 4.7,
+     "falli": 10.3,
+     "cartellini": 0.3,
+     "gialli": 1,
+     "rossi": 0,
+     "precisione_tiri": 0.333,
+     "over_25": 0.333,
+     "gol_gol": 0.667,
+     "clean_sheet": 0.333,
+     "a_secco": 0.0,
+     "con_avanzate": 3,
+     "possesso": 56.4,
+     "passaggi": 517.0,
+     "precisione_passaggi": 0.86,
+     "precisione_cross": 0.206,
+     "precisione_lanci": 0.522,
+     "contrasti": 18.0,
+     "intercetti": 6.3,
+     "respinte": 21.7,
+     "parate": 1.3,
+     "fuorigioco": 1.0,
+     "tiri_respinti": 4.7
+    },
+    "trasferta": {
+     "partite": 3,
+     "gol_fatti": 1.33,
+     "gol_subiti": 0.67,
+     "tiri": 11.0,
+     "in_porta": 4.3,
+     "in_porta_subiti": 5.3,
+     "tiri_subiti": 14.3,
+     "corner": 4.0,
+     "corner_subiti": 2.7,
+     "falli": 10.0,
+     "cartellini": 2.3,
+     "gialli": 7,
+     "rossi": 0,
+     "precisione_tiri": 0.394,
+     "over_25": 0.333,
+     "gol_gol": 0.667,
+     "clean_sheet": 0.333,
+     "a_secco": 0.0,
+     "con_avanzate": 3,
+     "possesso": 52.5,
+     "passaggi": 526.0,
+     "precisione_passaggi": 0.859,
+     "precisione_cross": 0.147,
+     "precisione_lanci": 0.407,
+     "contrasti": 18.0,
+     "intercetti": 10.0,
+     "respinte": 22.7,
+     "parate": 5.0,
+     "fuorigioco": 1.0,
+     "tiri_respinti": 1.7
+    }
+   },
+   "forma_ospite": {
+    "squadra": "Fiorentina",
+    "partite": 6,
+    "gol_fatti": 1.0,
+    "gol_subiti": 1.83,
+    "gol_totali": 6,
+    "in_porta_totali": 38,
+    "attesi_dai_tiri": 11.7,
+    "scarto_conversione": -5.7,
+    "vantaggio_casa": 2.0,
+    "casa": {
+     "partite": 3,
+     "gol_fatti": 2.0,
+     "gol_subiti": 2.0,
+     "tiri": 20.7,
+     "in_porta": 8.0,
+     "in_porta_subiti": 5.3,
+     "tiri_subiti": 11.7,
+     "corner": 6.0,
+     "corner_subiti": 6.7,
+     "falli": 14.0,
+     "cartellini": 2.3,
+     "gialli": 6,
+     "rossi": 1,
+     "precisione_tiri": 0.387,
+     "over_25": 1.0,
+     "gol_gol": 1.0,
+     "clean_sheet": 0.0,
+     "a_secco": 0.0,
+     "con_avanzate": 3,
+     "possesso": 48.4,
+     "passaggi": 430.0,
+     "precisione_passaggi": 0.858,
+     "precisione_cross": 0.235,
+     "precisione_lanci": 0.488,
+     "contrasti": 16.0,
+     "intercetti": 8.0,
+     "respinte": 22.7,
+     "parate": 3.3,
+     "fuorigioco": 2.3,
+     "tiri_respinti": 5.7
+    },
+    "trasferta": {
+     "partite": 3,
+     "gol_fatti": 0.0,
+     "gol_subiti": 1.67,
+     "tiri": 15.0,
+     "in_porta": 4.7,
+     "in_porta_subiti": 3.7,
+     "tiri_subiti": 13.3,
+     "corner": 4.7,
+     "corner_subiti": 3.3,
+     "falli": 13.7,
+     "cartellini": 1.7,
+     "gialli": 5,
+     "rossi": 0,
+     "precisione_tiri": 0.311,
+     "over_25": 0.333,
+     "gol_gol": 0.0,
+     "clean_sheet": 0.0,
+     "a_secco": 1.0,
+     "con_avanzate": 3,
+     "possesso": 54.8,
+     "passaggi": 485.0,
+     "precisione_passaggi": 0.86,
+     "precisione_cross": 0.208,
+     "precisione_lanci": 0.446,
+     "contrasti": 15.0,
+     "intercetti": 8.3,
+     "respinte": 18.0,
+     "parate": 2.0,
+     "fuorigioco": 1.7,
+     "tiri_respinti": 4.0
+    }
+   },
+   "incrocio": [
+    {
+     "voce": "Gol",
+     "attacco": 2.3,
+     "difesa": 2.1,
+     "media": 2.2
+    },
+    {
+     "voce": "Tiri",
+     "attacco": 13.6,
+     "difesa": 15.7,
+     "media": 14.6
+    },
+    {
+     "voce": "Tiri in porta",
+     "attacco": 5.0,
+     "difesa": 5.5,
+     "media": 5.2
+    },
+    {
+     "voce": "Calci d'angolo",
+     "attacco": 3.8,
+     "difesa": 3.8,
+     "media": 3.8
+    },
+    {
+     "voce": "Possesso",
+     "attacco": 57.7,
+     "difesa": 47.8,
+     "media": null
+    }
+   ],
+   "precedenti": [
+    {
+     "data": "2026-01-11",
+     "casa": "Fiorentina",
+     "ospite": "Milan",
+     "gol_casa": 1,
+     "gol_ospite": 1
+    },
+    {
+     "data": "2025-10-19",
+     "casa": "Milan",
+     "ospite": "Fiorentina",
+     "gol_casa": 2,
+     "gol_ospite": 1
+    },
+    {
+     "data": "2025-04-05",
+     "casa": "Milan",
+     "ospite": "Fiorentina",
+     "gol_casa": 2,
+     "gol_ospite": 2
+    },
+    {
+     "data": "2024-10-06",
+     "casa": "Fiorentina",
+     "ospite": "Milan",
+     "gol_casa": 2,
+     "gol_ospite": 1
+    },
+    {
+     "data": "2024-03-30",
+     "casa": "Fiorentina",
+     "ospite": "Milan",
+     "gol_casa": 1,
+     "gol_ospite": 2
+    },
+    {
+     "data": "2023-11-25",
+     "casa": "Milan",
+     "ospite": "Fiorentina",
+     "gol_casa": 1,
+     "gol_ospite": 0
     }
    ]
   },
@@ -113440,6 +114928,2450 @@
    ]
   },
   {
+   "id": "arsenal-brentford",
+   "casa": "Arsenal",
+   "ospite": "Brentford",
+   "data": "2027-01-05",
+   "ora": "20:30",
+   "quote": {},
+   "p_mercato": null,
+   "p_modello": [
+    0.6115,
+    0.2386,
+    0.1499
+   ],
+   "margine": null,
+   "margine_migliore": null,
+   "quote_da": null,
+   "campionato": "premier-league",
+   "casa_esteso": null,
+   "ospite_esteso": null,
+   "stadio": {
+    "nome": "Emirates Stadium",
+    "citta": "London",
+    "paese": "England"
+   },
+   "dettaglio": {
+    "gol_attesi_casa": 1.89,
+    "gol_attesi_ospite": 0.84,
+    "matrice": [
+     [
+      0.07565,
+      0.04417,
+      0.02292,
+      0.00641,
+      0.00134,
+      0.00023
+     ],
+     [
+      0.11284,
+      0.1139,
+      0.04336,
+      0.01212,
+      0.00254,
+      0.00043
+     ],
+     [
+      0.11668,
+      0.09785,
+      0.04103,
+      0.01147,
+      0.0024,
+      0.0004
+     ],
+     [
+      0.0736,
+      0.06172,
+      0.02588,
+      0.00723,
+      0.00152,
+      0.00025
+     ],
+     [
+      0.03482,
+      0.0292,
+      0.01224,
+      0.00342,
+      0.00072,
+      0.00012
+     ],
+     [
+      0.01318,
+      0.01105,
+      0.00463,
+      0.0013,
+      0.00027,
+      5e-05
+     ]
+    ],
+    "risultati_probabili": [
+     {
+      "risultato": "2-0",
+      "p": 0.1167
+     },
+     {
+      "risultato": "1-1",
+      "p": 0.1139
+     },
+     {
+      "risultato": "1-0",
+      "p": 0.1128
+     },
+     {
+      "risultato": "2-1",
+      "p": 0.0979
+     },
+     {
+      "risultato": "0-0",
+      "p": 0.0756
+     }
+    ],
+    "mercati": {
+     "1x2": {
+      "1": 0.6115,
+      "X": 0.2386,
+      "2": 0.1499
+     },
+     "btts": {
+      "si": 0.4926,
+      "no": 0.5074
+     },
+     "ou_1.5": {
+      "over": 0.7673,
+      "under": 0.2327
+     },
+     "ou_2.5": {
+      "over": 0.5138,
+      "under": 0.4862
+     },
+     "ou_3.5": {
+      "over": 0.2926,
+      "under": 0.7074
+     }
+    }
+   },
+   "stat_casa": {
+    "squadra": "Arsenal",
+    "partite": 20,
+    "gol_fatti": 1.75,
+    "gol_subiti": 0.75,
+    "gol_totali": 35,
+    "in_porta_totali": 104,
+    "attesi_dai_tiri": 33.7,
+    "scarto_conversione": 1.3,
+    "vantaggio_casa": 1.1,
+    "casa": {
+     "partite": 10,
+     "gol_fatti": 2.3,
+     "gol_subiti": 0.7,
+     "tiri": 15.8,
+     "in_porta": 6.6,
+     "in_porta_subiti": 3.1,
+     "tiri_subiti": 10.7,
+     "corner": 5.5,
+     "corner_subiti": 3.8,
+     "falli": 10.1,
+     "cartellini": 1.4,
+     "gialli": 14,
+     "rossi": 0,
+     "precisione_tiri": 0.418,
+     "over_25": 0.7,
+     "gol_gol": 0.5,
+     "clean_sheet": 0.5,
+     "a_secco": 0.0,
+     "con_avanzate": 8,
+     "possesso": 57.6,
+     "passaggi": 512.0,
+     "precisione_passaggi": 0.861,
+     "precisione_cross": 0.254,
+     "precisione_lanci": 0.454,
+     "contrasti": 11.8,
+     "intercetti": 7.0,
+     "respinte": 19.6,
+     "parate": 3.0,
+     "fuorigioco": 3.1,
+     "tiri_respinti": 5.2
+    },
+    "trasferta": {
+     "partite": 10,
+     "gol_fatti": 1.2,
+     "gol_subiti": 0.8,
+     "tiri": 12.0,
+     "in_porta": 3.8,
+     "in_porta_subiti": 2.7,
+     "tiri_subiti": 12.2,
+     "corner": 3.8,
+     "corner_subiti": 4.5,
+     "falli": 10.0,
+     "cartellini": 2.0,
+     "gialli": 20,
+     "rossi": 0,
+     "precisione_tiri": 0.317,
+     "over_25": 0.3,
+     "gol_gol": 0.4,
+     "clean_sheet": 0.5,
+     "a_secco": 0.1,
+     "con_avanzate": 8,
+     "possesso": 59.1,
+     "passaggi": 487.0,
+     "precisione_passaggi": 0.853,
+     "precisione_cross": 0.267,
+     "precisione_lanci": 0.422,
+     "contrasti": 14.2,
+     "intercetti": 7.4,
+     "respinte": 22.1,
+     "parate": 1.5,
+     "fuorigioco": 3.0,
+     "tiri_respinti": 2.9
+    }
+   },
+   "stat_ospite": {
+    "squadra": "Brentford",
+    "partite": 20,
+    "gol_fatti": 1.75,
+    "gol_subiti": 1.15,
+    "gol_totali": 35,
+    "in_porta_totali": 75,
+    "attesi_dai_tiri": 24.3,
+    "scarto_conversione": 10.7,
+    "vantaggio_casa": 0.56,
+    "casa": {
+     "partite": 11,
+     "gol_fatti": 2.0,
+     "gol_subiti": 1.0,
+     "tiri": 14.5,
+     "in_porta": 4.2,
+     "in_porta_subiti": 4.6,
+     "tiri_subiti": 14.3,
+     "corner": 4.6,
+     "corner_subiti": 5.4,
+     "falli": 10.6,
+     "cartellini": 1.6,
+     "gialli": 15,
+     "rossi": 3,
+     "precisione_tiri": 0.287,
+     "over_25": 0.636,
+     "gol_gol": 0.545,
+     "clean_sheet": 0.455,
+     "a_secco": 0.0,
+     "con_avanzate": 9,
+     "possesso": 48.0,
+     "passaggi": 413.0,
+     "precisione_passaggi": 0.807,
+     "precisione_cross": 0.225,
+     "precisione_lanci": 0.447,
+     "contrasti": 12.6,
+     "intercetti": 9.6,
+     "respinte": 23.7,
+     "parate": 3.3,
+     "fuorigioco": 1.6,
+     "tiri_respinti": 4.7
+    },
+    "trasferta": {
+     "partite": 9,
+     "gol_fatti": 1.44,
+     "gol_subiti": 1.33,
+     "tiri": 11.4,
+     "in_porta": 3.2,
+     "in_porta_subiti": 6.7,
+     "tiri_subiti": 20.0,
+     "corner": 3.2,
+     "corner_subiti": 6.4,
+     "falli": 12.8,
+     "cartellini": 2.3,
+     "gialli": 20,
+     "rossi": 1,
+     "precisione_tiri": 0.282,
+     "over_25": 0.444,
+     "gol_gol": 0.556,
+     "clean_sheet": 0.222,
+     "a_secco": 0.222,
+     "con_avanzate": 7,
+     "possesso": 45.0,
+     "passaggi": 367.0,
+     "precisione_passaggi": 0.762,
+     "precisione_cross": 0.298,
+     "precisione_lanci": 0.347,
+     "contrasti": 16.9,
+     "intercetti": 10.9,
+     "respinte": 28.3,
+     "parate": 4.4,
+     "fuorigioco": 1.4,
+     "tiri_respinti": 4.1
+    }
+   },
+   "forma_casa": {
+    "squadra": "Arsenal",
+    "partite": 6,
+    "gol_fatti": 2.17,
+    "gol_subiti": 1.5,
+    "gol_totali": 13,
+    "in_porta_totali": 33,
+    "attesi_dai_tiri": 10.7,
+    "scarto_conversione": 2.3,
+    "vantaggio_casa": 1.67,
+    "casa": {
+     "partite": 3,
+     "gol_fatti": 3.0,
+     "gol_subiti": 1.67,
+     "tiri": 12.3,
+     "in_porta": 6.3,
+     "in_porta_subiti": 4.7,
+     "tiri_subiti": 16.3,
+     "corner": 5.0,
+     "corner_subiti": 5.0,
+     "falli": 11.7,
+     "cartellini": 2.0,
+     "gialli": 6,
+     "rossi": 0,
+     "precisione_tiri": 0.514,
+     "over_25": 1.0,
+     "gol_gol": 1.0,
+     "clean_sheet": 0.0,
+     "a_secco": 0.0,
+     "con_avanzate": 3,
+     "possesso": 52.9,
+     "passaggi": 479.0,
+     "precisione_passaggi": 0.846,
+     "precisione_cross": 0.3,
+     "precisione_lanci": 0.483,
+     "contrasti": 13.7,
+     "intercetti": 8.0,
+     "respinte": 14.7,
+     "parate": 3.3,
+     "fuorigioco": 2.0,
+     "tiri_respinti": 3.0
+    },
+    "trasferta": {
+     "partite": 3,
+     "gol_fatti": 1.33,
+     "gol_subiti": 1.33,
+     "tiri": 13.3,
+     "in_porta": 4.7,
+     "in_porta_subiti": 3.7,
+     "tiri_subiti": 12.7,
+     "corner": 3.0,
+     "corner_subiti": 4.0,
+     "falli": 10.0,
+     "cartellini": 2.0,
+     "gialli": 6,
+     "rossi": 0,
+     "precisione_tiri": 0.35,
+     "over_25": 0.333,
+     "gol_gol": 1.0,
+     "clean_sheet": 0.0,
+     "a_secco": 0.0,
+     "con_avanzate": 3,
+     "possesso": 59.2,
+     "passaggi": 494.0,
+     "precisione_passaggi": 0.866,
+     "precisione_cross": 0.179,
+     "precisione_lanci": 0.444,
+     "contrasti": 14.0,
+     "intercetti": 7.3,
+     "respinte": 23.7,
+     "parate": 2.0,
+     "fuorigioco": 2.7,
+     "tiri_respinti": 3.0
+    }
+   },
+   "forma_ospite": {
+    "squadra": "Brentford",
+    "partite": 6,
+    "gol_fatti": 2.17,
+    "gol_subiti": 1.0,
+    "gol_totali": 13,
+    "in_porta_totali": 26,
+    "attesi_dai_tiri": 8.4,
+    "scarto_conversione": 4.6,
+    "vantaggio_casa": -1.25,
+    "casa": {
+     "partite": 4,
+     "gol_fatti": 1.75,
+     "gol_subiti": 1.5,
+     "tiri": 16.0,
+     "in_porta": 4.5,
+     "in_porta_subiti": 6.2,
+     "tiri_subiti": 14.2,
+     "corner": 4.8,
+     "corner_subiti": 4.5,
+     "falli": 10.8,
+     "cartellini": 0.8,
+     "gialli": 2,
+     "rossi": 1,
+     "precisione_tiri": 0.281,
+     "over_25": 0.5,
+     "gol_gol": 0.75,
+     "clean_sheet": 0.25,
+     "a_secco": 0.0,
+     "con_avanzate": 4,
+     "possesso": 54.8,
+     "passaggi": 497.0,
+     "precisione_passaggi": 0.839,
+     "precisione_cross": 0.168,
+     "precisione_lanci": 0.411,
+     "contrasti": 8.5,
+     "intercetti": 7.0,
+     "respinte": 16.5,
+     "parate": 4.5,
+     "fuorigioco": 1.8,
+     "tiri_respinti": 5.5
+    },
+    "trasferta": {
+     "partite": 2,
+     "gol_fatti": 3.0,
+     "gol_subiti": 0.0,
+     "tiri": 12.5,
+     "in_porta": 4.0,
+     "in_porta_subiti": 7.5,
+     "tiri_subiti": 23.5,
+     "corner": 3.5,
+     "corner_subiti": 6.5,
+     "falli": 13.0,
+     "cartellini": 1.0,
+     "gialli": 2,
+     "rossi": 0,
+     "precisione_tiri": 0.32,
+     "over_25": 0.5,
+     "gol_gol": 0.0,
+     "clean_sheet": 1.0,
+     "a_secco": 0.0,
+     "con_avanzate": 2,
+     "possesso": 44.1,
+     "passaggi": 380.0,
+     "precisione_passaggi": 0.758,
+     "precisione_cross": 0.346,
+     "precisione_lanci": 0.314,
+     "contrasti": 16.5,
+     "intercetti": 11.0,
+     "respinte": 19.0,
+     "parate": 6.0,
+     "fuorigioco": 1.0,
+     "tiri_respinti": 3.5
+    }
+   },
+   "incrocio": [
+    {
+     "voce": "Gol",
+     "attacco": 2.3,
+     "difesa": 1.33,
+     "media": 1.81
+    },
+    {
+     "voce": "Tiri",
+     "attacco": 15.8,
+     "difesa": 20.0,
+     "media": 17.9
+    },
+    {
+     "voce": "Tiri in porta",
+     "attacco": 6.6,
+     "difesa": 6.7,
+     "media": 6.7
+    },
+    {
+     "voce": "Calci d'angolo",
+     "attacco": 5.5,
+     "difesa": 6.4,
+     "media": 6.0
+    },
+    {
+     "voce": "Possesso",
+     "attacco": 57.6,
+     "difesa": 45.0,
+     "media": null
+    }
+   ],
+   "precedenti": [
+    {
+     "data": "2026-12-02",
+     "casa": "Brentford",
+     "ospite": "Arsenal",
+     "gol_casa": 1,
+     "gol_ospite": 1
+    },
+    {
+     "data": "2026-02-12",
+     "casa": "Brentford",
+     "ospite": "Arsenal",
+     "gol_casa": 1,
+     "gol_ospite": 1
+    },
+    {
+     "data": "2025-12-03",
+     "casa": "Arsenal",
+     "ospite": "Brentford",
+     "gol_casa": 2,
+     "gol_ospite": 0
+    },
+    {
+     "data": "2025-04-12",
+     "casa": "Arsenal",
+     "ospite": "Brentford",
+     "gol_casa": 1,
+     "gol_ospite": 1
+    },
+    {
+     "data": "2025-01-01",
+     "casa": "Brentford",
+     "ospite": "Arsenal",
+     "gol_casa": 1,
+     "gol_ospite": 3
+    },
+    {
+     "data": "2024-03-09",
+     "casa": "Arsenal",
+     "ospite": "Brentford",
+     "gol_casa": 2,
+     "gol_ospite": 1
+    }
+   ]
+  },
+  {
+   "id": "brighton-bournemouth",
+   "casa": "Brighton",
+   "ospite": "Bournemouth",
+   "data": "2027-01-05",
+   "ora": "20:30",
+   "quote": {},
+   "p_mercato": null,
+   "p_modello": [
+    0.4962,
+    0.2649,
+    0.2389
+   ],
+   "margine": null,
+   "margine_migliore": null,
+   "quote_da": null,
+   "campionato": "premier-league",
+   "casa_esteso": "Brighton & Hove Albion",
+   "ospite_esteso": "AFC Bournemouth",
+   "stadio": {
+    "nome": "American Express Stadium",
+    "citta": "Falmer",
+    "paese": "England"
+   },
+   "dettaglio": {
+    "gol_attesi_casa": 1.68,
+    "gol_attesi_ospite": 1.11,
+    "matrice": [
+     [
+      0.0731,
+      0.0565,
+      0.03771,
+      0.01392,
+      0.00385,
+      0.00085
+     ],
+     [
+      0.0918,
+      0.12611,
+      0.0634,
+      0.0234,
+      0.00648,
+      0.00143
+     ],
+     [
+      0.08693,
+      0.09627,
+      0.0533,
+      0.01968,
+      0.00545,
+      0.00121
+     ],
+     [
+      0.04872,
+      0.05396,
+      0.02987,
+      0.01103,
+      0.00305,
+      0.00068
+     ],
+     [
+      0.02048,
+      0.02268,
+      0.01256,
+      0.00464,
+      0.00128,
+      0.00028
+     ],
+     [
+      0.00689,
+      0.00763,
+      0.00422,
+      0.00156,
+      0.00043,
+      0.0001
+     ]
+    ],
+    "risultati_probabili": [
+     {
+      "risultato": "1-1",
+      "p": 0.1261
+     },
+     {
+      "risultato": "2-1",
+      "p": 0.0963
+     },
+     {
+      "risultato": "1-0",
+      "p": 0.0918
+     },
+     {
+      "risultato": "2-0",
+      "p": 0.0869
+     },
+     {
+      "risultato": "0-0",
+      "p": 0.0731
+     }
+    ],
+    "mercati": {
+     "1x2": {
+      "1": 0.4962,
+      "X": 0.2649,
+      "2": 0.2389
+     },
+     "btts": {
+      "si": 0.5566,
+      "no": 0.4434
+     },
+     "ou_1.5": {
+      "over": 0.7786,
+      "under": 0.2214
+     },
+     "ou_2.5": {
+      "over": 0.5278,
+      "under": 0.4722
+     },
+     "ou_3.5": {
+      "over": 0.3055,
+      "under": 0.6945
+     }
+    }
+   },
+   "stat_casa": {
+    "squadra": "Brighton",
+    "partite": 20,
+    "gol_fatti": 1.8,
+    "gol_subiti": 0.9,
+    "gol_totali": 36,
+    "in_porta_totali": 107,
+    "attesi_dai_tiri": 34.7,
+    "scarto_conversione": 1.3,
+    "vantaggio_casa": 1.2,
+    "casa": {
+     "partite": 10,
+     "gol_fatti": 2.4,
+     "gol_subiti": 0.6,
+     "tiri": 19.2,
+     "in_porta": 6.2,
+     "in_porta_subiti": 2.5,
+     "tiri_subiti": 7.8,
+     "corner": 5.5,
+     "corner_subiti": 3.8,
+     "falli": 11.4,
+     "cartellini": 2.2,
+     "gialli": 22,
+     "rossi": 0,
+     "precisione_tiri": 0.323,
+     "over_25": 0.7,
+     "gol_gol": 0.2,
+     "clean_sheet": 0.6,
+     "a_secco": 0.2,
+     "con_avanzate": 8,
+     "possesso": 61.1,
+     "passaggi": 521.0,
+     "precisione_passaggi": 0.846,
+     "precisione_cross": 0.29,
+     "precisione_lanci": 0.551,
+     "contrasti": 14.5,
+     "intercetti": 7.9,
+     "respinte": 24.6,
+     "parate": 1.5,
+     "fuorigioco": 2.2,
+     "tiri_respinti": 4.9
+    },
+    "trasferta": {
+     "partite": 10,
+     "gol_fatti": 1.2,
+     "gol_subiti": 1.2,
+     "tiri": 15.2,
+     "in_porta": 4.5,
+     "in_porta_subiti": 4.3,
+     "tiri_subiti": 13.5,
+     "corner": 5.2,
+     "corner_subiti": 4.6,
+     "falli": 12.6,
+     "cartellini": 2.2,
+     "gialli": 20,
+     "rossi": 2,
+     "precisione_tiri": 0.296,
+     "over_25": 0.3,
+     "gol_gol": 0.2,
+     "clean_sheet": 0.5,
+     "a_secco": 0.5,
+     "con_avanzate": 8,
+     "possesso": 58.9,
+     "passaggi": 512.0,
+     "precisione_passaggi": 0.82,
+     "precisione_cross": 0.272,
+     "precisione_lanci": 0.497,
+     "contrasti": 16.0,
+     "intercetti": 9.5,
+     "respinte": 26.1,
+     "parate": 3.8,
+     "fuorigioco": 1.4,
+     "tiri_respinti": 4.0
+    }
+   },
+   "stat_ospite": {
+    "squadra": "Bournemouth",
+    "partite": 20,
+    "gol_fatti": 1.4,
+    "gol_subiti": 1.2,
+    "gol_totali": 28,
+    "in_porta_totali": 101,
+    "attesi_dai_tiri": 32.8,
+    "scarto_conversione": -4.8,
+    "vantaggio_casa": -0.28,
+    "casa": {
+     "partite": 11,
+     "gol_fatti": 1.27,
+     "gol_subiti": 0.73,
+     "tiri": 17.3,
+     "in_porta": 5.6,
+     "in_porta_subiti": 2.7,
+     "tiri_subiti": 10.3,
+     "corner": 6.5,
+     "corner_subiti": 3.7,
+     "falli": 11.8,
+     "cartellini": 2.0,
+     "gialli": 22,
+     "rossi": 0,
+     "precisione_tiri": 0.326,
+     "over_25": 0.182,
+     "gol_gol": 0.364,
+     "clean_sheet": 0.455,
+     "a_secco": 0.273,
+     "con_avanzate": 9,
+     "possesso": 56.8,
+     "passaggi": 476.0,
+     "precisione_passaggi": 0.808,
+     "precisione_cross": 0.254,
+     "precisione_lanci": 0.43,
+     "contrasti": 13.1,
+     "intercetti": 8.8,
+     "respinte": 30.1,
+     "parate": 1.8,
+     "fuorigioco": 1.7,
+     "tiri_respinti": 4.8
+    },
+    "trasferta": {
+     "partite": 9,
+     "gol_fatti": 1.56,
+     "gol_subiti": 1.78,
+     "tiri": 12.4,
+     "in_porta": 4.3,
+     "in_porta_subiti": 4.3,
+     "tiri_subiti": 12.0,
+     "corner": 4.1,
+     "corner_subiti": 5.0,
+     "falli": 14.8,
+     "cartellini": 2.7,
+     "gialli": 22,
+     "rossi": 2,
+     "precisione_tiri": 0.348,
+     "over_25": 0.778,
+     "gol_gol": 0.778,
+     "clean_sheet": 0.222,
+     "a_secco": 0.0,
+     "con_avanzate": 7,
+     "possesso": 43.1,
+     "passaggi": 393.0,
+     "precisione_passaggi": 0.796,
+     "precisione_cross": 0.228,
+     "precisione_lanci": 0.404,
+     "contrasti": 17.6,
+     "intercetti": 12.1,
+     "respinte": 26.1,
+     "parate": 2.1,
+     "fuorigioco": 1.1,
+     "tiri_respinti": 2.9
+    }
+   },
+   "forma_casa": {
+    "squadra": "Brighton",
+    "partite": 6,
+    "gol_fatti": 1.0,
+    "gol_subiti": 0.67,
+    "gol_totali": 6,
+    "in_porta_totali": 35,
+    "attesi_dai_tiri": 11.4,
+    "scarto_conversione": -5.4,
+    "vantaggio_casa": 2.0,
+    "casa": {
+     "partite": 3,
+     "gol_fatti": 2.0,
+     "gol_subiti": 0.67,
+     "tiri": 23.3,
+     "in_porta": 7.7,
+     "in_porta_subiti": 3.0,
+     "tiri_subiti": 8.3,
+     "corner": 5.3,
+     "corner_subiti": 4.0,
+     "falli": 10.7,
+     "cartellini": 2.0,
+     "gialli": 6,
+     "rossi": 0,
+     "precisione_tiri": 0.329,
+     "over_25": 0.667,
+     "gol_gol": 0.333,
+     "clean_sheet": 0.333,
+     "a_secco": 0.333,
+     "con_avanzate": 3,
+     "possesso": 58.8,
+     "passaggi": 509.0,
+     "precisione_passaggi": 0.803,
+     "precisione_cross": 0.312,
+     "precisione_lanci": 0.462,
+     "contrasti": 14.3,
+     "intercetti": 7.3,
+     "respinte": 27.3,
+     "parate": 2.0,
+     "fuorigioco": 1.7,
+     "tiri_respinti": 5.7
+    },
+    "trasferta": {
+     "partite": 3,
+     "gol_fatti": 0.0,
+     "gol_subiti": 0.67,
+     "tiri": 15.3,
+     "in_porta": 4.0,
+     "in_porta_subiti": 3.7,
+     "tiri_subiti": 12.7,
+     "corner": 5.0,
+     "corner_subiti": 3.0,
+     "falli": 15.3,
+     "cartellini": 3.0,
+     "gialli": 8,
+     "rossi": 1,
+     "precisione_tiri": 0.261,
+     "over_25": 0.0,
+     "gol_gol": 0.0,
+     "clean_sheet": 0.667,
+     "a_secco": 1.0,
+     "con_avanzate": 3,
+     "possesso": 62.6,
+     "passaggi": 553.0,
+     "precisione_passaggi": 0.801,
+     "precisione_cross": 0.329,
+     "precisione_lanci": 0.49,
+     "contrasti": 19.0,
+     "intercetti": 10.3,
+     "respinte": 22.7,
+     "parate": 3.3,
+     "fuorigioco": 1.3,
+     "tiri_respinti": 5.7
+    }
+   },
+   "forma_ospite": {
+    "squadra": "Bournemouth",
+    "partite": 6,
+    "gol_fatti": 1.0,
+    "gol_subiti": 1.33,
+    "gol_totali": 6,
+    "in_porta_totali": 36,
+    "attesi_dai_tiri": 11.7,
+    "scarto_conversione": -5.7,
+    "vantaggio_casa": -0.75,
+    "casa": {
+     "partite": 4,
+     "gol_fatti": 0.75,
+     "gol_subiti": 0.75,
+     "tiri": 19.5,
+     "in_porta": 6.8,
+     "in_porta_subiti": 2.8,
+     "tiri_subiti": 11.5,
+     "corner": 8.5,
+     "corner_subiti": 4.0,
+     "falli": 11.0,
+     "cartellini": 1.0,
+     "gialli": 4,
+     "rossi": 0,
+     "precisione_tiri": 0.346,
+     "over_25": 0.0,
+     "gol_gol": 0.25,
+     "clean_sheet": 0.5,
+     "a_secco": 0.5,
+     "con_avanzate": 4,
+     "possesso": 60.3,
+     "passaggi": 500.0,
+     "precisione_passaggi": 0.806,
+     "precisione_cross": 0.241,
+     "precisione_lanci": 0.433,
+     "contrasti": 12.0,
+     "intercetti": 6.5,
+     "respinte": 30.2,
+     "parate": 2.0,
+     "fuorigioco": 1.8,
+     "tiri_respinti": 5.2
+    },
+    "trasferta": {
+     "partite": 2,
+     "gol_fatti": 1.5,
+     "gol_subiti": 2.5,
+     "tiri": 14.5,
+     "in_porta": 4.5,
+     "in_porta_subiti": 5.5,
+     "tiri_subiti": 10.5,
+     "corner": 4.0,
+     "corner_subiti": 4.0,
+     "falli": 12.5,
+     "cartellini": 3.5,
+     "gialli": 6,
+     "rossi": 1,
+     "precisione_tiri": 0.31,
+     "over_25": 1.0,
+     "gol_gol": 1.0,
+     "clean_sheet": 0.0,
+     "a_secco": 0.0,
+     "con_avanzate": 2,
+     "possesso": 46.9,
+     "passaggi": 433.0,
+     "precisione_passaggi": 0.837,
+     "precisione_cross": 0.333,
+     "precisione_lanci": 0.431,
+     "contrasti": 18.0,
+     "intercetti": 12.0,
+     "respinte": 31.0,
+     "parate": 3.0,
+     "fuorigioco": 2.0,
+     "tiri_respinti": 2.5
+    }
+   },
+   "incrocio": [
+    {
+     "voce": "Gol",
+     "attacco": 2.4,
+     "difesa": 1.78,
+     "media": 2.09
+    },
+    {
+     "voce": "Tiri",
+     "attacco": 19.2,
+     "difesa": 12.0,
+     "media": 15.6
+    },
+    {
+     "voce": "Tiri in porta",
+     "attacco": 6.2,
+     "difesa": 4.3,
+     "media": 5.2
+    },
+    {
+     "voce": "Calci d'angolo",
+     "attacco": 5.5,
+     "difesa": 5.0,
+     "media": 5.2
+    },
+    {
+     "voce": "Possesso",
+     "attacco": 61.1,
+     "difesa": 43.1,
+     "media": null
+    }
+   ],
+   "precedenti": [
+    {
+     "data": "2026-12-02",
+     "casa": "Bournemouth",
+     "ospite": "Brighton",
+     "gol_casa": 0,
+     "gol_ospite": 0
+    },
+    {
+     "data": "2026-01-19",
+     "casa": "Brighton",
+     "ospite": "Bournemouth",
+     "gol_casa": 1,
+     "gol_ospite": 1
+    },
+    {
+     "data": "2025-09-13",
+     "casa": "Bournemouth",
+     "ospite": "Brighton",
+     "gol_casa": 2,
+     "gol_ospite": 1
+    },
+    {
+     "data": "2025-02-25",
+     "casa": "Brighton",
+     "ospite": "Bournemouth",
+     "gol_casa": 2,
+     "gol_ospite": 1
+    },
+    {
+     "data": "2024-11-23",
+     "casa": "Bournemouth",
+     "ospite": "Brighton",
+     "gol_casa": 1,
+     "gol_ospite": 2
+    },
+    {
+     "data": "2024-04-28",
+     "casa": "Bournemouth",
+     "ospite": "Brighton",
+     "gol_casa": 3,
+     "gol_ospite": 0
+    }
+   ]
+  },
+  {
+   "id": "everton-aston-villa",
+   "casa": "Everton",
+   "ospite": "Aston Villa",
+   "data": "2027-01-05",
+   "ora": "20:30",
+   "quote": {},
+   "p_mercato": null,
+   "p_modello": [
+    0.3201,
+    0.2885,
+    0.3914
+   ],
+   "margine": null,
+   "margine_migliore": null,
+   "quote_da": null,
+   "campionato": "premier-league",
+   "casa_esteso": null,
+   "ospite_esteso": null,
+   "stadio": {
+    "nome": "Hill Dickinson Stadium",
+    "citta": "Liverpool",
+    "paese": "England"
+   },
+   "dettaglio": {
+    "gol_attesi_casa": 1.22,
+    "gol_attesi_ospite": 1.37,
+    "matrice": [
+     [
+      0.08716,
+      0.0897,
+      0.07038,
+      0.03225,
+      0.01109,
+      0.00305
+     ],
+     [
+      0.07836,
+      0.13785,
+      0.08604,
+      0.03943,
+      0.01355,
+      0.00373
+     ],
+     [
+      0.05565,
+      0.07651,
+      0.05259,
+      0.0241,
+      0.00828,
+      0.00228
+     ],
+     [
+      0.02268,
+      0.03118,
+      0.02143,
+      0.00982,
+      0.00338,
+      0.00093
+     ],
+     [
+      0.00693,
+      0.00953,
+      0.00655,
+      0.003,
+      0.00103,
+      0.00028
+     ],
+     [
+      0.00169,
+      0.00233,
+      0.0016,
+      0.00073,
+      0.00025,
+      7e-05
+     ]
+    ],
+    "risultati_probabili": [
+     {
+      "risultato": "1-1",
+      "p": 0.1379
+     },
+     {
+      "risultato": "0-1",
+      "p": 0.0897
+     },
+     {
+      "risultato": "0-0",
+      "p": 0.0872
+     },
+     {
+      "risultato": "1-2",
+      "p": 0.086
+     },
+     {
+      "risultato": "1-0",
+      "p": 0.0784
+     }
+    ],
+    "mercati": {
+     "1x2": {
+      "1": 0.3201,
+      "X": 0.2885,
+      "2": 0.3914
+     },
+     "btts": {
+      "si": 0.5398,
+      "no": 0.4602
+     },
+     "ou_1.5": {
+      "over": 0.7448,
+      "under": 0.2552
+     },
+     "ou_2.5": {
+      "over": 0.4809,
+      "under": 0.5191
+     },
+     "ou_3.5": {
+      "over": 0.2634,
+      "under": 0.7366
+     }
+    }
+   },
+   "stat_casa": {
+    "squadra": "Everton",
+    "partite": 20,
+    "gol_fatti": 1.2,
+    "gol_subiti": 1.6,
+    "gol_totali": 24,
+    "in_porta_totali": 90,
+    "attesi_dai_tiri": 29.2,
+    "scarto_conversione": -5.2,
+    "vantaggio_casa": 0.85,
+    "casa": {
+     "partite": 9,
+     "gol_fatti": 1.67,
+     "gol_subiti": 1.56,
+     "tiri": 14.9,
+     "in_porta": 5.0,
+     "in_porta_subiti": 4.2,
+     "tiri_subiti": 15.0,
+     "corner": 4.8,
+     "corner_subiti": 4.6,
+     "falli": 9.2,
+     "cartellini": 2.1,
+     "gialli": 19,
+     "rossi": 0,
+     "precisione_tiri": 0.336,
+     "over_25": 0.556,
+     "gol_gol": 0.667,
+     "clean_sheet": 0.222,
+     "a_secco": 0.111,
+     "con_avanzate": 7,
+     "possesso": 45.9,
+     "passaggi": 418.0,
+     "precisione_passaggi": 0.828,
+     "precisione_cross": 0.205,
+     "precisione_lanci": 0.445,
+     "contrasti": 15.3,
+     "intercetti": 8.6,
+     "respinte": 23.7,
+     "parate": 3.1,
+     "fuorigioco": 1.9,
+     "tiri_respinti": 5.7
+    },
+    "trasferta": {
+     "partite": 11,
+     "gol_fatti": 0.82,
+     "gol_subiti": 1.64,
+     "tiri": 11.3,
+     "in_porta": 4.1,
+     "in_porta_subiti": 4.9,
+     "tiri_subiti": 17.3,
+     "corner": 5.2,
+     "corner_subiti": 6.3,
+     "falli": 10.2,
+     "cartellini": 2.4,
+     "gialli": 24,
+     "rossi": 2,
+     "precisione_tiri": 0.363,
+     "over_25": 0.545,
+     "gol_gol": 0.545,
+     "clean_sheet": 0.182,
+     "a_secco": 0.364,
+     "con_avanzate": 9,
+     "possesso": 45.9,
+     "passaggi": 406.0,
+     "precisione_passaggi": 0.815,
+     "precisione_cross": 0.183,
+     "precisione_lanci": 0.396,
+     "contrasti": 15.7,
+     "intercetti": 8.9,
+     "respinte": 31.4,
+     "parate": 2.6,
+     "fuorigioco": 1.3,
+     "tiri_respinti": 3.1
+    }
+   },
+   "stat_ospite": {
+    "squadra": "Aston Villa",
+    "partite": 20,
+    "gol_fatti": 1.9,
+    "gol_subiti": 1.5,
+    "gol_totali": 38,
+    "in_porta_totali": 92,
+    "attesi_dai_tiri": 29.8,
+    "scarto_conversione": 8.2,
+    "vantaggio_casa": -0.6,
+    "casa": {
+     "partite": 10,
+     "gol_fatti": 1.6,
+     "gol_subiti": 1.5,
+     "tiri": 13.2,
+     "in_porta": 4.5,
+     "in_porta_subiti": 4.3,
+     "tiri_subiti": 12.4,
+     "corner": 5.8,
+     "corner_subiti": 4.3,
+     "falli": 12.0,
+     "cartellini": 2.3,
+     "gialli": 23,
+     "rossi": 0,
+     "precisione_tiri": 0.341,
+     "over_25": 0.7,
+     "gol_gol": 0.8,
+     "clean_sheet": 0.1,
+     "a_secco": 0.2,
+     "con_avanzate": 8,
+     "possesso": 52.9,
+     "passaggi": 462.0,
+     "precisione_passaggi": 0.845,
+     "precisione_cross": 0.217,
+     "precisione_lanci": 0.413,
+     "contrasti": 18.4,
+     "intercetti": 6.4,
+     "respinte": 17.8,
+     "parate": 2.9,
+     "fuorigioco": 0.8,
+     "tiri_respinti": 4.0
+    },
+    "trasferta": {
+     "partite": 10,
+     "gol_fatti": 2.2,
+     "gol_subiti": 1.5,
+     "tiri": 13.7,
+     "in_porta": 4.7,
+     "in_porta_subiti": 4.6,
+     "tiri_subiti": 17.2,
+     "corner": 3.8,
+     "corner_subiti": 5.8,
+     "falli": 10.6,
+     "cartellini": 2.3,
+     "gialli": 21,
+     "rossi": 2,
+     "precisione_tiri": 0.343,
+     "over_25": 0.7,
+     "gol_gol": 0.5,
+     "clean_sheet": 0.4,
+     "a_secco": 0.2,
+     "con_avanzate": 8,
+     "possesso": 47.0,
+     "passaggi": 413.0,
+     "precisione_passaggi": 0.828,
+     "precisione_cross": 0.274,
+     "precisione_lanci": 0.424,
+     "contrasti": 18.5,
+     "intercetti": 7.4,
+     "respinte": 30.9,
+     "parate": 3.2,
+     "fuorigioco": 1.5,
+     "tiri_respinti": 4.1
+    }
+   },
+   "forma_casa": {
+    "squadra": "Everton",
+    "partite": 6,
+    "gol_fatti": 1.0,
+    "gol_subiti": 2.17,
+    "gol_totali": 6,
+    "in_porta_totali": 21,
+    "attesi_dai_tiri": 6.8,
+    "scarto_conversione": -0.8,
+    "vantaggio_casa": 0.75,
+    "casa": {
+     "partite": 2,
+     "gol_fatti": 1.5,
+     "gol_subiti": 1.5,
+     "tiri": 17.0,
+     "in_porta": 5.0,
+     "in_porta_subiti": 4.5,
+     "tiri_subiti": 18.0,
+     "corner": 8.0,
+     "corner_subiti": 7.0,
+     "falli": 9.0,
+     "cartellini": 1.5,
+     "gialli": 3,
+     "rossi": 0,
+     "precisione_tiri": 0.294,
+     "over_25": 0.5,
+     "gol_gol": 1.0,
+     "clean_sheet": 0.0,
+     "a_secco": 0.0,
+     "con_avanzate": 2,
+     "possesso": 42.5,
+     "passaggi": 382.0,
+     "precisione_passaggi": 0.83,
+     "precisione_cross": 0.185,
+     "precisione_lanci": 0.511,
+     "contrasti": 16.0,
+     "intercetti": 8.0,
+     "respinte": 21.0,
+     "parate": 3.0,
+     "fuorigioco": 1.0,
+     "tiri_respinti": 7.5
+    },
+    "trasferta": {
+     "partite": 4,
+     "gol_fatti": 0.75,
+     "gol_subiti": 2.5,
+     "tiri": 9.8,
+     "in_porta": 2.8,
+     "in_porta_subiti": 5.5,
+     "tiri_subiti": 17.8,
+     "corner": 4.5,
+     "corner_subiti": 5.0,
+     "falli": 9.8,
+     "cartellini": 2.8,
+     "gialli": 10,
+     "rossi": 1,
+     "precisione_tiri": 0.282,
+     "over_25": 1.0,
+     "gol_gol": 0.75,
+     "clean_sheet": 0.0,
+     "a_secco": 0.25,
+     "con_avanzate": 4,
+     "possesso": 44.7,
+     "passaggi": 402.0,
+     "precisione_passaggi": 0.792,
+     "precisione_cross": 0.164,
+     "precisione_lanci": 0.404,
+     "contrasti": 14.2,
+     "intercetti": 11.0,
+     "respinte": 34.8,
+     "parate": 2.8,
+     "fuorigioco": 0.8,
+     "tiri_respinti": 3.8
+    }
+   },
+   "forma_ospite": {
+    "squadra": "Aston Villa",
+    "partite": 6,
+    "gol_fatti": 2.5,
+    "gol_subiti": 1.0,
+    "gol_totali": 15,
+    "in_porta_totali": 37,
+    "attesi_dai_tiri": 12.0,
+    "scarto_conversione": 3.0,
+    "vantaggio_casa": -1.67,
+    "casa": {
+     "partite": 3,
+     "gol_fatti": 1.67,
+     "gol_subiti": 1.33,
+     "tiri": 18.3,
+     "in_porta": 6.0,
+     "in_porta_subiti": 2.7,
+     "tiri_subiti": 8.7,
+     "corner": 9.3,
+     "corner_subiti": 2.7,
+     "falli": 11.0,
+     "cartellini": 2.0,
+     "gialli": 6,
+     "rossi": 0,
+     "precisione_tiri": 0.327,
+     "over_25": 0.667,
+     "gol_gol": 0.667,
+     "clean_sheet": 0.333,
+     "a_secco": 0.333,
+     "con_avanzate": 3,
+     "possesso": 65.5,
+     "passaggi": 597.0,
+     "precisione_passaggi": 0.872,
+     "precisione_cross": 0.238,
+     "precisione_lanci": 0.443,
+     "contrasti": 15.3,
+     "intercetti": 7.7,
+     "respinte": 12.0,
+     "parate": 1.3,
+     "fuorigioco": 0.7,
+     "tiri_respinti": 4.3
+    },
+    "trasferta": {
+     "partite": 3,
+     "gol_fatti": 3.33,
+     "gol_subiti": 0.67,
+     "tiri": 15.3,
+     "in_porta": 6.3,
+     "in_porta_subiti": 3.3,
+     "tiri_subiti": 15.7,
+     "corner": 4.3,
+     "corner_subiti": 5.3,
+     "falli": 15.0,
+     "cartellini": 4.3,
+     "gialli": 12,
+     "rossi": 1,
+     "precisione_tiri": 0.413,
+     "over_25": 0.667,
+     "gol_gol": 0.333,
+     "clean_sheet": 0.667,
+     "a_secco": 0.0,
+     "con_avanzate": 3,
+     "possesso": 48.1,
+     "passaggi": 405.0,
+     "precisione_passaggi": 0.802,
+     "precisione_cross": 0.385,
+     "precisione_lanci": 0.393,
+     "contrasti": 23.0,
+     "intercetti": 4.3,
+     "respinte": 32.7,
+     "parate": 2.7,
+     "fuorigioco": 2.0,
+     "tiri_respinti": 5.0
+    }
+   },
+   "incrocio": [
+    {
+     "voce": "Gol",
+     "attacco": 1.67,
+     "difesa": 1.5,
+     "media": 1.58
+    },
+    {
+     "voce": "Tiri",
+     "attacco": 14.9,
+     "difesa": 17.2,
+     "media": 16.1
+    },
+    {
+     "voce": "Tiri in porta",
+     "attacco": 5.0,
+     "difesa": 4.6,
+     "media": 4.8
+    },
+    {
+     "voce": "Calci d'angolo",
+     "attacco": 4.8,
+     "difesa": 5.8,
+     "media": 5.3
+    },
+    {
+     "voce": "Possesso",
+     "attacco": 45.9,
+     "difesa": 47.0,
+     "media": null
+    }
+   ],
+   "precedenti": [
+    {
+     "data": "2026-12-02",
+     "casa": "Aston Villa",
+     "ospite": "Everton",
+     "gol_casa": 2,
+     "gol_ospite": 1
+    },
+    {
+     "data": "2026-01-18",
+     "casa": "Aston Villa",
+     "ospite": "Everton",
+     "gol_casa": 0,
+     "gol_ospite": 1
+    },
+    {
+     "data": "2025-09-13",
+     "casa": "Everton",
+     "ospite": "Aston Villa",
+     "gol_casa": 0,
+     "gol_ospite": 0
+    },
+    {
+     "data": "2025-01-15",
+     "casa": "Everton",
+     "ospite": "Aston Villa",
+     "gol_casa": 0,
+     "gol_ospite": 1
+    },
+    {
+     "data": "2024-09-14",
+     "casa": "Aston Villa",
+     "ospite": "Everton",
+     "gol_casa": 3,
+     "gol_ospite": 2
+    },
+    {
+     "data": "2024-01-14",
+     "casa": "Everton",
+     "ospite": "Aston Villa",
+     "gol_casa": 0,
+     "gol_ospite": 0
+    }
+   ]
+  },
+  {
+   "id": "nottm-forest-hull",
+   "casa": "Nott'm Forest",
+   "ospite": "Hull",
+   "data": "2027-01-05",
+   "ora": "20:30",
+   "quote": {},
+   "p_mercato": null,
+   "p_modello": [
+    0.2852,
+    0.3219,
+    0.3929
+   ],
+   "margine": null,
+   "margine_migliore": null,
+   "quote_da": null,
+   "campionato": "premier-league",
+   "casa_esteso": "Nottingham Forest",
+   "ospite_esteso": "Hull City",
+   "stadio": {
+    "nome": "The City Ground",
+    "citta": "Nottingham",
+    "paese": "England"
+   },
+   "dettaglio": {
+    "gol_attesi_casa": 0.96,
+    "gol_attesi_ospite": 1.17,
+    "matrice": [
+     [
+      0.1324,
+      0.12563,
+      0.08145,
+      0.03178,
+      0.0093,
+      0.00218
+     ],
+     [
+      0.10049,
+      0.14699,
+      0.07812,
+      0.03048,
+      0.00892,
+      0.00209
+     ],
+     [
+      0.05467,
+      0.064,
+      0.03746,
+      0.01462,
+      0.00428,
+      0.001
+     ],
+     [
+      0.01748,
+      0.02046,
+      0.01198,
+      0.00467,
+      0.00137,
+      0.00032
+     ],
+     [
+      0.00419,
+      0.00491,
+      0.00287,
+      0.00112,
+      0.00033,
+      8e-05
+     ],
+     [
+      0.0008,
+      0.00094,
+      0.00055,
+      0.00021,
+      6e-05,
+      1e-05
+     ]
+    ],
+    "risultati_probabili": [
+     {
+      "risultato": "1-1",
+      "p": 0.147
+     },
+     {
+      "risultato": "0-0",
+      "p": 0.1324
+     },
+     {
+      "risultato": "0-1",
+      "p": 0.1256
+     },
+     {
+      "risultato": "1-0",
+      "p": 0.1005
+     },
+     {
+      "risultato": "0-2",
+      "p": 0.0814
+     }
+    ],
+    "mercati": {
+     "1x2": {
+      "1": 0.2852,
+      "X": 0.3219,
+      "2": 0.3929
+     },
+     "btts": {
+      "si": 0.439,
+      "no": 0.561
+     },
+     "ou_1.5": {
+      "over": 0.6415,
+      "under": 0.3585
+     },
+     "ou_2.5": {
+      "over": 0.3584,
+      "under": 0.6416
+     },
+     "ou_3.5": {
+      "over": 0.167,
+      "under": 0.833
+     }
+    }
+   },
+   "stat_casa": {
+    "squadra": "Nott'm Forest",
+    "partite": 20,
+    "gol_fatti": 1.2,
+    "gol_subiti": 1.35,
+    "gol_totali": 24,
+    "in_porta_totali": 79,
+    "attesi_dai_tiri": 25.6,
+    "scarto_conversione": -1.6,
+    "vantaggio_casa": -0.4,
+    "casa": {
+     "partite": 10,
+     "gol_fatti": 1.0,
+     "gol_subiti": 0.9,
+     "tiri": 14.7,
+     "in_porta": 3.9,
+     "in_porta_subiti": 2.8,
+     "tiri_subiti": 11.9,
+     "corner": 4.0,
+     "corner_subiti": 4.0,
+     "falli": 14.2,
+     "cartellini": 1.5,
+     "gialli": 15,
+     "rossi": 0,
+     "precisione_tiri": 0.265,
+     "over_25": 0.3,
+     "gol_gol": 0.5,
+     "clean_sheet": 0.2,
+     "a_secco": 0.5,
+     "con_avanzate": 8,
+     "possesso": 40.7,
+     "passaggi": 341.0,
+     "precisione_passaggi": 0.77,
+     "precisione_cross": 0.205,
+     "precisione_lanci": 0.414,
+     "contrasti": 18.6,
+     "intercetti": 7.5,
+     "respinte": 28.9,
+     "parate": 1.2,
+     "fuorigioco": 1.6,
+     "tiri_respinti": 5.0
+    },
+    "trasferta": {
+     "partite": 10,
+     "gol_fatti": 1.4,
+     "gol_subiti": 1.8,
+     "tiri": 15.0,
+     "in_porta": 4.0,
+     "in_porta_subiti": 4.9,
+     "tiri_subiti": 14.6,
+     "corner": 3.8,
+     "corner_subiti": 5.1,
+     "falli": 12.6,
+     "cartellini": 2.2,
+     "gialli": 22,
+     "rossi": 0,
+     "precisione_tiri": 0.267,
+     "over_25": 0.6,
+     "gol_gol": 0.8,
+     "clean_sheet": 0.0,
+     "a_secco": 0.2,
+     "con_avanzate": 8,
+     "possesso": 51.4,
+     "passaggi": 442.0,
+     "precisione_passaggi": 0.785,
+     "precisione_cross": 0.331,
+     "precisione_lanci": 0.435,
+     "contrasti": 18.1,
+     "intercetti": 8.6,
+     "respinte": 25.6,
+     "parate": 3.0,
+     "fuorigioco": 1.0,
+     "tiri_respinti": 4.5
+    }
+   },
+   "stat_ospite": {
+    "squadra": "Hull",
+    "partite": 16,
+    "gol_fatti": 1.38,
+    "gol_subiti": 1.0,
+    "gol_totali": 22,
+    "in_porta_totali": 60,
+    "attesi_dai_tiri": 19.5,
+    "scarto_conversione": 2.5,
+    "vantaggio_casa": 0.25,
+    "casa": {
+     "partite": 8,
+     "gol_fatti": 1.5,
+     "gol_subiti": 0.75,
+     "tiri": 11.0,
+     "in_porta": 4.2,
+     "in_porta_subiti": 5.0,
+     "tiri_subiti": 15.8,
+     "corner": 4.8,
+     "corner_subiti": 5.4,
+     "falli": 11.2,
+     "cartellini": 2.2,
+     "gialli": 18,
+     "rossi": 0,
+     "precisione_tiri": 0.386,
+     "over_25": 0.25,
+     "gol_gol": 0.5,
+     "clean_sheet": 0.5,
+     "a_secco": 0.125,
+     "con_avanzate": 8,
+     "possesso": 32.3,
+     "passaggi": 273.0,
+     "precisione_passaggi": 0.678,
+     "precisione_cross": 0.207,
+     "precisione_lanci": 0.335,
+     "contrasti": 19.2,
+     "intercetti": 9.6,
+     "respinte": 30.5,
+     "parate": 3.9,
+     "fuorigioco": 1.8,
+     "tiri_respinti": 1.6
+    },
+    "trasferta": {
+     "partite": 8,
+     "gol_fatti": 1.25,
+     "gol_subiti": 1.25,
+     "tiri": 9.6,
+     "in_porta": 3.2,
+     "in_porta_subiti": 6.0,
+     "tiri_subiti": 16.5,
+     "corner": 3.8,
+     "corner_subiti": 7.5,
+     "falli": 10.5,
+     "cartellini": 3.5,
+     "gialli": 28,
+     "rossi": 0,
+     "precisione_tiri": 0.338,
+     "over_25": 0.5,
+     "gol_gol": 0.5,
+     "clean_sheet": 0.25,
+     "a_secco": 0.25,
+     "con_avanzate": 8,
+     "possesso": 30.8,
+     "passaggi": 258.0,
+     "precisione_passaggi": 0.683,
+     "precisione_cross": 0.229,
+     "precisione_lanci": 0.337,
+     "contrasti": 17.5,
+     "intercetti": 9.1,
+     "respinte": 27.5,
+     "parate": 4.6,
+     "fuorigioco": 1.0,
+     "tiri_respinti": 2.8
+    }
+   },
+   "forma_casa": {
+    "squadra": "Nott'm Forest",
+    "partite": 6,
+    "gol_fatti": 1.33,
+    "gol_subiti": 1.33,
+    "gol_totali": 8,
+    "in_porta_totali": 24,
+    "attesi_dai_tiri": 7.8,
+    "scarto_conversione": 0.2,
+    "vantaggio_casa": 0.67,
+    "casa": {
+     "partite": 3,
+     "gol_fatti": 1.67,
+     "gol_subiti": 1.0,
+     "tiri": 14.0,
+     "in_porta": 4.7,
+     "in_porta_subiti": 2.3,
+     "tiri_subiti": 11.0,
+     "corner": 3.3,
+     "corner_subiti": 3.0,
+     "falli": 13.0,
+     "cartellini": 1.7,
+     "gialli": 5,
+     "rossi": 0,
+     "precisione_tiri": 0.333,
+     "over_25": 0.667,
+     "gol_gol": 0.667,
+     "clean_sheet": 0.333,
+     "a_secco": 0.333,
+     "con_avanzate": 3,
+     "possesso": 39.5,
+     "passaggi": 363.0,
+     "precisione_passaggi": 0.765,
+     "precisione_cross": 0.278,
+     "precisione_lanci": 0.401,
+     "contrasti": 20.3,
+     "intercetti": 10.0,
+     "respinte": 30.0,
+     "parate": 1.3,
+     "fuorigioco": 0.7,
+     "tiri_respinti": 4.7
+    },
+    "trasferta": {
+     "partite": 3,
+     "gol_fatti": 1.0,
+     "gol_subiti": 1.67,
+     "tiri": 14.3,
+     "in_porta": 3.3,
+     "in_porta_subiti": 5.3,
+     "tiri_subiti": 16.3,
+     "corner": 2.7,
+     "corner_subiti": 5.7,
+     "falli": 15.7,
+     "cartellini": 2.3,
+     "gialli": 7,
+     "rossi": 0,
+     "precisione_tiri": 0.233,
+     "over_25": 0.333,
+     "gol_gol": 0.667,
+     "clean_sheet": 0.0,
+     "a_secco": 0.333,
+     "con_avanzate": 3,
+     "possesso": 56.1,
+     "passaggi": 486.0,
+     "precisione_passaggi": 0.777,
+     "precisione_cross": 0.318,
+     "precisione_lanci": 0.415,
+     "contrasti": 15.7,
+     "intercetti": 7.7,
+     "respinte": 28.3,
+     "parate": 3.7,
+     "fuorigioco": 0.3,
+     "tiri_respinti": 4.0
+    }
+   },
+   "forma_ospite": {
+    "squadra": "Hull",
+    "partite": 6,
+    "gol_fatti": 1.83,
+    "gol_subiti": 0.83,
+    "gol_totali": 11,
+    "in_porta_totali": 29,
+    "attesi_dai_tiri": 9.4,
+    "scarto_conversione": 1.6,
+    "vantaggio_casa": -0.33,
+    "casa": {
+     "partite": 3,
+     "gol_fatti": 1.67,
+     "gol_subiti": 0.33,
+     "tiri": 13.0,
+     "in_porta": 5.3,
+     "in_porta_subiti": 6.0,
+     "tiri_subiti": 16.0,
+     "corner": 5.3,
+     "corner_subiti": 6.0,
+     "falli": 10.7,
+     "cartellini": 3.0,
+     "gialli": 9,
+     "rossi": 0,
+     "precisione_tiri": 0.41,
+     "over_25": 0.0,
+     "gol_gol": 0.333,
+     "clean_sheet": 0.667,
+     "a_secco": 0.0,
+     "con_avanzate": 3,
+     "possesso": 29.1,
+     "passaggi": 244.0,
+     "precisione_passaggi": 0.603,
+     "precisione_cross": 0.255,
+     "precisione_lanci": 0.282,
+     "contrasti": 19.3,
+     "intercetti": 11.0,
+     "respinte": 33.0,
+     "parate": 5.0,
+     "fuorigioco": 1.7,
+     "tiri_respinti": 2.3
+    },
+    "trasferta": {
+     "partite": 3,
+     "gol_fatti": 2.0,
+     "gol_subiti": 1.33,
+     "tiri": 7.7,
+     "in_porta": 4.3,
+     "in_porta_subiti": 5.7,
+     "tiri_subiti": 19.3,
+     "corner": 3.7,
+     "corner_subiti": 7.7,
+     "falli": 9.3,
+     "cartellini": 3.3,
+     "gialli": 10,
+     "rossi": 0,
+     "precisione_tiri": 0.565,
+     "over_25": 0.667,
+     "gol_gol": 0.667,
+     "clean_sheet": 0.333,
+     "a_secco": 0.0,
+     "con_avanzate": 3,
+     "possesso": 27.3,
+     "passaggi": 229.0,
+     "precisione_passaggi": 0.627,
+     "precisione_cross": 0.184,
+     "precisione_lanci": 0.295,
+     "contrasti": 18.0,
+     "intercetti": 12.3,
+     "respinte": 26.7,
+     "parate": 4.0,
+     "fuorigioco": 1.0,
+     "tiri_respinti": 1.3
+    }
+   },
+   "incrocio": [
+    {
+     "voce": "Gol",
+     "attacco": 1.0,
+     "difesa": 1.25,
+     "media": 1.12
+    },
+    {
+     "voce": "Tiri",
+     "attacco": 14.7,
+     "difesa": 16.5,
+     "media": 15.6
+    },
+    {
+     "voce": "Tiri in porta",
+     "attacco": 3.9,
+     "difesa": 6.0,
+     "media": 5.0
+    },
+    {
+     "voce": "Calci d'angolo",
+     "attacco": 4.0,
+     "difesa": 7.5,
+     "media": 5.8
+    },
+    {
+     "voce": "Possesso",
+     "attacco": 40.7,
+     "difesa": 30.8,
+     "media": null
+    }
+   ],
+   "precedenti": [
+    {
+     "data": "2026-12-02",
+     "casa": "Hull",
+     "ospite": "Nott'm Forest",
+     "gol_casa": 1,
+     "gol_ospite": 1
+    }
+   ]
+  },
+  {
+   "id": "sunderland-liverpool",
+   "casa": "Sunderland",
+   "ospite": "Liverpool",
+   "data": "2027-01-05",
+   "ora": "21:15",
+   "quote": {},
+   "p_mercato": null,
+   "p_modello": [
+    0.2261,
+    0.2815,
+    0.4924
+   ],
+   "margine": null,
+   "margine_migliore": null,
+   "quote_da": null,
+   "campionato": "premier-league",
+   "casa_esteso": null,
+   "ospite_esteso": null,
+   "stadio": {
+    "nome": "Stadium of Light",
+    "citta": "Sunderland",
+    "paese": "England"
+   },
+   "dettaglio": {
+    "gol_attesi_casa": 0.97,
+    "gol_attesi_ospite": 1.53,
+    "matrice": [
+     [
+      0.09425,
+      0.11338,
+      0.09644,
+      0.04933,
+      0.01892,
+      0.00581
+     ],
+     [
+      0.06694,
+      0.13395,
+      0.09332,
+      0.04773,
+      0.01831,
+      0.00562
+     ],
+     [
+      0.03835,
+      0.05884,
+      0.04515,
+      0.02309,
+      0.00886,
+      0.00272
+     ],
+     [
+      0.01237,
+      0.01898,
+      0.01456,
+      0.00745,
+      0.00286,
+      0.00088
+     ],
+     [
+      0.00299,
+      0.00459,
+      0.00352,
+      0.0018,
+      0.00069,
+      0.00021
+     ],
+     [
+      0.00058,
+      0.00089,
+      0.00068,
+      0.00035,
+      0.00013,
+      4e-05
+     ]
+    ],
+    "risultati_probabili": [
+     {
+      "risultato": "1-1",
+      "p": 0.134
+     },
+     {
+      "risultato": "0-1",
+      "p": 0.1134
+     },
+     {
+      "risultato": "0-2",
+      "p": 0.0964
+     },
+     {
+      "risultato": "0-0",
+      "p": 0.0942
+     },
+     {
+      "risultato": "1-2",
+      "p": 0.0933
+     }
+    ],
+    "mercati": {
+     "1x2": {
+      "1": 0.2261,
+      "X": 0.2815,
+      "2": 0.4924
+     },
+     "btts": {
+      "si": 0.4987,
+      "no": 0.5013
+     },
+     "ou_1.5": {
+      "over": 0.7254,
+      "under": 0.2746
+     },
+     "ou_2.5": {
+      "over": 0.4567,
+      "under": 0.5433
+     },
+     "ou_3.5": {
+      "over": 0.2428,
+      "under": 0.7572
+     }
+    }
+   },
+   "stat_casa": {
+    "squadra": "Sunderland",
+    "partite": 20,
+    "gol_fatti": 1.0,
+    "gol_subiti": 1.4,
+    "gol_totali": 20,
+    "in_porta_totali": 62,
+    "attesi_dai_tiri": 20.1,
+    "scarto_conversione": -0.1,
+    "vantaggio_casa": -0.4,
+    "casa": {
+     "partite": 10,
+     "gol_fatti": 0.8,
+     "gol_subiti": 1.1,
+     "tiri": 13.1,
+     "in_porta": 3.1,
+     "in_porta_subiti": 3.2,
+     "tiri_subiti": 10.7,
+     "corner": 4.5,
+     "corner_subiti": 4.2,
+     "falli": 12.6,
+     "cartellini": 2.3,
+     "gialli": 21,
+     "rossi": 2,
+     "precisione_tiri": 0.237,
+     "over_25": 0.3,
+     "gol_gol": 0.3,
+     "clean_sheet": 0.4,
+     "a_secco": 0.5,
+     "con_avanzate": 8,
+     "possesso": 43.5,
+     "passaggi": 351.0,
+     "precisione_passaggi": 0.761,
+     "precisione_cross": 0.25,
+     "precisione_lanci": 0.385,
+     "contrasti": 14.9,
+     "intercetti": 7.9,
+     "respinte": 27.6,
+     "parate": 2.2,
+     "fuorigioco": 2.1,
+     "tiri_respinti": 4.1
+    },
+    "trasferta": {
+     "partite": 10,
+     "gol_fatti": 1.2,
+     "gol_subiti": 1.7,
+     "tiri": 10.1,
+     "in_porta": 3.1,
+     "in_porta_subiti": 5.0,
+     "tiri_subiti": 17.5,
+     "corner": 2.9,
+     "corner_subiti": 6.4,
+     "falli": 11.7,
+     "cartellini": 2.3,
+     "gialli": 20,
+     "rossi": 3,
+     "precisione_tiri": 0.307,
+     "over_25": 0.5,
+     "gol_gol": 0.7,
+     "clean_sheet": 0.2,
+     "a_secco": 0.2,
+     "con_avanzate": 8,
+     "possesso": 42.4,
+     "passaggi": 350.0,
+     "precisione_passaggi": 0.759,
+     "precisione_cross": 0.227,
+     "precisione_lanci": 0.401,
+     "contrasti": 15.1,
+     "intercetti": 9.5,
+     "respinte": 36.4,
+     "parate": 2.9,
+     "fuorigioco": 2.1,
+     "tiri_respinti": 3.1
+    }
+   },
+   "stat_ospite": {
+    "squadra": "Liverpool",
+    "partite": 20,
+    "gol_fatti": 1.45,
+    "gol_subiti": 1.25,
+    "gol_totali": 29,
+    "in_porta_totali": 105,
+    "attesi_dai_tiri": 34.1,
+    "scarto_conversione": -5.1,
+    "vantaggio_casa": -0.39,
+    "casa": {
+     "partite": 11,
+     "gol_fatti": 1.27,
+     "gol_subiti": 0.91,
+     "tiri": 17.8,
+     "in_porta": 5.5,
+     "in_porta_subiti": 3.0,
+     "tiri_subiti": 11.9,
+     "corner": 7.6,
+     "corner_subiti": 4.0,
+     "falli": 13.7,
+     "cartellini": 2.3,
+     "gialli": 24,
+     "rossi": 1,
+     "precisione_tiri": 0.306,
+     "over_25": 0.455,
+     "gol_gol": 0.455,
+     "clean_sheet": 0.364,
+     "a_secco": 0.364,
+     "con_avanzate": 9,
+     "possesso": 53.8,
+     "passaggi": 468.0,
+     "precisione_passaggi": 0.83,
+     "precisione_cross": 0.189,
+     "precisione_lanci": 0.484,
+     "contrasti": 14.7,
+     "intercetti": 9.3,
+     "respinte": 24.2,
+     "parate": 2.2,
+     "fuorigioco": 2.0,
+     "tiri_respinti": 6.1
+    },
+    "trasferta": {
+     "partite": 9,
+     "gol_fatti": 1.67,
+     "gol_subiti": 1.67,
+     "tiri": 16.6,
+     "in_porta": 5.0,
+     "in_porta_subiti": 5.4,
+     "tiri_subiti": 14.9,
+     "corner": 5.7,
+     "corner_subiti": 3.9,
+     "falli": 12.6,
+     "cartellini": 2.8,
+     "gialli": 24,
+     "rossi": 1,
+     "precisione_tiri": 0.302,
+     "over_25": 0.667,
+     "gol_gol": 0.667,
+     "clean_sheet": 0.222,
+     "a_secco": 0.111,
+     "con_avanzate": 7,
+     "possesso": 55.2,
+     "passaggi": 470.0,
+     "precisione_passaggi": 0.841,
+     "precisione_cross": 0.276,
+     "precisione_lanci": 0.503,
+     "contrasti": 15.7,
+     "intercetti": 8.4,
+     "respinte": 27.3,
+     "parate": 3.9,
+     "fuorigioco": 1.9,
+     "tiri_respinti": 6.1
+    }
+   },
+   "forma_casa": {
+    "squadra": "Sunderland",
+    "partite": 6,
+    "gol_fatti": 1.0,
+    "gol_subiti": 1.33,
+    "gol_totali": 6,
+    "in_porta_totali": 15,
+    "attesi_dai_tiri": 4.9,
+    "scarto_conversione": 1.1,
+    "vantaggio_casa": 0.67,
+    "casa": {
+     "partite": 3,
+     "gol_fatti": 1.33,
+     "gol_subiti": 2.0,
+     "tiri": 12.0,
+     "in_porta": 3.0,
+     "in_porta_subiti": 4.3,
+     "tiri_subiti": 10.0,
+     "corner": 3.7,
+     "corner_subiti": 3.0,
+     "falli": 12.0,
+     "cartellini": 2.3,
+     "gialli": 6,
+     "rossi": 1,
+     "precisione_tiri": 0.25,
+     "over_25": 0.667,
+     "gol_gol": 0.667,
+     "clean_sheet": 0.0,
+     "a_secco": 0.333,
+     "con_avanzate": 3,
+     "possesso": 40.0,
+     "passaggi": 325.0,
+     "precisione_passaggi": 0.749,
+     "precisione_cross": 0.214,
+     "precisione_lanci": 0.386,
+     "contrasti": 14.3,
+     "intercetti": 7.7,
+     "respinte": 25.7,
+     "parate": 2.0,
+     "fuorigioco": 1.3,
+     "tiri_respinti": 4.0
+    },
+    "trasferta": {
+     "partite": 3,
+     "gol_fatti": 0.67,
+     "gol_subiti": 0.67,
+     "tiri": 7.3,
+     "in_porta": 2.0,
+     "in_porta_subiti": 6.0,
+     "tiri_subiti": 22.0,
+     "corner": 1.3,
+     "corner_subiti": 11.0,
+     "falli": 14.7,
+     "cartellini": 2.0,
+     "gialli": 6,
+     "rossi": 0,
+     "precisione_tiri": 0.273,
+     "over_25": 0.333,
+     "gol_gol": 0.333,
+     "clean_sheet": 0.667,
+     "a_secco": 0.333,
+     "con_avanzate": 3,
+     "possesso": 29.7,
+     "passaggi": 250.0,
+     "precisione_passaggi": 0.664,
+     "precisione_cross": 0.308,
+     "precisione_lanci": 0.296,
+     "contrasti": 15.7,
+     "intercetti": 12.3,
+     "respinte": 54.3,
+     "parate": 5.0,
+     "fuorigioco": 2.3,
+     "tiri_respinti": 2.3
+    }
+   },
+   "forma_ospite": {
+    "squadra": "Liverpool",
+    "partite": 6,
+    "gol_fatti": 1.5,
+    "gol_subiti": 1.0,
+    "gol_totali": 9,
+    "in_porta_totali": 37,
+    "attesi_dai_tiri": 12.0,
+    "scarto_conversione": -3.0,
+    "vantaggio_casa": 1.5,
+    "casa": {
+     "partite": 4,
+     "gol_fatti": 2.0,
+     "gol_subiti": 0.5,
+     "tiri": 23.5,
+     "in_porta": 8.0,
+     "in_porta_subiti": 3.2,
+     "tiri_subiti": 12.5,
+     "corner": 10.2,
+     "corner_subiti": 3.8,
+     "falli": 12.8,
+     "cartellini": 2.0,
+     "gialli": 8,
+     "rossi": 0,
+     "precisione_tiri": 0.34,
+     "over_25": 0.75,
+     "gol_gol": 0.5,
+     "clean_sheet": 0.5,
+     "a_secco": 0.25,
+     "con_avanzate": 4,
+     "possesso": 57.9,
+     "passaggi": 502.0,
+     "precisione_passaggi": 0.84,
+     "precisione_cross": 0.2,
+     "precisione_lanci": 0.462,
+     "contrasti": 12.0,
+     "intercetti": 9.0,
+     "respinte": 25.8,
+     "parate": 3.0,
+     "fuorigioco": 1.8,
+     "tiri_respinti": 7.5
+    },
+    "trasferta": {
+     "partite": 2,
+     "gol_fatti": 0.5,
+     "gol_subiti": 2.0,
+     "tiri": 15.0,
+     "in_porta": 2.5,
+     "in_porta_subiti": 7.0,
+     "tiri_subiti": 18.5,
+     "corner": 6.0,
+     "corner_subiti": 6.0,
+     "falli": 10.5,
+     "cartellini": 3.5,
+     "gialli": 6,
+     "rossi": 1,
+     "precisione_tiri": 0.167,
+     "over_25": 0.5,
+     "gol_gol": 0.5,
+     "clean_sheet": 0.0,
+     "a_secco": 0.5,
+     "con_avanzate": 2,
+     "possesso": 55.0,
+     "passaggi": 499.0,
+     "precisione_passaggi": 0.861,
+     "precisione_cross": 0.333,
+     "precisione_lanci": 0.523,
+     "contrasti": 18.5,
+     "intercetti": 9.0,
+     "respinte": 27.5,
+     "parate": 5.0,
+     "fuorigioco": 2.0,
+     "tiri_respinti": 5.5
+    }
+   },
+   "incrocio": [
+    {
+     "voce": "Gol",
+     "attacco": 0.8,
+     "difesa": 1.67,
+     "media": 1.23
+    },
+    {
+     "voce": "Tiri",
+     "attacco": 13.1,
+     "difesa": 14.9,
+     "media": 14.0
+    },
+    {
+     "voce": "Tiri in porta",
+     "attacco": 3.1,
+     "difesa": 5.4,
+     "media": 4.2
+    },
+    {
+     "voce": "Calci d'angolo",
+     "attacco": 4.5,
+     "difesa": 3.9,
+     "media": 4.2
+    },
+    {
+     "voce": "Possesso",
+     "attacco": 43.5,
+     "difesa": 55.2,
+     "media": null
+    }
+   ],
+   "precedenti": [
+    {
+     "data": "2026-12-02",
+     "casa": "Liverpool",
+     "ospite": "Sunderland",
+     "gol_casa": 2,
+     "gol_ospite": 1
+    },
+    {
+     "data": "2026-02-11",
+     "casa": "Sunderland",
+     "ospite": "Liverpool",
+     "gol_casa": 0,
+     "gol_ospite": 1
+    },
+    {
+     "data": "2025-12-03",
+     "casa": "Liverpool",
+     "ospite": "Sunderland",
+     "gol_casa": 1,
+     "gol_ospite": 1
+    }
+   ]
+  },
+  {
    "id": "arsenal-coventry",
    "campionato": "premier-league",
    "casa": "Arsenal",
@@ -196651,21 +200583,21 @@
    "quote": {
     "mercato_unico": [
      4.3,
-     3.85,
+     3.9,
      1.741
     ]
    },
    "p_mercato": [
-    0.2123,
-    0.239,
-    0.5486
+    0.2133,
+    0.2368,
+    0.5499
    ],
    "p_modello": [
     0.2075,
     0.2537,
     0.5388
    ],
-   "margine": 0.0667,
+   "margine": 0.0634,
    "margine_migliore": null,
    "quote_da": "unico",
    "campionato": "laliga",
@@ -197160,22 +201092,22 @@
    "ora": "16:15",
    "quote": {
     "mercato_unico": [
-     2.5,
+     2.55,
      3.3,
-     2.7
+     2.75
     ]
    },
    "p_mercato": [
-    0.3748,
-    0.2796,
-    0.3457
+    0.372,
+    0.2841,
+    0.3439
    ],
    "p_modello": [
     0.4077,
     0.2732,
     0.3192
    ],
-   "margine": 0.0734,
+   "margine": 0.0588,
    "margine_migliore": null,
    "quote_da": "unico",
    "campionato": "laliga",
@@ -197642,22 +201574,22 @@
    "ora": "18:30",
    "quote": {
     "mercato_unico": [
-     1.645,
-     4.0,
-     4.6
+     1.667,
+     4.1,
+     4.7
     ]
    },
    "p_mercato": [
-    0.5783,
-    0.2268,
-    0.1949
+    0.5776,
+    0.2265,
+    0.1959
    ],
    "p_modello": [
     0.5074,
     0.247,
     0.2456
    ],
-   "margine": 0.0753,
+   "margine": 0.0565,
    "margine_migliore": null,
    "quote_da": "unico",
    "campionato": "laliga",
@@ -198152,22 +202084,22 @@
    "ora": "21:00",
    "quote": {
     "mercato_unico": [
-     10.5,
+     11.0,
      7.0,
      1.211
     ]
    },
    "p_mercato": [
-    0.0782,
-    0.1246,
-    0.7972
+    0.0751,
+    0.1258,
+    0.7991
    ],
    "p_modello": [
     0.1281,
     0.1878,
     0.684
    ],
-   "margine": 0.0639,
+   "margine": 0.0595,
    "margine_migliore": null,
    "quote_da": "unico",
    "campionato": "laliga",
@@ -518898,22 +522830,22 @@
    "ora": "21:45",
    "quote": {
     "mercato_unico": [
-     1.714,
-     4.1,
-     4.0
+     1.645,
+     4.2,
+     4.3
     ]
    },
    "p_mercato": [
-    0.5535,
-    0.2203,
-    0.2263
+    0.577,
+    0.2142,
+    0.2088
    ],
    "p_modello": [
     0.4502,
     0.2245,
     0.3253
    ],
-   "margine": 0.0773,
+   "margine": 0.0786,
    "margine_migliore": null,
    "quote_da": "unico",
    "campionato": "primeira-liga",
@@ -1402458,6 +1406390,957 @@
    ]
   },
   {
+   "id": "halifax-carlisle",
+   "casa": "Halifax",
+   "ospite": "Carlisle",
+   "data": "2027-01-05",
+   "ora": "20:45",
+   "quote": {},
+   "p_mercato": null,
+   "p_modello": [
+    0.332,
+    0.2516,
+    0.4163
+   ],
+   "margine": null,
+   "margine_migliore": null,
+   "quote_da": null,
+   "campionato": "national-league",
+   "casa_esteso": "FC Halifax Town",
+   "ospite_esteso": "Carlisle United",
+   "stadio": {
+    "nome": "The MBi Shay Stadium",
+    "citta": "Halifax",
+    "paese": "England"
+   },
+   "dettaglio": {
+    "gol_attesi_casa": 1.31,
+    "gol_attesi_ospite": 1.49,
+    "matrice": [
+     [
+      0.06096,
+      0.09106,
+      0.06785,
+      0.03373,
+      0.01257,
+      0.00375
+     ],
+     [
+      0.07971,
+      0.11872,
+      0.08857,
+      0.04403,
+      0.01641,
+      0.0049
+     ],
+     [
+      0.05198,
+      0.07752,
+      0.0578,
+      0.02873,
+      0.01071,
+      0.0032
+     ],
+     [
+      0.02262,
+      0.03373,
+      0.02515,
+      0.0125,
+      0.00466,
+      0.00139
+     ],
+     [
+      0.00738,
+      0.01101,
+      0.00821,
+      0.00408,
+      0.00152,
+      0.00045
+     ],
+     [
+      0.00193,
+      0.00287,
+      0.00214,
+      0.00107,
+      0.0004,
+      0.00012
+     ]
+    ],
+    "risultati_probabili": [
+     {
+      "risultato": "1-1",
+      "p": 0.1187
+     },
+     {
+      "risultato": "0-1",
+      "p": 0.0911
+     },
+     {
+      "risultato": "1-2",
+      "p": 0.0886
+     },
+     {
+      "risultato": "1-0",
+      "p": 0.0797
+     },
+     {
+      "risultato": "2-1",
+      "p": 0.0775
+     }
+    ],
+    "mercati": {
+     "1x2": {
+      "1": 0.332,
+      "X": 0.2516,
+      "2": 0.4163
+     },
+     "btts": {
+      "si": 0.5648,
+      "no": 0.4352
+     },
+     "ou_1.5": {
+      "over": 0.7683,
+      "under": 0.2317
+     },
+     "ou_2.5": {
+      "over": 0.5297,
+      "under": 0.4703
+     },
+     "ou_3.5": {
+      "over": 0.3073,
+      "under": 0.6927
+     }
+    }
+   },
+   "stat_casa": {
+    "squadra": "Halifax",
+    "partite": 20,
+    "gol_fatti": 1.85,
+    "gol_subiti": 1.0,
+    "gol_totali": 37,
+    "in_porta_totali": 140,
+    "attesi_dai_tiri": 46.7,
+    "scarto_conversione": -9.7,
+    "vantaggio_casa": 1.3,
+    "casa": {
+     "partite": 10,
+     "gol_fatti": 2.5,
+     "gol_subiti": 0.8,
+     "tiri": 12.4,
+     "in_porta": 7.7,
+     "in_porta_subiti": 3.7,
+     "tiri_subiti": 7.2,
+     "corner": 6.1,
+     "corner_subiti": 5.2,
+     "falli": 13.0,
+     "cartellini": 2.4,
+     "gialli": 23,
+     "rossi": 1,
+     "precisione_tiri": 0.621,
+     "over_25": 0.6,
+     "gol_gol": 0.6,
+     "clean_sheet": 0.4,
+     "a_secco": 0.0,
+     "con_avanzate": 10,
+     "possesso": 0.0,
+     "passaggi": 0.0,
+     "precisione_passaggi": 0.0,
+     "precisione_cross": 0.0,
+     "precisione_lanci": 0.0,
+     "contrasti": 0.0,
+     "intercetti": 0.0,
+     "respinte": 0.0,
+     "parate": 0.0,
+     "fuorigioco": 0.0,
+     "tiri_respinti": 0.0
+    },
+    "trasferta": {
+     "partite": 10,
+     "gol_fatti": 1.2,
+     "gol_subiti": 1.2,
+     "tiri": 10.7,
+     "in_porta": 6.3,
+     "in_porta_subiti": 4.4,
+     "tiri_subiti": 8.2,
+     "corner": 4.7,
+     "corner_subiti": 3.9,
+     "falli": 11.5,
+     "cartellini": 1.1,
+     "gialli": 10,
+     "rossi": 1,
+     "precisione_tiri": 0.589,
+     "over_25": 0.4,
+     "gol_gol": 0.6,
+     "clean_sheet": 0.3,
+     "a_secco": 0.1,
+     "con_avanzate": 8,
+     "possesso": 0.0,
+     "passaggi": 0.0,
+     "precisione_passaggi": 0.0,
+     "precisione_cross": 0.0,
+     "precisione_lanci": 0.0,
+     "contrasti": 0.0,
+     "intercetti": 0.0,
+     "respinte": 0.0,
+     "parate": 0.0,
+     "fuorigioco": 0.0,
+     "tiri_respinti": 0.0
+    }
+   },
+   "stat_ospite": {
+    "squadra": "Carlisle",
+    "partite": 20,
+    "gol_fatti": 2.15,
+    "gol_subiti": 1.2,
+    "gol_totali": 43,
+    "in_porta_totali": 136,
+    "attesi_dai_tiri": 45.4,
+    "scarto_conversione": -2.4,
+    "vantaggio_casa": 0.27,
+    "casa": {
+     "partite": 11,
+     "gol_fatti": 2.27,
+     "gol_subiti": 1.36,
+     "tiri": 12.7,
+     "in_porta": 7.0,
+     "in_porta_subiti": 4.0,
+     "tiri_subiti": 8.4,
+     "corner": 6.1,
+     "corner_subiti": 4.8,
+     "falli": 10.9,
+     "cartellini": 1.9,
+     "gialli": 19,
+     "rossi": 2,
+     "precisione_tiri": 0.55,
+     "over_25": 0.727,
+     "gol_gol": 0.636,
+     "clean_sheet": 0.364,
+     "a_secco": 0.091,
+     "con_avanzate": 10,
+     "possesso": 0.0,
+     "passaggi": 0.0,
+     "precisione_passaggi": 0.0,
+     "precisione_cross": 0.0,
+     "precisione_lanci": 0.0,
+     "contrasti": 0.0,
+     "intercetti": 0.0,
+     "respinte": 0.0,
+     "parate": 0.0,
+     "fuorigioco": 0.0,
+     "tiri_respinti": 0.0
+    },
+    "trasferta": {
+     "partite": 9,
+     "gol_fatti": 2.0,
+     "gol_subiti": 1.0,
+     "tiri": 10.6,
+     "in_porta": 6.6,
+     "in_porta_subiti": 3.8,
+     "tiri_subiti": 7.3,
+     "corner": 5.6,
+     "corner_subiti": 4.2,
+     "falli": 12.7,
+     "cartellini": 2.4,
+     "gialli": 22,
+     "rossi": 0,
+     "precisione_tiri": 0.621,
+     "over_25": 0.556,
+     "gol_gol": 0.667,
+     "clean_sheet": 0.222,
+     "a_secco": 0.111,
+     "con_avanzate": 7,
+     "possesso": 0.0,
+     "passaggi": 0.0,
+     "precisione_passaggi": 0.0,
+     "precisione_cross": 0.0,
+     "precisione_lanci": 0.0,
+     "contrasti": 0.0,
+     "intercetti": 0.0,
+     "respinte": 0.0,
+     "parate": 0.0,
+     "fuorigioco": 0.0,
+     "tiri_respinti": 0.0
+    }
+   },
+   "forma_casa": {
+    "squadra": "Halifax",
+    "partite": 6,
+    "gol_fatti": 2.0,
+    "gol_subiti": 1.0,
+    "gol_totali": 12,
+    "in_porta_totali": 52,
+    "attesi_dai_tiri": 17.4,
+    "scarto_conversione": -5.4,
+    "vantaggio_casa": 2.25,
+    "casa": {
+     "partite": 2,
+     "gol_fatti": 3.5,
+     "gol_subiti": 0.5,
+     "tiri": 10.0,
+     "in_porta": 7.0,
+     "in_porta_subiti": 5.0,
+     "tiri_subiti": 7.5,
+     "corner": 9.0,
+     "corner_subiti": 5.0,
+     "falli": 10.0,
+     "cartellini": 2.0,
+     "gialli": 4,
+     "rossi": 0,
+     "precisione_tiri": 0.7,
+     "over_25": 1.0,
+     "gol_gol": 0.5,
+     "clean_sheet": 0.5,
+     "a_secco": 0.0,
+     "con_avanzate": 2,
+     "possesso": 0.0,
+     "passaggi": 0.0,
+     "precisione_passaggi": 0.0,
+     "precisione_cross": 0.0,
+     "precisione_lanci": 0.0,
+     "contrasti": 0.0,
+     "intercetti": 0.0,
+     "respinte": 0.0,
+     "parate": 0.0,
+     "fuorigioco": 0.0,
+     "tiri_respinti": 0.0
+    },
+    "trasferta": {
+     "partite": 4,
+     "gol_fatti": 1.25,
+     "gol_subiti": 1.25,
+     "tiri": 15.8,
+     "in_porta": 9.5,
+     "in_porta_subiti": 4.0,
+     "tiri_subiti": 6.8,
+     "corner": 7.2,
+     "corner_subiti": 3.5,
+     "falli": 10.5,
+     "cartellini": 0.8,
+     "gialli": 3,
+     "rossi": 0,
+     "precisione_tiri": 0.603,
+     "over_25": 0.25,
+     "gol_gol": 0.75,
+     "clean_sheet": 0.25,
+     "a_secco": 0.0,
+     "con_avanzate": 3,
+     "possesso": 0.0,
+     "passaggi": 0.0,
+     "precisione_passaggi": 0.0,
+     "precisione_cross": 0.0,
+     "precisione_lanci": 0.0,
+     "contrasti": 0.0,
+     "intercetti": 0.0,
+     "respinte": 0.0,
+     "parate": 0.0,
+     "fuorigioco": 0.0,
+     "tiri_respinti": 0.0
+    }
+   },
+   "forma_ospite": {
+    "squadra": "Carlisle",
+    "partite": 6,
+    "gol_fatti": 2.33,
+    "gol_subiti": 0.83,
+    "gol_totali": 14,
+    "in_porta_totali": 43,
+    "attesi_dai_tiri": 14.4,
+    "scarto_conversione": -0.4,
+    "vantaggio_casa": -0.25,
+    "casa": {
+     "partite": 4,
+     "gol_fatti": 2.25,
+     "gol_subiti": 1.0,
+     "tiri": 14.0,
+     "in_porta": 7.0,
+     "in_porta_subiti": 2.5,
+     "tiri_subiti": 5.5,
+     "corner": 5.5,
+     "corner_subiti": 3.2,
+     "falli": 9.2,
+     "cartellini": 2.0,
+     "gialli": 8,
+     "rossi": 0,
+     "precisione_tiri": 0.5,
+     "over_25": 0.75,
+     "gol_gol": 0.5,
+     "clean_sheet": 0.5,
+     "a_secco": 0.0,
+     "con_avanzate": 3,
+     "possesso": 0.0,
+     "passaggi": 0.0,
+     "precisione_passaggi": 0.0,
+     "precisione_cross": 0.0,
+     "precisione_lanci": 0.0,
+     "contrasti": 0.0,
+     "intercetti": 0.0,
+     "respinte": 0.0,
+     "parate": 0.0,
+     "fuorigioco": 0.0,
+     "tiri_respinti": 0.0
+    },
+    "trasferta": {
+     "partite": 2,
+     "gol_fatti": 2.5,
+     "gol_subiti": 0.5,
+     "tiri": 11.5,
+     "in_porta": 7.5,
+     "in_porta_subiti": 2.5,
+     "tiri_subiti": 7.5,
+     "corner": 5.5,
+     "corner_subiti": 4.5,
+     "falli": 12.5,
+     "cartellini": 3.0,
+     "gialli": 6,
+     "rossi": 0,
+     "precisione_tiri": 0.652,
+     "over_25": 0.5,
+     "gol_gol": 0.5,
+     "clean_sheet": 0.5,
+     "a_secco": 0.0,
+     "con_avanzate": 1,
+     "possesso": 0.0,
+     "passaggi": 0.0,
+     "precisione_passaggi": 0.0,
+     "precisione_cross": 0.0,
+     "precisione_lanci": 0.0,
+     "contrasti": 0.0,
+     "intercetti": 0.0,
+     "respinte": 0.0,
+     "parate": 0.0,
+     "fuorigioco": 0.0,
+     "tiri_respinti": 0.0
+    }
+   },
+   "incrocio": [
+    {
+     "voce": "Gol",
+     "attacco": 2.5,
+     "difesa": 1.0,
+     "media": 1.75
+    },
+    {
+     "voce": "Tiri",
+     "attacco": 12.4,
+     "difesa": 7.3,
+     "media": 9.8
+    },
+    {
+     "voce": "Tiri in porta",
+     "attacco": 7.7,
+     "difesa": 3.8,
+     "media": 5.8
+    },
+    {
+     "voce": "Calci d'angolo",
+     "attacco": 6.1,
+     "difesa": 4.2,
+     "media": 5.2
+    },
+    {
+     "voce": "Possesso",
+     "attacco": 0.0,
+     "difesa": 0.0,
+     "media": null
+    }
+   ],
+   "precedenti": [
+    {
+     "data": "2026-03-24",
+     "casa": "Halifax",
+     "ospite": "Carlisle",
+     "gol_casa": 0,
+     "gol_ospite": 1
+    },
+    {
+     "data": "2025-11-04",
+     "casa": "Carlisle",
+     "ospite": "Halifax",
+     "gol_casa": 2,
+     "gol_ospite": 0
+    }
+   ]
+  },
+  {
+   "id": "scunthorpe-forest-green",
+   "casa": "Scunthorpe",
+   "ospite": "Forest Green",
+   "data": "2027-01-05",
+   "ora": "20:45",
+   "quote": {},
+   "p_mercato": null,
+   "p_modello": [
+    0.344,
+    0.2329,
+    0.4231
+   ],
+   "margine": null,
+   "margine_migliore": null,
+   "quote_da": null,
+   "campionato": "national-league",
+   "casa_esteso": "Scunthorpe United",
+   "ospite_esteso": "Forest Green Rovers",
+   "stadio": {
+    "nome": "Attis Arena",
+    "citta": "Scunthorpe",
+    "paese": "England"
+   },
+   "dettaglio": {
+    "gol_attesi_casa": 1.51,
+    "gol_attesi_ospite": 1.7,
+    "matrice": [
+     [
+      0.04044,
+      0.06873,
+      0.05825,
+      0.03293,
+      0.01396,
+      0.00474
+     ],
+     [
+      0.06122,
+      0.1037,
+      0.08799,
+      0.04975,
+      0.02109,
+      0.00716
+     ],
+     [
+      0.0462,
+      0.07836,
+      0.06646,
+      0.03757,
+      0.01593,
+      0.0054
+     ],
+     [
+      0.02326,
+      0.03946,
+      0.03346,
+      0.01892,
+      0.00802,
+      0.00272
+     ],
+     [
+      0.00879,
+      0.0149,
+      0.01264,
+      0.00715,
+      0.00303,
+      0.00103
+     ],
+     [
+      0.00265,
+      0.0045,
+      0.00382,
+      0.00216,
+      0.00092,
+      0.00031
+     ]
+    ],
+    "risultati_probabili": [
+     {
+      "risultato": "1-1",
+      "p": 0.1037
+     },
+     {
+      "risultato": "1-2",
+      "p": 0.088
+     },
+     {
+      "risultato": "2-1",
+      "p": 0.0784
+     },
+     {
+      "risultato": "0-1",
+      "p": 0.0687
+     },
+     {
+      "risultato": "2-2",
+      "p": 0.0665
+     }
+    ],
+    "mercati": {
+     "1x2": {
+      "1": 0.344,
+      "X": 0.2329,
+      "2": 0.4231
+     },
+     "btts": {
+      "si": 0.6363,
+      "no": 0.3637
+     },
+     "ou_1.5": {
+      "over": 0.8296,
+      "under": 0.1704
+     },
+     "ou_2.5": {
+      "over": 0.6215,
+      "under": 0.3785
+     },
+     "ou_3.5": {
+      "over": 0.3989,
+      "under": 0.6011
+     }
+    }
+   },
+   "stat_casa": {
+    "squadra": "Scunthorpe",
+    "partite": 20,
+    "gol_fatti": 1.45,
+    "gol_subiti": 2.05,
+    "gol_totali": 29,
+    "in_porta_totali": 94,
+    "attesi_dai_tiri": 31.4,
+    "scarto_conversione": -2.4,
+    "vantaggio_casa": 1.4,
+    "casa": {
+     "partite": 9,
+     "gol_fatti": 2.22,
+     "gol_subiti": 2.0,
+     "tiri": 11.4,
+     "in_porta": 5.7,
+     "in_porta_subiti": 4.1,
+     "tiri_subiti": 8.3,
+     "corner": 5.6,
+     "corner_subiti": 5.0,
+     "falli": 12.0,
+     "cartellini": 2.6,
+     "gialli": 22,
+     "rossi": 1,
+     "precisione_tiri": 0.495,
+     "over_25": 0.778,
+     "gol_gol": 0.889,
+     "clean_sheet": 0.0,
+     "a_secco": 0.111,
+     "con_avanzate": 6,
+     "possesso": 0.0,
+     "passaggi": 0.0,
+     "precisione_passaggi": 0.0,
+     "precisione_cross": 0.0,
+     "precisione_lanci": 0.0,
+     "contrasti": 0.0,
+     "intercetti": 0.0,
+     "respinte": 0.0,
+     "parate": 0.0,
+     "fuorigioco": 0.0,
+     "tiri_respinti": 0.0
+    },
+    "trasferta": {
+     "partite": 11,
+     "gol_fatti": 0.82,
+     "gol_subiti": 2.09,
+     "tiri": 7.5,
+     "in_porta": 3.9,
+     "in_porta_subiti": 5.4,
+     "tiri_subiti": 9.9,
+     "corner": 5.0,
+     "corner_subiti": 5.3,
+     "falli": 12.7,
+     "cartellini": 2.1,
+     "gialli": 23,
+     "rossi": 0,
+     "precisione_tiri": 0.524,
+     "over_25": 0.455,
+     "gol_gol": 0.455,
+     "clean_sheet": 0.091,
+     "a_secco": 0.455,
+     "con_avanzate": 10,
+     "possesso": 0.0,
+     "passaggi": 0.0,
+     "precisione_passaggi": 0.0,
+     "precisione_cross": 0.0,
+     "precisione_lanci": 0.0,
+     "contrasti": 0.0,
+     "intercetti": 0.0,
+     "respinte": 0.0,
+     "parate": 0.0,
+     "fuorigioco": 0.0,
+     "tiri_respinti": 0.0
+    }
+   },
+   "stat_ospite": {
+    "squadra": "Forest Green",
+    "partite": 20,
+    "gol_fatti": 1.75,
+    "gol_subiti": 1.7,
+    "gol_totali": 35,
+    "in_porta_totali": 105,
+    "attesi_dai_tiri": 35.1,
+    "scarto_conversione": -0.1,
+    "vantaggio_casa": -0.21,
+    "casa": {
+     "partite": 12,
+     "gol_fatti": 1.67,
+     "gol_subiti": 1.75,
+     "tiri": 10.2,
+     "in_porta": 5.0,
+     "in_porta_subiti": 4.7,
+     "tiri_subiti": 7.0,
+     "corner": 6.3,
+     "corner_subiti": 4.0,
+     "falli": 10.8,
+     "cartellini": 1.8,
+     "gialli": 20,
+     "rossi": 1,
+     "precisione_tiri": 0.488,
+     "over_25": 0.667,
+     "gol_gol": 0.667,
+     "clean_sheet": 0.167,
+     "a_secco": 0.167,
+     "con_avanzate": 8,
+     "possesso": 0.0,
+     "passaggi": 0.0,
+     "precisione_passaggi": 0.0,
+     "precisione_cross": 0.0,
+     "precisione_lanci": 0.0,
+     "contrasti": 0.0,
+     "intercetti": 0.0,
+     "respinte": 0.0,
+     "parate": 0.0,
+     "fuorigioco": 0.0,
+     "tiri_respinti": 0.0
+    },
+    "trasferta": {
+     "partite": 8,
+     "gol_fatti": 1.88,
+     "gol_subiti": 1.62,
+     "tiri": 10.0,
+     "in_porta": 5.6,
+     "in_porta_subiti": 5.1,
+     "tiri_subiti": 9.1,
+     "corner": 7.2,
+     "corner_subiti": 5.6,
+     "falli": 11.6,
+     "cartellini": 3.0,
+     "gialli": 23,
+     "rossi": 1,
+     "precisione_tiri": 0.562,
+     "over_25": 0.5,
+     "gol_gol": 0.75,
+     "clean_sheet": 0.125,
+     "a_secco": 0.125,
+     "con_avanzate": 8,
+     "possesso": 0.0,
+     "passaggi": 0.0,
+     "precisione_passaggi": 0.0,
+     "precisione_cross": 0.0,
+     "precisione_lanci": 0.0,
+     "contrasti": 0.0,
+     "intercetti": 0.0,
+     "respinte": 0.0,
+     "parate": 0.0,
+     "fuorigioco": 0.0,
+     "tiri_respinti": 0.0
+    }
+   },
+   "forma_casa": {
+    "squadra": "Scunthorpe",
+    "partite": 6,
+    "gol_fatti": 1.83,
+    "gol_subiti": 2.0,
+    "gol_totali": 11,
+    "in_porta_totali": 35,
+    "attesi_dai_tiri": 11.7,
+    "scarto_conversione": -0.7,
+    "vantaggio_casa": 2.0,
+    "casa": {
+     "partite": 4,
+     "gol_fatti": 2.5,
+     "gol_subiti": 2.25,
+     "tiri": 12.8,
+     "in_porta": 6.0,
+     "in_porta_subiti": 3.8,
+     "tiri_subiti": 8.5,
+     "corner": 4.8,
+     "corner_subiti": 4.5,
+     "falli": 13.5,
+     "cartellini": 2.8,
+     "gialli": 10,
+     "rossi": 1,
+     "precisione_tiri": 0.471,
+     "over_25": 0.75,
+     "gol_gol": 1.0,
+     "clean_sheet": 0.0,
+     "a_secco": 0.0,
+     "con_avanzate": 2,
+     "possesso": 0.0,
+     "passaggi": 0.0,
+     "precisione_passaggi": 0.0,
+     "precisione_cross": 0.0,
+     "precisione_lanci": 0.0,
+     "contrasti": 0.0,
+     "intercetti": 0.0,
+     "respinte": 0.0,
+     "parate": 0.0,
+     "fuorigioco": 0.0,
+     "tiri_respinti": 0.0
+    },
+    "trasferta": {
+     "partite": 2,
+     "gol_fatti": 0.5,
+     "gol_subiti": 1.5,
+     "tiri": 8.5,
+     "in_porta": 5.5,
+     "in_porta_subiti": 3.5,
+     "tiri_subiti": 5.5,
+     "corner": 6.5,
+     "corner_subiti": 6.5,
+     "falli": 12.5,
+     "cartellini": 0.5,
+     "gialli": 1,
+     "rossi": 0,
+     "precisione_tiri": 0.647,
+     "over_25": 0.0,
+     "gol_gol": 0.5,
+     "clean_sheet": 0.0,
+     "a_secco": 0.5,
+     "con_avanzate": 1,
+     "possesso": 0.0,
+     "passaggi": 0.0,
+     "precisione_passaggi": 0.0,
+     "precisione_cross": 0.0,
+     "precisione_lanci": 0.0,
+     "contrasti": 0.0,
+     "intercetti": 0.0,
+     "respinte": 0.0,
+     "parate": 0.0,
+     "fuorigioco": 0.0,
+     "tiri_respinti": 0.0
+    }
+   },
+   "forma_ospite": {
+    "squadra": "Forest Green",
+    "partite": 6,
+    "gol_fatti": 2.0,
+    "gol_subiti": 1.67,
+    "gol_totali": 12,
+    "in_porta_totali": 35,
+    "attesi_dai_tiri": 11.7,
+    "scarto_conversione": 0.3,
+    "vantaggio_casa": -1.33,
+    "casa": {
+     "partite": 3,
+     "gol_fatti": 1.33,
+     "gol_subiti": 1.33,
+     "tiri": 8.0,
+     "in_porta": 3.7,
+     "in_porta_subiti": 6.0,
+     "tiri_subiti": 7.3,
+     "corner": 5.3,
+     "corner_subiti": 4.0,
+     "falli": 8.0,
+     "cartellini": 1.0,
+     "gialli": 3,
+     "rossi": 0,
+     "precisione_tiri": 0.458,
+     "over_25": 0.333,
+     "gol_gol": 0.667,
+     "clean_sheet": 0.0,
+     "a_secco": 0.333,
+     "con_avanzate": 1,
+     "possesso": 0.0,
+     "passaggi": 0.0,
+     "precisione_passaggi": 0.0,
+     "precisione_cross": 0.0,
+     "precisione_lanci": 0.0,
+     "contrasti": 0.0,
+     "intercetti": 0.0,
+     "respinte": 0.0,
+     "parate": 0.0,
+     "fuorigioco": 0.0,
+     "tiri_respinti": 0.0
+    },
+    "trasferta": {
+     "partite": 3,
+     "gol_fatti": 2.67,
+     "gol_subiti": 2.0,
+     "tiri": 13.3,
+     "in_porta": 8.0,
+     "in_porta_subiti": 5.0,
+     "tiri_subiti": 7.3,
+     "corner": 9.3,
+     "corner_subiti": 6.0,
+     "falli": 12.7,
+     "cartellini": 2.7,
+     "gialli": 8,
+     "rossi": 0,
+     "precisione_tiri": 0.6,
+     "over_25": 0.667,
+     "gol_gol": 1.0,
+     "clean_sheet": 0.0,
+     "a_secco": 0.0,
+     "con_avanzate": 3,
+     "possesso": 0.0,
+     "passaggi": 0.0,
+     "precisione_passaggi": 0.0,
+     "precisione_cross": 0.0,
+     "precisione_lanci": 0.0,
+     "contrasti": 0.0,
+     "intercetti": 0.0,
+     "respinte": 0.0,
+     "parate": 0.0,
+     "fuorigioco": 0.0,
+     "tiri_respinti": 0.0
+    }
+   },
+   "incrocio": [
+    {
+     "voce": "Gol",
+     "attacco": 2.22,
+     "difesa": 1.62,
+     "media": 1.92
+    },
+    {
+     "voce": "Tiri",
+     "attacco": 11.4,
+     "difesa": 9.1,
+     "media": 10.2
+    },
+    {
+     "voce": "Tiri in porta",
+     "attacco": 5.7,
+     "difesa": 5.1,
+     "media": 5.4
+    },
+    {
+     "voce": "Calci d'angolo",
+     "attacco": 5.6,
+     "difesa": 5.6,
+     "media": 5.6
+    },
+    {
+     "voce": "Possesso",
+     "attacco": 0.0,
+     "difesa": 0.0,
+     "media": null
+    }
+   ],
+   "precedenti": [
+    {
+     "data": "2026-12-19",
+     "casa": "Forest Green",
+     "ospite": "Scunthorpe",
+     "gol_casa": 1,
+     "gol_ospite": 1
+    },
+    {
+     "data": "2026-01-24",
+     "casa": "Scunthorpe",
+     "ospite": "Forest Green",
+     "gol_casa": 3,
+     "gol_ospite": 2
+    },
+    {
+     "data": "2025-09-13",
+     "casa": "Forest Green",
+     "ospite": "Scunthorpe",
+     "gol_casa": 1,
+     "gol_ospite": 1
+    }
+   ]
+  },
+  {
    "id": "altrincham-southend",
    "campionato": "national-league",
    "casa": "Altrincham",
@@ -1510683,7 +1515566,7 @@
        "uscito": false
       },
       {
-       "nome": "Lewis Richardson",
+       "nome": "Lewis Richards",
        "maglia": "7",
        "ruolo": "SUB",
        "titolare": false,
@@ -1518037,7 +1522920,7 @@
        "uscito": false
       },
       {
-       "nome": "Lewis Richardson",
+       "nome": "Lewis Richards",
        "maglia": "7",
        "ruolo": "SUB",
        "titolare": false,
@@ -1526467,7 +1531350,7 @@
        "uscito": false
       },
       {
-       "nome": "Lewis Richardson",
+       "nome": "Lewis Richards",
        "maglia": "7",
        "ruolo": "AM-R",
        "titolare": true,
@@ -1529585,58 +1534468,6 @@
    "forma_ospite": null,
    "incrocio": null,
    "precedenti": []
-  },
-  {
-   "id": "scunthorpe-forest-green",
-   "campionato": "national-league",
-   "casa": "Scunthorpe",
-   "ospite": "Forest Green",
-   "casa_esteso": "Scunthorpe United",
-   "ospite_esteso": "Forest Green Rovers",
-   "stadio": {
-    "nome": "Attis Arena",
-    "citta": "Scunthorpe",
-    "paese": "England"
-   },
-   "data": "2026-10-03",
-   "ora": "16:00",
-   "giocata": false,
-   "senza_risultato": true,
-   "quote": {},
-   "p_mercato": null,
-   "p_modello": null,
-   "margine": null,
-   "margine_migliore": null,
-   "quote_da": null,
-   "dettaglio": null,
-   "stat_casa": null,
-   "stat_ospite": null,
-   "forma_casa": null,
-   "forma_ospite": null,
-   "incrocio": null,
-   "precedenti": [
-    {
-     "data": "2026-12-19",
-     "casa": "Forest Green",
-     "ospite": "Scunthorpe",
-     "gol_casa": 1,
-     "gol_ospite": 1
-    },
-    {
-     "data": "2026-01-24",
-     "casa": "Scunthorpe",
-     "ospite": "Forest Green",
-     "gol_casa": 3,
-     "gol_ospite": 2
-    },
-    {
-     "data": "2025-09-13",
-     "casa": "Forest Green",
-     "ospite": "Scunthorpe",
-     "gol_casa": 1,
-     "gol_ospite": 1
-    }
-   ]
   },
   {
    "id": "eibar-sociedad-b",
@@ -1798321,6 +1803152,506 @@
    ]
   },
   {
+   "id": "morton-ayr",
+   "casa": "Morton",
+   "ospite": "Ayr",
+   "data": "2027-01-05",
+   "ora": "20:45",
+   "quote": {},
+   "p_mercato": null,
+   "p_modello": [
+    0.3384,
+    0.2968,
+    0.3648
+   ],
+   "margine": null,
+   "margine_migliore": null,
+   "quote_da": null,
+   "campionato": "championship-scozia",
+   "casa_esteso": "Greenock Morton",
+   "ospite_esteso": "Ayr United",
+   "stadio": {
+    "nome": "Cappielow Park",
+    "citta": "Greenock",
+    "paese": "Scotland"
+   },
+   "dettaglio": {
+    "gol_attesi_casa": 1.24,
+    "gol_attesi_ospite": 1.29,
+    "matrice": [
+     [
+      0.09391,
+      0.08832,
+      0.06653,
+      0.02871,
+      0.00929,
+      0.0024
+     ],
+     [
+      0.0839,
+      0.14182,
+      0.08241,
+      0.03555,
+      0.0115,
+      0.00298
+     ],
+     [
+      0.06092,
+      0.07886,
+      0.05103,
+      0.02202,
+      0.00712,
+      0.00184
+     ],
+     [
+      0.02515,
+      0.03256,
+      0.02107,
+      0.00909,
+      0.00294,
+      0.00076
+     ],
+     [
+      0.00779,
+      0.01008,
+      0.00652,
+      0.00281,
+      0.00091,
+      0.00024
+     ],
+     [
+      0.00193,
+      0.0025,
+      0.00162,
+      0.0007,
+      0.00023,
+      6e-05
+     ]
+    ],
+    "risultati_probabili": [
+     {
+      "risultato": "1-1",
+      "p": 0.1418
+     },
+     {
+      "risultato": "0-0",
+      "p": 0.0939
+     },
+     {
+      "risultato": "0-1",
+      "p": 0.0883
+     },
+     {
+      "risultato": "1-0",
+      "p": 0.0839
+     },
+     {
+      "risultato": "1-2",
+      "p": 0.0824
+     }
+    ],
+    "mercati": {
+     "1x2": {
+      "1": 0.3384,
+      "X": 0.2968,
+      "2": 0.3648
+     },
+     "btts": {
+      "si": 0.53,
+      "no": 0.47
+     },
+     "ou_1.5": {
+      "over": 0.7339,
+      "under": 0.2661
+     },
+     "ou_2.5": {
+      "over": 0.4646,
+      "under": 0.5354
+     },
+     "ou_3.5": {
+      "over": 0.2495,
+      "under": 0.7505
+     }
+    }
+   },
+   "stat_casa": {
+    "squadra": "Morton",
+    "partite": 20,
+    "gol_fatti": 1.05,
+    "gol_subiti": 1.65,
+    "gol_totali": 21,
+    "in_porta_totali": 59,
+    "attesi_dai_tiri": 19.4,
+    "scarto_conversione": 1.6,
+    "vantaggio_casa": 0.1,
+    "casa": {
+     "partite": 10,
+     "gol_fatti": 1.1,
+     "gol_subiti": 1.7,
+     "tiri": 7.2,
+     "in_porta": 3.1,
+     "in_porta_subiti": 5.1,
+     "tiri_subiti": 10.8,
+     "corner": 3.6,
+     "corner_subiti": 5.1,
+     "falli": 11.7,
+     "cartellini": 2.1,
+     "gialli": 21,
+     "rossi": 0,
+     "precisione_tiri": 0.431,
+     "over_25": 0.5,
+     "gol_gol": 0.6,
+     "clean_sheet": 0.1,
+     "a_secco": 0.3,
+     "con_avanzate": 9,
+     "possesso": 20.3,
+     "passaggi": 0.0,
+     "precisione_passaggi": 0.0,
+     "precisione_cross": 0.0,
+     "precisione_lanci": 0.0,
+     "contrasti": 0.0,
+     "intercetti": 0.0,
+     "respinte": 0.0,
+     "parate": 1.8,
+     "fuorigioco": 0.4,
+     "tiri_respinti": 0.7
+    },
+    "trasferta": {
+     "partite": 10,
+     "gol_fatti": 1.0,
+     "gol_subiti": 1.6,
+     "tiri": 6.5,
+     "in_porta": 2.8,
+     "in_porta_subiti": 4.9,
+     "tiri_subiti": 11.5,
+     "corner": 3.1,
+     "corner_subiti": 5.8,
+     "falli": 9.2,
+     "cartellini": 2.4,
+     "gialli": 22,
+     "rossi": 2,
+     "precisione_tiri": 0.431,
+     "over_25": 0.4,
+     "gol_gol": 0.5,
+     "clean_sheet": 0.0,
+     "a_secco": 0.5,
+     "con_avanzate": 10,
+     "possesso": 20.7,
+     "passaggi": 0.0,
+     "precisione_passaggi": 0.0,
+     "precisione_cross": 0.0,
+     "precisione_lanci": 0.0,
+     "contrasti": 0.0,
+     "intercetti": 0.0,
+     "respinte": 0.0,
+     "parate": 1.5,
+     "fuorigioco": 0.2,
+     "tiri_respinti": 0.7
+    }
+   },
+   "stat_ospite": {
+    "squadra": "Ayr",
+    "partite": 20,
+    "gol_fatti": 1.05,
+    "gol_subiti": 1.15,
+    "gol_totali": 21,
+    "in_porta_totali": 64,
+    "attesi_dai_tiri": 21.1,
+    "scarto_conversione": -0.1,
+    "vantaggio_casa": 0.49,
+    "casa": {
+     "partite": 11,
+     "gol_fatti": 1.27,
+     "gol_subiti": 1.0,
+     "tiri": 8.7,
+     "in_porta": 3.8,
+     "in_porta_subiti": 3.6,
+     "tiri_subiti": 8.0,
+     "corner": 5.4,
+     "corner_subiti": 4.7,
+     "falli": 8.6,
+     "cartellini": 1.4,
+     "gialli": 15,
+     "rossi": 0,
+     "precisione_tiri": 0.438,
+     "over_25": 0.273,
+     "gol_gol": 0.455,
+     "clean_sheet": 0.273,
+     "a_secco": 0.273,
+     "con_avanzate": 10,
+     "possesso": 21.2,
+     "passaggi": 0.0,
+     "precisione_passaggi": 0.0,
+     "precisione_cross": 0.0,
+     "precisione_lanci": 0.0,
+     "contrasti": 0.0,
+     "intercetti": 0.0,
+     "respinte": 0.0,
+     "parate": 0.8,
+     "fuorigioco": 0.2,
+     "tiri_respinti": 1.1
+    },
+    "trasferta": {
+     "partite": 9,
+     "gol_fatti": 0.78,
+     "gol_subiti": 1.33,
+     "tiri": 5.4,
+     "in_porta": 2.4,
+     "in_porta_subiti": 4.7,
+     "tiri_subiti": 9.7,
+     "corner": 3.4,
+     "corner_subiti": 6.1,
+     "falli": 10.4,
+     "cartellini": 2.6,
+     "gialli": 21,
+     "rossi": 2,
+     "precisione_tiri": 0.449,
+     "over_25": 0.333,
+     "gol_gol": 0.444,
+     "clean_sheet": 0.222,
+     "a_secco": 0.444,
+     "con_avanzate": 9,
+     "possesso": 17.6,
+     "passaggi": 0.0,
+     "precisione_passaggi": 0.0,
+     "precisione_cross": 0.0,
+     "precisione_lanci": 0.0,
+     "contrasti": 0.0,
+     "intercetti": 0.0,
+     "respinte": 0.0,
+     "parate": 1.8,
+     "fuorigioco": 0.3,
+     "tiri_respinti": 0.8
+    }
+   },
+   "forma_casa": {
+    "squadra": "Morton",
+    "partite": 6,
+    "gol_fatti": 0.67,
+    "gol_subiti": 1.5,
+    "gol_totali": 4,
+    "in_porta_totali": 15,
+    "attesi_dai_tiri": 4.9,
+    "scarto_conversione": -0.9,
+    "vantaggio_casa": -0.25,
+    "casa": {
+     "partite": 2,
+     "gol_fatti": 0.5,
+     "gol_subiti": 1.5,
+     "tiri": 8.0,
+     "in_porta": 3.0,
+     "in_porta_subiti": 4.5,
+     "tiri_subiti": 10.0,
+     "corner": 5.0,
+     "corner_subiti": 7.5,
+     "falli": 12.5,
+     "cartellini": 2.0,
+     "gialli": 4,
+     "rossi": 0,
+     "precisione_tiri": 0.375,
+     "over_25": 0.5,
+     "gol_gol": 0.5,
+     "clean_sheet": 0.0,
+     "a_secco": 0.5,
+     "con_avanzate": 2,
+     "possesso": 52.5,
+     "passaggi": 0.0,
+     "precisione_passaggi": 0.0,
+     "precisione_cross": 0.0,
+     "precisione_lanci": 0.0,
+     "contrasti": 0.0,
+     "intercetti": 0.0,
+     "respinte": 0.0,
+     "parate": 3.0,
+     "fuorigioco": 0.0,
+     "tiri_respinti": 1.5
+    },
+    "trasferta": {
+     "partite": 4,
+     "gol_fatti": 0.75,
+     "gol_subiti": 1.5,
+     "tiri": 5.8,
+     "in_porta": 2.2,
+     "in_porta_subiti": 4.8,
+     "tiri_subiti": 12.8,
+     "corner": 2.5,
+     "corner_subiti": 7.2,
+     "falli": 9.8,
+     "cartellini": 3.0,
+     "gialli": 11,
+     "rossi": 1,
+     "precisione_tiri": 0.391,
+     "over_25": 0.25,
+     "gol_gol": 0.25,
+     "clean_sheet": 0.0,
+     "a_secco": 0.75,
+     "con_avanzate": 4,
+     "possesso": 28.8,
+     "passaggi": 0.0,
+     "precisione_passaggi": 0.0,
+     "precisione_cross": 0.0,
+     "precisione_lanci": 0.0,
+     "contrasti": 0.0,
+     "intercetti": 0.0,
+     "respinte": 0.0,
+     "parate": 2.5,
+     "fuorigioco": 0.0,
+     "tiri_respinti": 0.2
+    }
+   },
+   "forma_ospite": {
+    "squadra": "Ayr",
+    "partite": 6,
+    "gol_fatti": 1.17,
+    "gol_subiti": 0.67,
+    "gol_totali": 7,
+    "in_porta_totali": 25,
+    "attesi_dai_tiri": 8.2,
+    "scarto_conversione": -1.2,
+    "vantaggio_casa": 1.67,
+    "casa": {
+     "partite": 3,
+     "gol_fatti": 2.0,
+     "gol_subiti": 0.33,
+     "tiri": 10.7,
+     "in_porta": 6.0,
+     "in_porta_subiti": 3.0,
+     "tiri_subiti": 5.0,
+     "corner": 5.0,
+     "corner_subiti": 2.3,
+     "falli": 8.0,
+     "cartellini": 0.7,
+     "gialli": 2,
+     "rossi": 0,
+     "precisione_tiri": 0.562,
+     "over_25": 0.333,
+     "gol_gol": 0.333,
+     "clean_sheet": 0.667,
+     "a_secco": 0.0,
+     "con_avanzate": 3,
+     "possesso": 35.7,
+     "passaggi": 0.0,
+     "precisione_passaggi": 0.0,
+     "precisione_cross": 0.0,
+     "precisione_lanci": 0.0,
+     "contrasti": 0.0,
+     "intercetti": 0.0,
+     "respinte": 0.0,
+     "parate": 1.3,
+     "fuorigioco": 0.0,
+     "tiri_respinti": 2.7
+    },
+    "trasferta": {
+     "partite": 3,
+     "gol_fatti": 0.33,
+     "gol_subiti": 1.0,
+     "tiri": 7.7,
+     "in_porta": 2.3,
+     "in_porta_subiti": 4.3,
+     "tiri_subiti": 7.7,
+     "corner": 3.3,
+     "corner_subiti": 5.3,
+     "falli": 12.3,
+     "cartellini": 2.3,
+     "gialli": 7,
+     "rossi": 0,
+     "precisione_tiri": 0.304,
+     "over_25": 0.333,
+     "gol_gol": 0.333,
+     "clean_sheet": 0.333,
+     "a_secco": 0.667,
+     "con_avanzate": 3,
+     "possesso": 40.7,
+     "passaggi": 0.0,
+     "precisione_passaggi": 0.0,
+     "precisione_cross": 0.0,
+     "precisione_lanci": 0.0,
+     "contrasti": 0.0,
+     "intercetti": 0.0,
+     "respinte": 0.0,
+     "parate": 3.3,
+     "fuorigioco": 0.7,
+     "tiri_respinti": 1.7
+    }
+   },
+   "incrocio": [
+    {
+     "voce": "Gol",
+     "attacco": 1.1,
+     "difesa": 1.33,
+     "media": 1.22
+    },
+    {
+     "voce": "Tiri",
+     "attacco": 7.2,
+     "difesa": 9.7,
+     "media": 8.4
+    },
+    {
+     "voce": "Tiri in porta",
+     "attacco": 3.1,
+     "difesa": 4.7,
+     "media": 3.9
+    },
+    {
+     "voce": "Calci d'angolo",
+     "attacco": 3.6,
+     "difesa": 6.1,
+     "media": 4.8
+    },
+    {
+     "voce": "Possesso",
+     "attacco": 20.3,
+     "difesa": 17.6,
+     "media": null
+    }
+   ],
+   "precedenti": [
+    {
+     "data": "2026-12-23",
+     "casa": "Ayr",
+     "ospite": "Morton",
+     "gol_casa": 1,
+     "gol_ospite": 0
+    },
+    {
+     "data": "2026-08-29",
+     "casa": "Ayr",
+     "ospite": "Morton",
+     "gol_casa": 1,
+     "gol_ospite": 1
+    },
+    {
+     "data": "2026-03-21",
+     "casa": "Ayr",
+     "ospite": "Morton",
+     "gol_casa": 0,
+     "gol_ospite": 1
+    },
+    {
+     "data": "2025-12-27",
+     "casa": "Morton",
+     "ospite": "Ayr",
+     "gol_casa": 1,
+     "gol_ospite": 1
+    },
+    {
+     "data": "2025-10-18",
+     "casa": "Ayr",
+     "ospite": "Morton",
+     "gol_casa": 2,
+     "gol_ospite": 1
+    },
+    {
+     "data": "2025-08-23",
+     "casa": "Morton",
+     "ospite": "Ayr",
+     "gol_casa": 2,
+     "gol_ospite": 2
+    }
+   ]
+  },
+  {
    "id": "ayr-arbroath",
    "campionato": "championship-scozia",
    "casa": "Ayr",
@@ -1839386,83 +1844717,6 @@
      "ospite": "Dunfermline",
      "gol_casa": 0,
      "gol_ospite": 0
-    }
-   ]
-  },
-  {
-   "id": "morton-ayr",
-   "campionato": "championship-scozia",
-   "casa": "Morton",
-   "ospite": "Ayr",
-   "casa_esteso": "Greenock Morton",
-   "ospite_esteso": "Ayr United",
-   "stadio": {
-    "nome": "Cappielow Park",
-    "citta": "Greenock",
-    "paese": "Scotland"
-   },
-   "data": "2026-10-24",
-   "ora": "16:00",
-   "giocata": false,
-   "senza_risultato": true,
-   "quote": {},
-   "p_mercato": null,
-   "p_modello": [
-    0.3146,
-    0.3157,
-    0.3696
-   ],
-   "margine": null,
-   "margine_migliore": null,
-   "quote_da": null,
-   "dettaglio": null,
-   "stat_casa": null,
-   "stat_ospite": null,
-   "forma_casa": null,
-   "forma_ospite": null,
-   "incrocio": null,
-   "precedenti": [
-    {
-     "data": "2026-12-23",
-     "casa": "Ayr",
-     "ospite": "Morton",
-     "gol_casa": 1,
-     "gol_ospite": 0
-    },
-    {
-     "data": "2026-08-29",
-     "casa": "Ayr",
-     "ospite": "Morton",
-     "gol_casa": 1,
-     "gol_ospite": 1
-    },
-    {
-     "data": "2026-03-21",
-     "casa": "Ayr",
-     "ospite": "Morton",
-     "gol_casa": 0,
-     "gol_ospite": 1
-    },
-    {
-     "data": "2025-12-27",
-     "casa": "Morton",
-     "ospite": "Ayr",
-     "gol_casa": 1,
-     "gol_ospite": 1
-    },
-    {
-     "data": "2025-10-18",
-     "casa": "Ayr",
-     "ospite": "Morton",
-     "gol_casa": 2,
-     "gol_ospite": 1
-    },
-    {
-     "data": "2025-08-23",
-     "casa": "Morton",
-     "ospite": "Ayr",
-     "gol_casa": 2,
-     "gol_ospite": 2
     }
    ]
   },
