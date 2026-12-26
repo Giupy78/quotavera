@@ -179,6 +179,20 @@ controllo sulle partite senza risultato da solo *non* sarebbe bastato —
 openfootball riempiva i buchi coi suoi dati settimanali — e che a vederlo sono
 stati i controlli sulla freschezza delle fonti.
 
+#### Natale 2026: tre turni rossi, nessun guasto nostro
+
+Il 25 sera GitHub ha risposto `503 Backend.max_conn reached` al calendario di
+openfootball e il turno è caduto senza pubblicare. Ora `_scarica` ritenta e, se
+la fonte resta giù, usa la copia di ieri che sta nel repository (stampando un
+avviso); un 404 invece sale, perché è una risposta e non un inciampo.
+
+Il 26, mattina e sera, la sentinella ha gridato «nessuna fonte aggiornata per:
+Ligue 1». Era la pausa invernale: niente partite dal 13 dicembre al 2 gennaio.
+Prima di dichiarare ferma una fonte, la sentinella ora chiede a ESPN quante
+partite c'erano in calendario dal giorno dopo l'ultima che abbiamo fino a ieri
+(`espn.partite_in_calendario`): zero vuol dire pausa, ed è solo un avviso. Se
+ESPN non risponde, o il campionato non lo copre, nel dubbio resta il guaio.
+
 ```bash
 .venv\Scripts\python.exe scripts\track_record.py
 ```

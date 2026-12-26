@@ -44,6 +44,7 @@ RADICE = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(RADICE))
 
 from engine import indirizzi  # noqa: E402
+from engine.dati import espn  # noqa: E402
 
 DATI = RADICE / "sito" / "src" / "dati"
 GREZZI = RADICE / "data" / "grezzi"
@@ -155,6 +156,9 @@ def controlla() -> tuple[list[str], list[str]]:
     # Una fonte ferma non e' di per se' un guaio: ne abbiamo due apposta. Lo
     # diventa quando si fermano tutte e due, perche' allora siamo ciechi.
     fonti_ferme: dict[str, list[str]] = {"espn": [], "football-data": []}
+    # Da quando ogni fonte tace, campionato per campionato: serve per chiedere
+    # a ESPN se in quei giorni c'era davvero qualcosa da raccontare.
+    tace_da: dict[tuple[str, str], date] = {}
     for slug in nomi:
         archivio = ESPN / f"{slug}.json"
         if not archivio.exists():
@@ -167,6 +171,7 @@ def controlla() -> tuple[list[str], list[str]]:
         ultima = max((v["data"] for v in dati.values()), default=None)
         if ultima and (oggi - date.fromisoformat(ultima)).days > ESPN_FERMO:
             fonti_ferme["espn"].append(nomi[slug])
+            tace_da[("espn", nomi[slug])] = date.fromisoformat(ultima)
 
     stagione_corrente = max(
         (p.name.rsplit("-", 1)[1][:4] for p in GREZZI.glob("*-*.csv")
@@ -181,6 +186,28 @@ def controlla() -> tuple[list[str], list[str]]:
             ultima = _ultima_partita_nel_csv(f)
             if ultima and (oggi - ultima).days > FOOTBALL_DATA_FERMO:
                 fonti_ferme["football-data"].append(nomi[slug])
+                tace_da[("football-data", nomi[slug])] = ultima
+
+    # Una fonte che tace mentre il campionato e' in pausa non e' ferma: non ha
+    # niente da dire. Natale 2026: Ligue 1 ferma dal 13 dicembre al 2 gennaio,
+    # e il turno falliva due volte al giorno per "nessuna fonte aggiornata".
+    # Si chiede a ESPN quante partite c'erano in calendario dal giorno dopo
+    # l'ultima che abbiamo fino a ieri: zero vuol dire pausa. Se ESPN non
+    # risponde, o il campionato non lo copre, resta tutto com'era: nel dubbio
+    # si avvisa.
+    slug_di = {v: k for k, v in nomi.items()}
+    in_pausa: set[str] = set()
+    for (fonte, nome), dal in tace_da.items():
+        lega = espn.LEGHE.get(slug_di.get(nome, ""))
+        if not lega:
+            continue
+        previste = espn.partite_in_calendario(
+            lega, dal + timedelta(days=1), oggi - timedelta(days=1))
+        if previste == 0:
+            fonti_ferme[fonte].remove(nome)
+            in_pausa.add(nome)
+    if in_pausa:
+        avvisi.append(f"in pausa, senza partite da giocare: {', '.join(sorted(in_pausa))}")
 
     # Il verdetto sulle fonti: ferme tutte e due vuol dire che non arrivera'
     # piu' niente, e quello e' un guaio. Una sola, con l'altra che copre, e'

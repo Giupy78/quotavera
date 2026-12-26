@@ -511,6 +511,27 @@ def _quote_1x2(gara: dict) -> tuple[float, float, float] | None:
     return (casa, pari, ospite)
 
 
+def partite_in_calendario(lega_espn: str, da: date, a: date) -> int | None:
+    """Quante partite ESPN aveva in calendario nell'intervallo, giocate o no.
+
+    Serve alla sentinella per distinguere una fonte ferma da un campionato
+    fermo: a Natale 2026 la Ligue 1 non giocava dal 13 dicembre, e senza
+    questa domanda il turno falliva due volte al giorno gridando che non
+    arrivava piu' niente. None se ESPN non risponde: allora non lo sappiamo.
+    """
+    if a < da:
+        return 0
+    dal, al = da.isoformat(), a.isoformat()
+    n = 0
+    for mese in _mesi(da, a):
+        d = _chiedi(f"{BASE}/{lega_espn}/scoreboard?dates={mese}")
+        if d is None:
+            return None
+        n += sum(1 for e in d.get("events", [])
+                 if dal <= e.get("date", "")[:10] <= al)
+    return n
+
+
 def partite_in_programma(lega_espn: str, da: date, a: date) -> list[dict]:
     """Le partite ancora da giocare, coi nomi ancora quelli di ESPN.
 

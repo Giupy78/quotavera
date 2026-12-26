@@ -26,7 +26,9 @@ elenca proprio le forme brevi che ci servono.
 from __future__ import annotations
 
 import re
+import time
 import unicodedata
+import urllib.error
 import urllib.request
 from dataclasses import dataclass
 from datetime import date, datetime
@@ -103,8 +105,27 @@ def _scarica(percorso: str, nome: str, forza: bool = True) -> str:
         f"{BASE}/{percorso}",
         headers={"User-Agent": "QuotaVera/0.1 (progetto personale)"},
     )
-    with urllib.request.urlopen(richiesta, timeout=60) as risposta:
-        testo = risposta.read().decode("utf-8", errors="replace")
+    # Il 25 dicembre 2026 GitHub ha risposto "503 Backend.max_conn reached" a
+    # una sola richiesta, e il turno intero e' caduto senza pubblicare niente.
+    # Un sovraccarico si ritenta; se dura, si usa la copia di ieri, che sta nel
+    # repository: un calendario di un giorno fa e' molto meglio di nessun sito.
+    # Un 404 invece e' una risposta (il file non c'e'), e si fa salire.
+    for tentativo in range(3):
+        try:
+            with urllib.request.urlopen(richiesta, timeout=60) as risposta:
+                testo = risposta.read().decode("utf-8", errors="replace")
+            break
+        except (urllib.error.URLError, TimeoutError, OSError) as errore:
+            definitivo = (isinstance(errore, urllib.error.HTTPError)
+                          and 400 <= errore.code < 500)
+            if not definitivo and tentativo < 2:
+                time.sleep(5 * (tentativo + 1))
+                continue
+            if not definitivo and locale.exists():
+                print(f"  ! openfootball non risponde ({errore}): "
+                      f"uso la copia di {nome} gia' su disco")
+                return locale.read_text(encoding="utf-8", errors="replace")
+            raise
     locale.write_text(testo, encoding="utf-8")
     return testo
 
