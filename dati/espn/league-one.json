@@ -1,4 +1,5104 @@
 {
+ "401880038": {
+  "cartellini": [
+   {
+    "giocatore": "Liam Fraser",
+    "minuto": "39'",
+    "rosso": false,
+    "squadra": "Reading"
+   },
+   {
+    "giocatore": "Paudie O'Conner",
+    "minuto": "41'",
+    "rosso": false,
+    "squadra": "Reading"
+   },
+   {
+    "giocatore": "Daniel Phillips",
+    "minuto": "41'",
+    "rosso": false,
+    "squadra": "Stevenage"
+   },
+   {
+    "giocatore": "Lewis Freestone",
+    "minuto": "62'",
+    "rosso": false,
+    "squadra": "Stevenage"
+   }
+  ],
+  "casa": "Stevenage",
+  "data": "2026-12-26",
+  "formazioni": {
+   "away": {
+    "giocatori": [
+     {
+      "entrato": false,
+      "maglia": "1",
+      "nome": "Joel Pereira",
+      "ruolo": "G",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "3",
+      "nome": "Jeriel Dorsett",
+      "ruolo": "CD-L",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "15",
+      "nome": "Paudie O'Conner",
+      "ruolo": "CD-R",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "32",
+      "nome": "Paddy Lane",
+      "ruolo": "LB",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "2",
+      "nome": "Udoka Godwin-Malife",
+      "ruolo": "RB",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "17",
+      "nome": "George Earthy",
+      "ruolo": "AM",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "10",
+      "nome": "Lewis Wing",
+      "ruolo": "LM",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "6",
+      "nome": "Liam Fraser",
+      "ruolo": "RM",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "18",
+      "nome": "Jacob Brown",
+      "ruolo": "F",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "8",
+      "nome": "Charlie Savage",
+      "ruolo": "AM-L",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "19",
+      "nome": "Kyreece Lisbie",
+      "ruolo": "AM-R",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "25",
+      "nome": "Jack Stephens",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "11",
+      "nome": "Daniel Kyerewaa",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "28",
+      "nome": "Joshua Stokes",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "14",
+      "nome": "Randell Williams",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "4",
+      "nome": "Andy Rinomhota",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "9",
+      "nome": "Jamie Reid",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "20",
+      "nome": "Josh Knight",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     }
+    ],
+    "modulo": "4-2-3-1",
+    "squadra": "Reading"
+   },
+   "home": {
+    "giocatori": [
+     {
+      "entrato": false,
+      "maglia": "1",
+      "nome": "Tommy Setford",
+      "ruolo": "G",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "5",
+      "nome": "Carl Piergianni",
+      "ruolo": "CD",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "6",
+      "nome": "Lewis Freestone",
+      "ruolo": "CD-L",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "15",
+      "nome": "Terence Vancooten",
+      "ruolo": "CD-R",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "23",
+      "nome": "Louis Thompson",
+      "ruolo": "CM-L",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "8",
+      "nome": "Daniel Phillips",
+      "ruolo": "CM-R",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "44",
+      "nome": "Phoenix Patterson",
+      "ruolo": "LM",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "17",
+      "nome": "Jasper Pattenden",
+      "ruolo": "RM",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "9",
+      "nome": "Josh Magennis",
+      "ruolo": "F",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "18",
+      "nome": "Oliver Sanderson",
+      "ruolo": "CF-L",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "25",
+      "nome": "Wanya Marcal-Madivadua",
+      "ruolo": "CF-R",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": true,
+      "maglia": "7",
+      "nome": "Terry Taylor",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "28",
+      "nome": "Michael Mellon",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "11",
+      "nome": "Jordan Roberts",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "16",
+      "nome": "Kaelan Casey",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "19",
+      "nome": "Tugra Turhan",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "27",
+      "nome": "Ben Broggio",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "12",
+      "nome": "Daniel Barden",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     }
+    ],
+    "modulo": "3-4-2-1",
+    "squadra": "Stevenage"
+   }
+  },
+  "gol": [
+   {
+    "assist": null,
+    "marcatore": "Jacob Brown",
+    "minuto": "50'",
+    "squadra": "Reading",
+    "tipo": "Goal"
+   },
+   {
+    "assist": null,
+    "marcatore": "Jacob Brown",
+    "minuto": "69'",
+    "squadra": "Reading",
+    "tipo": "Goal"
+   },
+   {
+    "assist": null,
+    "marcatore": "Lewis Wing",
+    "minuto": "82'",
+    "squadra": "Reading",
+    "tipo": "Goal"
+   }
+  ],
+  "gol_casa": 0,
+  "gol_ospite": 3,
+  "id": "401880038",
+  "ospite": "Reading",
+  "stadio": {
+   "citta": "Stevenage",
+   "nome": "Lamex Stadium",
+   "paese": "England"
+  },
+  "stat": {
+   "contrasti": [
+    17.0,
+    11.0
+   ],
+   "contrasti_riusciti": [
+    9.0,
+    8.0
+   ],
+   "corner": [
+    4.0,
+    3.0
+   ],
+   "falli": [
+    13.0,
+    12.0
+   ],
+   "fuorigioco": [
+    2.0,
+    2.0
+   ],
+   "gialli": [
+    2.0,
+    2.0
+   ],
+   "in_porta": [
+    2.0,
+    6.0
+   ],
+   "parate": [
+    2.0,
+    2.0
+   ],
+   "passaggi": [
+    331.0,
+    423.0
+   ],
+   "passaggi_riusciti": [
+    226.0,
+    324.0
+   ],
+   "possesso": [
+    44.7,
+    55.3
+   ],
+   "respinte": [
+    26.0,
+    19.0
+   ],
+   "rossi": [
+    0.0,
+    0.0
+   ],
+   "tiri": [
+    8.0,
+    14.0
+   ],
+   "tiri_respinti": [
+    3.0,
+    3.0
+   ]
+  }
+ },
+ "401880039": {
+  "cartellini": [
+   {
+    "giocatore": "Daniel Harvie",
+    "minuto": "15'",
+    "rosso": false,
+    "squadra": "Wycombe Wanderers"
+   },
+   {
+    "giocatore": "Aaron Morley",
+    "minuto": "66'",
+    "rosso": false,
+    "squadra": "Wycombe Wanderers"
+   },
+   {
+    "giocatore": "Lucca Mendonça",
+    "minuto": "73'",
+    "rosso": false,
+    "squadra": "Peterborough United"
+   },
+   {
+    "giocatore": "Ewan Henderson",
+    "minuto": "85'",
+    "rosso": false,
+    "squadra": "Wycombe Wanderers"
+   }
+  ],
+  "casa": "Peterborough United",
+  "data": "2026-12-26",
+  "formazioni": {
+   "away": {
+    "giocatori": [
+     {
+      "entrato": false,
+      "maglia": "33",
+      "nome": "Joe Wildsmith",
+      "ruolo": "G",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "26",
+      "nome": "Connor Taylor",
+      "ruolo": "CD",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "45",
+      "nome": "Anders Hagelskjaer",
+      "ruolo": "CD-L",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "17",
+      "nome": "Dan Casey",
+      "ruolo": "CD-R",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "8",
+      "nome": "Caolan Boyd-Munce",
+      "ruolo": "CM-L",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "4",
+      "nome": "Josh Scowen",
+      "ruolo": "CM-R",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "3",
+      "nome": "Daniel Harvie",
+      "ruolo": "LM",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "44",
+      "nome": "Fred Onyedinma",
+      "ruolo": "RM",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "15",
+      "nome": "Jayden Wareham",
+      "ruolo": "F",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "29",
+      "nome": "Malik Mothersille",
+      "ruolo": "CF-L",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "5",
+      "nome": "Aaron Morley",
+      "ruolo": "CF-R",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "21",
+      "nome": "Jamie Mullins",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "27",
+      "nome": "Steve Cook",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "10",
+      "nome": "Luke Leahy",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "20",
+      "nome": "Ewan Henderson",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "19",
+      "nome": "Emre Tezgel",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "31",
+      "nome": "Stuart Moore",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "11",
+      "nome": "Silko Thomas",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     }
+    ],
+    "modulo": "3-4-2-1",
+    "squadra": "Wycombe Wanderers"
+   },
+   "home": {
+    "giocatori": [
+     {
+      "entrato": false,
+      "maglia": "1",
+      "nome": "Alex Bass",
+      "ruolo": "G",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "18",
+      "nome": "Lucca Mendonça",
+      "ruolo": "CD-L",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "12",
+      "nome": "Josh Feeney",
+      "ruolo": "CD-R",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "14",
+      "nome": "Harley Mills",
+      "ruolo": "LB",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "33",
+      "nome": "James Dornelly",
+      "ruolo": "RB",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "45",
+      "nome": "Harry Ashfield",
+      "ruolo": "AM",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "16",
+      "nome": "Ben Woods",
+      "ruolo": "LM",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "7",
+      "nome": "Harrison Jones",
+      "ruolo": "RM",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "9",
+      "nome": "Harry Leonard",
+      "ruolo": "F",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "11",
+      "nome": "Owura Edwards",
+      "ruolo": "AM-L",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "19",
+      "nome": "Bolu Shofowoke",
+      "ruolo": "AM-R",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "17",
+      "nome": "Vernon Masara",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "26",
+      "nome": "David Okagbue",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "23",
+      "nome": "Collin Andeng-Ndi",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "10",
+      "nome": "Ethan Williams",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "20",
+      "nome": "Chris Conn-Clarke",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "8",
+      "nome": "Brandon Khela",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "2",
+      "nome": "Carl Johnston",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     }
+    ],
+    "modulo": "4-2-3-1",
+    "squadra": "Peterborough United"
+   }
+  },
+  "gol": [
+   {
+    "assist": null,
+    "marcatore": "Owura Edwards",
+    "minuto": "6'",
+    "squadra": "Peterborough United",
+    "tipo": "Goal"
+   },
+   {
+    "assist": null,
+    "marcatore": "Harry Leonard",
+    "minuto": "26'",
+    "squadra": "Peterborough United",
+    "tipo": "Goal"
+   },
+   {
+    "assist": null,
+    "marcatore": "Fred Onyedinma",
+    "minuto": "58'",
+    "squadra": "Wycombe Wanderers",
+    "tipo": "Goal"
+   }
+  ],
+  "gol_casa": 2,
+  "gol_ospite": 1,
+  "id": "401880039",
+  "ospite": "Wycombe Wanderers",
+  "stadio": {
+   "citta": "Peterborough",
+   "nome": "London Road Stadium",
+   "paese": "England"
+  },
+  "stat": {
+   "contrasti": [
+    15.0,
+    14.0
+   ],
+   "contrasti_riusciti": [
+    9.0,
+    7.0
+   ],
+   "corner": [
+    2.0,
+    5.0
+   ],
+   "falli": [
+    7.0,
+    13.0
+   ],
+   "fuorigioco": [
+    1.0,
+    1.0
+   ],
+   "gialli": [
+    1.0,
+    3.0
+   ],
+   "in_porta": [
+    6.0,
+    4.0
+   ],
+   "parate": [
+    2.0,
+    4.0
+   ],
+   "passaggi": [
+    370.0,
+    509.0
+   ],
+   "passaggi_riusciti": [
+    251.0,
+    401.0
+   ],
+   "possesso": [
+    41.4,
+    58.6
+   ],
+   "respinte": [
+    29.0,
+    26.0
+   ],
+   "rossi": [
+    0.0,
+    0.0
+   ],
+   "tiri": [
+    9.0,
+    19.0
+   ],
+   "tiri_respinti": [
+    2.0,
+    6.0
+   ]
+  }
+ },
+ "401880040": {
+  "cartellini": [
+   {
+    "giocatore": "Aribim Pepple",
+    "minuto": "3'",
+    "rosso": false,
+    "squadra": "Plymouth Argyle"
+   },
+   {
+    "giocatore": "Alex Hartridge",
+    "minuto": "67'",
+    "rosso": false,
+    "squadra": "Plymouth Argyle"
+   },
+   {
+    "giocatore": "Mathias Ross",
+    "minuto": "81'",
+    "rosso": false,
+    "squadra": "Plymouth Argyle"
+   },
+   {
+    "giocatore": "Murphy Cooper",
+    "minuto": "89'",
+    "rosso": false,
+    "squadra": "Plymouth Argyle"
+   },
+   {
+    "giocatore": "Tyler Goodrham",
+    "minuto": "90'+3'",
+    "rosso": false,
+    "squadra": "Oxford United"
+   }
+  ],
+  "casa": "Oxford United",
+  "data": "2026-12-26",
+  "formazioni": {
+   "away": {
+    "giocatori": [
+     {
+      "entrato": false,
+      "maglia": "1",
+      "nome": "Murphy Cooper",
+      "ruolo": "G",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "22",
+      "nome": "Alex Hartridge",
+      "ruolo": "CD",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "3",
+      "nome": "Jack Mackenzie",
+      "ruolo": "CD-L",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "2",
+      "nome": "Mathias Ross",
+      "ruolo": "CD-R",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "7",
+      "nome": "Harvey White",
+      "ruolo": "CM-L",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "6",
+      "nome": "Malachi Boateng",
+      "ruolo": "CM-R",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "19",
+      "nome": "Tyreeq Bakinson",
+      "ruolo": "AM",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "42",
+      "nome": "Jared Robert Christopher Rendle",
+      "ruolo": "LM",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "11",
+      "nome": "Ronan Curtis",
+      "ruolo": "RM",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "9",
+      "nome": "Will Evans",
+      "ruolo": "CF-L",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "27",
+      "nome": "Aribim Pepple",
+      "ruolo": "CF-R",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "26",
+      "nome": "Tegan Finn",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "14",
+      "nome": "Oliver Irow",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "10",
+      "nome": "Xavier Amaechi",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "29",
+      "nome": "Matthew Sorinola",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "38",
+      "nome": "Seb Campbell",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "21",
+      "nome": "James Storer",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "17",
+      "nome": "Caleb Watts",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     }
+    ],
+    "modulo": "3-4-1-2",
+    "squadra": "Plymouth Argyle"
+   },
+   "home": {
+    "giocatori": [
+     {
+      "entrato": false,
+      "maglia": "1",
+      "nome": "Jamie Cumming",
+      "ruolo": "G",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "3",
+      "nome": "Ciaron Brown",
+      "ruolo": "CD-L",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "2",
+      "nome": "Sam Long",
+      "ruolo": "CD-R",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "26",
+      "nome": "Jack Currie",
+      "ruolo": "LB",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "15",
+      "nome": "Brodie Spencer",
+      "ruolo": "RB",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "11",
+      "nome": "Tyler Goodrham",
+      "ruolo": "AM",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "4",
+      "nome": "Kai Andrews",
+      "ruolo": "LM",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "32",
+      "nome": "Louie Sibley",
+      "ruolo": "RM",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "19",
+      "nome": "Gatlin O'Donkor",
+      "ruolo": "F",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "57",
+      "nome": "Mo Missanga",
+      "ruolo": "AM-L",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "20",
+      "nome": "Luka Lynch",
+      "ruolo": "AM-R",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "22",
+      "nome": "Greg Leigh",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "30",
+      "nome": "Peter Kioso",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "13",
+      "nome": "Simon Eastwood",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "10",
+      "nome": "Aidomo Emakhu",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "7",
+      "nome": "Se-Jin Jeon",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "27",
+      "nome": "Leo Snowden",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "44",
+      "nome": "Harrison Bradney",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     }
+    ],
+    "modulo": "4-2-3-1",
+    "squadra": "Oxford United"
+   }
+  },
+  "gol": [
+   {
+    "assist": null,
+    "marcatore": "Harvey White",
+    "minuto": "40'",
+    "squadra": "Plymouth Argyle",
+    "tipo": "Goal"
+   },
+   {
+    "assist": null,
+    "marcatore": "Xavier Amaechi",
+    "minuto": "90'+1'",
+    "squadra": "Plymouth Argyle",
+    "tipo": "Goal"
+   }
+  ],
+  "gol_casa": 0,
+  "gol_ospite": 2,
+  "id": "401880040",
+  "ospite": "Plymouth Argyle",
+  "stadio": {
+   "citta": "Oxford",
+   "nome": "The Kassam Stadium",
+   "paese": "England"
+  },
+  "stat": {
+   "contrasti": [
+    15.0,
+    33.0
+   ],
+   "contrasti_riusciti": [
+    9.0,
+    24.0
+   ],
+   "corner": [
+    13.0,
+    3.0
+   ],
+   "falli": [
+    10.0,
+    11.0
+   ],
+   "fuorigioco": [
+    2.0,
+    0.0
+   ],
+   "gialli": [
+    1.0,
+    4.0
+   ],
+   "in_porta": [
+    3.0,
+    6.0
+   ],
+   "parate": [
+    3.0,
+    3.0
+   ],
+   "passaggi": [
+    549.0,
+    203.0
+   ],
+   "passaggi_riusciti": [
+    459.0,
+    116.0
+   ],
+   "possesso": [
+    73.4,
+    26.6
+   ],
+   "respinte": [
+    21.0,
+    42.0
+   ],
+   "rossi": [
+    0.0,
+    0.0
+   ],
+   "tiri": [
+    21.0,
+    16.0
+   ],
+   "tiri_respinti": [
+    12.0,
+    5.0
+   ]
+  }
+ },
+ "401880041": {
+  "cartellini": [
+   {
+    "giocatore": "James Gibbons",
+    "minuto": "30'",
+    "rosso": false,
+    "squadra": "Notts County"
+   },
+   {
+    "giocatore": "Callum Perry",
+    "minuto": "38'",
+    "rosso": false,
+    "squadra": "Cambridge United"
+   },
+   {
+    "giocatore": "Kelland Watts",
+    "minuto": "61'",
+    "rosso": false,
+    "squadra": "Cambridge United"
+   }
+  ],
+  "casa": "Notts County",
+  "data": "2026-12-26",
+  "formazioni": {
+   "away": {
+    "giocatori": [
+     {
+      "entrato": false,
+      "maglia": "1",
+      "nome": "Jake Eastwood",
+      "ruolo": "G",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "5",
+      "nome": "Patrick Bauer",
+      "ruolo": "CD",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "3",
+      "nome": "Callum Perry",
+      "ruolo": "CD-L",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "15",
+      "nome": "Cathal Heffernan",
+      "ruolo": "CD-R",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "17",
+      "nome": "Pelly Ruddock Mpanzu",
+      "ruolo": "CM-L",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "4",
+      "nome": "Dominic Ball",
+      "ruolo": "CM-R",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "22",
+      "nome": "Zak Bradshaw",
+      "ruolo": "LM",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "2",
+      "nome": "Liam Bennett",
+      "ruolo": "RM",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "14",
+      "nome": "Gassan Ahadme",
+      "ruolo": "F",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "11",
+      "nome": "Sullay Kaikai",
+      "ruolo": "CF-L",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "10",
+      "nome": "Ben Knight",
+      "ruolo": "CF-R",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "7",
+      "nome": "Isaac Heath",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "19",
+      "nome": "Shayne Lavery",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "8",
+      "nome": "Owen Moxon",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "12",
+      "nome": "Callum Stead",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "13",
+      "nome": "Gabriel Breeze",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "6",
+      "nome": "Kelland Watts",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "44",
+      "nome": "Raees Bangura-Williams",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     }
+    ],
+    "modulo": "3-4-2-1",
+    "squadra": "Cambridge United"
+   },
+   "home": {
+    "giocatori": [
+     {
+      "entrato": false,
+      "maglia": "1",
+      "nome": "James Belshaw",
+      "ruolo": "G",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "12",
+      "nome": "Lucas Ness",
+      "ruolo": "CD",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "4",
+      "nome": "Jacob Bedeau",
+      "ruolo": "CD-L",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "2",
+      "nome": "James Gibbons",
+      "ruolo": "CD-R",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "16",
+      "nome": "Dean Campbell",
+      "ruolo": "CM-L",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "6",
+      "nome": "Max Sanders",
+      "ruolo": "CM-R",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "26",
+      "nome": "Ishé Samuels-Smith",
+      "ruolo": "LM",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "25",
+      "nome": "Nicholas Tsaroulla",
+      "ruolo": "RM",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "19",
+      "nome": "Luka Smyth",
+      "ruolo": "F",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "11",
+      "nome": "Conor Grant",
+      "ruolo": "CF-L",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "27",
+      "nome": "Rory Finneran",
+      "ruolo": "CF-R",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "21",
+      "nome": "Harry Griffiths",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "15",
+      "nome": "Jack Evans",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "42",
+      "nome": "Hindolo Mustapha",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "8",
+      "nome": "Oliver Cooper",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "39",
+      "nome": "Lee Ndlovu",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "23",
+      "nome": "Luke Browne",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "9",
+      "nome": "Daniel Kanu",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     }
+    ],
+    "modulo": "3-4-2-1",
+    "squadra": "Notts County"
+   }
+  },
+  "gol": [
+   {
+    "assist": null,
+    "marcatore": "Liam Bennett",
+    "minuto": "37'",
+    "squadra": "Notts County",
+    "tipo": "Own Goal"
+   },
+   {
+    "assist": null,
+    "marcatore": "Conor Grant",
+    "minuto": "55'",
+    "squadra": "Notts County",
+    "tipo": "Goal"
+   }
+  ],
+  "gol_casa": 2,
+  "gol_ospite": 0,
+  "id": "401880041",
+  "ospite": "Cambridge United",
+  "stadio": {
+   "citta": "Nottingham",
+   "nome": "Meadow Lane",
+   "paese": "England"
+  },
+  "stat": {
+   "contrasti": [
+    22.0,
+    9.0
+   ],
+   "contrasti_riusciti": [
+    9.0,
+    5.0
+   ],
+   "corner": [
+    3.0,
+    8.0
+   ],
+   "falli": [
+    12.0,
+    12.0
+   ],
+   "fuorigioco": [
+    3.0,
+    0.0
+   ],
+   "gialli": [
+    1.0,
+    2.0
+   ],
+   "in_porta": [
+    4.0,
+    3.0
+   ],
+   "parate": [
+    3.0,
+    3.0
+   ],
+   "passaggi": [
+    386.0,
+    412.0
+   ],
+   "passaggi_riusciti": [
+    283.0,
+    306.0
+   ],
+   "possesso": [
+    47.4,
+    52.6
+   ],
+   "respinte": [
+    42.0,
+    17.0
+   ],
+   "rossi": [
+    0.0,
+    0.0
+   ],
+   "tiri": [
+    10.0,
+    14.0
+   ],
+   "tiri_respinti": [
+    2.0,
+    4.0
+   ]
+  }
+ },
+ "401880042": {
+  "cartellini": [
+   {
+    "giocatore": "Alfie Gilchrist",
+    "minuto": "5'",
+    "rosso": false,
+    "squadra": "Leyton Orient"
+   },
+   {
+    "giocatore": "Jaze Kabia",
+    "minuto": "29'",
+    "rosso": false,
+    "squadra": "Leyton Orient"
+   },
+   {
+    "giocatore": "Jack Sanders",
+    "minuto": "58'",
+    "rosso": false,
+    "squadra": "Milton Keynes Dons"
+   },
+   {
+    "giocatore": "Joseph Olowu",
+    "minuto": "88'",
+    "rosso": false,
+    "squadra": "Leyton Orient"
+   }
+  ],
+  "casa": "Milton Keynes Dons",
+  "data": "2026-12-26",
+  "formazioni": {
+   "away": {
+    "giocatori": [
+     {
+      "entrato": false,
+      "maglia": "1",
+      "nome": "Nathan Baxter",
+      "ruolo": "G",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "4",
+      "nome": "Rarmani Edmonds-Green",
+      "ruolo": "CD",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "12",
+      "nome": "Alfie Gilchrist",
+      "ruolo": "CD-L",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "5",
+      "nome": "Joseph Olowu",
+      "ruolo": "CD-R",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "8",
+      "nome": "Idris El Mizouni",
+      "ruolo": "CM-L",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "20",
+      "nome": "Alex Gilbert",
+      "ruolo": "CM-R",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "19",
+      "nome": "Somtochukwu Boniface",
+      "ruolo": "LM",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "2",
+      "nome": "Fin Stevens",
+      "ruolo": "RM",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "9",
+      "nome": "Jaze Kabia",
+      "ruolo": "F",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "10",
+      "nome": "Aaron Connolly",
+      "ruolo": "CF-L",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "17",
+      "nome": "Armando Dobra",
+      "ruolo": "CF-R",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": true,
+      "maglia": "18",
+      "nome": "Dane Scarlett",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "25",
+      "nome": "Charlie Wellens",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "14",
+      "nome": "Isaac Hayden",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "6",
+      "nome": "William Forrester",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "13",
+      "nome": "Jaedon Phillips",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "22",
+      "nome": "Yusuf Akhamrich",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "27",
+      "nome": "Tony Springett",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     }
+    ],
+    "modulo": "3-4-2-1",
+    "squadra": "Leyton Orient"
+   },
+   "home": {
+    "giocatori": [
+     {
+      "entrato": true,
+      "maglia": "7",
+      "nome": "Daniel Crowley",
+      "ruolo": null,
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "2",
+      "nome": "Gethin Jones",
+      "ruolo": null,
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "20",
+      "nome": "Elijah Campbell",
+      "ruolo": null,
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "51",
+      "nome": "Sebastian Stacey",
+      "ruolo": null,
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "29",
+      "nome": "Rushian Hepburn-Murphy",
+      "ruolo": null,
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "28",
+      "nome": "Jay Matete",
+      "ruolo": null,
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "22",
+      "nome": "Ibrahim Fullah",
+      "ruolo": null,
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "23",
+      "nome": "William Dennis",
+      "ruolo": "G",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "35",
+      "nome": "Curtis Nelson",
+      "ruolo": "CD",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "32",
+      "nome": "Jack Sanders",
+      "ruolo": "CD-L",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "21",
+      "nome": "Marvin Ekpiteta",
+      "ruolo": "CD-R",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "4",
+      "nome": "Daniel Barlaser",
+      "ruolo": "SW",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "26",
+      "nome": "Ben Wiles",
+      "ruolo": "CM-L",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "24",
+      "nome": "Ryan Wintle",
+      "ruolo": "CM-R",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "15",
+      "nome": "Cohen Bramall",
+      "ruolo": "LM",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "17",
+      "nome": "Samuel Silvera",
+      "ruolo": "RM",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "13",
+      "nome": "Callum Paterson",
+      "ruolo": "CF-L",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "10",
+      "nome": "Aaron Collins",
+      "ruolo": "CF-R",
+      "titolare": true,
+      "uscito": false
+     }
+    ],
+    "modulo": "3-1-4-2",
+    "squadra": "Milton Keynes Dons"
+   }
+  },
+  "gol": [
+   {
+    "assist": null,
+    "marcatore": "Idris El Mizouni",
+    "minuto": "25'",
+    "squadra": "Leyton Orient",
+    "tipo": "Goal"
+   },
+   {
+    "assist": null,
+    "marcatore": "Callum Paterson",
+    "minuto": "42'",
+    "squadra": "Milton Keynes Dons",
+    "tipo": "Goal"
+   },
+   {
+    "assist": null,
+    "marcatore": "Aaron Collins",
+    "minuto": "49'",
+    "squadra": "Milton Keynes Dons",
+    "tipo": "Goal"
+   },
+   {
+    "assist": null,
+    "marcatore": "Ibrahim Fullah",
+    "minuto": "82'",
+    "squadra": "Milton Keynes Dons",
+    "tipo": "Goal"
+   }
+  ],
+  "gol_casa": 3,
+  "gol_ospite": 1,
+  "id": "401880042",
+  "ospite": "Leyton Orient",
+  "stadio": {
+   "citta": "Milton Keynes",
+   "nome": "Stadium MK",
+   "paese": "England"
+  },
+  "stat": {
+   "contrasti": [
+    19.0,
+    10.0
+   ],
+   "contrasti_riusciti": [
+    13.0,
+    7.0
+   ],
+   "corner": [
+    3.0,
+    5.0
+   ],
+   "falli": [
+    9.0,
+    10.0
+   ],
+   "fuorigioco": [
+    4.0,
+    0.0
+   ],
+   "gialli": [
+    1.0,
+    3.0
+   ],
+   "in_porta": [
+    6.0,
+    4.0
+   ],
+   "parate": [
+    3.0,
+    3.0
+   ],
+   "passaggi": [
+    309.0,
+    443.0
+   ],
+   "passaggi_riusciti": [
+    207.0,
+    353.0
+   ],
+   "possesso": [
+    41.9,
+    58.1
+   ],
+   "respinte": [
+    29.0,
+    29.0
+   ],
+   "rossi": [
+    0.0,
+    0.0
+   ],
+   "tiri": [
+    12.0,
+    14.0
+   ],
+   "tiri_respinti": [
+    0.0,
+    7.0
+   ]
+  }
+ },
+ "401880043": {
+  "cartellini": [
+   {
+    "giocatore": "Stephen McLaughlin",
+    "minuto": "25'",
+    "rosso": false,
+    "squadra": "Mansfield Town"
+   },
+   {
+    "giocatore": "Jubril Adesope Okedina",
+    "minuto": "36'",
+    "rosso": false,
+    "squadra": "Barnsley"
+   },
+   {
+    "giocatore": "Baily Cargill",
+    "minuto": "47'",
+    "rosso": false,
+    "squadra": "Mansfield Town"
+   },
+   {
+    "giocatore": "Patrick Kelly",
+    "minuto": "51'",
+    "rosso": false,
+    "squadra": "Barnsley"
+   }
+  ],
+  "casa": "Mansfield Town",
+  "data": "2026-12-26",
+  "formazioni": {
+   "away": {
+    "giocatori": [
+     {
+      "entrato": false,
+      "maglia": "1",
+      "nome": "Cieran Slicker",
+      "ruolo": "G",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "6",
+      "nome": "Connor O'Riordan",
+      "ruolo": "CD-L",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "15",
+      "nome": "Isaac Smith",
+      "ruolo": "CD-R",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "12",
+      "nome": "Jubril Adesope Okedina",
+      "ruolo": "LB",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "4",
+      "nome": "Sam Gale",
+      "ruolo": "RB",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "45",
+      "nome": "Vimal Yoganathan",
+      "ruolo": "AM",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "8",
+      "nome": "Cameron McGeehan",
+      "ruolo": "LM",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "22",
+      "nome": "Patrick Kelly",
+      "ruolo": "RM",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "10",
+      "nome": "Ben Touré",
+      "ruolo": "F",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "36",
+      "nome": "Luke Alker",
+      "ruolo": "AM-L",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "9",
+      "nome": "Mackenzie Kirk",
+      "ruolo": "AM-R",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": true,
+      "maglia": "19",
+      "nome": "Reyes Cleary",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "2",
+      "nome": "Arley Kay",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "25",
+      "nome": "Rogan Ravenhill",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "48",
+      "nome": "Luca Connell",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "30",
+      "nome": "Jonathan Bland",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "3",
+      "nome": "Ziyad Larkeche",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "13",
+      "nome": "Clayton Taylor",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     }
+    ],
+    "modulo": "4-2-3-1",
+    "squadra": "Barnsley"
+   },
+   "home": {
+    "giocatori": [
+     {
+      "entrato": false,
+      "maglia": "28",
+      "nome": "Ollie Taylor",
+      "ruolo": null,
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "16",
+      "nome": "Liam Thompson",
+      "ruolo": null,
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "9",
+      "nome": "Jordan Bow",
+      "ruolo": null,
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "20",
+      "nome": "Frazer Blake-Tracy",
+      "ruolo": null,
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "21",
+      "nome": "Harry Lewis",
+      "ruolo": null,
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "24",
+      "nome": "Regan Hendry",
+      "ruolo": null,
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "19",
+      "nome": "Tyler Roberts",
+      "ruolo": null,
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "1",
+      "nome": "Liam Roberts",
+      "ruolo": "G",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "5",
+      "nome": "Ryan Sweeney",
+      "ruolo": "CD",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "6",
+      "nome": "Baily Cargill",
+      "ruolo": "CD-L",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "23",
+      "nome": "Deji Oshilaja",
+      "ruolo": "CD-R",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "25",
+      "nome": "Louis Reed",
+      "ruolo": "SW",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "33",
+      "nome": "George Abbott",
+      "ruolo": "CM-L",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "13",
+      "nome": "Jonathan Russell",
+      "ruolo": "CM-R",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "3",
+      "nome": "Stephen McLaughlin",
+      "ruolo": "LM",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "22",
+      "nome": "Nathan Moriah-Welsh",
+      "ruolo": "RM",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "14",
+      "nome": "Michael Smith",
+      "ruolo": "CF-L",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "7",
+      "nome": "Lucas Akins",
+      "ruolo": "CF-R",
+      "titolare": true,
+      "uscito": false
+     }
+    ],
+    "modulo": "3-1-4-2",
+    "squadra": "Mansfield Town"
+   }
+  },
+  "gol": [
+   {
+    "assist": null,
+    "marcatore": "Ben Touré",
+    "minuto": "55'",
+    "squadra": "Barnsley",
+    "tipo": "Goal"
+   },
+   {
+    "assist": null,
+    "marcatore": "Patrick Kelly",
+    "minuto": "71'",
+    "squadra": "Barnsley",
+    "tipo": "Goal"
+   },
+   {
+    "assist": null,
+    "marcatore": "Louis Reed",
+    "minuto": "79'",
+    "squadra": "Mansfield Town",
+    "tipo": "Goal"
+   },
+   {
+    "assist": null,
+    "marcatore": "Ben Touré",
+    "minuto": "90'+4'",
+    "squadra": "Barnsley",
+    "tipo": "Goal"
+   }
+  ],
+  "gol_casa": 1,
+  "gol_ospite": 3,
+  "id": "401880043",
+  "ospite": "Barnsley",
+  "stadio": {
+   "citta": "Mansfield",
+   "nome": "One Call Stadium",
+   "paese": "England"
+  },
+  "stat": {
+   "contrasti": [
+    16.0,
+    22.0
+   ],
+   "contrasti_riusciti": [
+    9.0,
+    13.0
+   ],
+   "corner": [
+    8.0,
+    4.0
+   ],
+   "falli": [
+    9.0,
+    11.0
+   ],
+   "fuorigioco": [
+    2.0,
+    3.0
+   ],
+   "gialli": [
+    2.0,
+    2.0
+   ],
+   "in_porta": [
+    3.0,
+    3.0
+   ],
+   "parate": [
+    0.0,
+    2.0
+   ],
+   "passaggi": [
+    532.0,
+    329.0
+   ],
+   "passaggi_riusciti": [
+    404.0,
+    214.0
+   ],
+   "possesso": [
+    62.0,
+    38.0
+   ],
+   "respinte": [
+    16.0,
+    42.0
+   ],
+   "rossi": [
+    0.0,
+    0.0
+   ],
+   "tiri": [
+    23.0,
+    11.0
+   ],
+   "tiri_respinti": [
+    9.0,
+    3.0
+   ]
+  }
+ },
+ "401880044": {
+  "cartellini": [
+   {
+    "giocatore": "George Saville",
+    "minuto": "10'",
+    "rosso": false,
+    "squadra": "Bromley"
+   },
+   {
+    "giocatore": "Daniel Gore",
+    "minuto": "14'",
+    "rosso": false,
+    "squadra": "Luton Town"
+   },
+   {
+    "giocatore": "Mitchell Pinnock",
+    "minuto": "37'",
+    "rosso": false,
+    "squadra": "Bromley"
+   },
+   {
+    "giocatore": "Joseph Johnson",
+    "minuto": "85'",
+    "rosso": false,
+    "squadra": "Luton Town"
+   }
+  ],
+  "casa": "Luton Town",
+  "data": "2026-12-26",
+  "formazioni": {
+   "away": {
+    "giocatori": [
+     {
+      "entrato": false,
+      "maglia": "30",
+      "nome": "Shamal George",
+      "ruolo": "G",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "5",
+      "nome": "Omar Sowunmi",
+      "ruolo": "CD",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "15",
+      "nome": "Deon Woodman",
+      "ruolo": "CD-L",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "39",
+      "nome": "Reece Joel Oxford",
+      "ruolo": "CD-R",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "6",
+      "nome": "George Saville",
+      "ruolo": "CM-L",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "22",
+      "nome": "Kamil Conteh",
+      "ruolo": "CM-R",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "17",
+      "nome": "Jacob Mendy",
+      "ruolo": "LM",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "12",
+      "nome": "Markus Ifill",
+      "ruolo": "RM",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "14",
+      "nome": "Nicke Kabamba",
+      "ruolo": "F",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "19",
+      "nome": "Mickel Miller",
+      "ruolo": "CF-L",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "11",
+      "nome": "Mitchell Pinnock",
+      "ruolo": "CF-R",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "33",
+      "nome": "Nathan Paul-Lavely",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "9",
+      "nome": "Michael Cheek",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "20",
+      "nome": "Victor Adeboyejo",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "41",
+      "nome": "Tommy O'Donnell",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "13",
+      "nome": "Tariqe Kumahl Malachi Akwesi Fosu-Henry",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "2",
+      "nome": "Chanse Headman",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "31",
+      "nome": "Owen Mason",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     }
+    ],
+    "modulo": "3-4-2-1",
+    "squadra": "Bromley"
+   },
+   "home": {
+    "giocatori": [
+     {
+      "entrato": false,
+      "maglia": "1",
+      "nome": "James Shea",
+      "ruolo": "G",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "6",
+      "nome": "George Johnston",
+      "ruolo": "CD-L",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "5",
+      "nome": "Mads Andersen",
+      "ruolo": "CD-R",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "12",
+      "nome": "Joseph Johnson",
+      "ruolo": "LB",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "25",
+      "nome": "Isaiah Jones",
+      "ruolo": "RB",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "18",
+      "nome": "Jordan Clark",
+      "ruolo": "AM",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "8",
+      "nome": "Liam Walsh",
+      "ruolo": "LM",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "16",
+      "nome": "Daniel Gore",
+      "ruolo": "RM",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "21",
+      "nome": "Nahki Wells",
+      "ruolo": "F",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "9",
+      "nome": "Callum Marshall",
+      "ruolo": "AM-L",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "7",
+      "nome": "Jake Richards",
+      "ruolo": "AM-R",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": true,
+      "maglia": "33",
+      "nome": "Harrison Ashby",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "14",
+      "nome": "Shayden Morris",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "10",
+      "nome": "Jamie Donley",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "45",
+      "nome": "Kasey Palmer",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "44",
+      "nome": "Devante Cole",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "41",
+      "nome": "Lucas Thomas",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "2",
+      "nome": "Hakeem Odofin",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     }
+    ],
+    "modulo": "4-2-3-1",
+    "squadra": "Luton Town"
+   }
+  },
+  "gol": [
+   {
+    "assist": null,
+    "marcatore": "Nahki Wells",
+    "minuto": "4'",
+    "squadra": "Luton Town",
+    "tipo": "Goal"
+   },
+   {
+    "assist": null,
+    "marcatore": "Kamil Conteh",
+    "minuto": "26'",
+    "squadra": "Luton Town",
+    "tipo": "Own Goal"
+   },
+   {
+    "assist": null,
+    "marcatore": "Callum Marshall",
+    "minuto": "49'",
+    "squadra": "Luton Town",
+    "tipo": "Goal"
+   },
+   {
+    "assist": null,
+    "marcatore": "Nahki Wells",
+    "minuto": "54'",
+    "squadra": "Luton Town",
+    "tipo": "Goal"
+   },
+   {
+    "assist": null,
+    "marcatore": "Shayden Morris",
+    "minuto": "66'",
+    "squadra": "Luton Town",
+    "tipo": "Penalty - Scored"
+   }
+  ],
+  "gol_casa": 5,
+  "gol_ospite": 0,
+  "id": "401880044",
+  "ospite": "Bromley",
+  "stadio": {
+   "citta": "Luton",
+   "nome": "Kenilworth Road",
+   "paese": "England"
+  },
+  "stat": {
+   "contrasti": [
+    12.0,
+    11.0
+   ],
+   "contrasti_riusciti": [
+    6.0,
+    5.0
+   ],
+   "corner": [
+    5.0,
+    5.0
+   ],
+   "falli": [
+    9.0,
+    18.0
+   ],
+   "fuorigioco": [
+    5.0,
+    6.0
+   ],
+   "gialli": [
+    2.0,
+    2.0
+   ],
+   "in_porta": [
+    9.0,
+    3.0
+   ],
+   "parate": [
+    3.0,
+    5.0
+   ],
+   "passaggi": [
+    421.0,
+    224.0
+   ],
+   "passaggi_riusciti": [
+    333.0,
+    142.0
+   ],
+   "possesso": [
+    64.4,
+    35.6
+   ],
+   "respinte": [
+    18.0,
+    31.0
+   ],
+   "rossi": [
+    0.0,
+    0.0
+   ],
+   "tiri": [
+    19.0,
+    9.0
+   ],
+   "tiri_respinti": [
+    2.0,
+    4.0
+   ]
+  }
+ },
+ "401880045": {
+  "cartellini": [
+   {
+    "giocatore": "Andy Yiadom",
+    "minuto": "49'",
+    "rosso": false,
+    "squadra": "AFC Wimbledon"
+   },
+   {
+    "giocatore": "Harry Souttar",
+    "minuto": "56'",
+    "rosso": false,
+    "squadra": "Leicester City"
+   },
+   {
+    "giocatore": "Ollie Harrison",
+    "minuto": "66'",
+    "rosso": false,
+    "squadra": "AFC Wimbledon"
+   },
+   {
+    "giocatore": "Conor Chaplin",
+    "minuto": "76'",
+    "rosso": false,
+    "squadra": "Leicester City"
+   },
+   {
+    "giocatore": "Jayden Stockley",
+    "minuto": "90'+2'",
+    "rosso": false,
+    "squadra": "AFC Wimbledon"
+   }
+  ],
+  "casa": "Leicester City",
+  "data": "2026-12-26",
+  "formazioni": {
+   "away": {
+    "giocatori": [
+     {
+      "entrato": false,
+      "maglia": "39",
+      "nome": "Josef Bursik",
+      "ruolo": "G",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "15",
+      "nome": "Freddie Simmonds",
+      "ruolo": "CD",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "3",
+      "nome": "Steve Seddon",
+      "ruolo": "CD-L",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "33",
+      "nome": "Isaac Ogundere",
+      "ruolo": "CD-R",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "29",
+      "nome": "Aron Sasu",
+      "ruolo": "LB",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "17",
+      "nome": "Andy Yiadom",
+      "ruolo": "RB",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "5",
+      "nome": "Ollie Harrison",
+      "ruolo": "CM",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "23",
+      "nome": "Harry Cornick",
+      "ruolo": "CM-L",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "10",
+      "nome": "Zack Nelson",
+      "ruolo": "CM-R",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "21",
+      "nome": "Myles Hippolyte",
+      "ruolo": "CF-L",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "9",
+      "nome": "Jayden Stockley",
+      "ruolo": "CF-R",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "8",
+      "nome": "Callum Maycock",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "6",
+      "nome": "Ryan Johnson",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "34",
+      "nome": "Harry Hedges",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "20",
+      "nome": "Joe McDonnell",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "7",
+      "nome": "James Tilley",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "27",
+      "nome": "Edward Leach",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "26",
+      "nome": "Dan Sweeney",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     }
+    ],
+    "modulo": "5-3-2",
+    "squadra": "AFC Wimbledon"
+   },
+   "home": {
+    "giocatori": [
+     {
+      "entrato": false,
+      "maglia": "29",
+      "nome": "Alex McCarthy",
+      "ruolo": "G",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "15",
+      "nome": "Harry Souttar",
+      "ruolo": "CD",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "16",
+      "nome": "Warren O'Hora",
+      "ruolo": "CD-L",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "32",
+      "nome": "Olabade Aluko",
+      "ruolo": "CD-R",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "36",
+      "nome": "Sammy Braybrooke",
+      "ruolo": "CM-L",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "6",
+      "nome": "John Lundstram",
+      "ruolo": "CM-R",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "20",
+      "nome": "Harry Howell",
+      "ruolo": "LM",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "2",
+      "nome": "Jayden Joseph",
+      "ruolo": "RM",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "11",
+      "nome": "Liam Cullen",
+      "ruolo": "F",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "27",
+      "nome": "Kamari Doyle",
+      "ruolo": "CF-L",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "8",
+      "nome": "Conor Chaplin",
+      "ruolo": "CF-R",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "17",
+      "nome": "Emil Riis Jakobsen",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "25",
+      "nome": "Louis Page",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "50",
+      "nome": "Tommy Neale",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "37",
+      "nome": "Will Alves",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "23",
+      "nome": "Tom Watson",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "13",
+      "nome": "David Cornell",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "24",
+      "nome": "Ilari Akseli Kangasniemi",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     }
+    ],
+    "modulo": "3-4-2-1",
+    "squadra": "Leicester City"
+   }
+  },
+  "gol": [
+   {
+    "assist": null,
+    "marcatore": "Myles Hippolyte",
+    "minuto": "58'",
+    "squadra": "AFC Wimbledon",
+    "tipo": "Penalty - Scored"
+   },
+   {
+    "assist": null,
+    "marcatore": "Conor Chaplin",
+    "minuto": "64'",
+    "squadra": "Leicester City",
+    "tipo": "Goal"
+   },
+   {
+    "assist": null,
+    "marcatore": "Emil Riis Jakobsen",
+    "minuto": "67'",
+    "squadra": "Leicester City",
+    "tipo": "Goal"
+   },
+   {
+    "assist": null,
+    "marcatore": "Sammy Braybrooke",
+    "minuto": "78'",
+    "squadra": "Leicester City",
+    "tipo": "Goal"
+   },
+   {
+    "assist": null,
+    "marcatore": "Louis Page",
+    "minuto": "88'",
+    "squadra": "Leicester City",
+    "tipo": "Goal"
+   }
+  ],
+  "gol_casa": 4,
+  "gol_ospite": 1,
+  "id": "401880045",
+  "ospite": "AFC Wimbledon",
+  "stadio": {
+   "citta": "Leicester",
+   "nome": "King Power Stadium",
+   "paese": "England"
+  },
+  "stat": {
+   "contrasti": [
+    19.0,
+    20.0
+   ],
+   "contrasti_riusciti": [
+    14.0,
+    13.0
+   ],
+   "corner": [
+    8.0,
+    3.0
+   ],
+   "falli": [
+    10.0,
+    11.0
+   ],
+   "fuorigioco": [
+    2.0,
+    1.0
+   ],
+   "gialli": [
+    2.0,
+    3.0
+   ],
+   "in_porta": [
+    11.0,
+    2.0
+   ],
+   "parate": [
+    1.0,
+    7.0
+   ],
+   "passaggi": [
+    577.0,
+    262.0
+   ],
+   "passaggi_riusciti": [
+    494.0,
+    186.0
+   ],
+   "possesso": [
+    68.6,
+    31.4
+   ],
+   "respinte": [
+    21.0,
+    31.0
+   ],
+   "rossi": [
+    0.0,
+    0.0
+   ],
+   "tiri": [
+    26.0,
+    6.0
+   ],
+   "tiri_respinti": [
+    7.0,
+    0.0
+   ]
+  }
+ },
+ "401880046": {
+  "cartellini": [
+   {
+    "giocatore": "Jerry Yates",
+    "minuto": "26'",
+    "rosso": false,
+    "squadra": "Blackpool"
+   },
+   {
+    "giocatore": "Joseph Taylor",
+    "minuto": "34'",
+    "rosso": false,
+    "squadra": "Huddersfield Town"
+   },
+   {
+    "giocatore": "Karoy Anderson",
+    "minuto": "90'+4'",
+    "rosso": false,
+    "squadra": "Blackpool"
+   }
+  ],
+  "casa": "Huddersfield Town",
+  "data": "2026-12-26",
+  "formazioni": {
+   "away": {
+    "giocatori": [
+     {
+      "entrato": false,
+      "maglia": "46",
+      "nome": "Ollie Hunter",
+      "ruolo": null,
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "6",
+      "nome": "Jordan Brown",
+      "ruolo": null,
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "26",
+      "nome": "Finley Munroe",
+      "ruolo": null,
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "39",
+      "nome": "Shay Mannix",
+      "ruolo": null,
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "23",
+      "nome": "Luke Southwood",
+      "ruolo": null,
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "15",
+      "nome": "Hayden Coulson",
+      "ruolo": null,
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "30",
+      "nome": "Oluchukwu Nwankwo",
+      "ruolo": null,
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "1",
+      "nome": "Bailey Peacock-Farrell",
+      "ruolo": "G",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "4",
+      "nome": "Oliver Casey",
+      "ruolo": "CD-L",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "2",
+      "nome": "Andy Lyons",
+      "ruolo": "CD-R",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "8",
+      "nome": "Albie Morgan",
+      "ruolo": "SW",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "3",
+      "nome": "Zachary Ashworth",
+      "ruolo": "LB",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "28",
+      "nome": "Jordan Williams",
+      "ruolo": "RB",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "17",
+      "nome": "Karoy Anderson",
+      "ruolo": "CM",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "21",
+      "nome": "Ilmari Niskanen",
+      "ruolo": "LM",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "11",
+      "nome": "Josh Bowler",
+      "ruolo": "RM",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "12",
+      "nome": "Jerry Yates",
+      "ruolo": "CF-L",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "14",
+      "nome": "Tom Bloxham",
+      "ruolo": "CF-R",
+      "titolare": true,
+      "uscito": true
+     }
+    ],
+    "modulo": "4-1-3-2",
+    "squadra": "Blackpool"
+   },
+   "home": {
+    "giocatori": [
+     {
+      "entrato": false,
+      "maglia": "1",
+      "nome": "Matt Young",
+      "ruolo": "G",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "3",
+      "nome": "Murray Wallace",
+      "ruolo": "CD-L",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "5",
+      "nome": "Joe Low",
+      "ruolo": "CD-R",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "23",
+      "nome": "Sean Roughan",
+      "ruolo": "LB",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "29",
+      "nome": "Max Murray",
+      "ruolo": "RB",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "20",
+      "nome": "Cameron Humphreys",
+      "ruolo": "CM-L",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "4",
+      "nome": "Ryan Ledson",
+      "ruolo": "CM-R",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "19",
+      "nome": "Bali Mumba",
+      "ruolo": "LM",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "30",
+      "nome": "Sanches Fernandes",
+      "ruolo": "RM",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "9",
+      "nome": "Joseph Taylor",
+      "ruolo": "CF-L",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "11",
+      "nome": "Ashley Fletcher",
+      "ruolo": "CF-R",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": true,
+      "maglia": "10",
+      "nome": "Marcus Myers-Harness",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "6",
+      "nome": "Jack Whatmough",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "25",
+      "nome": "Bojan Radulović",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "15",
+      "nome": "Ibane Bowat",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "14",
+      "nome": "Ethan Brierley",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "31",
+      "nome": "Jak Alnwick",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "7",
+      "nome": "Lynden Gooch",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     }
+    ],
+    "modulo": "4-4-2",
+    "squadra": "Huddersfield Town"
+   }
+  },
+  "gol": [
+   {
+    "assist": null,
+    "marcatore": "Jerry Yates",
+    "minuto": "19'",
+    "squadra": "Blackpool",
+    "tipo": "Goal"
+   },
+   {
+    "assist": null,
+    "marcatore": "Sanches Fernandes",
+    "minuto": "73'",
+    "squadra": "Huddersfield Town",
+    "tipo": "Goal"
+   }
+  ],
+  "gol_casa": 1,
+  "gol_ospite": 1,
+  "id": "401880046",
+  "ospite": "Blackpool",
+  "stadio": {
+   "citta": "Huddersfield",
+   "nome": "John Smith's Stadium",
+   "paese": "England"
+  },
+  "stat": {
+   "contrasti": [
+    4.0,
+    22.0
+   ],
+   "contrasti_riusciti": [
+    3.0,
+    13.0
+   ],
+   "corner": [
+    15.0,
+    3.0
+   ],
+   "falli": [
+    10.0,
+    18.0
+   ],
+   "fuorigioco": [
+    1.0,
+    0.0
+   ],
+   "gialli": [
+    1.0,
+    2.0
+   ],
+   "in_porta": [
+    10.0,
+    2.0
+   ],
+   "parate": [
+    2.0,
+    9.0
+   ],
+   "passaggi": [
+    582.0,
+    199.0
+   ],
+   "passaggi_riusciti": [
+    471.0,
+    95.0
+   ],
+   "possesso": [
+    75.8,
+    24.2
+   ],
+   "respinte": [
+    9.0,
+    70.0
+   ],
+   "rossi": [
+    0.0,
+    0.0
+   ],
+   "tiri": [
+    33.0,
+    3.0
+   ],
+   "tiri_respinti": [
+    9.0,
+    1.0
+   ]
+  }
+ },
+ "401880047": {
+  "cartellini": [
+   {
+    "giocatore": "Matty Pearson",
+    "minuto": "19'",
+    "rosso": false,
+    "squadra": "Doncaster Rovers"
+   },
+   {
+    "giocatore": "Fraser Murray",
+    "minuto": "43'",
+    "rosso": false,
+    "squadra": "Wigan Athletic"
+   },
+   {
+    "giocatore": "Tommi O'Reilly",
+    "minuto": "58'",
+    "rosso": false,
+    "squadra": "Doncaster Rovers"
+   },
+   {
+    "giocatore": "Reggie Walsh",
+    "minuto": "76'",
+    "rosso": false,
+    "squadra": "Wigan Athletic"
+   },
+   {
+    "giocatore": "K'Marni Miller",
+    "minuto": "89'",
+    "rosso": false,
+    "squadra": "Wigan Athletic"
+   }
+  ],
+  "casa": "Doncaster Rovers",
+  "data": "2026-12-26",
+  "formazioni": {
+   "away": {
+    "giocatori": [
+     {
+      "entrato": false,
+      "maglia": "41",
+      "nome": "Joseph Whitworth",
+      "ruolo": "G",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "23",
+      "nome": "James Carragher",
+      "ruolo": "CD",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "5",
+      "nome": "Finley Burns",
+      "ruolo": "CD-L",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "8",
+      "nome": "Max Power",
+      "ruolo": "CD-R",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "22",
+      "nome": "Jon Mellish",
+      "ruolo": "CM-L",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "18",
+      "nome": "Charlie Gray",
+      "ruolo": "CM-R",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "7",
+      "nome": "Fraser Murray",
+      "ruolo": "LM",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "6",
+      "nome": "Jensen Weir",
+      "ruolo": "RM",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "9",
+      "nome": "Sonny Perkins",
+      "ruolo": "F",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "17",
+      "nome": "Akeel Higgins",
+      "ruolo": "CF-L",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "27",
+      "nome": "Bradley Burrowes",
+      "ruolo": "CF-R",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "3",
+      "nome": "Morgan Fox",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "21",
+      "nome": "K'Marni Miller",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "4",
+      "nome": "Jeremiah Mullen",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "55",
+      "nome": "Reece Greenhalgh",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": true
+     },
+     {
+      "entrato": true,
+      "maglia": "10",
+      "nome": "Reggie Walsh",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "1",
+      "nome": "Joe Walsh",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "38",
+      "nome": "Christian Saydee",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     }
+    ],
+    "modulo": "3-4-2-1",
+    "squadra": "Wigan Athletic"
+   },
+   "home": {
+    "giocatori": [
+     {
+      "entrato": false,
+      "maglia": "1",
+      "nome": "Tommy Simkin",
+      "ruolo": "G",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "5",
+      "nome": "Matty Pearson",
+      "ruolo": "CD",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "3",
+      "nome": "James Husband",
+      "ruolo": "CD-L",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "27",
+      "nome": "Sean Grehan",
+      "ruolo": "CD-R",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "22",
+      "nome": "Robbie Gotts",
+      "ruolo": "CM-L",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "4",
+      "nome": "Owen Bailey",
+      "ruolo": "CM-R",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "23",
+      "nome": "Jack Senior",
+      "ruolo": "LM",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "2",
+      "nome": "Jamie Sterry",
+      "ruolo": "RM",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "9",
+      "nome": "Brandon Hanlan",
+      "ruolo": "F",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "10",
+      "nome": "Alfie May",
+      "ruolo": "CF-L",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "7",
+      "nome": "Tommi O'Reilly",
+      "ruolo": "CF-R",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "42",
+      "nome": "Joshua Clarke",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "12",
+      "nome": "Neill Byrne",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "11",
+      "nome": "Leon Ayinde",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "25",
+      "nome": "Bayley Mccann",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "21",
+      "nome": "Isaac Hutchinson",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "17",
+      "nome": "James Collins",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "19",
+      "nome": "Jordan Thomas",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     }
+    ],
+    "modulo": "3-4-2-1",
+    "squadra": "Doncaster Rovers"
+   }
+  },
+  "gol": [
+   {
+    "assist": null,
+    "marcatore": "Alfie May",
+    "minuto": "27'",
+    "squadra": "Doncaster Rovers",
+    "tipo": "Goal"
+   },
+   {
+    "assist": null,
+    "marcatore": "Leon Ayinde",
+    "minuto": "87'",
+    "squadra": "Doncaster Rovers",
+    "tipo": "Goal"
+   }
+  ],
+  "gol_casa": 2,
+  "gol_ospite": 0,
+  "id": "401880047",
+  "ospite": "Wigan Athletic",
+  "stadio": {
+   "citta": "Doncaster",
+   "nome": "Eco-Power Stadium",
+   "paese": "England"
+  },
+  "stat": {
+   "contrasti": [
+    12.0,
+    8.0
+   ],
+   "contrasti_riusciti": [
+    5.0,
+    5.0
+   ],
+   "corner": [
+    1.0,
+    8.0
+   ],
+   "falli": [
+    7.0,
+    16.0
+   ],
+   "fuorigioco": [
+    0.0,
+    0.0
+   ],
+   "gialli": [
+    2.0,
+    3.0
+   ],
+   "in_porta": [
+    6.0,
+    2.0
+   ],
+   "parate": [
+    1.0,
+    4.0
+   ],
+   "passaggi": [
+    317.0,
+    583.0
+   ],
+   "passaggi_riusciti": [
+    221.0,
+    476.0
+   ],
+   "possesso": [
+    34.5,
+    65.5
+   ],
+   "respinte": [
+    38.0,
+    21.0
+   ],
+   "rossi": [
+    0.0,
+    0.0
+   ],
+   "tiri": [
+    10.0,
+    19.0
+   ],
+   "tiri_respinti": [
+    2.0,
+    11.0
+   ]
+  }
+ },
+ "401880048": {
+  "cartellini": [
+   {
+    "giocatore": "Jordi Liongola",
+    "minuto": "31'",
+    "rosso": false,
+    "squadra": "Sheffield Wednesday"
+   },
+   {
+    "giocatore": "Barry Bannan",
+    "minuto": "46'",
+    "rosso": false,
+    "squadra": "Sheffield Wednesday"
+   },
+   {
+    "giocatore": "George Evans",
+    "minuto": "61'",
+    "rosso": false,
+    "squadra": "Burton Albion"
+   },
+   {
+    "giocatore": "Ricardo Santos",
+    "minuto": "89'",
+    "rosso": false,
+    "squadra": "Sheffield Wednesday"
+   }
+  ],
+  "casa": "Burton Albion",
+  "data": "2026-12-26",
+  "formazioni": {
+   "away": {
+    "giocatori": [
+     {
+      "entrato": false,
+      "maglia": "1",
+      "nome": "Joe Lumley",
+      "ruolo": "G",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "26",
+      "nome": "Sil Swinkels",
+      "ruolo": "CD",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "33",
+      "nome": "Reece James",
+      "ruolo": "CD-L",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "4",
+      "nome": "Ricardo Santos",
+      "ruolo": "CD-R",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "10",
+      "nome": "Barry Bannan",
+      "ruolo": "CM-L",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "18",
+      "nome": "Jaden Heskey",
+      "ruolo": "CM-R",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "16",
+      "nome": "Billy Mitchell",
+      "ruolo": "LM",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "20",
+      "nome": "Kieran Morrison",
+      "ruolo": "RM",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "48",
+      "nome": "Mason Burstow",
+      "ruolo": "F",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "23",
+      "nome": "Jordi Liongola",
+      "ruolo": "CF-L",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "8",
+      "nome": "Callum Slattery",
+      "ruolo": "CF-R",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "24",
+      "nome": "Harry Gray",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "11",
+      "nome": "Louie Barry",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "37",
+      "nome": "Jarvis Thornton",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "27",
+      "nome": "Connal Trueman",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "50",
+      "nome": "Davis Kellior-Dunn",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "22",
+      "nome": "Gabriel Otegbayo",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "9",
+      "nome": "Jamal Lowe",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     }
+    ],
+    "modulo": "3-4-3",
+    "squadra": "Sheffield Wednesday"
+   },
+   "home": {
+    "giocatori": [
+     {
+      "entrato": false,
+      "maglia": "27",
+      "nome": "Kamil Dudek",
+      "ruolo": "G",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "16",
+      "nome": "Curtis Tilt",
+      "ruolo": "CD",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "24",
+      "nome": "Harvey Araujo",
+      "ruolo": "CD-L",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "6",
+      "nome": "Toby Sibbick",
+      "ruolo": "CD-R",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "41",
+      "nome": "Sulyman Krubally",
+      "ruolo": "CM-L",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "4",
+      "nome": "Kgagelo Chauke",
+      "ruolo": "CM-R",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "12",
+      "nome": "George Evans",
+      "ruolo": "AM",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "23",
+      "nome": "Emeka Adeile",
+      "ruolo": "LM",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "15",
+      "nome": "Kyran Lofthouse",
+      "ruolo": "RM",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "9",
+      "nome": "Gbemi Kingslyn Arubi",
+      "ruolo": "F",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "18",
+      "nome": "Caylon Vickers",
+      "ruolo": "RCF",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "40",
+      "nome": "Zac Scutt",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "10",
+      "nome": "Mark O’Mahony",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "56",
+      "nome": "William Earley",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "17",
+      "nome": "Raphael Borges Rodrigues",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "19",
+      "nome": "Matthew Dennis",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "34",
+      "nome": "Corey Addai",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "28",
+      "nome": "Millar Matthews-Lewis",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     }
+    ],
+    "modulo": "3-5-1-1",
+    "squadra": "Burton Albion"
+   }
+  },
+  "gol": [
+   {
+    "assist": null,
+    "marcatore": "Gbemi Kingslyn Arubi",
+    "minuto": "70'",
+    "squadra": "Burton Albion",
+    "tipo": "Goal"
+   },
+   {
+    "assist": null,
+    "marcatore": "Jamal Lowe",
+    "minuto": "77'",
+    "squadra": "Sheffield Wednesday",
+    "tipo": "Goal"
+   }
+  ],
+  "gol_casa": 1,
+  "gol_ospite": 1,
+  "id": "401880048",
+  "ospite": "Sheffield Wednesday",
+  "stadio": {
+   "citta": "Burton-upon-Trent, Staffordshire",
+   "nome": "Pirelli Stadium",
+   "paese": "England"
+  },
+  "stat": {
+   "contrasti": [
+    10.0,
+    19.0
+   ],
+   "contrasti_riusciti": [
+    8.0,
+    10.0
+   ],
+   "corner": [
+    8.0,
+    4.0
+   ],
+   "falli": [
+    8.0,
+    15.0
+   ],
+   "fuorigioco": [
+    1.0,
+    2.0
+   ],
+   "gialli": [
+    1.0,
+    3.0
+   ],
+   "in_porta": [
+    2.0,
+    3.0
+   ],
+   "parate": [
+    2.0,
+    1.0
+   ],
+   "passaggi": [
+    217.0,
+    601.0
+   ],
+   "passaggi_riusciti": [
+    134.0,
+    516.0
+   ],
+   "possesso": [
+    27.3,
+    72.7
+   ],
+   "respinte": [
+    38.0,
+    20.0
+   ],
+   "rossi": [
+    0.0,
+    0.0
+   ],
+   "tiri": [
+    9.0,
+    21.0
+   ],
+   "tiri_respinti": [
+    5.0,
+    8.0
+   ]
+  }
+ },
+ "401880049": {
+  "cartellini": [
+   {
+    "giocatore": "Callum Connolly",
+    "minuto": "67'",
+    "rosso": false,
+    "squadra": "Bradford City"
+   }
+  ],
+  "casa": "Bradford City",
+  "data": "2026-12-26",
+  "formazioni": {
+   "away": {
+    "giocatori": [
+     {
+      "entrato": false,
+      "maglia": "1",
+      "nome": "Oliver Whatmuff",
+      "ruolo": "G",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "6",
+      "nome": "Eoghan O'Connell",
+      "ruolo": "CD",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "5",
+      "nome": "Ethan Pye",
+      "ruolo": "CD-L",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "24",
+      "nome": "Kyron Gordon",
+      "ruolo": "CD-R",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "16",
+      "nome": "Harry Wood",
+      "ruolo": "CM-L",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "4",
+      "nome": "Lewis Bate",
+      "ruolo": "CM-R",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "15",
+      "nome": "Ryan Glover",
+      "ruolo": "LM",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "23",
+      "nome": "Ben Osborn",
+      "ruolo": "RM",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "19",
+      "nome": "Kyle Wootton",
+      "ruolo": "F",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "7",
+      "nome": "Jack Diamond",
+      "ruolo": "CF-L",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "30",
+      "nome": "Ethan Ennis",
+      "ruolo": "CF-R",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "18",
+      "nome": "Lewis Fiorini",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "2",
+      "nome": "Joshua Dacres-Cogley",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "25",
+      "nome": "Mamadou Jobe",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "9",
+      "nome": "Benoný Andrésson",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "10",
+      "nome": "Oliver Norwood",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "20",
+      "nome": "Jason Adigun",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "22",
+      "nome": "Mikael Mandron",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     }
+    ],
+    "modulo": "3-4-2-1",
+    "squadra": "Stockport County"
+   },
+   "home": {
+    "giocatori": [
+     {
+      "entrato": false,
+      "maglia": "21",
+      "nome": "Jon McCracken",
+      "ruolo": "G",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "14",
+      "nome": "Hayden Matthews",
+      "ruolo": "CD",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "5",
+      "nome": "Macaulay Gillesphey",
+      "ruolo": "CD-L",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "28",
+      "nome": "Matthew Pennington",
+      "ruolo": "CD-R",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "3",
+      "nome": "Ibou Touray",
+      "ruolo": "LB",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "7",
+      "nome": "Josh Neufville",
+      "ruolo": "RB",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "8",
+      "nome": "Adam Phillips",
+      "ruolo": "CM-L",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "6",
+      "nome": "Callum Connolly",
+      "ruolo": "CM-R",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "11",
+      "nome": "Stephen Humphrys",
+      "ruolo": "LM",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "24",
+      "nome": "Will Swan",
+      "ruolo": "RM",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "19",
+      "nome": "Kayden Jackson",
+      "ruolo": "F",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "1",
+      "nome": "Cameron Dawson",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "9",
+      "nome": "Jake Beesley",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "25",
+      "nome": "Nick Powell",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "32",
+      "nome": "George Lapslie",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "20",
+      "nome": "Henry Cartwright",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "27",
+      "nome": "Corey O'Keefe",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "16",
+      "nome": "George Pratt",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     }
+    ],
+    "modulo": "5-4-1",
+    "squadra": "Bradford City"
+   }
+  },
+  "gol": [
+   {
+    "assist": null,
+    "marcatore": "Ryan Glover",
+    "minuto": "20'",
+    "squadra": "Stockport County",
+    "tipo": "Goal"
+   },
+   {
+    "assist": null,
+    "marcatore": "Kyle Wootton",
+    "minuto": "25'",
+    "squadra": "Stockport County",
+    "tipo": "Goal"
+   }
+  ],
+  "gol_casa": 0,
+  "gol_ospite": 2,
+  "id": "401880049",
+  "ospite": "Stockport County",
+  "stadio": {
+   "citta": "Bradford",
+   "nome": "Valley Parade",
+   "paese": "England"
+  },
+  "stat": {
+   "contrasti": [
+    22.0,
+    23.0
+   ],
+   "contrasti_riusciti": [
+    17.0,
+    16.0
+   ],
+   "corner": [
+    4.0,
+    4.0
+   ],
+   "falli": [
+    8.0,
+    13.0
+   ],
+   "fuorigioco": [
+    5.0,
+    2.0
+   ],
+   "gialli": [
+    1.0,
+    0.0
+   ],
+   "in_porta": [
+    2.0,
+    3.0
+   ],
+   "parate": [
+    1.0,
+    2.0
+   ],
+   "passaggi": [
+    336.0,
+    590.0
+   ],
+   "passaggi_riusciti": [
+    239.0,
+    513.0
+   ],
+   "possesso": [
+    36.8,
+    63.2
+   ],
+   "respinte": [
+    27.0,
+    38.0
+   ],
+   "rossi": [
+    0.0,
+    0.0
+   ],
+   "tiri": [
+    5.0,
+    9.0
+   ],
+   "tiri_respinti": [
+    2.0,
+    2.0
+   ]
+  }
+ },
  "401880050": {
   "cartellini": [
    {
