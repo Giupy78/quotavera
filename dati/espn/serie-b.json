@@ -1,4 +1,525 @@
 {
+ "401899478": {
+  "cartellini": [
+   {
+    "giocatore": "Giulio Scuderi",
+    "minuto": "64'",
+    "rosso": false,
+    "squadra": "Juve Stabia"
+   },
+   {
+    "giocatore": "Tommaso Cancellotti",
+    "minuto": "77'",
+    "rosso": false,
+    "squadra": "US Avellino"
+   },
+   {
+    "giocatore": "Christian Pierobon",
+    "minuto": "79'",
+    "rosso": false,
+    "squadra": "Juve Stabia"
+   }
+  ],
+  "casa": "US Avellino",
+  "data": "2026-12-26",
+  "formazioni": {
+   "away": {
+    "giocatori": [
+     {
+      "entrato": false,
+      "maglia": "1",
+      "nome": "Ante Vukovic",
+      "ruolo": "G",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "87",
+      "nome": "Davide Bettella",
+      "ruolo": "CD",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "6",
+      "nome": "Marco Bellich",
+      "ruolo": "CD-L",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "4",
+      "nome": "Matteo Baldi",
+      "ruolo": "CD-R",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "37",
+      "nome": "Fabio Maistro",
+      "ruolo": "CM-L",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "17",
+      "nome": "Nermin Karic",
+      "ruolo": "CM-R",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "8",
+      "nome": "Davide Buglio",
+      "ruolo": "AM",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "73",
+      "nome": "Giulio Scuderi",
+      "ruolo": "LM",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "2",
+      "nome": "Manuel Ricciardi",
+      "ruolo": "RM",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "9",
+      "nome": "Antonio Di Nardo",
+      "ruolo": "CF-L",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "33",
+      "nome": "Giuseppe Sibilli",
+      "ruolo": "CF-R",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": true,
+      "maglia": "5",
+      "nome": "Thomas Battistella",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "20",
+      "nome": "Luigi Caccavo",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "27",
+      "nome": "Leonardo Candellone",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "98",
+      "nome": "Tommaso Maggioni",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "11",
+      "nome": "Kevin Piscopo",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "18",
+      "nome": "Daniel Perin",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "95",
+      "nome": "Paolo Vismara",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "24",
+      "nome": "Justin Kumi",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "7",
+      "nome": "Nicola Patanè",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "80",
+      "nome": "Federico Artioli",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "92",
+      "nome": "Francesco Gallea Beidi",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "10",
+      "nome": "Christian Pierobon",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     }
+    ],
+    "modulo": "3-5-2",
+    "squadra": "Juve Stabia"
+   },
+   "home": {
+    "giocatori": [
+     {
+      "entrato": false,
+      "maglia": "50",
+      "nome": "Tomasso Martinelli",
+      "ruolo": "G",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "23",
+      "nome": "Michael Venturi",
+      "ruolo": "CD",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "56",
+      "nome": "Patrick Enrici",
+      "ruolo": "CD-L",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "4",
+      "nome": "Armando Izzo",
+      "ruolo": "CD-R",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "39",
+      "nome": "Michele Besaggio",
+      "ruolo": "CM-L",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "16",
+      "nome": "Giacomo Faticanti",
+      "ruolo": "CM-R",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "20",
+      "nome": "Martin Palumbo",
+      "ruolo": "AM",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "27",
+      "nome": "Brando Moruzzi",
+      "ruolo": "LM",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "30",
+      "nome": "Emanuele Adamo",
+      "ruolo": "RM",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "10",
+      "nome": "Raffaele Russo",
+      "ruolo": "CF-L",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "9",
+      "nome": "Walid Cheddira",
+      "ruolo": "CF-R",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "18",
+      "nome": "Thomas Berenbruch",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "7",
+      "nome": "Luca Pandolfi",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "1",
+      "nome": "Antony Iannarilli",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "8",
+      "nome": "Luca Di Maggio",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "6",
+      "nome": "Luca Palmiero",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "3",
+      "nome": "Marco Sala",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "24",
+      "nome": "Dimitris Sounas",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "77",
+      "nome": "Sebastiano Di Paolo",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "22",
+      "nome": "Jacopo Sassi",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "14",
+      "nome": "Tommaso Biasci",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "29",
+      "nome": "Tommaso Cancellotti",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "44",
+      "nome": "Lorenco Simic",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     }
+    ],
+    "modulo": "3-5-2",
+    "squadra": "US Avellino"
+   }
+  },
+  "gol": [
+   {
+    "assist": null,
+    "marcatore": "Raffaele Russo",
+    "minuto": "19'",
+    "squadra": "US Avellino",
+    "tipo": "Goal"
+   },
+   {
+    "assist": null,
+    "marcatore": "Walid Cheddira",
+    "minuto": "36'",
+    "squadra": "US Avellino",
+    "tipo": "Goal"
+   },
+   {
+    "assist": null,
+    "marcatore": "Walid Cheddira",
+    "minuto": "44'",
+    "squadra": "US Avellino",
+    "tipo": "Goal"
+   },
+   {
+    "assist": null,
+    "marcatore": "Raffaele Russo",
+    "minuto": "73'",
+    "squadra": "US Avellino",
+    "tipo": "Goal"
+   },
+   {
+    "assist": null,
+    "marcatore": "Brando Moruzzi",
+    "minuto": "79'",
+    "squadra": "US Avellino",
+    "tipo": "Goal"
+   },
+   {
+    "assist": null,
+    "marcatore": "Luca Pandolfi",
+    "minuto": "90'+1'",
+    "squadra": "US Avellino",
+    "tipo": "Goal"
+   }
+  ],
+  "gol_casa": 6,
+  "gol_ospite": 0,
+  "id": "401899478",
+  "ospite": "Juve Stabia",
+  "stadio": {
+   "citta": "Avellino",
+   "nome": "Partenio",
+   "paese": "Italy"
+  },
+  "stat": {
+   "contrasti": [
+    9.0,
+    10.0
+   ],
+   "contrasti_riusciti": [
+    4.0,
+    4.0
+   ],
+   "corner": [
+    3.0,
+    5.0
+   ],
+   "falli": [
+    14.0,
+    11.0
+   ],
+   "fuorigioco": [
+    2.0,
+    5.0
+   ],
+   "gialli": [
+    1.0,
+    2.0
+   ],
+   "in_porta": [
+    10.0,
+    4.0
+   ],
+   "parate": [
+    4.0,
+    4.0
+   ],
+   "passaggi": [
+    478.0,
+    360.0
+   ],
+   "passaggi_riusciti": [
+    390.0,
+    266.0
+   ],
+   "possesso": [
+    55.6,
+    44.4
+   ],
+   "respinte": [
+    27.0,
+    13.0
+   ],
+   "rossi": [
+    0.0,
+    0.0
+   ],
+   "tiri": [
+    17.0,
+    18.0
+   ],
+   "tiri_respinti": [
+    1.0,
+    5.0
+   ]
+  }
+ },
  "401899480": {
   "cartellini": [
    {
