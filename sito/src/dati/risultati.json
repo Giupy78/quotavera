@@ -2573,6 +2573,60 @@
      },
      {
       "data": "2026-12-26",
+      "casa": "Newcastle",
+      "ospite": "Man City",
+      "gol_casa": 1,
+      "gol_ospite": 2,
+      "in_porta_casa": 5,
+      "in_porta_ospite": 6,
+      "casa_espn": "Newcastle United",
+      "gol": [
+       {
+        "minuto": "17'",
+        "marcatore": "Erling Haaland",
+        "squadra": "Manchester City",
+        "tipo": "Goal"
+       },
+       {
+        "minuto": "41'",
+        "marcatore": "Jacob Murphy",
+        "squadra": "Newcastle United",
+        "tipo": "Goal"
+       },
+       {
+        "minuto": "44'",
+        "marcatore": "Jérémy Doku",
+        "squadra": "Manchester City",
+        "tipo": "Goal"
+       }
+      ]
+     },
+     {
+      "data": "2026-12-26",
+      "casa": "Hull",
+      "ospite": "Liverpool",
+      "gol_casa": 1,
+      "gol_ospite": 1,
+      "in_porta_casa": 3,
+      "in_porta_ospite": 7,
+      "casa_espn": "Hull City",
+      "gol": [
+       {
+        "minuto": "45'+1'",
+        "marcatore": "Alexis Mac Allister",
+        "squadra": "Liverpool",
+        "tipo": "Goal - Header"
+       },
+       {
+        "minuto": "60'",
+        "marcatore": "John Egan",
+        "squadra": "Hull City",
+        "tipo": "Goal - Volley"
+       }
+      ]
+     },
+     {
+      "data": "2026-12-26",
       "casa": "Fulham",
       "ospite": "Brighton",
       "gol_casa": 0,
@@ -2667,55 +2721,37 @@
       ]
      },
      {
-      "data": "2026-12-26",
-      "casa": "Hull",
-      "ospite": "Liverpool",
+      "data": "2026-12-27",
+      "casa": "Coventry",
+      "ospite": "Chelsea",
       "gol_casa": 1,
-      "gol_ospite": 1,
-      "in_porta_casa": 3,
-      "in_porta_ospite": 7,
-      "casa_espn": "Hull City",
+      "gol_ospite": 3,
+      "in_porta_casa": 4,
+      "in_porta_ospite": 4,
+      "casa_espn": "Coventry City",
       "gol": [
        {
-        "minuto": "45'+1'",
-        "marcatore": "Alexis Mac Allister",
-        "squadra": "Liverpool",
-        "tipo": "Goal - Header"
-       },
-       {
-        "minuto": "60'",
-        "marcatore": "John Egan",
-        "squadra": "Hull City",
-        "tipo": "Goal - Volley"
-       }
-      ]
-     },
-     {
-      "data": "2026-12-26",
-      "casa": "Newcastle",
-      "ospite": "Man City",
-      "gol_casa": 1,
-      "gol_ospite": 2,
-      "in_porta_casa": 5,
-      "in_porta_ospite": 6,
-      "casa_espn": "Newcastle United",
-      "gol": [
-       {
-        "minuto": "17'",
-        "marcatore": "Erling Haaland",
-        "squadra": "Manchester City",
+        "minuto": "7'",
+        "marcatore": "João Pedro",
+        "squadra": "Chelsea",
         "tipo": "Goal"
        },
        {
-        "minuto": "41'",
-        "marcatore": "Jacob Murphy",
-        "squadra": "Newcastle United",
+        "minuto": "56'",
+        "marcatore": "João Pedro",
+        "squadra": "Chelsea",
         "tipo": "Goal"
        },
        {
-        "minuto": "44'",
-        "marcatore": "Jérémy Doku",
-        "squadra": "Manchester City",
+        "minuto": "62'",
+        "marcatore": "João Pedro",
+        "squadra": "Chelsea",
+        "tipo": "Goal"
+       },
+       {
+        "minuto": "76'",
+        "marcatore": "Ephron Mason-Clark",
+        "squadra": "Coventry City",
         "tipo": "Goal"
        }
       ]
@@ -13999,6 +14035,48 @@
   ],
   "primeira-liga": [
    {
+    "giornata": 16,
+    "stagione_scorsa": false,
+    "partite": [
+     {
+      "data": "2026-12-27",
+      "casa": "Santa Clara",
+      "ospite": "Estrela",
+      "gol_casa": 4,
+      "gol_ospite": 0,
+      "in_porta_casa": 7,
+      "in_porta_ospite": 0,
+      "casa_espn": "Santa Clara",
+      "gol": [
+       {
+        "minuto": "43'",
+        "marcatore": "Pedro Ferreira",
+        "squadra": "Santa Clara",
+        "tipo": "Goal"
+       },
+       {
+        "minuto": "58'",
+        "marcatore": "Fernando",
+        "squadra": "Santa Clara",
+        "tipo": "Goal"
+       },
+       {
+        "minuto": "68'",
+        "marcatore": "Pedro Pacheco",
+        "squadra": "Santa Clara",
+        "tipo": "Goal - Header"
+       },
+       {
+        "minuto": "85'",
+        "marcatore": "Luan Patrick",
+        "squadra": "Santa Clara",
+        "tipo": "Own Goal"
+       }
+      ]
+     }
+    ]
+   },
+   {
     "giornata": 15,
     "stagione_scorsa": false,
     "partite": [
@@ -15838,300 +15916,6 @@
         "marcatore": "Gianluca Prestianni",
         "squadra": "Benfica",
         "tipo": "Goal"
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "giornata": 8,
-    "stagione_scorsa": false,
-    "partite": [
-     {
-      "data": "2026-10-09",
-      "casa": "Moreirense",
-      "ospite": "Gil Vicente",
-      "gol_casa": 0,
-      "gol_ospite": 1,
-      "in_porta_casa": 2,
-      "in_porta_ospite": 3,
-      "casa_espn": "Moreirense",
-      "gol": [
-       {
-        "minuto": "90'",
-        "marcatore": "Walace França",
-        "squadra": "Gil Vicente",
-        "tipo": "Penalty - Scored"
-       }
-      ]
-     },
-     {
-      "data": "2026-10-09",
-      "casa": "Sp Braga",
-      "ospite": "Sp Lisbon",
-      "gol_casa": 1,
-      "gol_ospite": 3,
-      "in_porta_casa": 4,
-      "in_porta_ospite": 3,
-      "casa_espn": "Braga",
-      "gol": [
-       {
-        "minuto": "41'",
-        "marcatore": "Rui Silva",
-        "squadra": "Braga",
-        "tipo": "Own Goal"
-       },
-       {
-        "minuto": "66'",
-        "marcatore": "Luis Suárez",
-        "squadra": "Sporting CP",
-        "tipo": "Goal - Header"
-       },
-       {
-        "minuto": "71'",
-        "marcatore": "Bernardo",
-        "squadra": "Sporting CP",
-        "tipo": "Own Goal"
-       },
-       {
-        "minuto": "82'",
-        "marcatore": "Rodrigo Zalazar",
-        "squadra": "Sporting CP",
-        "tipo": "Goal"
-       }
-      ]
-     },
-     {
-      "data": "2026-10-10",
-      "casa": "Maritimo",
-      "ospite": "Porto",
-      "gol_casa": 1,
-      "gol_ospite": 2,
-      "in_porta_casa": 4,
-      "in_porta_ospite": 9,
-      "casa_espn": "Maritimo",
-      "gol": [
-       {
-        "minuto": "16'",
-        "marcatore": "Gábor Szalai",
-        "squadra": "Maritimo",
-        "tipo": "Goal"
-       },
-       {
-        "minuto": "42'",
-        "marcatore": "Victor Froholdt",
-        "squadra": "FC Porto",
-        "tipo": "Goal"
-       },
-       {
-        "minuto": "84'",
-        "marcatore": "Oskar Pietuszewski",
-        "squadra": "FC Porto",
-        "tipo": "Goal"
-       }
-      ]
-     },
-     {
-      "data": "2026-10-10",
-      "casa": "Academico Viseu",
-      "ospite": "Estoril",
-      "gol_casa": 2,
-      "gol_ospite": 1,
-      "in_porta_casa": 6,
-      "in_porta_ospite": 9,
-      "casa_espn": "Académico de Viseu",
-      "gol": [
-       {
-        "minuto": "29'",
-        "marcatore": "Cihan Kahraman",
-        "squadra": "Académico de Viseu",
-        "tipo": "Goal"
-       },
-       {
-        "minuto": "56'",
-        "marcatore": "Rafik Guitane",
-        "squadra": "Estoril",
-        "tipo": "Goal"
-       },
-       {
-        "minuto": "88'",
-        "marcatore": "Soufiane Messeguem",
-        "squadra": "Académico de Viseu",
-        "tipo": "Goal"
-       }
-      ]
-     },
-     {
-      "data": "2026-10-10",
-      "casa": "Casa Pia",
-      "ospite": "Santa Clara",
-      "gol_casa": 0,
-      "gol_ospite": 1,
-      "in_porta_casa": 2,
-      "in_porta_ospite": 2,
-      "casa_espn": "Casa Pia",
-      "gol": [
-       {
-        "minuto": "90'+2'",
-        "marcatore": "João Gonçalves",
-        "squadra": "Santa Clara",
-        "tipo": "Goal"
-       }
-      ]
-     },
-     {
-      "data": "2026-10-11",
-      "casa": "Rio Ave",
-      "ospite": "Nacional",
-      "gol_casa": 3,
-      "gol_ospite": 2,
-      "in_porta_casa": 7,
-      "in_porta_ospite": 5,
-      "casa_espn": "Rio Ave",
-      "gol": [
-       {
-        "minuto": "32'",
-        "marcatore": "Njoya Kader",
-        "squadra": "C.D. Nacional",
-        "tipo": "Goal - Header"
-       },
-       {
-        "minuto": "39'",
-        "marcatore": "Sebastian Clemmensen",
-        "squadra": "Rio Ave",
-        "tipo": "Goal"
-       },
-       {
-        "minuto": "57'",
-        "marcatore": "Diogo Bezerra",
-        "squadra": "Rio Ave",
-        "tipo": "Goal"
-       },
-       {
-        "minuto": "59'",
-        "marcatore": "Njoya Kader",
-        "squadra": "C.D. Nacional",
-        "tipo": "Goal"
-       },
-       {
-        "minuto": "72'",
-        "marcatore": "Jalen Blesa",
-        "squadra": "Rio Ave",
-        "tipo": "Penalty - Scored"
-       }
-      ]
-     },
-     {
-      "data": "2026-10-11",
-      "casa": "Benfica",
-      "ospite": "Guimaraes",
-      "gol_casa": 2,
-      "gol_ospite": 0,
-      "in_porta_casa": 5,
-      "in_porta_ospite": 0,
-      "casa_espn": "Benfica",
-      "gol": [
-       {
-        "minuto": "24'",
-        "marcatore": "Samuel Dahl",
-        "squadra": "Benfica",
-        "tipo": "Goal"
-       },
-       {
-        "minuto": "75'",
-        "marcatore": "Georgiy Sudakov",
-        "squadra": "Benfica",
-        "tipo": "Goal"
-       }
-      ]
-     },
-     {
-      "data": "2026-10-11",
-      "casa": "Arouca",
-      "ospite": "Estrela",
-      "gol_casa": 1,
-      "gol_ospite": 0,
-      "in_porta_casa": 3,
-      "in_porta_ospite": 2,
-      "casa_espn": "Arouca",
-      "gol": [
-       {
-        "minuto": "5'",
-        "marcatore": "Barbero",
-        "squadra": "Arouca",
-        "tipo": "Goal - Header"
-       }
-      ]
-     },
-     {
-      "data": "2026-10-12",
-      "casa": "Famalicao",
-      "ospite": "Alverca",
-      "gol_casa": 1,
-      "gol_ospite": 4,
-      "in_porta_casa": 2,
-      "in_porta_ospite": 5,
-      "casa_espn": "FC Famalicao",
-      "gol": [
-       {
-        "minuto": "14'",
-        "marcatore": "Chiquinho",
-        "squadra": "Alverca",
-        "tipo": "Goal - Free-kick"
-       },
-       {
-        "minuto": "39'",
-        "marcatore": "Víctor Rofino",
-        "squadra": "FC Famalicao",
-        "tipo": "Goal - Header"
-       },
-       {
-        "minuto": "56'",
-        "marcatore": "Lucas Figueiredo",
-        "squadra": "Alverca",
-        "tipo": "Goal"
-       },
-       {
-        "minuto": "77'",
-        "marcatore": "Vivaldo Semedo",
-        "squadra": "Alverca",
-        "tipo": "Goal"
-       },
-       {
-        "minuto": "85'",
-        "marcatore": "André Vidigal",
-        "squadra": "Alverca",
-        "tipo": "Penalty - Scored"
-       }
-      ]
-     },
-     {
-      "data": "2026-10-19",
-      "casa": "Sp Braga",
-      "ospite": "Gil Vicente",
-      "gol_casa": 1,
-      "gol_ospite": 2,
-      "in_porta_casa": 6,
-      "in_porta_ospite": 4,
-      "casa_espn": "Braga",
-      "gol": [
-       {
-        "minuto": "33'",
-        "marcatore": "Pau Víctor",
-        "squadra": "Braga",
-        "tipo": "Goal"
-       },
-       {
-        "minuto": "49'",
-        "marcatore": "Walace França",
-        "squadra": "Gil Vicente",
-        "tipo": "Goal"
-       },
-       {
-        "minuto": "72'",
-        "marcatore": "Diogo Travassos",
-        "squadra": "Gil Vicente",
-        "tipo": "Own Goal"
        }
       ]
      }
@@ -18382,6 +18166,65 @@
     "partite": [
      {
       "data": "2026-12-26",
+      "casa": "Standard",
+      "ospite": "St. Gilloise",
+      "gol_casa": 0,
+      "gol_ospite": 3,
+      "in_porta_casa": 0,
+      "in_porta_ospite": 9,
+      "casa_espn": "Standard Liege",
+      "gol": [
+       {
+        "minuto": "79'",
+        "marcatore": "Massiré Sylla",
+        "squadra": "Union St.-Gilloise",
+        "tipo": "Goal"
+       },
+       {
+        "minuto": "89'",
+        "marcatore": "Ilan Henri Hurtevent",
+        "squadra": "Union St.-Gilloise",
+        "tipo": "Goal"
+       },
+       {
+        "minuto": "90'+2'",
+        "marcatore": "Dylan Aquino",
+        "squadra": "Union St.-Gilloise",
+        "tipo": "Goal"
+       }
+      ]
+     },
+     {
+      "data": "2026-12-26",
+      "casa": "RAAL La Louviere",
+      "ospite": "Beveren",
+      "gol_casa": 0,
+      "gol_ospite": 1,
+      "in_porta_casa": 2,
+      "in_porta_ospite": 3,
+      "casa_espn": "RAAL La Louvière",
+      "gol": [
+       {
+        "minuto": "66'",
+        "marcatore": "Jearl Margaritha",
+        "squadra": "Waasland-Beveren",
+        "tipo": "Goal"
+       }
+      ]
+     },
+     {
+      "data": "2026-12-26",
+      "casa": "Oud-Heverlee Leuven",
+      "ospite": "Westerlo",
+      "gol_casa": 0,
+      "gol_ospite": 0,
+      "in_porta_casa": 2,
+      "in_porta_ospite": 2,
+      "casa_espn": "Oud-Heverlee Leuven",
+      "gol": []
+     },
+     {
+      "data": "2026-12-26",
       "casa": "Kortrijk",
       "ospite": "Cercle Brugge",
       "gol_casa": 0,
@@ -18435,61 +18278,56 @@
       ]
      },
      {
-      "data": "2026-12-26",
-      "casa": "Oud-Heverlee Leuven",
-      "ospite": "Westerlo",
-      "gol_casa": 0,
-      "gol_ospite": 0,
-      "in_porta_casa": 2,
-      "in_porta_ospite": 2,
-      "casa_espn": "Oud-Heverlee Leuven",
-      "gol": []
-     },
-     {
-      "data": "2026-12-26",
-      "casa": "RAAL La Louviere",
-      "ospite": "Beveren",
-      "gol_casa": 0,
-      "gol_ospite": 1,
-      "in_porta_casa": 2,
-      "in_porta_ospite": 3,
-      "casa_espn": "RAAL La Louvière",
+      "data": "2026-12-27",
+      "casa": "Anderlecht",
+      "ospite": "St Truiden",
+      "gol_casa": 2,
+      "gol_ospite": 2,
+      "in_porta_casa": 7,
+      "in_porta_ospite": 7,
+      "casa_espn": "Anderlecht",
       "gol": [
        {
-        "minuto": "66'",
-        "marcatore": "Jearl Margaritha",
-        "squadra": "Waasland-Beveren",
+        "minuto": "13'",
+        "marcatore": "Mihajlo Cvetkovic",
+        "squadra": "Anderlecht",
+        "tipo": "Goal"
+       },
+       {
+        "minuto": "24'",
+        "marcatore": "Colin Coosemans",
+        "squadra": "Sint-Truidense",
+        "tipo": "Own Goal"
+       },
+       {
+        "minuto": "39'",
+        "marcatore": "Adriano Bertaccini",
+        "squadra": "Anderlecht",
+        "tipo": "Goal"
+       },
+       {
+        "minuto": "83'",
+        "marcatore": "Visar Musliu",
+        "squadra": "Sint-Truidense",
         "tipo": "Goal"
        }
       ]
      },
      {
-      "data": "2026-12-26",
-      "casa": "Standard",
-      "ospite": "St. Gilloise",
+      "data": "2026-12-27",
+      "casa": "Genk",
+      "ospite": "Lommel SK",
       "gol_casa": 0,
-      "gol_ospite": 3,
-      "in_porta_casa": 0,
-      "in_porta_ospite": 9,
-      "casa_espn": "Standard Liege",
+      "gol_ospite": 1,
+      "in_porta_casa": 5,
+      "in_porta_ospite": 3,
+      "casa_espn": "Racing Genk",
       "gol": [
        {
-        "minuto": "79'",
-        "marcatore": "Massiré Sylla",
-        "squadra": "Union St.-Gilloise",
-        "tipo": "Goal"
-       },
-       {
-        "minuto": "89'",
-        "marcatore": "Ilan Henri Hurtevent",
-        "squadra": "Union St.-Gilloise",
-        "tipo": "Goal"
-       },
-       {
-        "minuto": "90'+2'",
-        "marcatore": "Dylan Aquino",
-        "squadra": "Union St.-Gilloise",
-        "tipo": "Goal"
+        "minuto": "74'",
+        "marcatore": "Don-Angelo Konadu",
+        "squadra": "Lommel SK",
+        "tipo": "Penalty - Scored"
        }
       ]
      }
@@ -22334,6 +22172,48 @@
      },
      {
       "data": "2026-12-26",
+      "casa": "Kilmarnock",
+      "ospite": "Rangers",
+      "gol_casa": 1,
+      "gol_ospite": 4,
+      "in_porta_casa": 3,
+      "in_porta_ospite": 7,
+      "casa_espn": "Kilmarnock",
+      "gol": [
+       {
+        "minuto": "6'",
+        "marcatore": "Emmanuel Fernandez",
+        "squadra": "Rangers",
+        "tipo": "Goal"
+       },
+       {
+        "minuto": "32'",
+        "marcatore": "Ryan Naderi",
+        "squadra": "Rangers",
+        "tipo": "Goal"
+       },
+       {
+        "minuto": "56'",
+        "marcatore": "Cathal McCarthy",
+        "squadra": "Rangers",
+        "tipo": "Own Goal"
+       },
+       {
+        "minuto": "70'",
+        "marcatore": "Kim Min-Su",
+        "squadra": "Rangers",
+        "tipo": "Goal"
+       },
+       {
+        "minuto": "75'",
+        "marcatore": "Greg Kiltie",
+        "squadra": "Kilmarnock",
+        "tipo": "Goal"
+       }
+      ]
+     },
+     {
+      "data": "2026-12-26",
       "casa": "Falkirk",
       "ospite": "Dundee United",
       "gol_casa": 0,
@@ -22412,48 +22292,6 @@
         "minuto": "90'+4'",
         "marcatore": "Colby Donovan",
         "squadra": "Celtic",
-        "tipo": "Goal"
-       }
-      ]
-     },
-     {
-      "data": "2026-12-26",
-      "casa": "Kilmarnock",
-      "ospite": "Rangers",
-      "gol_casa": 1,
-      "gol_ospite": 4,
-      "in_porta_casa": 3,
-      "in_porta_ospite": 7,
-      "casa_espn": "Kilmarnock",
-      "gol": [
-       {
-        "minuto": "6'",
-        "marcatore": "Emmanuel Fernandez",
-        "squadra": "Rangers",
-        "tipo": "Goal"
-       },
-       {
-        "minuto": "32'",
-        "marcatore": "Ryan Naderi",
-        "squadra": "Rangers",
-        "tipo": "Goal"
-       },
-       {
-        "minuto": "56'",
-        "marcatore": "Cathal McCarthy",
-        "squadra": "Rangers",
-        "tipo": "Own Goal"
-       },
-       {
-        "minuto": "70'",
-        "marcatore": "Kim Min-Su",
-        "squadra": "Rangers",
-        "tipo": "Goal"
-       },
-       {
-        "minuto": "75'",
-        "marcatore": "Greg Kiltie",
-        "squadra": "Kilmarnock",
         "tipo": "Goal"
        }
       ]
@@ -22568,6 +22406,24 @@
         "minuto": "81'",
         "marcatore": "Luke McCowan",
         "squadra": "Celtic",
+        "tipo": "Goal"
+       }
+      ]
+     },
+     {
+      "data": "2026-12-27",
+      "casa": "Hearts",
+      "ospite": "Hibernian",
+      "gol_casa": 1,
+      "gol_ospite": 0,
+      "in_porta_casa": 6,
+      "in_porta_ospite": 2,
+      "casa_espn": "Heart of Midlothian",
+      "gol": [
+       {
+        "minuto": "68'",
+        "marcatore": "Jordi Altena",
+        "squadra": "Heart of Midlothian",
         "tipo": "Goal"
        }
       ]
@@ -23925,6 +23781,155 @@
         "minuto": "90'+1'",
         "marcatore": "Luca Pandolfi",
         "squadra": "US Avellino",
+        "tipo": "Goal"
+       }
+      ]
+     },
+     {
+      "data": "2026-12-27",
+      "casa": "Modena",
+      "ospite": "Palermo",
+      "gol_casa": 1,
+      "gol_ospite": 1,
+      "in_porta_casa": 5,
+      "in_porta_ospite": 2,
+      "casa_espn": "Modena",
+      "gol": [
+       {
+        "minuto": "36'",
+        "marcatore": "Dominic Vavassori",
+        "squadra": "Palermo",
+        "tipo": "Goal"
+       },
+       {
+        "minuto": "74'",
+        "marcatore": "Daniele Montevago",
+        "squadra": "Modena",
+        "tipo": "Goal"
+       }
+      ]
+     },
+     {
+      "data": "2026-12-27",
+      "casa": "Arezzo",
+      "ospite": "Vicenza",
+      "gol_casa": 1,
+      "gol_ospite": 1,
+      "in_porta_casa": 6,
+      "in_porta_ospite": 5,
+      "casa_espn": "Arezzo",
+      "gol": [
+       {
+        "minuto": "41'",
+        "marcatore": "Riccardo Marchizza",
+        "squadra": "Vicenza",
+        "tipo": "Goal"
+       },
+       {
+        "minuto": "42'",
+        "marcatore": "Leonardo Mancuso",
+        "squadra": "Arezzo",
+        "tipo": "Goal"
+       }
+      ]
+     },
+     {
+      "data": "2026-12-27",
+      "casa": "Catanzaro",
+      "ospite": "Empoli",
+      "gol_casa": 0,
+      "gol_ospite": 0,
+      "in_porta_casa": 4,
+      "in_porta_ospite": 4,
+      "casa_espn": "Catanzaro",
+      "gol": []
+     },
+     {
+      "data": "2026-12-27",
+      "casa": "Cremonese",
+      "ospite": "Ascoli",
+      "gol_casa": 1,
+      "gol_ospite": 1,
+      "in_porta_casa": 2,
+      "in_porta_ospite": 2,
+      "casa_espn": "Cremonese",
+      "gol": [
+       {
+        "minuto": "59'",
+        "marcatore": "Federico Bonazzoli",
+        "squadra": "Cremonese",
+        "tipo": "Goal"
+       },
+       {
+        "minuto": "75'",
+        "marcatore": "Giacomo De Pieri",
+        "squadra": "Ascoli",
+        "tipo": "Goal"
+       }
+      ]
+     },
+     {
+      "data": "2026-12-27",
+      "casa": "Mantova",
+      "ospite": "Padova",
+      "gol_casa": 1,
+      "gol_ospite": 0,
+      "in_porta_casa": 4,
+      "in_porta_ospite": 2,
+      "casa_espn": "Mantova",
+      "gol": [
+       {
+        "minuto": "51'",
+        "marcatore": "Lorenzo Ignacchiti",
+        "squadra": "Mantova",
+        "tipo": "Goal"
+       }
+      ]
+     },
+     {
+      "data": "2026-12-27",
+      "casa": "Sudtirol",
+      "ospite": "Carrarese",
+      "gol_casa": 0,
+      "gol_ospite": 3,
+      "in_porta_casa": 1,
+      "in_porta_ospite": 5,
+      "casa_espn": "Sudtirol",
+      "gol": [
+       {
+        "minuto": "5'",
+        "marcatore": "Fabio Abiuso",
+        "squadra": "Carrarese",
+        "tipo": "Goal"
+       },
+       {
+        "minuto": "23'",
+        "marcatore": "Gabriele Parlanti",
+        "squadra": "Carrarese",
+        "tipo": "Goal"
+       },
+       {
+        "minuto": "67'",
+        "marcatore": "Tommaso Rubino",
+        "squadra": "Carrarese",
+        "tipo": "Goal"
+       }
+      ]
+     },
+     {
+      "data": "2026-12-27",
+      "casa": "Virtus Entella",
+      "ospite": "Benevento",
+      "gol_casa": 1,
+      "gol_ospite": 0,
+      "in_porta_casa": 3,
+      "in_porta_ospite": 3,
+      "casa_espn": "Virtus Entella",
+      "gol": [
+       {
+        "minuto": "11'",
+        "marcatore": "Andrea Franzoni",
+        "squadra": "Virtus Entella",
         "tipo": "Goal"
        }
       ]
@@ -31368,6 +31373,48 @@
      },
      {
       "data": "2026-12-26",
+      "casa": "Rotherham",
+      "ospite": "Rochdale",
+      "gol_casa": 2,
+      "gol_ospite": 3,
+      "in_porta_casa": 5,
+      "in_porta_ospite": 4,
+      "casa_espn": "Rotherham United",
+      "gol": [
+       {
+        "minuto": "29'",
+        "marcatore": "Harvey Gilmour",
+        "squadra": "Rochdale",
+        "tipo": "Goal"
+       },
+       {
+        "minuto": "33'",
+        "marcatore": "Jili Buyabu",
+        "squadra": "Rotherham United",
+        "tipo": "Goal"
+       },
+       {
+        "minuto": "61'",
+        "marcatore": "Bryant Bilongo",
+        "squadra": "Rochdale",
+        "tipo": "Goal"
+       },
+       {
+        "minuto": "76'",
+        "marcatore": "Luke Hannant",
+        "squadra": "Rotherham United",
+        "tipo": "Own Goal"
+       },
+       {
+        "minuto": "90'+4'",
+        "marcatore": "Dajaune Brown",
+        "squadra": "Rochdale",
+        "tipo": "Goal"
+       }
+      ]
+     },
+     {
+      "data": "2026-12-26",
       "casa": "Oldham",
       "ospite": "York",
       "gol_casa": 5,
@@ -31411,6 +31458,30 @@
         "marcatore": "Elliott Nevitt",
         "squadra": "Oldham Athletic",
         "tipo": "Goal"
+       }
+      ]
+     },
+     {
+      "data": "2026-12-26",
+      "casa": "Fleetwood Town",
+      "ospite": "Crewe",
+      "gol_casa": 1,
+      "gol_ospite": 1,
+      "in_porta_casa": 2,
+      "in_porta_ospite": 4,
+      "casa_espn": "Fleetwood Town",
+      "gol": [
+       {
+        "minuto": "28'",
+        "marcatore": "Andrew Cannon",
+        "squadra": "Fleetwood Town",
+        "tipo": "Goal"
+       },
+       {
+        "minuto": "50'",
+        "marcatore": "Joe White",
+        "squadra": "Crewe Alexandra",
+        "tipo": "Penalty - Scored"
        }
       ]
      },
@@ -31579,72 +31650,6 @@
         "marcatore": "Charlie Lakin",
         "squadra": "Barnet",
         "tipo": "Goal"
-       }
-      ]
-     },
-     {
-      "data": "2026-12-26",
-      "casa": "Rotherham",
-      "ospite": "Rochdale",
-      "gol_casa": 2,
-      "gol_ospite": 3,
-      "in_porta_casa": 5,
-      "in_porta_ospite": 4,
-      "casa_espn": "Rotherham United",
-      "gol": [
-       {
-        "minuto": "29'",
-        "marcatore": "Harvey Gilmour",
-        "squadra": "Rochdale",
-        "tipo": "Goal"
-       },
-       {
-        "minuto": "33'",
-        "marcatore": "Jili Buyabu",
-        "squadra": "Rotherham United",
-        "tipo": "Goal"
-       },
-       {
-        "minuto": "61'",
-        "marcatore": "Bryant Bilongo",
-        "squadra": "Rochdale",
-        "tipo": "Goal"
-       },
-       {
-        "minuto": "76'",
-        "marcatore": "Luke Hannant",
-        "squadra": "Rotherham United",
-        "tipo": "Own Goal"
-       },
-       {
-        "minuto": "90'+4'",
-        "marcatore": "Dajaune Brown",
-        "squadra": "Rochdale",
-        "tipo": "Goal"
-       }
-      ]
-     },
-     {
-      "data": "2026-12-26",
-      "casa": "Fleetwood Town",
-      "ospite": "Crewe",
-      "gol_casa": 1,
-      "gol_ospite": 1,
-      "in_porta_casa": 2,
-      "in_porta_ospite": 4,
-      "casa_espn": "Fleetwood Town",
-      "gol": [
-       {
-        "minuto": "28'",
-        "marcatore": "Andrew Cannon",
-        "squadra": "Fleetwood Town",
-        "tipo": "Goal"
-       },
-       {
-        "minuto": "50'",
-        "marcatore": "Joe White",
-        "squadra": "Crewe Alexandra",
-        "tipo": "Penalty - Scored"
        }
       ]
      }
@@ -34166,102 +34171,30 @@
     "partite": [
      {
       "data": "2026-12-26",
-      "casa": "Solihull",
-      "ospite": "Tamworth",
-      "gol_casa": 3,
-      "gol_ospite": 1,
-      "in_porta_casa": 0,
-      "in_porta_ospite": 0,
-      "casa_espn": "Solihull Moors",
+      "casa": "Aldershot",
+      "ospite": "Woking",
+      "gol_casa": 1,
+      "gol_ospite": 2,
+      "in_porta_casa": 1,
+      "in_porta_ospite": 10,
+      "casa_espn": "Aldershot Town",
       "gol": [
-       {
-        "minuto": "15'",
-        "marcatore": "Alex Whitmore",
-        "squadra": "Tamworth",
-        "tipo": "Own Goal"
-       },
        {
         "minuto": "21'",
-        "marcatore": "Jevon Mills",
-        "squadra": "Solihull Moors",
+        "marcatore": "Annisuis Lewis",
+        "squadra": "Aldershot Town",
         "tipo": "Goal"
        },
        {
-        "minuto": "36'",
-        "marcatore": "Jacob Wakeling",
-        "squadra": "Solihull Moors",
+        "minuto": "41'",
+        "marcatore": "Roy Syla",
+        "squadra": "Woking",
         "tipo": "Goal"
        },
        {
-        "minuto": "55'",
-        "marcatore": "Marvin Johnson",
-        "squadra": "Solihull Moors",
-        "tipo": "Goal"
-       }
-      ]
-     },
-     {
-      "data": "2026-12-26",
-      "casa": "Scunthorpe",
-      "ospite": "Altrincham",
-      "gol_casa": 0,
-      "gol_ospite": 3,
-      "in_porta_casa": null,
-      "in_porta_ospite": null,
-      "casa_espn": "Scunthorpe United",
-      "gol": [
-       {
-        "minuto": "82'",
-        "marcatore": "Kristian Dennis",
-        "squadra": "Altrincham",
-        "tipo": "Goal"
-       },
-       {
-        "minuto": "86'",
-        "marcatore": "Lucas Weaver",
-        "squadra": "Altrincham",
-        "tipo": "Goal"
-       },
-       {
-        "minuto": "90'+2'",
-        "marcatore": "Lucas Weaver",
-        "squadra": "Altrincham",
-        "tipo": "Goal"
-       }
-      ]
-     },
-     {
-      "data": "2026-12-26",
-      "casa": "Hartlepool",
-      "ospite": "Boston Utd",
-      "gol_casa": 3,
-      "gol_ospite": 1,
-      "in_porta_casa": 0,
-      "in_porta_ospite": 0,
-      "casa_espn": "Hartlepool United",
-      "gol": [
-       {
-        "minuto": "9'",
-        "marcatore": "Lenell John-Lewis",
-        "squadra": "Boston United",
-        "tipo": "Penalty - Scored"
-       },
-       {
-        "minuto": "13'",
-        "marcatore": "Cole Deeming",
-        "squadra": "Hartlepool United",
-        "tipo": "Goal"
-       },
-       {
-        "minuto": "42'",
-        "marcatore": "Charlie Thomas Thornton",
-        "squadra": "Hartlepool United",
-        "tipo": "Goal"
-       },
-       {
-        "minuto": "72'",
-        "marcatore": "William Harris",
-        "squadra": "Hartlepool United",
+        "minuto": "66'",
+        "marcatore": "John Marquis",
+        "squadra": "Woking",
         "tipo": "Goal"
        }
       ]
@@ -34272,8 +34205,8 @@
       "ospite": "Worthing",
       "gol_casa": 1,
       "gol_ospite": 0,
-      "in_porta_casa": null,
-      "in_porta_ospite": null,
+      "in_porta_casa": 3,
+      "in_porta_ospite": 3,
       "casa_espn": "Eastleigh",
       "gol": [
        {
@@ -34290,8 +34223,8 @@
       "ospite": "Wealdstone",
       "gol_casa": 2,
       "gol_ospite": 2,
-      "in_porta_casa": 0,
-      "in_porta_ospite": 0,
+      "in_porta_casa": 5,
+      "in_porta_ospite": 3,
       "casa_espn": "Boreham Wood",
       "gol": [
        {
@@ -34322,30 +34255,102 @@
      },
      {
       "data": "2026-12-26",
-      "casa": "Aldershot",
-      "ospite": "Woking",
-      "gol_casa": 1,
-      "gol_ospite": 2,
-      "in_porta_casa": 0,
-      "in_porta_ospite": 0,
-      "casa_espn": "Aldershot Town",
+      "casa": "Hartlepool",
+      "ospite": "Boston Utd",
+      "gol_casa": 3,
+      "gol_ospite": 1,
+      "in_porta_casa": 4,
+      "in_porta_ospite": 4,
+      "casa_espn": "Hartlepool United",
       "gol": [
        {
+        "minuto": "9'",
+        "marcatore": "Lenell John-Lewis",
+        "squadra": "Boston United",
+        "tipo": "Penalty - Scored"
+       },
+       {
+        "minuto": "13'",
+        "marcatore": "Cole Deeming",
+        "squadra": "Hartlepool United",
+        "tipo": "Goal"
+       },
+       {
+        "minuto": "42'",
+        "marcatore": "Charlie Thomas Thornton",
+        "squadra": "Hartlepool United",
+        "tipo": "Goal"
+       },
+       {
+        "minuto": "72'",
+        "marcatore": "William Harris",
+        "squadra": "Hartlepool United",
+        "tipo": "Goal"
+       }
+      ]
+     },
+     {
+      "data": "2026-12-26",
+      "casa": "Scunthorpe",
+      "ospite": "Altrincham",
+      "gol_casa": 0,
+      "gol_ospite": 3,
+      "in_porta_casa": 3,
+      "in_porta_ospite": 5,
+      "casa_espn": "Scunthorpe United",
+      "gol": [
+       {
+        "minuto": "82'",
+        "marcatore": "Kristian Dennis",
+        "squadra": "Altrincham",
+        "tipo": "Goal"
+       },
+       {
+        "minuto": "86'",
+        "marcatore": "Lucas Weaver",
+        "squadra": "Altrincham",
+        "tipo": "Goal"
+       },
+       {
+        "minuto": "90'+2'",
+        "marcatore": "Lucas Weaver",
+        "squadra": "Altrincham",
+        "tipo": "Goal"
+       }
+      ]
+     },
+     {
+      "data": "2026-12-26",
+      "casa": "Solihull",
+      "ospite": "Tamworth",
+      "gol_casa": 3,
+      "gol_ospite": 1,
+      "in_porta_casa": 6,
+      "in_porta_ospite": 3,
+      "casa_espn": "Solihull Moors",
+      "gol": [
+       {
+        "minuto": "15'",
+        "marcatore": "Alex Whitmore",
+        "squadra": "Tamworth",
+        "tipo": "Own Goal"
+       },
+       {
         "minuto": "21'",
-        "marcatore": "Annisuis Lewis",
-        "squadra": "Aldershot Town",
+        "marcatore": "Jevon Mills",
+        "squadra": "Solihull Moors",
         "tipo": "Goal"
        },
        {
-        "minuto": "41'",
-        "marcatore": "Roy Syla",
-        "squadra": "Woking",
+        "minuto": "36'",
+        "marcatore": "Jacob Wakeling",
+        "squadra": "Solihull Moors",
         "tipo": "Goal"
        },
        {
-        "minuto": "66'",
-        "marcatore": "John Marquis",
-        "squadra": "Woking",
+        "minuto": "55'",
+        "marcatore": "Marvin Johnson",
+        "squadra": "Solihull Moors",
         "tipo": "Goal"
        }
       ]
@@ -34356,8 +34361,8 @@
       "ospite": "Hornchurch",
       "gol_casa": 2,
       "gol_ospite": 1,
-      "in_porta_casa": 0,
-      "in_porta_ospite": 0,
+      "in_porta_casa": 6,
+      "in_porta_ospite": 3,
       "casa_espn": "Southend United",
       "gol": [
        {
@@ -34694,114 +34699,12 @@
      },
      {
       "data": "2026-12-26",
-      "casa": "Yeovil",
-      "ospite": "Sutton",
-      "gol_casa": 3,
-      "gol_ospite": 0,
-      "in_porta_casa": null,
-      "in_porta_ospite": null,
-      "casa_espn": "Yeovil Town",
-      "gol": [
-       {
-        "minuto": "60'",
-        "marcatore": "James Daly",
-        "squadra": "Yeovil Town",
-        "tipo": "Goal"
-       },
-       {
-        "minuto": "76'",
-        "marcatore": "Ben Radcliffe",
-        "squadra": "Yeovil Town",
-        "tipo": "Goal"
-       },
-       {
-        "minuto": "90'+2'",
-        "marcatore": "Johl Powell",
-        "squadra": "Yeovil Town",
-        "tipo": "Goal"
-       }
-      ]
-     },
-     {
-      "data": "2026-12-26",
-      "casa": "Kidderminster",
-      "ospite": "Forest Green",
-      "gol_casa": 0,
-      "gol_ospite": 4,
-      "in_porta_casa": null,
-      "in_porta_ospite": null,
-      "casa_espn": "Kidderminster Harriers",
-      "gol": [
-       {
-        "minuto": "24'",
-        "marcatore": "Kyle Kelly",
-        "squadra": "Forest Green Rovers",
-        "tipo": "Goal"
-       },
-       {
-        "minuto": "32'",
-        "marcatore": "Kairo Mitchell",
-        "squadra": "Forest Green Rovers",
-        "tipo": "Goal"
-       },
-       {
-        "minuto": "85'",
-        "marcatore": "Will Grigg",
-        "squadra": "Forest Green Rovers",
-        "tipo": "Goal"
-       },
-       {
-        "minuto": "90'+2'",
-        "marcatore": "Tate Campbell",
-        "squadra": "Forest Green Rovers",
-        "tipo": "Goal"
-       }
-      ]
-     },
-     {
-      "data": "2026-12-26",
-      "casa": "Harrogate",
-      "ospite": "Halifax",
-      "gol_casa": 1,
-      "gol_ospite": 3,
-      "in_porta_casa": 0,
-      "in_porta_ospite": 0,
-      "casa_espn": "Harrogate Town",
-      "gol": [
-       {
-        "minuto": "29'",
-        "marcatore": "Shawn Mccoulsky",
-        "squadra": "Harrogate Town",
-        "tipo": "Goal"
-       },
-       {
-        "minuto": "46'",
-        "marcatore": "Chris Sze",
-        "squadra": "FC Halifax Town",
-        "tipo": "Goal"
-       },
-       {
-        "minuto": "75'",
-        "marcatore": "Conor Carty",
-        "squadra": "FC Halifax Town",
-        "tipo": "Goal"
-       },
-       {
-        "minuto": "90'+2'",
-        "marcatore": "Ben Tollitt",
-        "squadra": "FC Halifax Town",
-        "tipo": "Goal"
-       }
-      ]
-     },
-     {
-      "data": "2026-12-26",
       "casa": "Gateshead",
       "ospite": "Carlisle",
       "gol_casa": 2,
       "gol_ospite": 3,
-      "in_porta_casa": 0,
-      "in_porta_ospite": 0,
+      "in_porta_casa": 3,
+      "in_porta_ospite": 8,
       "casa_espn": "Gateshead",
       "gol": [
        {
@@ -34832,6 +34735,108 @@
         "minuto": "69'",
         "marcatore": "Georgie Kelly",
         "squadra": "Carlisle United",
+        "tipo": "Goal"
+       }
+      ]
+     },
+     {
+      "data": "2026-12-26",
+      "casa": "Harrogate",
+      "ospite": "Halifax",
+      "gol_casa": 1,
+      "gol_ospite": 3,
+      "in_porta_casa": 6,
+      "in_porta_ospite": 6,
+      "casa_espn": "Harrogate Town",
+      "gol": [
+       {
+        "minuto": "29'",
+        "marcatore": "Shawn Mccoulsky",
+        "squadra": "Harrogate Town",
+        "tipo": "Goal"
+       },
+       {
+        "minuto": "46'",
+        "marcatore": "Chris Sze",
+        "squadra": "FC Halifax Town",
+        "tipo": "Goal"
+       },
+       {
+        "minuto": "75'",
+        "marcatore": "Conor Carty",
+        "squadra": "FC Halifax Town",
+        "tipo": "Goal"
+       },
+       {
+        "minuto": "90'+2'",
+        "marcatore": "Ben Tollitt",
+        "squadra": "FC Halifax Town",
+        "tipo": "Goal"
+       }
+      ]
+     },
+     {
+      "data": "2026-12-26",
+      "casa": "Kidderminster",
+      "ospite": "Forest Green",
+      "gol_casa": 0,
+      "gol_ospite": 4,
+      "in_porta_casa": 0,
+      "in_porta_ospite": 8,
+      "casa_espn": "Kidderminster Harriers",
+      "gol": [
+       {
+        "minuto": "24'",
+        "marcatore": "Kyle Kelly",
+        "squadra": "Forest Green Rovers",
+        "tipo": "Goal"
+       },
+       {
+        "minuto": "32'",
+        "marcatore": "Kairo Mitchell",
+        "squadra": "Forest Green Rovers",
+        "tipo": "Goal"
+       },
+       {
+        "minuto": "85'",
+        "marcatore": "Will Grigg",
+        "squadra": "Forest Green Rovers",
+        "tipo": "Goal"
+       },
+       {
+        "minuto": "90'+2'",
+        "marcatore": "Tate Campbell",
+        "squadra": "Forest Green Rovers",
+        "tipo": "Goal"
+       }
+      ]
+     },
+     {
+      "data": "2026-12-26",
+      "casa": "Yeovil",
+      "ospite": "Sutton",
+      "gol_casa": 3,
+      "gol_ospite": 0,
+      "in_porta_casa": 5,
+      "in_porta_ospite": 2,
+      "casa_espn": "Yeovil Town",
+      "gol": [
+       {
+        "minuto": "60'",
+        "marcatore": "James Daly",
+        "squadra": "Yeovil Town",
+        "tipo": "Goal"
+       },
+       {
+        "minuto": "76'",
+        "marcatore": "Ben Radcliffe",
+        "squadra": "Yeovil Town",
+        "tipo": "Goal"
+       },
+       {
+        "minuto": "90'+2'",
+        "marcatore": "Johl Powell",
+        "squadra": "Yeovil Town",
         "tipo": "Goal"
        }
       ]

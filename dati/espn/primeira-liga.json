@@ -1,4 +1,535 @@
 {
+ "401885351": {
+  "cartellini": [
+   {
+    "giocatore": "Pedro Pacheco",
+    "minuto": "12'",
+    "rosso": false,
+    "squadra": "Santa Clara"
+   },
+   {
+    "giocatore": "Emanuel Moreira",
+    "minuto": "25'",
+    "rosso": false,
+    "squadra": "Santa Clara"
+   },
+   {
+    "giocatore": "Stefan Lekovic",
+    "minuto": "48'",
+    "rosso": false,
+    "squadra": "Estrela"
+   },
+   {
+    "giocatore": "Joan Jordán",
+    "minuto": "56'",
+    "rosso": false,
+    "squadra": "Estrela"
+   },
+   {
+    "giocatore": "Guilherme Romão",
+    "minuto": "76'",
+    "rosso": false,
+    "squadra": "Santa Clara"
+   }
+  ],
+  "casa": "Santa Clara",
+  "data": "2026-12-27",
+  "formazioni": {
+   "away": {
+    "giocatori": [
+     {
+      "entrato": false,
+      "maglia": "24",
+      "nome": "Leo Linck",
+      "ruolo": "G",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "5",
+      "nome": "Stefan Lekovic",
+      "ruolo": "CD",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "4",
+      "nome": "Bernardo Schappo",
+      "ruolo": "CD-L",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "30",
+      "nome": "Luan Patrick",
+      "ruolo": "CD-R",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "19",
+      "nome": "Joan Jordán",
+      "ruolo": "CM-L",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "6",
+      "nome": "Kevin Höög Jansson",
+      "ruolo": "CM-R",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "55",
+      "nome": "Rafa Soares",
+      "ruolo": "LM",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "28",
+      "nome": "Tom Moustier",
+      "ruolo": "RM",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "37",
+      "nome": "Leandro Antonetti",
+      "ruolo": "F",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "10",
+      "nome": "Ianis Stoica",
+      "ruolo": "CF-L",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "14",
+      "nome": "Lovro Zvonarek",
+      "ruolo": "CF-R",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "71",
+      "nome": "Emerson Vanga",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "93",
+      "nome": "Bénito",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "78",
+      "nome": "Santiago Serra",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "22",
+      "nome": "David Grilo",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "41",
+      "nome": "Si-Woo Yang",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "80",
+      "nome": "Alisson Souza",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "3",
+      "nome": "Lucas Mincarelli",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "51",
+      "nome": "Diogo Pinto",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "18",
+      "nome": "Vuk Pavićević",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "72",
+      "nome": "Henrique Poniewas",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "79",
+      "nome": "Atanas Chernev",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     }
+    ],
+    "modulo": "3-4-3",
+    "squadra": "Estrela"
+   },
+   "home": {
+    "giocatori": [
+     {
+      "entrato": false,
+      "maglia": "1",
+      "nome": "Lucas França",
+      "ruolo": "G",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "21",
+      "nome": "Emanuel Moreira",
+      "ruolo": "CD-L",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "4",
+      "nome": "Pedro Pacheco",
+      "ruolo": "CD-R",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "5",
+      "nome": "Guilherme Romão",
+      "ruolo": "LB",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "98",
+      "nome": "Edgar Antunes",
+      "ruolo": "RB",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "17",
+      "nome": "João Gonçalves",
+      "ruolo": "AM",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "8",
+      "nome": "Djé",
+      "ruolo": "LM",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "6",
+      "nome": "Pedro Ferreira",
+      "ruolo": "RM",
+      "titolare": true,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "7",
+      "nome": "Fernando",
+      "ruolo": "F",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "99",
+      "nome": "Sorriso",
+      "ruolo": "AM-L",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "10",
+      "nome": "Brenner",
+      "ruolo": "AM-R",
+      "titolare": true,
+      "uscito": true
+     },
+     {
+      "entrato": false,
+      "maglia": "41",
+      "nome": "Daniel Borges",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "18",
+      "nome": "Afonso Duarte",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "22",
+      "nome": "Vitinho",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "3",
+      "nome": "Henrique Silva",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "9",
+      "nome": "Gonçalo Paciência",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "73",
+      "nome": "Leo Jacó",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "12",
+      "nome": "Neneca",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "19",
+      "nome": "Ythallo",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "11",
+      "nome": "Welinton Torrão",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "85",
+      "nome": "Kamika",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": false,
+      "maglia": "25",
+      "nome": "Frederico Silva",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     },
+     {
+      "entrato": true,
+      "maglia": "20",
+      "nome": "Tiago Ribeiro",
+      "ruolo": "SUB",
+      "titolare": false,
+      "uscito": false
+     }
+    ],
+    "modulo": "4-2-3-1",
+    "squadra": "Santa Clara"
+   }
+  },
+  "gol": [
+   {
+    "assist": "Fernando",
+    "marcatore": "Pedro Ferreira",
+    "minuto": "43'",
+    "squadra": "Santa Clara",
+    "tipo": "Goal"
+   },
+   {
+    "assist": "Edgar Antunes",
+    "marcatore": "Fernando",
+    "minuto": "58'",
+    "squadra": "Santa Clara",
+    "tipo": "Goal"
+   },
+   {
+    "assist": "Brenner",
+    "marcatore": "Pedro Pacheco",
+    "minuto": "68'",
+    "squadra": "Santa Clara",
+    "tipo": "Goal - Header"
+   },
+   {
+    "assist": null,
+    "marcatore": "Luan Patrick",
+    "minuto": "85'",
+    "squadra": "Santa Clara",
+    "tipo": "Own Goal"
+   }
+  ],
+  "gol_casa": 4,
+  "gol_ospite": 0,
+  "id": "401885351",
+  "ospite": "Estrela",
+  "stadio": {
+   "citta": "Ponta Delgada",
+   "nome": "Estádio de São Miguel",
+   "paese": "Portugal"
+  },
+  "stat": {
+   "contrasti": [
+    10.0,
+    23.0
+   ],
+   "contrasti_riusciti": [
+    7.0,
+    13.0
+   ],
+   "corner": [
+    6.0,
+    2.0
+   ],
+   "cross": [
+    14.0,
+    9.0
+   ],
+   "cross_riusciti": [
+    4.0,
+    1.0
+   ],
+   "falli": [
+    15.0,
+    10.0
+   ],
+   "fuorigioco": [
+    1.0,
+    1.0
+   ],
+   "gialli": [
+    3.0,
+    2.0
+   ],
+   "in_porta": [
+    7.0,
+    0.0
+   ],
+   "intercetti": [
+    9.0,
+    11.0
+   ],
+   "lanci": [
+    58.0,
+    61.0
+   ],
+   "lanci_riusciti": [
+    28.0,
+    21.0
+   ],
+   "parate": [
+    0.0,
+    4.0
+   ],
+   "passaggi": [
+    384.0,
+    340.0
+   ],
+   "passaggi_riusciti": [
+    292.0,
+    243.0
+   ],
+   "possesso": [
+    53.4,
+    46.6
+   ],
+   "respinte": [
+    28.0,
+    28.0
+   ],
+   "rossi": [
+    0.0,
+    0.0
+   ],
+   "tiri": [
+    13.0,
+    6.0
+   ],
+   "tiri_respinti": [
+    2.0,
+    2.0
+   ]
+  }
+ },
  "401885358": {
   "cartellini": [
    {
