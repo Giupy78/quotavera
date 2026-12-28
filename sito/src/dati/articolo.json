@@ -1,6 +1,6 @@
 {
- "data": "2026-12-27",
- "partite_in_programma": 218,
+ "data": "2026-12-28",
+ "partite_in_programma": 215,
  "campionati": 22,
  "sorprese": [
   {
@@ -873,6 +873,17 @@
    "campionato": "Serie A",
    "bandiera": "🇮🇹",
    "slug": "serie-a",
+   "id": "napoli-cagliari",
+   "casa": "Napoli",
+   "ospite": "Cagliari",
+   "data": "2027-01-07",
+   "ora": "20:45",
+   "margine": 0.1092
+  },
+  {
+   "campionato": "Serie A",
+   "bandiera": "🇮🇹",
+   "slug": "serie-a",
    "id": "lazio-inter",
    "casa": "Lazio",
    "ospite": "Inter",
@@ -912,42 +923,9 @@
    "data": "2027-01-06",
    "ora": "15:00",
    "margine": 0.1026
-  },
-  {
-   "campionato": "Serie A",
-   "bandiera": "🇮🇹",
-   "slug": "serie-a",
-   "id": "venezia-roma",
-   "casa": "Venezia",
-   "ospite": "Roma",
-   "data": "2027-01-05",
-   "ora": "18:30",
-   "margine": 0.1017
   }
  ],
  "partite_meno_care": [
-  {
-   "campionato": "Premier League",
-   "bandiera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-   "slug": "premier-league",
-   "id": "man-united-nottm-forest",
-   "casa": "Man United",
-   "ospite": "Nott'm Forest",
-   "data": "2026-12-27",
-   "ora": "17:30",
-   "margine": 0.0042
-  },
-  {
-   "campionato": "Premier League",
-   "bandiera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-   "slug": "premier-league",
-   "id": "crystal-palace-arsenal",
-   "casa": "Crystal Palace",
-   "ospite": "Arsenal",
-   "data": "2026-12-27",
-   "ora": "20:00",
-   "margine": 0.0092
-  },
   {
    "campionato": "Primeira Liga",
    "bandiera": "🇵🇹",
@@ -980,6 +958,28 @@
    "data": "2026-12-28",
    "ora": "16:00",
    "margine": 0.0355
+  },
+  {
+   "campionato": "National League",
+   "bandiera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+   "slug": "national-league",
+   "id": "sutton-southend",
+   "casa": "Sutton",
+   "ospite": "Southend",
+   "data": "2026-12-28",
+   "ora": "16:00",
+   "margine": 0.0372
+  },
+  {
+   "campionato": "National League",
+   "bandiera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+   "slug": "national-league",
+   "id": "carlisle-hartlepool",
+   "casa": "Carlisle",
+   "ospite": "Hartlepool",
+   "data": "2026-12-28",
+   "ora": "16:00",
+   "margine": 0.0385
   }
  ]
 }
