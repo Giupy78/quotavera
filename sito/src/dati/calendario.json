@@ -551,22 +551,22 @@
     "ora": "20:30",
     "quote": {
      "mercato_unico": [
-      4.3,
+      4.5,
       3.55,
-      1.87
+      1.833
      ]
     },
     "p_mercato": [
-     0.2176,
-     0.2662,
-     0.5162
+     0.2073,
+     0.266,
+     0.5267
     ],
     "p_modello": [
      0.4317,
      0.3292,
      0.2391
     ],
-    "margine": 0.049,
+    "margine": 0.0495,
     "margine_migliore": null,
     "quote_da": "unico"
    },
@@ -578,22 +578,22 @@
     "ora": "20:30",
     "quote": {
      "mercato_unico": [
-      2.9,
-      3.4,
-      2.45
+      3.2,
+      3.45,
+      2.25
      ]
     },
     "p_mercato": [
-     0.3292,
-     0.2791,
-     0.3918
+     0.2973,
+     0.2749,
+     0.4277
     ],
     "p_modello": [
      0.2819,
      0.2817,
      0.4364
     ],
-    "margine": 0.0471,
+    "margine": 0.0468,
     "margine_migliore": null,
     "quote_da": "unico"
    },
@@ -607,20 +607,20 @@
      "mercato_unico": [
       5.0,
       4.3,
-      1.625
+      1.606
      ]
     },
     "p_mercato": [
-     0.1858,
-     0.2179,
-     0.5963
+     0.1837,
+     0.2157,
+     0.6006
     ],
     "p_modello": [
      0.1938,
      0.2648,
      0.5414
     ],
-    "margine": 0.0479,
+    "margine": 0.0552,
     "margine_migliore": null,
     "quote_da": "unico"
    },
@@ -644,7 +644,7 @@
     ],
     "p_modello": [
      0.1665,
-     0.213,
+     0.2131,
      0.6205
     ],
     "margine": 0.0531,
@@ -713,22 +713,22 @@
     "ora": "20:30",
     "quote": {
      "mercato_unico": [
-      1.588,
-      4.4,
+      1.571,
+      4.5,
       5.25
      ]
     },
     "p_mercato": [
-     0.6106,
-     0.2128,
-     0.1765
+     0.6167,
+     0.2073,
+     0.176
     ],
     "p_modello": [
      0.4635,
      0.2816,
      0.2549
     ],
-    "margine": 0.0475,
+    "margine": 0.0492,
     "margine_migliore": null,
     "quote_da": "unico"
    },
@@ -794,22 +794,22 @@
     "ora": "21:15",
     "quote": {
      "mercato_unico": [
-      5.0,
-      4.5,
-      1.588
+      4.9,
+      4.3,
+      1.625
      ]
     },
     "p_mercato": [
-     0.1846,
-     0.2065,
-     0.6089
+     0.1886,
+     0.2167,
+     0.5947
     ],
     "p_modello": [
      0.164,
      0.2054,
      0.6305
     ],
-    "margine": 0.0519,
+    "margine": 0.052,
     "margine_migliore": null,
     "quote_da": "unico"
    },
@@ -833,8 +833,8 @@
     ],
     "p_modello": [
      0.4677,
-     0.3107,
-     0.2217
+     0.3106,
+     0.2216
     ],
     "margine": 0.0627,
     "margine_migliore": null,
@@ -1111,7 +1111,7 @@
     "p_modello": [
      0.5151,
      0.2621,
-     0.2228
+     0.2227
     ],
     "margine": null,
     "margine_migliore": null,
@@ -1524,9 +1524,64 @@
     "margine": 0.0565,
     "margine_migliore": null,
     "quote_da": "unico"
+   },
+   {
+    "id": "elche-getafe",
+    "casa": "Elche",
+    "ospite": "Getafe",
+    "data": "2027-01-08",
+    "ora": "21:00",
+    "quote": {
+     "mercato_unico": [
+      2.4,
+      3.1,
+      3.0
+     ]
+    },
+    "p_mercato": [
+     0.3914,
+     0.299,
+     0.3096
+    ],
+    "p_modello": [
+     0.4399,
+     0.3259,
+     0.2342
+    ],
+    "margine": 0.0726,
+    "margine_migliore": null,
+    "quote_da": "unico"
    }
   ],
-  "bundesliga": [],
+  "bundesliga": [
+   {
+    "id": "dortmund-mainz",
+    "casa": "Dortmund",
+    "ospite": "Mainz",
+    "data": "2027-01-08",
+    "ora": "20:30",
+    "quote": {
+     "mercato_unico": [
+      1.625,
+      4.0,
+      4.1
+     ]
+    },
+    "p_mercato": [
+     0.5726,
+     0.2167,
+     0.2108
+    ],
+    "p_modello": [
+     0.6531,
+     0.2057,
+     0.1412
+    ],
+    "margine": 0.1093,
+    "margine_migliore": null,
+    "quote_da": "unico"
+   }
+  ],
   "ligue-1": [
    {
     "id": "brest-marseille",
@@ -1772,50 +1827,36 @@
     "quote_da": "unico"
    }
   ],
-  "eredivisie": [],
-  "primeira-liga": [
+  "eredivisie": [
    {
-    "id": "porto-nacional",
-    "casa": "Porto",
-    "ospite": "Nacional",
-    "data": "2026-12-28",
-    "ora": "21:45",
+    "id": "twente-for-sittard",
+    "casa": "Twente",
+    "ospite": "For Sittard",
+    "data": "2027-01-08",
+    "ora": "20:00",
     "quote": {
-     "betfair": [
-      1.11,
-      12.0,
-      24.0
-     ],
-     "bet365": [
-      1.08,
-      11.0,
-      19.0
-     ],
-     "massimo": [
-      1.11,
-      11.0,
-      26.0
-     ],
-     "media": [
-      1.09,
-      9.53,
-      20.22
+     "mercato_unico": [
+      1.182,
+      7.0,
+      10.5
      ]
     },
     "p_mercato": [
-     0.8887,
-     0.0762,
-     0.0351
+     0.8082,
+     0.1188,
+     0.073
     ],
     "p_modello": [
-     0.7786,
-     0.1513,
-     0.0702
+     0.6586,
+     0.2073,
+     0.1341
     ],
-    "margine": 0.0259,
-    "margine_migliore": 0.0303,
-    "quote_da": "confronto"
-   },
+    "margine": 0.0841,
+    "margine_migliore": null,
+    "quote_da": "unico"
+   }
+  ],
+  "primeira-liga": [
    {
     "id": "casa-pia-famalicao",
     "casa": "Casa Pia",
@@ -1825,21 +1866,21 @@
     "quote": {
      "mercato_unico": [
       2.85,
-      3.25,
-      2.5
+      3.2,
+      2.55
      ]
     },
     "p_mercato": [
-     0.3314,
-     0.2888,
-     0.3798
+     0.3324,
+     0.2945,
+     0.3731
     ],
     "p_modello": [
-     0.2396,
+     0.2397,
      0.2704,
-     0.4901
+     0.4899
     ],
-    "margine": 0.0586,
+    "margine": 0.0555,
     "margine_migliore": null,
     "quote_da": "unico"
    },
@@ -1851,22 +1892,22 @@
     "ora": "21:45",
     "quote": {
      "mercato_unico": [
-      1.606,
+      1.588,
       4.3,
       5.0
      ]
     },
     "p_mercato": [
-     0.6006,
-     0.2157,
-     0.1837
+     0.6048,
+     0.2136,
+     0.1816
     ],
     "p_modello": [
-     0.4516,
+     0.4517,
      0.2255,
      0.3228
     ],
-    "margine": 0.0552,
+    "margine": 0.0623,
     "margine_migliore": null,
     "quote_da": "unico"
    },
@@ -1906,7 +1947,7 @@
     "quote": {},
     "p_mercato": null,
     "p_modello": [
-     0.6719,
+     0.6718,
      0.1991,
      0.1291
     ],
@@ -1933,9 +1974,9 @@
      0.3425
     ],
     "p_modello": [
-     0.3405,
+     0.3406,
      0.2552,
-     0.4043
+     0.4041
     ],
     "margine": 0.0829,
     "margine_migliore": null,
@@ -1977,9 +2018,9 @@
     "quote": {},
     "p_mercato": null,
     "p_modello": [
-     0.5998,
+     0.5999,
      0.204,
-     0.1962
+     0.1961
     ],
     "margine": null,
     "margine_migliore": null,
@@ -2010,7 +2051,7 @@
     ],
     "p_modello": [
      0.3222,
-     0.2653,
+     0.2652,
      0.4126
     ],
     "margine": 0.0696,
@@ -2265,22 +2306,22 @@
     "ora": "19:00",
     "quote": {
      "mercato_unico": [
-      1.8,
-      3.7,
-      4.6
+      1.833,
+      3.6,
+      4.5
      ]
     },
     "p_mercato": [
-     0.5389,
-     0.2567,
-     0.2044
+     0.5282,
+     0.2634,
+     0.2085
     ],
     "p_modello": [
      0.5078,
      0.2635,
      0.2287
     ],
-    "margine": 0.0432,
+    "margine": 0.0456,
     "margine_migliore": null,
     "quote_da": "unico"
    },
@@ -2319,22 +2360,22 @@
     "ora": "20:45",
     "quote": {
      "mercato_unico": [
-      2.3,
+      2.25,
       3.35,
-      3.15
+      3.3
      ]
     },
     "p_mercato": [
-     0.4168,
-     0.2822,
-     0.3009
+     0.428,
+     0.2837,
+     0.2882
     ],
     "p_modello": [
      0.6105,
      0.2254,
      0.1641
     ],
-    "margine": 0.0508,
+    "margine": 0.046,
     "margine_migliore": null,
     "quote_da": "unico"
    },
@@ -2346,22 +2387,22 @@
     "ora": "20:45",
     "quote": {
      "mercato_unico": [
-      3.3,
-      3.4,
-      2.25
+      3.45,
+      3.35,
+      2.15
      ]
     },
     "p_mercato": [
-     0.2896,
-     0.2808,
-     0.4296
+     0.2728,
+     0.2814,
+     0.4458
     ],
     "p_modello": [
      0.3262,
      0.2762,
      0.3976
     ],
-    "margine": 0.0416,
+    "margine": 0.0535,
     "margine_migliore": null,
     "quote_da": "unico"
    },
@@ -2400,22 +2441,22 @@
     "ora": "20:45",
     "quote": {
      "mercato_unico": [
-      2.05,
-      3.4,
-      3.75
+      1.952,
+      3.5,
+      3.95
      ]
     },
     "p_mercato": [
-     0.47,
-     0.2786,
-     0.2515
+     0.4932,
+     0.2695,
+     0.2373
     ],
     "p_modello": [
      0.4791,
      0.2754,
      0.2455
     ],
-    "margine": 0.0486,
+    "margine": 0.0512,
     "margine_migliore": null,
     "quote_da": "unico"
    },
@@ -2427,22 +2468,22 @@
     "ora": "20:45",
     "quote": {
      "mercato_unico": [
-      1.513,
-      4.6,
-      6.0
+      1.556,
+      4.5,
+      5.5
      ]
     },
     "p_mercato": [
-     0.6425,
-     0.2038,
-     0.1537
+     0.6237,
+     0.2081,
+     0.1682
     ],
     "p_modello": [
      0.5771,
      0.2367,
      0.1863
     ],
-    "margine": 0.045,
+    "margine": 0.0467,
     "margine_migliore": null,
     "quote_da": "unico"
    },
@@ -2481,22 +2522,22 @@
     "ora": "20:45",
     "quote": {
      "mercato_unico": [
-      5.5,
-      4.4,
-      1.556
+      5.0,
+      4.3,
+      1.606
      ]
     },
     "p_mercato": [
-     0.1667,
-     0.2115,
-     0.6217
+     0.1837,
+     0.2157,
+     0.6006
     ],
     "p_modello": [
      0.2323,
      0.2438,
      0.5239
     ],
-    "margine": 0.0518,
+    "margine": 0.0552,
     "margine_migliore": null,
     "quote_da": "unico"
    },
@@ -2508,22 +2549,22 @@
     "ora": "20:45",
     "quote": {
      "mercato_unico": [
-      1.435,
-      4.7,
-      7.5
+      1.444,
+      4.6,
+      7.0
      ]
     },
     "p_mercato": [
-     0.6789,
-     0.1998,
-     0.1213
+     0.6705,
+     0.2014,
+     0.128
     ],
     "p_modello": [
      0.5491,
      0.2639,
      0.1871
     ],
-    "margine": 0.043,
+    "margine": 0.0528,
     "margine_migliore": null,
     "quote_da": "unico"
    },
@@ -2547,7 +2588,7 @@
     ],
     "p_modello": [
      0.5679,
-     0.2206,
+     0.2205,
      0.2116
     ],
     "margine": 0.0468,
@@ -2575,7 +2616,7 @@
     "p_modello": [
      0.4519,
      0.2256,
-     0.3225
+     0.3226
     ],
     "margine": 0.0478,
     "margine_migliore": null,
@@ -2728,7 +2769,7 @@
     "p_modello": [
      0.372,
      0.2672,
-     0.3608
+     0.3607
     ],
     "margine": null,
     "margine_migliore": null,
@@ -2795,22 +2836,22 @@
     "ora": "20:45",
     "quote": {
      "mercato_unico": [
-      5.25,
-      4.6,
-      1.541
+      5.75,
+      4.8,
+      1.476
      ]
     },
     "p_mercato": [
-     0.1738,
-     0.2003,
-     0.6259
+     0.1566,
+     0.1905,
+     0.6529
     ],
     "p_modello": [
      0.2019,
-     0.2286,
+     0.2287,
      0.5694
     ],
-    "margine": 0.0568,
+    "margine": 0.0598,
     "margine_migliore": null,
     "quote_da": "unico"
    },
@@ -2822,22 +2863,22 @@
     "ora": "20:45",
     "quote": {
      "mercato_unico": [
-      1.741,
+      1.69,
       4.2,
-      4.1
+      4.2
      ]
     },
     "p_mercato": [
-     0.5525,
-     0.2209,
-     0.2266
+     0.5652,
+     0.2174,
+     0.2174
     ],
     "p_modello": [
      0.4605,
      0.2438,
      0.2957
     ],
-    "margine": 0.0564,
+    "margine": 0.0679,
     "margine_migliore": null,
     "quote_da": "unico"
    },
@@ -2860,7 +2901,7 @@
      0.4794
     ],
     "p_modello": [
-     0.3216,
+     0.3217,
      0.3106,
      0.3677
     ],
@@ -2888,8 +2929,8 @@
     ],
     "p_modello": [
      0.1009,
-     0.166,
-     0.7331
+     0.1659,
+     0.7332
     ],
     "margine": 0.0548,
     "margine_migliore": null,
@@ -2930,22 +2971,22 @@
     "ora": "20:45",
     "quote": {
      "mercato_unico": [
-      3.6,
       3.8,
-      1.909
+      3.95,
+      1.87
      ]
     },
     "p_mercato": [
-     0.2574,
-     0.243,
-     0.4996
+     0.2472,
+     0.2374,
+     0.5154
     ],
     "p_modello": [
      0.3764,
-     0.258,
+     0.2581,
      0.3655
     ],
-    "margine": 0.0648,
+    "margine": 0.0511,
     "margine_migliore": null,
     "quote_da": "unico"
    },
@@ -3011,22 +3052,22 @@
     "ora": "20:45",
     "quote": {
      "mercato_unico": [
-      2.1,
-      3.6,
-      3.35
+      2.15,
+      3.5,
+      3.3
      ]
     },
     "p_mercato": [
-     0.4571,
-     0.2612,
-     0.2817
+     0.4457,
+     0.2686,
+     0.2857
     ],
     "p_modello": [
      0.5003,
      0.2454,
      0.2543
     ],
-    "margine": 0.0525,
+    "margine": 0.0539,
     "margine_migliore": null,
     "quote_da": "unico"
    },
@@ -3103,7 +3144,7 @@
      0.1656
     ],
     "p_modello": [
-     0.5729,
+     0.5728,
      0.215,
      0.2121
     ],
@@ -3138,7 +3179,7 @@
     "p_mercato": null,
     "p_modello": [
      0.2578,
-     0.2834,
+     0.2835,
      0.4587
     ],
     "margine": null,
@@ -3223,7 +3264,7 @@
     "p_mercato": null,
     "p_modello": [
      0.4089,
-     0.2586,
+     0.2587,
      0.3325
     ],
     "margine": null,
@@ -3514,22 +3555,22 @@
     "ora": "20:45",
     "quote": {
      "mercato_unico": [
-      1.8,
+      1.833,
       3.65,
-      4.4
+      4.3
      ]
     },
     "p_mercato": [
-     0.5338,
-     0.2561,
-     0.2101
+     0.5257,
+     0.2576,
+     0.2167
     ],
     "p_modello": [
      0.5667,
      0.2413,
      0.1921
     ],
-    "margine": 0.0568,
+    "margine": 0.0521,
     "margine_migliore": null,
     "quote_da": "unico"
    },
@@ -3568,15 +3609,15 @@
     "ora": "20:45",
     "quote": {
      "mercato_unico": [
-      2.6,
-      3.35,
-      2.7
+      2.65,
+      3.2,
+      2.75
      ]
     },
     "p_mercato": [
-     0.3663,
-     0.2814,
-     0.3523
+     0.3592,
+     0.2952,
+     0.3456
     ],
     "p_modello": [
      0.3774,
@@ -3624,20 +3665,20 @@
      "mercato_unico": [
       2.1,
       3.55,
-      3.4
+      3.3
      ]
     },
     "p_mercato": [
-     0.4573,
-     0.2652,
-     0.2775
+     0.4541,
+     0.2625,
+     0.2835
     ],
     "p_modello": [
      0.4478,
-     0.2429,
+     0.243,
      0.3092
     ],
-    "margine": 0.052,
+    "margine": 0.0609,
     "margine_migliore": null,
     "quote_da": "unico"
    },
@@ -3650,7 +3691,7 @@
     "quote": {},
     "p_mercato": null,
     "p_modello": [
-     0.5405,
+     0.5406,
      0.2454,
      0.2141
     ],
@@ -3735,7 +3776,7 @@
     "quote": {},
     "p_mercato": null,
     "p_modello": [
-     0.476,
+     0.4759,
      0.2717,
      0.2523
     ],
@@ -3770,7 +3811,7 @@
     "p_mercato": null,
     "p_modello": [
      0.5258,
-     0.2483,
+     0.2484,
      0.2259
     ],
     "margine": null,
@@ -3822,7 +3863,7 @@
     "p_modello": [
      0.3326,
      0.3622,
-     0.3052
+     0.3051
     ],
     "margine": null,
     "margine_migliore": null,
@@ -3838,7 +3879,7 @@
     "p_mercato": null,
     "p_modello": [
      0.3374,
-     0.3352,
+     0.3353,
      0.3273
     ],
     "margine": null,
@@ -3967,7 +4008,7 @@
     "p_modello": [
      0.4648,
      0.2342,
-     0.301
+     0.3011
     ],
     "margine": 0.0479,
     "margine_migliore": 0.0653,
@@ -4011,7 +4052,7 @@
     "p_modello": [
      0.2623,
      0.2034,
-     0.5343
+     0.5344
     ],
     "margine": 0.1066,
     "margine_migliore": null,
@@ -4113,22 +4154,22 @@
     "ora": "16:00",
     "quote": {
      "mercato_unico": [
-      2.5,
-      3.85,
-      2.25
+      2.4,
+      3.9,
+      2.3
      ]
     },
     "p_mercato": [
-     0.3644,
-     0.2278,
-     0.4078
+     0.3794,
+     0.2235,
+     0.3971
     ],
     "p_modello": [
      0.3558,
      0.2565,
      0.3876
     ],
-    "margine": 0.1042,
+    "margine": 0.1079,
     "margine_migliore": null,
     "quote_da": "unico"
    },
@@ -4160,7 +4201,7 @@
     "p_modello": [
      0.2502,
      0.2216,
-     0.5282
+     0.5283
     ],
     "margine": null,
     "margine_migliore": null,
@@ -4174,22 +4215,22 @@
     "ora": "16:00",
     "quote": {
      "mercato_unico": [
-      1.645,
-      4.0,
-      4.1
+      1.588,
+      4.1,
+      4.4
      ]
     },
     "p_mercato": [
-     0.5681,
-     0.2189,
-     0.213
+     0.5898,
+     0.2132,
+     0.197
     ],
     "p_modello": [
      0.5049,
      0.2201,
      0.275
     ],
-    "margine": 0.1018,
+    "margine": 0.1009,
     "margine_migliore": null,
     "quote_da": "unico"
    },
@@ -4276,6 +4317,23 @@
      0.3177,
      0.2295,
      0.4527
+    ],
+    "margine": null,
+    "margine_migliore": null,
+    "quote_da": null
+   },
+   {
+    "id": "aldershot-sutton",
+    "casa": "Aldershot",
+    "ospite": "Sutton",
+    "data": "2027-01-08",
+    "ora": "20:45",
+    "quote": {},
+    "p_mercato": null,
+    "p_modello": [
+     0.4628,
+     0.2444,
+     0.2928
     ],
     "margine": null,
     "margine_migliore": null,
@@ -4569,6 +4627,23 @@
     "margine": 0.0758,
     "margine_migliore": null,
     "quote_da": "unico"
+   },
+   {
+    "id": "sabadell-valladolid",
+    "casa": "Sabadell",
+    "ospite": "Valladolid",
+    "data": "2027-01-08",
+    "ora": "20:30",
+    "quote": {},
+    "p_mercato": null,
+    "p_modello": [
+     0.408,
+     0.3279,
+     0.2641
+    ],
+    "margine": null,
+    "margine_migliore": null,
+    "quote_da": null
    }
   ],
   "bundesliga-2": [],
