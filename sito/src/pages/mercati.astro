@@ -10,27 +10,26 @@ const pct = (v: number, d = 1) => num(v * 100, d) + "%";
 
 const cal = calendario.campionati as Record<string, any[]>;
 
-/* Il margine si calcola dalle quote vere delle partite in programma: quello
-   del libro di riferimento contro quello del miglior prezzo disponibile.
-   La differenza fra i due è quanto costa non confrontare. */
-const leghe = campionati.campionati
-  .map((c) => {
-    const partite = cal[c.slug] ?? [];
-    const rif = partite.map((p) => p.margine).filter((m): m is number => m !== null);
-    const best = partite
-      .map((p) => p.margine_migliore)
-      .filter((m): m is number => m !== null);
-    const media = (a: number[]) => (a.length ? a.reduce((s, x) => s + x, 0) / a.length : null);
-    return {
-      ...c,
-      partite: partite.length,
-      margine: media(rif),
-      margine_migliore: media(best),
-    };
-  })
-  .filter((l) => l.margine !== null);
+const media = (a: number[]) => (a.length ? a.reduce((s, x) => s + x, 0) / a.length : null);
 
-const viste = [
+/* Fattore campo e concretezza vengono dallo storico, e ci sono sempre per
+   tutti; il margine solo dove oggi abbiamo le quote. Il confronto col miglior
+   prezzo richiede piu' operatori sulla stessa partita, e si fa soltanto su
+   quelle: con un operatore solo (ESPN) non c'e' niente da confrontare. */
+const leghe = campionati.campionati.map((c) => {
+  const partite = cal[c.slug] ?? [];
+  const conQuote = partite.filter((p) => p.margine !== null);
+  const confrontabili = conQuote.filter((p) => p.margine_migliore !== null);
+  return {
+    ...c,
+    margine: media(conQuote.map((p) => p.margine)),
+    confrontabili: confrontabili.length,
+    margine_confronto: media(confrontabili.map((p) => p.margine)),
+    margine_migliore: media(confrontabili.map((p) => p.margine_migliore)),
+  };
+});
+
+const viste: any[] = [
   {
     titolo: "Quanto si tiene il banco",
     sub: "Margine medio sulle partite in programma. È il costo fisso di ogni giocata.",
@@ -38,6 +37,7 @@ const viste = [
     formato: (v: number) => pct(v),
     crescente: true,
     colore: "var(--s2)",
+    quote: true,
   },
   {
     titolo: "Quanto pesa giocare in casa",
@@ -57,7 +57,11 @@ const viste = [
   },
 ];
 
-const ordinati = [...leghe].sort((a, b) => (a.margine ?? 1) - (b.margine ?? 1));
+const ordinati = leghe
+  .filter((l) => l.margine !== null)
+  .sort((a, b) => a.margine! - b.margine!);
+const confronto = ordinati.filter((l) => l.margine_migliore !== null);
+const senzaQuote = leghe.filter((l) => l.margine === null).map((l) => l.nome);
 const min = ordinati[0];
 const max = ordinati[ordinati.length - 1];
 
@@ -85,6 +89,12 @@ const haQuote = ordinati.length > 0;
           Su un campionato il banco si tiene il {pct(min.margine!)}, su un altro
           il {pct(max.margine!)}: {num(max.margine! / min.margine!, 1)} volte
           tanto, sullo stesso identico tipo di scommessa.
+          {senzaQuote.length > 0 && (
+            <>
+              {" "}Oggi abbiamo le quote per <b>{ordinati.length} campionati su
+              {" "}{leghe.length}</b>.
+            </>
+          )}
         </p>
       ) : (
         <p>
@@ -111,7 +121,9 @@ const haQuote = ordinati.length > 0;
     viste.map((v) => {
       const dati = leghe
         .map((l) => ({ l, x: v.valore(l) }))
+        .filter((d) => d.x !== null)
         .sort((a, b) => (v.crescente ? a.x - b.x : b.x - a.x));
+      if (dati.length === 0) return null;
       const massimo = Math.max(...dati.map((d) => d.x));
       return (
         <section>
@@ -134,17 +146,21 @@ const haQuote = ordinati.length > 0;
               </a>
             ))}
           </div>
+          {v.quote && senzaQuote.length > 0 && (
+            <p class="nota">Senza quote in questo momento: {senzaQuote.join(", ")}.</p>
+          )}
         </section>
       );
     })
   }
 
+  {confronto.length > 0 && (
   <section>
     <div class="hd">
-      <h2>Quanto costa non confrontare</h2>
+      <h2>Quanto cambia il margine fra operatori</h2>
       <p>
-        Il margine del libro di riferimento contro quello che si ottiene
-        prendendo il prezzo migliore su ogni esito.
+        Il margine del libro di riferimento e quello calcolato
+        sulla quota più alta rilevata per ogni esito.
       </p>
     </div>
     <div class="scorri">
@@ -154,13 +170,13 @@ const haQuote = ordinati.length > 0;
             <th>Campionato</th>
             <th class="num">Partite</th>
             <th class="num">Margine riferimento</th>
-            <th class="num">Miglior prezzo</th>
+            <th class="num">Sulla quota più alta</th>
             <th class="num">Differenza</th>
           </tr>
         </thead>
         <tbody>
           {
-            ordinati.map((l) => (
+            confronto.map((l) => (
               <tr>
                 <td>
                   <a href={`/calcio/${l.slug}/`} style="color:inherit">
@@ -168,13 +184,13 @@ const haQuote = ordinati.length > 0;
                   </a>
                   <div style="font-size:11px;color:var(--ink-3)">{l.paese}</div>
                 </td>
-                <td class="num">{l.partite}</td>
-                <td class="num">{pct(l.margine!)}</td>
+                <td class="num">{l.confrontabili}</td>
+                <td class="num">{pct(l.margine_confronto!)}</td>
                 <td class="num" style="color:var(--good)">
-                  {l.margine_migliore !== null ? pct(l.margine_migliore) : "—"}
+                  {pct(l.margine_migliore!)}
                 </td>
                 <td class="num" style="font-weight:600">
-                  {l.margine_migliore !== null ? pct(l.margine! - l.margine_migliore) : "—"}
+                  {pct(l.margine_confronto! - l.margine_migliore!)}
                 </td>
               </tr>
             ))
@@ -183,14 +199,20 @@ const haQuote = ordinati.length > 0;
       </table>
     </div>
     <p style="font-size:12.5px;color:var(--ink-3);margin-top:12px;line-height:1.55;max-width:76ch">
-      L'ultima colonna è la perdita certa di chi gioca senza confrontare: non
-      dipende da chi vince la partita, ed è quasi sempre più grande del vantaggio
-      che qualunque modello potrebbe procurare. <a href="/quote/">Come funziona →</a>
+      L'ultima colonna dice quanto sono diversi i prezzi degli operatori sulle
+      stesse partite. <a href="/quote/">Come funziona →</a>
     </p>
   </section>
+  )}
 </Base>
 
 <style>
+  .nota {
+    font-size: 12.5px;
+    color: var(--ink-3);
+    margin-top: 12px;
+    line-height: 1.55;
+  }
   .classifica {
     display: flex;
     flex-direction: column;

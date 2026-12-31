@@ -1,0 +1,61 @@
+---
+import Base from "../layouts/Base.astro";
+import { nomeTitolare, CONTATTO, AGGIORNATI_IL } from "../lib/titolare";
+---
+
+<Base
+  titolo="Note legali"
+  descrizione="Chi gestisce Quota Vera, da dove vengono i dati, che cosa il sito offre e che cosa no."
+>
+  <section>
+    <p class="occhiello">Aggiornate il {AGGIORNATI_IL}</p>
+    <div class="hd"><h1>Note legali</h1></div>
+    <div class="prosa">
+      <h2>Chi gestisce il sito</h2>
+      <p>
+        Quota Vera (quotavera.it) è un progetto personale gestito da
+        {" "}<strong>{nomeTitolare}</strong>. Per qualsiasi comunicazione:
+        {" "}<a href={`mailto:${CONTATTO}`}>{CONTATTO}</a>.
+      </p>
+
+      <h2>Che cosa offre</h2>
+      <p>
+        Statistiche sulle partite di calcio e probabilità calcolate da un modello
+        pubblico, a scopo informativo. Il sito è gratuito, non raccoglie
+        scommesse, non dà consigli di gioco, non contiene collegamenti a
+        operatori e non riceve compensi da loro. Le quote compaiono come dato da
+        leggere, non come invito a giocare.
+      </p>
+
+      <h2>Maggiorenni</h2>
+      <p>
+        <strong>Il gioco con vincita in denaro è vietato ai minori di 18 anni</strong>
+        {" "}e può causare dipendenza. Il Numero Verde Nazionale Dipendenze è
+        800 940 789, anonimo e gratuito.
+      </p>
+
+      <h2>Limiti dei dati</h2>
+      <p>
+        I dati vengono da fonti esterne e possono contenere errori o arrivare in
+        ritardo. Una probabilità è una stima, non una previsione certa. Le
+        decisioni prese a partire da questi numeri restano di chi le prende. Gli
+        errori segnalati vengono controllati e corretti.
+      </p>
+
+      <h2>Fonti, marchi e testi</h2>
+      <p>
+        Risultati, statistiche e quote vengono da football-data.co.uk ed ESPN, i
+        calendari da openfootball. I nomi di squadre e competizioni appartengono
+        ai rispettivi titolari e sono usati solo per identificarle: il sito non è
+        affiliato a nessuno di loro.
+      </p>
+
+      <h2>Collegamenti</h2>
+      <p>
+        You On The Pitch, promosso in fondo alle pagine, è un altro progetto di
+        chi gestisce Quota Vera. Per i dati personali si veda la pagina
+        {" "}<a href="/privacy/">privacy</a>.
+      </p>
+    </div>
+  </section>
+</Base>

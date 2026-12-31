@@ -1,0 +1,84 @@
+---
+import Base from "../layouts/Base.astro";
+import { nomeTitolare, CONTATTO, AGGIORNATI_IL } from "../lib/titolare";
+---
+
+<Base
+  titolo="Privacy"
+  descrizione="Quali dati tratta Quota Vera quando si visita il sito, con quali servizi e quali diritti si hanno."
+>
+  <section>
+    <p class="occhiello">Aggiornata il {AGGIORNATI_IL}</p>
+    <div class="hd"><h1>Privacy</h1></div>
+    <div class="prosa">
+      <p>
+        In breve: niente registrazione, niente moduli, niente profilazione, e
+        nessun cookie impostato dalle nostre pagine. Restano i dati tecnici che
+        servono a consegnare il sito.
+      </p>
+
+      <h2>Titolare del trattamento</h2>
+      <p>
+        <strong>{nomeTitolare}</strong>, raggiungibile a
+        {" "}<a href={`mailto:${CONTATTO}`}>{CONTATTO}</a>.
+      </p>
+
+      <h2>Quali dati, e perché</h2>
+      <p>
+        <strong>Consegna e sicurezza del sito.</strong> Il sito è ospitato da
+        Cloudflare, che per consegnare le pagine e difenderle dagli abusi tratta
+        dati tecnici come l'indirizzo IP, il tipo di browser e la pagina
+        richiesta. Base giuridica: il legittimo interesse a far funzionare il
+        sito in sicurezza.
+      </p>
+      <p>
+        <strong>Statistiche delle visite.</strong> Usiamo Cloudflare Web
+        Analytics, che conta le pagine viste e misura la velocità di caricamento.
+        Secondo Cloudflare non usa cookie né altri dati salvati nel browser per
+        riconoscere chi visita. Noi vediamo solo numeri aggregati. Base
+        giuridica: il legittimo interesse a capire quali pagine servono.
+      </p>
+      <p>
+        <strong>Email.</strong> Se ci si scrive, l'indirizzo e il contenuto del
+        messaggio servono solo a rispondere. Base giuridica: il legittimo
+        interesse a rispondere a chi ci contatta. Scrivere è facoltativo; senza
+        un indirizzo non possiamo rispondere.
+      </p>
+      <p>
+        I caratteri del testo e le immagini vengono dal nostro stesso sito: per
+        mostrarli il browser non contatta altri servizi.
+      </p>
+
+      <h2>Per quanto tempo</h2>
+      <p>
+        Le email si cancellano entro 12 mesi dall'ultimo messaggio, salvo obblighi
+        di legge. I dati tecnici li conserva Cloudflare per i tempi indicati nella
+        sua informativa: noi non ne teniamo una copia.
+      </p>
+
+      <h2>Chi altro li tratta</h2>
+      <p>
+        Cloudflare, che ospita il sito e inoltra la posta, e il fornitore della
+        nostra casella email. Cloudflare ha sede negli Stati Uniti: il
+        trasferimento si basa sul quadro UE-USA per la protezione dei dati (Data
+        Privacy Framework, decisione della Commissione europea del 10 luglio 2023)
+        e sulle clausole contrattuali tipo. I dettagli sono nell'<a href="https://www.cloudflare.com/privacypolicy/" rel="noopener">informativa di Cloudflare</a>.
+      </p>
+
+      <h2>Collegamenti ad altri siti</h2>
+      <p>
+        Aprendo You On The Pitch da qui, l'indirizzo contiene un'etichetta che
+        dice che la visita arriva da Quota Vera, non chi la fa. Su quel sito vale
+        la sua informativa.
+      </p>
+
+      <h2>I diritti</h2>
+      <p>
+        Si può chiedere l'accesso ai propri dati, la rettifica, la cancellazione,
+        la limitazione, e ci si può opporre al trattamento, scrivendo a
+        {" "}<a href={`mailto:${CONTATTO}`}>{CONTATTO}</a>. Si può anche presentare
+        reclamo al <a href="https://www.garanteprivacy.it/" rel="noopener">Garante per la protezione dei dati personali</a>.
+      </p>
+    </div>
+  </section>
+</Base>

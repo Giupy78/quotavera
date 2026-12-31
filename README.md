@@ -613,6 +613,17 @@ quando finisce, apre una segnalazione (issue) sul repository, e GitHub la manda
 per mail al proprietario. Nessun commit, nessuna build, nessun consumo di Claude.
 Alla segnalazione "è finito", si guarda Search Console.
 
+## 5c. Pareri di altre AI (31 dicembre 2026)
+
+Sentiti Muse (prodotto) e Gemini (testi legali). Accolti: note legali, privacy e
+18+; in Mercati si dichiara su quanti campionati ci sono le quote e il confronto
+fra operatori compare solo quando ce n'è più d'uno; un solo riquadro di You On
+The Pitch per pagina; caratteri serviti da noi (`@fontsource`) e non da Google
+Fonts. Scartati: «il modello batte il mercato di poco» (è falso, vedi track
+record) e «mancano le pagine squadra» (esistono). Il titolare sta in
+`sito/src/lib/titolare.ts`. La privacy promette di cancellare le email entro 12
+mesi dall'ultimo messaggio: va fatto davvero.
+
 ## 6. Prossimi passi, in ordine
 
 1. **Aspettare e misurare.** Le pagine squadra sono nuove: tre settimane prima
