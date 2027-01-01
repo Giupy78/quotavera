@@ -1204,30 +1204,44 @@
   "championship": [
    {
     "tipo": "imbattuta",
-    "titolo": "Norwich non perde da 13 partite",
+    "titolo": "Norwich non perde da 14 partite",
     "testo": "Una serie aperta: dice cosa è successo, non cosa succederà.",
-    "numero": "13",
+    "numero": "14",
     "campionato": "Championship",
     "bandiera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
     "slug": "championship",
     "squadre": [
      "Norwich"
     ],
-    "campione": 13,
+    "campione": 14,
     "collegamento": ""
    },
    {
     "tipo": "digiuno",
-    "titolo": "Bristol City non vince da 11 partite",
+    "titolo": "Bristol City non vince da 12 partite",
     "testo": "Il digiuno aperto più lungo del campionato.",
-    "numero": "11",
+    "numero": "12",
     "campionato": "Championship",
     "bandiera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
     "slug": "championship",
     "squadre": [
      "Bristol City"
     ],
-    "campione": 11,
+    "campione": 12,
+    "collegamento": ""
+   },
+   {
+    "tipo": "a_secco",
+    "titolo": "Lincoln non segna da 3 partite",
+    "testo": "Tre partite senza gol di fila sono già un problema, non un caso.",
+    "numero": "3",
+    "campionato": "Championship",
+    "bandiera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+    "slug": "championship",
+    "squadre": [
+     "Lincoln"
+    ],
+    "campione": 3,
     "collegamento": ""
    },
    {
@@ -1259,31 +1273,17 @@
     "collegamento": ""
    },
    {
-    "tipo": "primo_tempo",
-    "titolo": "Bolton decide presto",
-    "testo": "21 dei suoi 38 gol delle ultime stagioni arrivano prima dell'intervallo: è la squadra più sbilanciata sul primo tempo del campionato.",
-    "numero": "55%",
-    "campionato": "Championship",
-    "bandiera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-    "slug": "championship",
-    "squadre": [
-     "Bolton"
-    ],
-    "campione": 38,
-    "collegamento": ""
-   },
-   {
     "tipo": "ripresa",
     "titolo": "West Ham vive di secondi tempi",
-    "testo": "Solo 15 dei suoi 48 gol arrivano nel primo tempo: il resto dopo l'intervallo.",
-    "numero": "69%",
+    "testo": "Solo 15 dei suoi 50 gol arrivano nel primo tempo: il resto dopo l'intervallo.",
+    "numero": "70%",
     "campionato": "Championship",
     "bandiera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
     "slug": "championship",
     "squadre": [
      "West Ham"
     ],
-    "campione": 48,
+    "campione": 50,
     "collegamento": ""
    },
    {
@@ -1320,44 +1320,30 @@
   "league-one": [
    {
     "tipo": "imbattuta",
-    "titolo": "Notts County non perde da 7 partite",
+    "titolo": "Notts County non perde da 8 partite",
     "testo": "Una serie aperta: dice cosa è successo, non cosa succederà.",
-    "numero": "7",
+    "numero": "8",
     "campionato": "League One",
     "bandiera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
     "slug": "league-one",
     "squadre": [
      "Notts County"
     ],
-    "campione": 7,
+    "campione": 8,
     "collegamento": ""
    },
    {
     "tipo": "digiuno",
-    "titolo": "Blackpool non vince da 11 partite",
+    "titolo": "Blackpool non vince da 12 partite",
     "testo": "Il digiuno aperto più lungo del campionato.",
-    "numero": "11",
+    "numero": "12",
     "campionato": "League One",
     "bandiera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
     "slug": "league-one",
     "squadre": [
      "Blackpool"
     ],
-    "campione": 11,
-    "collegamento": ""
-   },
-   {
-    "tipo": "a_secco",
-    "titolo": "Stevenage non segna da 3 partite",
-    "testo": "Tre partite senza gol di fila sono già un problema, non un caso.",
-    "numero": "3",
-    "campionato": "League One",
-    "bandiera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-    "slug": "league-one",
-    "squadre": [
-     "Stevenage"
-    ],
-    "campione": 3,
+    "campione": 12,
     "collegamento": ""
    },
    {
@@ -1422,16 +1408,16 @@
   "league-two": [
    {
     "tipo": "imbattuta",
-    "titolo": "Fleetwood Town non perde da 6 partite",
+    "titolo": "Fleetwood Town non perde da 7 partite",
     "testo": "Una serie aperta: dice cosa è successo, non cosa succederà.",
-    "numero": "6",
+    "numero": "7",
     "campionato": "League Two",
     "bandiera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
     "slug": "league-two",
     "squadre": [
      "Fleetwood Town"
     ],
-    "campione": 6,
+    "campione": 7,
     "collegamento": ""
    },
    {
@@ -1446,6 +1432,34 @@
      "Bristol Rvs"
     ],
     "campione": 6,
+    "collegamento": ""
+   },
+   {
+    "tipo": "porta_chiusa",
+    "titolo": "Newport County non subisce gol da 4 partite",
+    "testo": "Quattro o più partite di fila con la porta inviolata capitano poco.",
+    "numero": "4",
+    "campionato": "League Two",
+    "bandiera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+    "slug": "league-two",
+    "squadre": [
+     "Newport County"
+    ],
+    "campione": 4,
+    "collegamento": ""
+   },
+   {
+    "tipo": "a_secco",
+    "titolo": "Shrewsbury non segna da 3 partite",
+    "testo": "Tre partite senza gol di fila sono già un problema, non un caso.",
+    "numero": "3",
+    "campionato": "League Two",
+    "bandiera": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+    "slug": "league-two",
+    "squadre": [
+     "Shrewsbury"
+    ],
+    "campione": 3,
     "collegamento": ""
    },
    {
